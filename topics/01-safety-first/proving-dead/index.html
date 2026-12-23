@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proving dead: test before you touch</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="proving-dead">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Treat every conductor as live until you have proved it dead at the point of work, with the circuit already isolated and locked off (see <a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>).</li>
+<li>Use a two-pole voltage indicator (or a test lamp) made for mains, with insulated probes and finger guards. Do not rely on a non-contact pen, a plug-in lamp or a multimeter to say "dead".</li>
+<li>Hold the probes behind the finger guards, keep the other hand away, and stand on a dry floor. If the tester shows any voltage, stop: do not touch, find out why, and call an electrician if you cannot.</li>
+<li>Testing inside the consumer unit or panel, or on the supply side, is a job for a licensed electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A tester that shows nothing has two possible meanings: "there is no voltage here" or "the tester is not working". From one reading you cannot tell which, and the second one kills. So you check the tester on something you know is live just before and just after the test: if it lights up both times, the "nothing" in between really means nothing. And because a fault can put the voltage on any of the conductors, you test every pair of them, not just the one you expect.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Choose a proper tester: a two-pole voltage indicator or test lamp with insulated probes, finger guards and short exposed tips.</li>
+    <li>Prove the tester on a proving unit or a known live source: it must show the voltage.</li>
+    <li>At the work point, test every pair of conductors: line–neutral, line–earth and neutral–earth.</li>
+    <li>Prove the tester again on the same source: if it still works, the "no voltage" readings can be trusted.</li>
+    <li>Only now touch. Any indication of voltage at any step: stop and find out why.</li>
+  </ol>
+</div>
+<h2>Prove, test, prove</h2>
+<p>The routine comes from the safe-working guidance for electricians. HSE's guidance note GS38 says that any device used to prove dead may fail to indicate danger, so it should be proved before and after use, preferably on a proving unit (a small battery box that produces a test voltage) or otherwise on a known live source of similar voltage. HSE's "Electricity at work: Safe working practices" (HSG85) adds that if equipment has more than one supply, all supply conductors must be proved dead, and Electrical Safety First's Best Practice Guide 2 asks for all line, neutral and protective (earth) conductors to be checked. In the US, NFPA 70E sets out the same idea for workplaces: check the tester on a known voltage source, test each conductor phase-to-phase and phase-to-ground, and check the tester again.</p>
+<h2>Why all three pairs</h2>
+<p>On a single-phase circuit there are three conductors at the work point and so three pairs: line–neutral (L–N), line–earth (L–E) and neutral–earth (N–E). If the circuit is truly dead all three read nothing. But the faults that catch people put the voltage in different places:</p>
+<ul>
+<li><b>Wrong breaker:</b> the line is still live. L–N and L–E show full mains; N–E shows nothing.</li>
+<li><b>A live neutral:</b> a borrowed neutral from another circuit, or reversed polarity where the breaker switched the neutral instead of the line. Now L–E shows nothing, while L–N and N–E show full mains. Someone who tests only L–E concludes "dead".</li>
+</ul>
+<h2>Why other testers can lie</h2>
+<ul>
+<li><b>Non-contact pens</b> ("volt sticks") sense the electric field around a live wire. GS38 says they should be used only to identify live equipment, not to prove it dead: they can stay silent because of a flat battery, the way you hold them, screening by metal or cable construction, or distance. A beep means "live"; silence means nothing.</li>
+<li><b>Multimeters</b> can be set to the wrong function. On the DC volts range a meter measures the average voltage, and the average of a mains sine wave is zero, so many meters read close to 0 V on a live AC wire. On a current or resistance range, GS38 warns that the meter can draw a large current through the probes and cause an arc. HSG85 does not recommend multimeters for proving dead.</li>
+<li><b>Plug-in lamps and makeshift testers</b> (a lamp holder with two bare wires) are named in GS38 as a cause of accidents. A socket tester also checks only the socket, not the wiring you are about to touch.</li>
+</ul>
+<h2>Do it: proving a light fitting dead</h2>
+<p>You need a two-pole voltage indicator to GS38 (probes with finger guards and no more than 4 mm of exposed metal tip; GS38 strongly recommends 2 mm or less, or spring-loaded shrouded tips) with a CAT rating for the installation, and its proving unit. The circuit is already isolated and locked off.</p>
+<ol>
+<li>Check the tester: cracked case, damaged leads or loose tips mean do not use it.</li>
+<li>Prove it on the proving unit (or a known live socket using the tester's own probes): it must show the voltage.</li>
+<li>Remove the cover of the fitting without touching any conductor. Test L–N, L–E and N–E at the terminals you will work on. On a fitting with several cables, test every line and neutral against earth and against each other.</li>
+<li>Prove the tester again on the same source.</li>
+<li>All three pairs showed nothing and the tester worked before and after: the work point is dead. If any test showed a voltage, stop, close up and find out why before you go on.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The tester shows a voltage after you have isolated the circuit, or a neutral shows voltage to earth.</li>
+<li>You find more cables than expected, cables from other circuits, or old rubber or cloth insulation that crumbles.</li>
+<li>Anything inside the consumer unit or panel, or on the supply side of the main switch.</li>
+<li>You do not own a proper two-pole tester, or you are not sure how to use it.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe (230 V):</b> line is brown, neutral blue, earth green-and-yellow; older UK wiring uses red for line and black for neutral. Guidance: HSE GS38 and HSG85, BS 7671, Electrical Safety First Best Practice Guide 2. Testers are made to BS EN 61243-3 (two-pole voltage detectors).</li>
+<li><b>USA and Canada (120 V, 240 V split-phase):</b> hot is usually black or red, neutral white, ground green or bare. On a 240 V circuit test both hots against each other, against neutral and against ground. Guidance: NFPA 70E for workplaces, the NEC for installations.</li>
+<li>Everywhere: colours can be wrong in old or amateur wiring. The tester, not the colour, tells you what is live.</li>
+</ul>
+<p><b>About the model.</b> The lab simplifies the testers: each one either works or fails completely, the multimeter's "wrong range" is the DC volts range, and the non-contact pen beeps whenever a conductor of the pair is live and it is working. Real faults can be partial (a dim lamp, an intermittent lead), which is another reason to prove the tester before and after.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Keep the two-pole indicator in good condition, choose "live neutral" and press ▶: L–N shows 230 V, L–E shows nothing and N–E shows 230 V. Testing only L–E would have said "dead".</li>
+<li>Choose "wrong breaker" and the condition "fails right after the first proving": all three pairs read nothing (2 of them are false "dead" readings), and the second proving check fails and tells you not to trust them.</li>
+<li>Choose the multimeter on the wrong range (DC volts) with "wrong breaker": every reading is 0.0 V, including the proving check, so prove–test–prove catches it.</li>
+<li>Choose the non-contact pen in good condition with "correctly isolated": it stays silent on every pair, yet the verdict says it cannot prove dead. Now give it a flat battery and choose "wrong breaker": it is silent again, and only the proving check reveals the problem.</li>
+</ul></div>
+<div class="refs">References: Health and Safety Executive, "Electrical test equipment for use on low voltage electrical systems" GS38 (4th edition, 2015); HSE, "Electricity at work: Safe working practices" HSG85 (3rd edition, 2013), paragraphs 53–55; Electrical Safety First, "Best Practice Guide 2: Guidance on the management of electrical safety and safe isolation procedures for low voltage installations" (Issue 4.2, 2024); IET Wiring Matters, "Safe isolation of low voltage installations"; NFPA 70E, Standard for Electrical Safety in the Workplace (verification of the absence of voltage); BS EN 61243-3, Live working: voltage detectors, two-pole low-voltage type.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 400, xlim: [0, 100], ylim: [0, 64], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const VM = 230;
+const ui = L.controls("#ctl", {
+  tester: { type: "select", label: "tester", options: { two: "two-pole voltage indicator", ncv: "non-contact pen", dmm: "multimeter" }, value: "two" },
+  cond: { type: "select", label: "its condition", options: { good: "good", dead: "faulty from the start (flat battery, broken lead)", mid: "fails right after the first proving", range: "multimeter on the wrong range (DC volts)" }, value: "good" },
+  fault: { type: "select", label: "hidden truth at the work point", options: { ok: "correctly isolated (dead)", wrong: "wrong breaker: line still live", liveN: "live neutral (borrowed neutral or reversed polarity)" }, value: "liveN" },
+  btns: { type: "buttons", items: [
+    { label: "▶ Run prove–test–prove", primary: true, id: "play" },
+    { label: "Prove", onClick: () => act("prove") }, { label: "L–N", onClick: () => act("LN") }, { label: "L–E", onClick: () => act("LE") }, { label: "N–E", onClick: () => act("NE") },
+    { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let log = [];
+const PAIRS = { LN: ["L", "N"], LE: ["L", "E"], NE: ["N", "E"] };
+function pot() { const f = ui.v.fault; return { L: f === "wrong" ? VM : 0, N: f === "liveN" ? VM : 0, E: 0 }; }
+function working() {
+  const c = ui.v.cond;
+  if (c === "dead") return false;
+  if (c === "mid") return !log.some((e) => e.act === "prove");
+  return true;
+}
+function wrongRange() { return ui.v.tester === "dmm" && ui.v.cond === "range"; }
+// what the tester shows for a true voltage v (between the probes, or to earth for the pen)
+function reading(v) {
+  const t = ui.v.tester, w = working();
+  if (t === "two") return w && v > 0 ? { txt: VM + " V shown", says: true } : { txt: "no indication", says: false };
+  if (t === "ncv") return w && v > 0 ? { txt: "beeps", says: true } : { txt: "silent", says: false };
+  if (!w) return { txt: "blank display", says: false };
+  if (wrongRange()) return { txt: "0.0 V (DC range)", says: false };
+  return v > 0 ? { txt: VM + ".0 V", says: true } : { txt: "0.0 V", says: false };
+}
+function act(a) {
+  const V = pot();
+  if (a === "prove") {
+    const r = reading(VM), when = log.some((e) => e.act !== "prove") ? "after" : "before";
+    log.push({ act: a, when, txt: r.txt, says: r.says, live: true, ok: r.says });
+  } else {
+    const [x, y] = PAIRS[a];
+    const v = ui.v.tester === "ncv" ? Math.max(Math.abs(V[x]), Math.abs(V[y])) : Math.abs(V[x] - V[y]);
+    const r = reading(v);
+    log.push({ act: a, txt: r.txt, says: r.says, live: v > 0, ok: r.says === (v > 0) });
+  }
+  draw();
+}
+function verdict() {
+  const tests = log.filter((e) => e.act !== "prove"), pb = log.filter((e) => e.act === "prove" && e.when === "before"), pa = log.filter((e) => e.act === "prove" && e.when === "after");
+  const done = new Set(tests.map((e) => e.act)), falseDead = tests.filter((e) => !e.says && e.live).length;
+  const anyVolt = tests.some((e) => e.says), provFail = log.some((e) => e.act === "prove" && !e.says);
+  let text, tone;
+  if (!log.length) { text = "Press ▶, or prove and test step by step"; tone = "ink2"; }
+  else if (provFail) { text = "Tester FAILED its proving check: no reading can be trusted. Check its range or replace it."; tone = "s8"; }
+  else if (anyVolt) { text = "Voltage present: NOT dead. Stop, do not touch, find out why."; tone = "s8"; }
+  else if (!pb.length) { text = "Prove the tester on a known live source first"; tone = "s4"; }
+  else if (done.size < 3) { text = `Only ${done.size} of 3 pairs tested: keep going`; tone = "s4"; }
+  else if (!pa.length) { text = "Now prove the tester again"; tone = "s4"; }
+  else if (ui.v.tester === "ncv") { text = "A non-contact pen cannot prove dead (GS38): use a two-pole tester"; tone = "s8"; }
+  else if (ui.v.tester === "dmm") { text = "Readings agree, but use a two-pole tester, not a multimeter (HSG85)"; tone = "s4"; }
+  else { text = "Proved dead: safe to touch"; tone = "s3"; }
+  return { text, tone, falseDead, pairs: done.size, before: pb.length ? (pb[0].says ? "passed" : "FAILED") : "not yet", after: pa.length ? (pa[pa.length - 1].says ? "passed" : "FAILED") : "not yet" };
+}
+const TERM = { L: [12, 44], N: [22, 44], E: [32, 44] };
+const TC = { L: "s2", N: "s1", E: "s3" };
+function draw() {
+  P.clear();
+  const V = pot(), last = log[log.length - 1];
+  // the cable and its three conductors
+  P.rect(8, 56, 36, 61, { fill: L.col("ink2"), alpha: 0.25 });
+  P.text("cable from the board (isolated?)", 22, 63, { size: 11, align: "center", color: L.col("ink2") });
+  ["L", "N", "E"].forEach((k) => {
+    const [x, y] = TERM[k];
+    P.line([x, x], [y, 56], { color: L.col(TC[k]), width: 4 });
+    P.rect(x - 2, y - 2, x + 2, y + 2, { fill: L.col("ink2"), alpha: 0.5, stroke: L.col("ink"), width: 1 });
+    P.text(k, x, y - 5, { size: 13, align: "center", weight: 700, color: L.col(TC[k]) });
+  });
+  // proving unit
+  P.rect(40, 40, 52, 50, { fill: L.col("s4"), alpha: 0.2, stroke: L.col("s4"), width: 1.2 });
+  P.text("proving", 46, 46.5, { size: 11, align: "center", weight: 600 });
+  P.text("unit", 46, 43, { size: 11, align: "center", weight: 600 });
+  // tester body
+  const t = ui.v.tester, tx = 22, ty = 14;
+  P.rect(tx - 12, ty - 7, tx + 12, ty + 7, { fill: L.col("s7"), alpha: 0.12, stroke: L.col("ink"), width: 1.4 });
+  P.text({ two: "two-pole indicator", ncv: "non-contact pen", dmm: "multimeter" }[t], tx, ty + 3.5, { size: 11.5, align: "center", weight: 700 });
+  const show = last ? last.txt : "ready";
+  P.text(show, tx, ty - 2.5, { size: 12, align: "center", weight: 700, color: last && last.says ? L.col("s8") : L.col("ink2") });
+  // probes
+  if (last) {
+    const tgt = last.act === "prove" ? [[44, 40], [48, 40]] : PAIRS[last.act].map((k) => [TERM[k][0], TERM[k][1] - 2]);
+    if (t === "ncv") P.line([tx, tgt[0][0]], [ty + 7, tgt[0][1] - 1], { color: L.col("ink"), width: 2 });
+    else tgt.forEach(([x, y], i) => P.polyline([[tx + (i ? 6 : -6), ty + 7], [x, y - 1]], { color: L.col(i ? "ink" : "s8"), width: 2 }));
+  }
+  // log
+  P.text("Your test log", 58, 61, { size: 12.5, weight: 700 });
+  const rows = log.slice(-10), off = log.length - rows.length;
+  rows.forEach((e, i) => {
+    const y = 56 - i * 4.6;
+    const name = e.act === "prove" ? "prove (" + e.when + ")" : "test " + PAIRS[e.act].join("–");
+    P.text(off + i + 1 + ". " + name, 58, y, { size: 11.5 });
+    P.text(e.txt, 73, y, { size: 11.5, align: "left", weight: 600, color: e.says ? L.col("s8") : L.col("ink2") });
+    if (e.act !== "prove" && !e.says && e.live) P.text("FALSE DEAD", 99, y, { size: 11, align: "right", weight: 700, color: L.col("s8") });
+  });
+  const vd = verdict();
+  P.text(vd.text, 50, 3, { size: 13, align: "center", weight: 700, color: L.col(vd.tone) });
+  L.readout("#ro", { "pairs tested": vd.pairs + " of 3", "false dead readings": vd.falseDead, "proved before": vd.before, "proved after": vd.after });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "line (L)", color: L.col("s2"), kind: "line" }, { label: "neutral (N)", color: L.col("s1"), kind: "line" }, { label: "earth (E)", color: L.col("s3"), kind: "line" }]);
+const SEQ = ["prove", "LN", "LE", "NE", "prove"];
+let seqT = 0, seqK = 0;
+const loop = L.loop((dt) => {
+  seqT += dt;
+  if (seqT >= 0.9 * (seqK + 1) && seqK < SEQ.length) { act(SEQ[seqK]); seqK++; }
+  if (seqK >= SEQ.length) { seqT = 0; seqK = 0; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Run prove–test–prove", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (seqK === 0 && seqT === 0) log = []; }, true);
+function runAll() { log = []; SEQ.forEach(act); return verdict(); }
+function init() { log = []; seqT = 0; seqK = 0; }
+
+// mechanism flow: prove, test three pairs, prove again
+(() => {
+  const terms = (g) => { const x0 = g.W * 0.5, dx = g.W * 0.12; return { L: [x0, g.H * 0.3], N: [x0 + dx, g.H * 0.3], E: [x0 + 2 * dx, g.H * 0.3] }; };
+  const scene = (g, o) => {
+    const T = terms(g), tx = g.W * 0.2, ty = g.H * 0.62;
+    ["L", "N", "E"].forEach((k) => { const [x, y] = T[k]; g.line([[x, 8], [x, y]], { color: TC[k], lw: 4 }); g.dot(x, y, 6, { tone: "ink2" }); g.text(x, y + 18, k, { size: 13, bold: true, color: TC[k] }); });
+    g.box(g.W * 0.04, g.H * 0.12, g.W * 0.2, g.H * 0.2, { tone: "s4", text: "proving unit", sub: "known source", size: 13 });
+    g.box(tx - 75, ty, 150, 58, { tone: o.tone || null, text: o.label || "two-pole tester", sub: o.show || "", size: 13, glow: o.glow ? 1 : 0 });
+    if (o.to) { const pts = o.to === "PU" ? [[g.W * 0.12, g.H * 0.32], [g.W * 0.16, g.H * 0.32]] : o.to.map((k) => T[k]);
+      pts.forEach(([x, y], i) => g.arrow(tx + (i ? 30 : -30), ty, x, y + 8, { p: o.p, color: i ? "ink" : "s8", lw: 2, head: 6 })); }
+    if (o.chips) o.chips.forEach(([s, tone], i) => g.chip(g.W * 0.5 + i * g.W * 0.15, g.H * 0.86, s, { tone }));
+  };
+  const steps = [
+    { how: 0, title: "Choose a proper tester", dur: 3.5,
+      text: "A two-pole voltage indicator with insulated probes, finger guards and at most 4 mm of bare tip (2 mm or less recommended). Not a non-contact pen, not a multimeter.",
+      draw(g, p) { scene(g, { label: "two-pole tester", show: "GS38 probes", glow: true, tone: "s7" }); } },
+    { how: 1, title: "Prove it on a known source", dur: 3.5,
+      text: "Touch the probes to the proving unit (or a known live socket). The tester shows the voltage: it works.",
+      draw(g, p) { scene(g, { to: "PU", p: g.seg(p, 0, 0.5), show: p > 0.55 ? "voltage shown ✓" : "", tone: p > 0.55 ? "s3" : null }); } },
+    { how: 2, title: "Test every pair", dur: 6,
+      text: "At the work point test L–N, L–E and N–E. Here the neutral is live (a borrowed neutral): L–N and N–E show 230 V, L–E shows nothing. Testing one pair would have missed it.",
+      draw(g, p) { const k = Math.min(2, Math.floor(p * 3)), pr = [["L", "N"], ["L", "E"], ["N", "E"]][k], res = ["230 V", "nothing", "230 V"];
+        const chips = [["L–N 230 V", "s8"], ["L–E nothing", "ink2"], ["N–E 230 V", "s8"]].slice(0, k + (p * 3 - k > 0.5 ? 1 : 0));
+        scene(g, { to: pr, p: g.seg(p * 3 - k, 0, 0.5), show: p * 3 - k > 0.5 ? res[k] : "", tone: res[k] === "230 V" && p * 3 - k > 0.5 ? "s8" : null, chips }); } },
+    { how: 3, title: "Prove it again", dur: 3.5,
+      text: "Back on the proving unit: the tester still works, so every reading in between was real. If it fails now, none of them can be trusted.",
+      draw(g, p) { scene(g, { to: "PU", p: g.seg(p, 0, 0.5), show: p > 0.55 ? "voltage shown ✓" : "", tone: p > 0.55 ? "s3" : null }); } },
+    { how: 4, title: "Touch only if all three were dead", dur: 4,
+      text: "Here two pairs showed 230 V, so the verdict is: NOT dead. Stop, close up, find the other supply (or call an electrician). With three clean readings and two good proofs, it would be safe to touch.",
+      draw(g, p) { scene(g, { show: "NOT dead: stop", tone: "s8", glow: true, chips: [["L–N 230 V", "s8"], ["L–E nothing", "ink2"], ["N–E 230 V", "s8"]] }); } },
+  ];
+  L.flow({ title: "Watch prove–test–prove", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+init(); draw();
+L.preview(ui.els.play, () => { runAll(); }, init, { text: "The log shows a finished example run. ▶ runs it again from the start." });
+</script>
+</body></html>

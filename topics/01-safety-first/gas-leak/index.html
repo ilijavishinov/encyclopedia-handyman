@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>If you smell gas</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="gas-leak">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first: if you smell gas now</b><ul>
+<li>Do not touch electrical switches (on or off), doorbells or plugs; no flames, no smoking; don't use a phone inside.</li>
+<li>Open doors and windows. Turn the gas off at the meter if it is safe to reach (not in a cellar).</li>
+<li>Get everyone out, then call from outside: UK (England, Scotland, Wales) 0800 111 999, Northern Ireland 0800 002 001; USA: 911 from a safe distance, then your gas utility. Elsewhere: your gas emergency number.</li>
+<li>Don't go back in until the emergency service says it is safe. Repairs are for a registered gas engineer.</li>
+</ul></div>
+<div class="callout pro"><b>Gas work is for professionals only</b>Any work on gas pipes, meters or appliances must be done by a registered gas engineer (Gas Safe registered in the UK; a licensed gas fitter or plumber in the US and elsewhere). This page tells you what to do in an emergency, and how a leak behaves; it gives no instructions for gas work.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Natural gas (mostly methane) and bottled LPG (propane, butane) have almost no smell of their own, so suppliers add a strong-smelling odorant to warn you long before there is enough gas to burn. A leak fills a room like a bath with the plug out: gas pours in at the leak rate, and leaves with the air that the room exchanges with outside. The level climbs until the two balance. If that balance lies inside the flammable range (about 5 % to 15 % for natural gas), a single spark from a switch can set it off.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>An odorant makes the gas smell at a small fraction of the lowest level that can burn: US rules ask for a smell at one fifth of the lower explosive limit.</li>
+    <li>The leak pours gas in; ventilation carries it out. The level rises toward the balance point: leak rate divided by the air flow.</li>
+    <li>Between the lower and upper explosive limits a spark or flame ignites the mixture: a light switch, a doorbell, a phone, a pilot light.</li>
+    <li>Opening doors and windows raises the air flow and lowers the balance point; turning off at the meter stops the leak (if the leak is after the meter).</li>
+    <li>Get out and call from outside; the emergency service makes the supply safe and a registered engineer repairs the fault.</li>
+  </ol>
+</div>
+<h2>Why gas smells, and when it can burn</h2>
+<p>Methane burns in air only between its lower explosive limit (LEL), about 5 % by volume, and its upper explosive limit (UEL), about 15 % (NOAA CAMEO Chemicals). Below 5 % there is too little gas; above 15 %, too little oxygen. Propane's range is lower and narrower: 2.1 % to 9.5 % (NIOSH). US rules require pipeline gas to be odorised so that a person with a normal sense of smell notices it at one fifth of the LEL (49 CFR 192.625), and LPG likewise at no more than one fifth of its lower flammability limit (OSHA 29 CFR 1910.110, naming ethyl mercaptan as one odorant). So for natural gas you should smell it at 1 % in air, five times below the level that can burn.</p>
+<p>Natural gas is lighter than air (methane's density is about 0.55 of air's) and collects near the ceiling; LPG is heavier (propane about 1.55 times air) and pools near the floor and in cellars and drains. That is why LPG leaks are especially dangerous in basements, and why you should not go down into a cellar if you smell gas.</p>
+<h2>How a leak builds up</h2>
+<p>In a room of volume $V$ that exchanges its air $n$ times per hour, a leak of $q$ cubic metres per hour levels off at:</p>
+$$ C_\infty = \frac{q}{n\,V} $$
+<span class="fx"><b>In words:</b> the steady level is the leak rate divided by the fresh-air flow. Double the leak and the level doubles; double the ventilation, or the room size, and it halves. This is why opening windows helps so much: a wide-open window can raise the air change rate many times.<span class="sym">$C_\infty$ — steady gas fraction in the air (×100 for %); $q$ — leak rate (m³/h); $n$ — air changes per hour (1/h); $V$ — room volume (m³)</span></span>
+$$ C(t) = C_\infty \left(1 - e^{-n t}\right) $$
+<span class="fx"><b>In words:</b> the level approaches its steady value along an exponential: after one "air change time" $1/n$ it has reached about 63 % of the way, after three about 95 %. A closed room with half an air change per hour takes hours to settle, so the level keeps creeping up long after you first notice the smell.<span class="sym">$t$ — time since the leak began (h); $e$ — the base of natural logarithms (about 2.718)</span></span>
+<p>For a sense of scale: a hob burner rated 3 kW burns roughly 0.3 m³ of natural gas per hour (UK gas normally carries about 37–42 MJ per cubic metre, so 3 kW takes 0.26–0.29 m³ per hour). Left on unlit in a closed 30 m³ kitchen, the lab's model levels off at about 2 %: easy to smell, below the LEL. A broken pipe can leak many times more.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Switching something on or off</b> to "see better" or to turn off the cooker hood: switches, thermostats and doorbells can spark.</li>
+<li><b>Looking for the leak</b> with a flame or staying inside to find it. US pipeline safety advice is explicit: do not try to locate the source.</li>
+<li><b>Going back in</b> before the emergency service has made it safe, or turning the gas back on yourself.</li>
+<li><b>Ignoring a faint smell</b>, or assuming someone else has reported it.</li>
+<li><b>Mixing it up with carbon monoxide</b>: CO from a faulty appliance has no smell at all. Every home with fuel-burning appliances needs a working CO alarm.</li>
+</ul>
+<h2>Do it: what to do if you smell gas</h2>
+<ol>
+<li>Don't touch any electrical switch, plug or doorbell, on or off. Put out cigarettes; don't strike a match or lighter.</li>
+<li>Open doors and windows on your way.</li>
+<li>If the meter is easy and safe to reach (not in a cellar), turn the gas off at the meter control handle. On UK meters the handle is turned so the lever sits at right angles to the pipe. Turn off gas appliances at their controls if they are on your way. Don't stay to find the leak.</li>
+<li>Get everyone out, pets too. Leave on foot; don't start a car nearby.</li>
+<li>From outside and well away, call the gas emergency number: 0800 111 999 (Great Britain), 0800 002 001 (Northern Ireland); in the US call 911 from a safe location, then your gas company.</li>
+<li>Wait for the emergency engineer. Don't go back in, and don't turn the gas back on: they will make it safe and tell you what needs repairing by a registered engineer.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Always, if you smell gas: the emergency service first (free in the UK), then a registered engineer for the repair.</li>
+<li>Any installation, repair, moving or servicing of gas pipes, meters, cookers, boilers, fires or water heaters.</li>
+<li>Signs of a badly burning appliance: yellow or floppy flames, soot or staining, a pilot light that keeps going out, condensation, or a CO alarm going off.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> National Gas Emergency Service 0800 111 999 (Northern Ireland 0800 002 001), 24 hours, free. Anyone doing gas work must be on the Gas Safe Register.</li>
+<li><b>USA:</b> call 911 and your gas utility from a safe place; utilities and state regulators publish their own leak advice, and some ask you not to operate valves. Gas work needs a licensed professional under local codes.</li>
+<li><b>LPG and bottled gas:</b> the gas is heavier than air and pools low; keep cylinders outdoors where required, and call your LPG supplier's emergency number.</li>
+</ul>
+<p><b>About the model.</b> The lab treats the room as one well-mixed volume with a steady leak and a fixed air change rate (0.5 per hour closed, 2 per hour with a window ajar, 10 per hour wide open: typical illustrative values, not measurements). Real gas layers: natural gas is richer near the ceiling, LPG near the floor, so local levels can be in the flammable range while the room average is not. The smell line is the US one-fifth-of-LEL rule; in practice the odorant is usually noticeable earlier.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave the defaults (natural gas, 0.3 m³/h, 30 m³, windows closed): the level levels off at 2.0 % and passes the smell line after about 83 minutes; it never reaches the LEL.</li>
+<li>Raise the leak to 2 m³/h: you could smell it after about 9 minutes, and it reaches the LEL after about 56 minutes.</li>
+<li>Now set the window ajar: the steady level falls to 3.3 %, below the LEL. Wide open: 0.7 %.</li>
+<li>Switch to LPG at 2 m³/h with the windows closed: it enters its flammable range (2.1 %) after about 21 minutes.</li>
+</ul></div>
+<div class="refs">References: Gas Distribution Networks (SGN), "What to do if you smell gas"; National Gas, emergency contacts (0800 111 999); US PHMSA, "Pipeline leak recognition and what to do"; 49 CFR 192.625 Odorization of gas; OSHA 29 CFR 1910.110 (storage and handling of LP-gas, odorization); NOAA CAMEO Chemicals, methane; NIOSH Pocket Guide to Chemical Hazards, propane; UK government, "Types of gas and supply pressures in the UK" (calorific value range); British Gas, "Turning off your gas".</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const GAS = { ng: { name: "natural gas", lel: 5, uel: 15 }, lpg: { name: "LPG (propane)", lel: 2.1, uel: 9.5 } };
+const ACH = { closed: 0.5, ajar: 2, open: 10 };
+const P = new L.Plot("#c", { height: 320, xlim: [0, 180], ylim: [0, 20], pad: { l: 50, b: 38 } });
+const ui = L.controls("#ctl", {
+  q: { label: "leak rate (m³ per hour)", min: 0.05, max: 5, step: 0.05, value: 0.3, fmt: (v) => v.toFixed(2) + " m³/h" },
+  V: { label: "room volume (m³)", min: 10, max: 150, step: 5, value: 30, fmt: (v) => v + " m³" },
+  vent: { type: "select", label: "ventilation", options: { closed: "doors and windows closed (0.5 /h)", ajar: "window ajar (2 /h)", open: "windows wide open (10 /h)" }, value: "closed" },
+  gas: { type: "select", label: "gas", options: { ng: "natural gas (5–15 %)", lpg: "LPG / propane (2.1–9.5 %)" }, value: "ng" },
+  t: { label: "time since the leak began (min)", min: 0, max: 180, step: 1, value: 180, fmt: (v) => v + " min" },
+  btns: { type: "buttons", items: [{ label: "▶ Let it leak", primary: true, id: "play" }] },
+}, () => draw());
+function model() {
+  const q = ui.v.q, V = ui.v.V, n = ACH[ui.v.vent], g = GAS[ui.v.gas];
+  const Css = 100 * q / (n * V);
+  const C = (tmin) => Css * (1 - Math.exp(-n * tmin / 60));
+  const tTo = (lvl) => (Css > lvl ? -Math.log(1 - lvl / Css) / n * 60 : Infinity);
+  return { Css, C, smell: g.lel / 5, tSmell: tTo(g.lel / 5), tLel: tTo(g.lel), g, n };
+}
+const fmtT = (t) => (isFinite(t) ? Math.round(t) + " min" : "never");
+function draw() {
+  const m = model(), t = ui.v.t, ymax = Math.max(m.g.uel + 3, Math.min(30, m.Css * 1.15));
+  P.setLimits([0, 180], [0, ymax]);
+  P.clear().axes({ xlabel: "time since the leak began (minutes)", ylabel: "gas in the air (%)" });
+  P.rect(0, m.g.lel, 180, Math.min(m.g.uel, ymax), { fill: L.col("s8"), alpha: 0.13 });
+  P.text("flammable: a spark can ignite it", 4, (m.g.lel + Math.min(m.g.uel, ymax)) / 2, { size: 11.5, color: L.col("s8"), weight: 600 });
+  P.hline(m.smell, { color: L.col("s4"), dash: [6, 4], width: 1.8 });
+  P.text("smell line (1/5 of LEL)", 176, m.smell - ymax * 0.035, { size: 11, align: "right", color: L.col("ink2") });
+  P.hline(Math.min(m.Css, ymax), { color: L.col("ink2"), dash: [2, 4], width: 1.2 });
+  P.fn(m.C, { from: 0, to: 180, n: 200, color: L.col("s1"), width: 1.2, alpha: 0.35 });
+  P.fn(m.C, { from: 0, to: t, n: 200, color: L.col("s1"), width: 2.8 });
+  const c = m.C(t), inBand = c >= m.g.lel && c <= m.g.uel;
+  P.dot(t, Math.min(c, ymax), { r: 6, color: inBand ? L.col("s8") : L.col("s1") });
+  const msg = inBand ? "FLAMMABLE now: get out, no switches" : c >= m.g.uel ? "Above the UEL: still deadly as it mixes with air" : c >= m.smell ? "You should smell it: act now" : "Below the smell line (odour not guaranteed)";
+  P.text(msg, 90, ymax * 0.94, { size: 12.5, align: "center", weight: 700, color: inBand || c >= m.g.uel ? L.col("s8") : c >= m.smell ? L.col("s4") : L.col("ink2") });
+  L.readout("#ro", { "level now": c.toFixed(2) + " %", "steady level": m.Css.toFixed(2) + " %", "smell line reached": fmtT(m.tSmell), "LEL reached": fmtT(m.tLel) });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "gas level", color: L.col("s1"), kind: "line" }, { label: "smell line (1/5 of LEL)", color: L.col("s4"), kind: "dash" }, { label: "steady level", color: L.col("ink2"), kind: "dash" }, { label: "flammable range", color: L.col("s8"), kind: "box" }]);
+let tt = 0;
+const loop = L.loop((dt) => { tt = Math.min(180, tt + 30 * dt); ui.set("t", Math.round(tt), false); draw(); if (tt >= 180) { tt = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Let it leak", "⏸ Pause"]);
+function init() { tt = 0; }
+
+// mechanism flow: a leak in a closed kitchen, then the right response
+(() => {
+  const q = 2, V = 30, n0 = 0.5, n1 = 10, Css0 = 100 * q / (n0 * V), Css1 = 100 * q / (n1 * V);
+  const C0 = (tm) => Css0 * (1 - Math.exp(-n0 * tm / 60));
+  const scene = (g, o) => {
+    const rx = g.W * 0.05, ry = g.H * 0.12, rw = g.W * 0.5, rh = g.H * 0.7;
+    g.box(rx, ry, rw, rh, { alpha: 0.8 });
+    g.text(rx + rw / 2, ry - 10, "kitchen, 30 m³", { size: 12, bold: true });
+    const fill = Math.min(1, o.level / 15);
+    g.ctx.save(); g.ctx.globalAlpha = 0.18 + 0.5 * fill; g.ctx.fillStyle = g.c(o.level >= 5 ? "s8" : o.level >= 1 ? "s4" : "s1"); g.ctx.fillRect(rx + 2, ry + 2, rw - 4, (rh - 4) * (0.25 + 0.75 * fill)); g.ctx.restore();
+    g.text(rx + rw / 2, ry + rh / 2, o.level.toFixed(1) + " % gas", { size: 18, bold: true, color: o.level >= 5 ? "s8" : "ink" });
+    if (o.window) g.box(rx + rw - 10, ry + rh * 0.3, 20, rh * 0.35, { tone: "s1", text: "", alpha: 1 });
+    // gauge
+    const gx = g.W * 0.66, gy = g.H * 0.12, gh = g.H * 0.7, gw = 26, Y = (v) => gy + gh - (v / 16) * gh;
+    g.box(gx, gy, gw, gh, { alpha: 0.6, r: 4 });
+    g.ctx.save(); g.ctx.fillStyle = g.a("s8", 0.2); g.ctx.fillRect(gx, Y(15), gw, Y(5) - Y(15)); g.ctx.restore();
+    g.line([[gx - 4, Y(1)], [gx + gw + 4, Y(1)]], { color: "s4", lw: 2, dash: [4, 3] });
+    g.text(gx + gw + 8, Y(1), "smell 1 %", { size: 11, align: "left", color: "s4", bold: true });
+    g.text(gx + gw + 8, Y(5), "LEL 5 %", { size: 11, align: "left", color: "s8", bold: true });
+    g.text(gx + gw + 8, Y(15), "UEL 15 %", { size: 11, align: "left", color: "s8", bold: true });
+    g.dot(gx + gw / 2, Y(Math.min(16, o.level)), 7, { tone: "s1" });
+    if (o.chip) g.chip(g.W * 0.3, g.H * 0.92, o.chip, { tone: o.tone || "s8" });
+  };
+  const steps = [
+    { how: 0, title: "The odorant warns early", dur: 3.5,
+      text: "A 2 m³/h leak starts in a closed 30 m³ kitchen. The odorant makes the gas smellable at 1 %, one fifth of the 5 % LEL: about 9 minutes in.",
+      draw(g, p) { scene(g, { level: C0(9.4 * g.ease(p)), chip: p > 0.7 ? "smell it at about 9 min" : null, tone: "s4" }); } },
+    { how: 1, title: "Leak in, air out", dur: 4.5,
+      text: "With 0.5 air changes per hour, the level heads for 2 ÷ (0.5 × 30) = 13.3 %. It reaches the 5 % LEL after about 56 minutes.",
+      draw(g, p) { const tm = 9.4 + (56 - 9.4) * g.ease(p); scene(g, { level: C0(tm), chip: "t = " + Math.round(tm) + " min" }); } },
+    { how: 2, title: "A spark can ignite it", dur: 3.5,
+      text: "Between 5 % and 15 % the mixture burns. A light switch, a doorbell or a phone can make the spark: that is why you touch nothing electrical.",
+      draw(g, p) { scene(g, { level: C0(60), chip: "no switches, no flames, no phone" }); } },
+    { how: 3, title: "Ventilate and shut off", dur: 4.5,
+      text: "Windows wide open (about 10 air changes per hour) and the gas off at the meter: the steady level would drop to 0.7 % even with the leak running, and with the supply off it falls away.",
+      draw(g, p) { const lvl = C0(60) * Math.exp(-n1 * (25 * g.ease(p)) / 60); scene(g, { level: lvl, window: true, chip: "windows open, meter off", tone: "s3" }); } },
+    { how: 4, title: "Get out, call from outside", dur: 4,
+      text: "Everyone out, then call 0800 111 999 (Great Britain) or 911 and the utility (US) from a safe distance. The emergency engineer makes it safe; a registered engineer repairs it.",
+      draw(g, p) { scene(g, { level: C0(60) * Math.exp(-n1 * 25 / 60), window: true, chip: "call from outside", tone: "s3" }); } },
+  ];
+  L.flow({ title: "Watch a leak build up, and the right response", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switching off and isolating power</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="isolating-power">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Mains electricity kills: 230 V in the UK, Europe and most of the world, 120 V in North America. Before you touch any wire, isolate the circuit at the consumer unit or panel (not at the light switch), lock or tag it off, keep the key with you, and prove the work point dead with a voltage tester (see <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>Never open the cover of the consumer unit or panel: the cables from the meter stay live whatever you switch. Work inside it is for a licensed electrician.</li>
+<li>Stop and call a professional if the breakers are unlabelled or the labels do not match, if anything is still live after you switched off, if you find scorch marks, a burning smell or an old fuse board you do not understand, or if you are simply unsure.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Electricity reaches a light or socket along a path that starts at the meter, passes the main switch and one circuit breaker (or fuse), and ends at your work point. To make the work point safe you have to open that path upstream, at a place nobody else can close it again while you work. A light switch only opens the wire to the lamp: the box above it can still hold a permanently live wire. And the box can hold wires that come along a different path altogether: a second circuit, or a neutral shared with another circuit.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Identify the circuit that feeds the work point: switch its breaker off while the light or appliance is on and watch it stop. Labels can be wrong.</li>
+    <li>Switch off at the breaker, fuse or main switch. The wall switch opens only the switched wire; the permanent live in the box stays live.</li>
+    <li>Lock the breaker off (a lockout device) or take the fuse away, put a warning tag on it and keep the key or the fuse in your pocket.</li>
+    <li>Look for other feeds: a second circuit passing through the same box, a borrowed or shared neutral, a time switch or smart control that can switch things on.</li>
+    <li>Prove the work point dead with a two-pole voltage tester (prove–test–prove) before you touch anything.</li>
+  </ol>
+</div>
+<h2>Why a switch is not isolation</h2>
+<p>In most homes the light switch sits in the line (live) conductor only. In the UK the usual lighting circuit loops through each ceiling rose; in North America through junction or switch boxes. Either way, the box at the light holds the permanent live that continues to the next light and to the switch, and only the wire coming back from the switch to the lamp goes dead when you click the switch off. A smart switch, a smart plug or a dimmer in the off state is not a gap in the wire either: the electronics inside still need power, and the guidance for electricians warns that app and remote controls can switch circuits on while you work.</p>
+<p>Safe-working guidance for electricians puts it bluntly: never assume that equipment is dead because an isolating device has been put in the OFF position, and never assume that the labels on the board are right (HSE HSG85; Electrical Safety First, Best Practice Guide 2). Isolation means a real gap in every live conductor, secured so it cannot be closed, and then confirmed with a tester at the point of work.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>The wrong breaker.</b> The board says "upstairs lights" but the landing light is on the downstairs circuit. Switching the circuit off with the light on, and seeing it go out, catches most of these.</li>
+<li><b>Someone switches it back on.</b> A family member resets the "tripped" breaker. Locking off and tagging stops this; HSE guidance asks for a lock with a unique key that the person working keeps.</li>
+<li><b>A second circuit in the same box.</b> Two-way switching, a fused spur or a cable that simply passes through can bring a second circuit into the box. Switching off one breaker leaves it live.</li>
+<li><b>A borrowed or shared neutral.</b> If another circuit's current returns through "your" neutral, that neutral carries the full mains voltage the moment you disconnect it, even though your own breaker is off. Borrowing neutrals between circuits is not permitted by BS 7671, but Best Practice Guide 2 notes that it is common, especially on lighting. In North America a multiwire branch circuit shares one neutral between two circuits on purpose; that is why the code asks for their breakers to be tied together.</li>
+<li><b>Automatic controls.</b> Time switches, photocells, heating controls and smart devices can switch a circuit on unexpectedly. People have been hurt after proving a circuit dead, when an automatic control re-energised it (Best Practice Guide 2).</li>
+</ul>
+<h2>Do it: isolating a circuit before a small job</h2>
+<p>This is the owner-level part: switching off and securing a circuit from outside the consumer unit or panel, so that you can do a job such as <i>replacing a light fitting or a socket faceplate</i> safely. You need: a breaker lockout device that fits your breakers (or, for old rewirable or cartridge fuses, the fuse carrier itself in your pocket), a small padlock, a warning tag, a torch, and a two-pole voltage tester with a proving unit.</p>
+<ol>
+<li>Switch the light or appliance on, so you can see when its supply goes.</li>
+<li>Switch off the breaker you believe feeds it and check that the light or appliance stops. If nothing changes, switch the breaker back on and try again; if you cannot find it, switch off the main switch instead.</li>
+<li>Fit the lockout device and padlock to the breaker (or take the fuse away), hang the tag ("Work in progress: do not switch on", with your name) and put the key in your pocket.</li>
+<li>Switch the light switch off as well, so the lamp does not come on if something goes wrong later.</li>
+<li>At the work point, open the cover without touching any conductor and count the cables. More cables than you expect, or cables that are not part of this circuit, mean a second feed is possible: switch off the main switch, or stop and call an electrician.</li>
+<li>Prove every conductor dead with a two-pole tester, proved on a known live source before and after (see <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). Only then touch.</li>
+<li>When you have finished, close everything up, remove your lock and tag, switch on, and check that the light or appliance works and that no breaker or RCD trips.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Anything inside the consumer unit or panel, the supply cables from the meter, new circuits, and any circuit where you found a borrowed or shared neutral, a second feed or a circuit you cannot identify. This page explains how isolation works and how to secure a circuit from outside the board; it is not a guide to work inside the board.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>You cannot identify the circuit, the labels are wrong, or something stays live after you have switched off.</li>
+<li>The box holds cables from more than one circuit, or a neutral seems to belong to another circuit.</li>
+<li>Scorched or melted parts, a smell of burning, a breaker or RCD that will not stay on, or an old fuse board with no RCD protection.</li>
+<li>Anything that needs the board cover off, or a new circuit. Who may do electrical work differs between countries (below).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe (230 V, 50 Hz).</b> The board is a consumer unit with a main switch; BS 7671 requires a main switch that ordinary people operate to break both live conductors (line and neutral) of a single-phase supply. Most circuits have single-pole breakers, which open the line only: that is why a borrowed neutral is dangerous. In England, Part P of the Building Regulations makes some work notifiable to building control (for example a new circuit or a replacement consumer unit); Scotland, Wales and Northern Ireland have their own rules.</li>
+<li><b>USA and Canada (120 V, 60 Hz; 240 V split-phase for large appliances).</b> The board is a breaker panel with a main breaker. A multiwire branch circuit shares one neutral between two 120 V circuits; since the 2008 NEC its breakers must be switched off together (a handle tie or a two-pole breaker), but older homes may not have this. Local codes and permits vary by state and city.</li>
+<li><b>Australia and New Zealand.</b> Fixed-wiring work must be done by a licensed electrician; owners may isolate a circuit but not alter the wiring.</li>
+<li>Everywhere: check your local rules and permits before electrical work, and when in doubt treat it as a job for a professional.</li>
+</ul>
+<p><b>About the model.</b> Click the main switch, the breakers and the wall switch in the picture to flip them. The lab is a simplified one-line picture of two lighting circuits fed from one board. It shows which terminals at the work point are live, and which could become live if you disconnected them (a borrowed or shared neutral), for each combination of switches. Real installations can hide other feeds the lab does not show, which is why you always prove dead at the work point.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>With everything on and no hidden feed, click the wall switch off. The lamp goes out, but 2 terminals in the box are still live: the permanent live and the wire down to the switch.</li>
+<li>Switch the wall switch back on and click breaker A off instead: all 5 terminals of circuit A are dead and the lab says the work point is isolated.</li>
+<li>Now choose "a second circuit passes through the box": with only breaker A off, 1 terminal (circuit B's live) is still live. Switch off breaker B, or the main switch, to clear it.</li>
+<li>Choose "borrowed / shared neutral" with A off and B on: no terminal is live, but the neutral is marked as able to become live if you disconnect it. Only switching off B (or the main switch) makes it safe.</li>
+</ul></div>
+<div class="refs">References: Health and Safety Executive, "Electricity at work: Safe working practices" HSG85 (3rd edition, 2013), paragraphs 47–55; Electrical Safety First, "Best Practice Guide 2: Guidance on the management of electrical safety and safe isolation procedures for low voltage installations" (Issue 4.2, 2024); IET Wiring Matters, "Safe isolation of low voltage installations"; HSE, "Electrical test equipment for use on low voltage electrical systems" GS38 (4th edition, 2015); BS 7671 Requirements for Electrical Installations, regulation 462.1.201; NFPA 70 National Electrical Code, section 210.4(B) (multiwire branch circuits); HM Government, Approved Document P (electrical safety in dwellings, England).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 430, xlim: [0, 100], ylim: [-7, 68], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const S = { main: true, A: true, B: true, sw: true };
+let caption = "";
+const ui = L.controls("#ctl", {
+  country: { type: "select", label: "where you live", options: { uk: "UK / Europe (230 V)", us: "USA / Canada (120 V)" }, value: "uk" },
+  feed: { type: "select", label: "hidden extra feed in the box", options: { none: "none", through: "a second circuit passes through the box", nb: "borrowed / shared neutral" }, value: "none" },
+  btns: { type: "buttons", items: [{ label: "▶ Try the switches in turn", primary: true, id: "play" }, { label: "All on again", onClick: () => { allOn(); caption = ""; draw(); } }] },
+}, () => draw());
+function allOn() { S.main = S.A = S.B = S.sw = true; }
+const BTN = { main: [15, 48, 35, 58], A: [15, 32, 35, 40], B: [15, 18, 35, 26], sw: [56, 20, 68, 27] };
+function words() {
+  const uk = ui.v.country === "uk";
+  return { V: uk ? 230 : 120, board: uk ? "consumer unit" : "breaker panel", main: uk ? "main switch" : "main breaker",
+    box: uk ? "work point: ceiling rose" : "work point: junction box" };
+}
+// state of every terminal at the work point: live, warn (live if disconnected) or dead
+function terminals() {
+  const LA = S.main && S.A, LB = S.main && S.B, f = ui.v.feed;
+  const t = [
+    { id: "Lin", label: "L in", x: 54.5, y: 51, st: LA ? "live" : "dead" },
+    { id: "swf", label: "to switch", x: 63.5, y: 51, st: LA ? "live" : "dead" },
+    { id: "swr", label: "switched", x: 73, y: 51, st: LA && S.sw ? "live" : "dead" },
+    { id: "N", label: "N", x: 82.5, y: 51, st: f === "nb" && LB ? "warn" : "dead" },
+    { id: "E", label: "E", x: 54.5, y: 41, st: "dead" },
+  ];
+  if (f === "through") { t.push({ id: "LB", label: "L (B)", x: 66, y: 41, st: LB ? "live" : "dead" }); t.push({ id: "NB", label: "N (B)", x: 76, y: 41, st: "dead" }); }
+  return t;
+}
+function status() {
+  const t = terminals(), live = t.filter((x) => x.st === "live").length, warn = t.filter((x) => x.st === "warn").length;
+  return { n: t.length, live, warn, isolated: live === 0 && warn === 0 };
+}
+const cLive = () => L.col("s8"), cDead = () => L.col("ink2"), cWarn = () => L.col("s4");
+function wire(pts, on, o = {}) { P.polyline(pts, { color: on ? cLive() : cDead(), width: on ? 3 : 1.6, dash: o.dash || null }); }
+function toggle(key, label, on) {
+  const [x0, y0, x1, y1] = BTN[key];
+  P.rect(x0, y0, x1, y1, { fill: on ? L.col("s8") : L.col("neutral"), alpha: on ? 0.18 : 0.6, stroke: L.col("ink2"), width: 1.2 });
+  P.text(label, (x0 + x1) / 2, (y0 + y1) / 2 + 1.6, { size: 11.5, align: "center", weight: 600 });
+  P.text(on ? "ON" : "OFF", (x0 + x1) / 2, (y0 + y1) / 2 - 2.2, { size: 11, align: "center", color: on ? L.col("s8") : L.col("ink2"), weight: 700 });
+}
+function draw() {
+  const w = words(), f = ui.v.feed, LA = S.main && S.A, LB = S.main && S.B;
+  P.clear();
+  // meter and supply side (always live)
+  P.rect(1, 50, 10, 58, { fill: L.col("s8"), alpha: 0.12, stroke: L.col("s8"), width: 1.2 });
+  P.text("meter", 5.5, 54, { size: 11.5, align: "center", weight: 600 });
+  wire([[10, 54], [15, 54]], true);
+  P.text("always live", 5.5, 46.5, { size: 10.5, align: "center", color: L.col("s8") });
+  // board
+  P.rect(12, 12, 38, 62, { fill: L.col("neutral"), alpha: 0.25, stroke: L.col("ink2"), width: 1.2 });
+  P.text(w.board, 25, 65, { size: 12, align: "center", weight: 700 });
+  wire([[25, 48], [25, 44], [13.5, 44], [13.5, 22], [15, 22]], S.main); wire([[13.5, 36], [15, 36]], S.main);
+  toggle("main", w.main, S.main); toggle("A", "A  lights 1", S.A); toggle("B", "B  lights 2", S.B);
+  // circuit A to the work box
+  wire([[35, 36], [42, 36], [42, 52], [50, 52]], LA);
+  // circuit B
+  if (f === "through") { wire([[35, 22], [46, 22], [46, 40], [50, 40]], LB); wire([[90, 41], [95, 41], [95, 30]], LB); }
+  else wire([[35, 22], [46, 22], [46, 10], [95, 10], [95, 24]], LB);
+  P.dot(95, 27, { r: 9, color: LB ? L.col("s4") : L.col("neutral"), stroke: L.col("ink2") });
+  P.text("lamp B", 95, f === "through" ? 20.5 : 33.5, { size: 11, align: "center" });
+  if (f === "nb") { P.polyline([[95, 30], [95, 57], [82.5, 57], [82.5, 53.5]], { color: LB ? cWarn() : cDead(), width: 2, dash: [5, 4] }); P.text(LB ? "B returns via this N" : "B is off", 99.5, 63.5, { size: 11, align: "right", color: LB ? cWarn() : cDead(), weight: 600 }); }
+  // work box
+  P.rect(50, 34, 90, 60, { fill: L.col("s1"), alpha: 0.06, stroke: L.col("ink"), width: 1.4 });
+  P.text(w.box, 66, 63.5, { size: 12, align: "center", weight: 700 });
+  // switch drop and lamp A
+  wire([[60, 34], [60, 27]], LA); wire([[64, 27], [64, 31], [73, 31], [73, 34]], LA && S.sw);
+  const [sx0, sy0, sx1, sy1] = BTN.sw;
+  P.rect(sx0, sy0, sx1, sy1, { fill: S.sw ? L.col("s4") : L.col("neutral"), alpha: S.sw ? 0.25 : 0.6, stroke: L.col("ink2"), width: 1.2 });
+  P.text("wall switch " + (S.sw ? "on" : "off"), 62, 16.5, { size: 11, align: "center", weight: 600 });
+  wire([[82, 34], [82, 29]], LA && S.sw);
+  P.dot(82, 26.5, { r: 8, color: LA && S.sw ? L.col("s4") : L.col("neutral"), stroke: L.col("ink2") });
+  P.text("lamp A", 82, 20.5, { size: 11, align: "center" });
+  // terminals
+  terminals().forEach((t) => {
+    const col = t.st === "live" ? cLive() : t.st === "warn" ? cWarn() : L.col("surface");
+    P.dot(t.x, t.y, { r: t.st === "dead" ? 6 : 8, color: col, stroke: t.st === "dead" ? L.col("ink2") : L.col("ink"), ringWidth: 1.5 });
+    P.text(t.label, t.x, t.y - 4.6, { size: 11, align: "center", color: t.st === "dead" ? L.col("ink2") : L.col("ink"), weight: t.st === "dead" ? 400 : 700 });
+  });
+  // verdict
+  const s = status();
+  const msg = s.isolated ? "Isolated at the work point: now lock off, tag, and prove dead" :
+    s.live ? `NOT isolated: ${s.live} terminal${s.live > 1 ? "s" : ""} live at ${w.V} V` + (s.warn ? ", neutral can become live" : "") :
+    "NOT safe: the neutral becomes live if you disconnect it";
+  P.text(msg, 50, 2, { size: 13.5, align: "center", weight: 700, color: s.isolated ? L.col("s3") : L.col("s8") });
+  if (caption) P.text(caption, 50, -4, { size: 11.5, align: "center", color: L.col("ink2") });
+  L.readout("#ro", { "live terminals": s.live + " of " + s.n, "can become live": s.warn, "mains voltage": w.V + " V", "verdict": s.isolated ? "isolated" : "not isolated" });
+}
+P.ondraw = draw;
+P.interact({ click(x, y) {
+  for (const k of Object.keys(BTN)) { const [x0, y0, x1, y1] = BTN[k]; if (x >= x0 && x <= x1 && y >= y0 && y <= y1) { S[k] = !S[k]; caption = ""; draw(); return; } }
+} });
+L.legend("#leg", [{ label: "live", color: L.col("s8"), kind: "dot" }, { label: "live if disconnected", color: L.col("s4"), kind: "dot" }, { label: "dead", color: L.col("ink2"), kind: "line" }]);
+// the demo sequence: wall switch, then breaker A, then breaker B, then the main switch
+const SEQ = [
+  [{ main: 1, A: 1, B: 1, sw: 1 }, "1. Everything on"],
+  [{ main: 1, A: 1, B: 1, sw: 0 }, "2. Wall switch off: lamp out, box still live"],
+  [{ main: 1, A: 0, B: 1, sw: 0 }, "3. Breaker A off"],
+  [{ main: 1, A: 0, B: 0, sw: 0 }, "4. Breaker B off as well"],
+  [{ main: 0, A: 0, B: 0, sw: 0 }, "5. Main switch off: everything after it is dead"],
+];
+let seqT = 0;
+function applySeq(k) { const [st, cap] = SEQ[k]; S.main = !!st.main; S.A = !!st.A; S.B = !!st.B; S.sw = !!st.sw; caption = cap; }
+const loop = L.loop((dt) => { seqT += dt; const k = Math.min(SEQ.length - 1, Math.floor(seqT / 1.6)); applySeq(k); draw(); if (seqT > SEQ.length * 1.6) { seqT = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Try the switches in turn", "⏸ Pause"]);
+function init() { seqT = 0; caption = ""; allOn(); }
+
+// mechanism flow: isolating a lighting circuit
+(() => {
+  const frame = (g, st) => {
+    const W = g.W, H = g.H, bx = W * 0.05, bw = W * 0.26, by = H * 0.14, bh = H * 0.62;
+    const LA = st.main && st.A, LB = st.main && st.B;
+    g.box(bx, by, bw, bh, { text: "", alpha: 0.5 });
+    g.text(bx + bw / 2, by - 12, "consumer unit / panel", { size: 12, bold: true, align: "center" });
+    const tg = (y, label, on, hl) => { g.box(bx + 10, y, bw - 20, bh * 0.2, { tone: on ? "s8" : null, text: label, sub: on ? "ON" : "OFF", glow: hl ? 1 : 0, size: 11.5 }); };
+    tg(by + bh * 0.06, "main switch", st.main, st.hl === "main");
+    tg(by + bh * 0.38, "A  lights 1", st.A, st.hl === "A");
+    tg(by + bh * 0.7, "B  lights 2", st.B, st.hl === "B");
+    if (st.lock) { g.chip(bx + bw / 2, by + bh * 0.64, "locked + tagged, key in pocket", { tone: "s3", size: 10.5 }); }
+    const wx = W * 0.6, ww = W * 0.34, wy = H * 0.1, wh = H * 0.46;
+    g.box(wx, wy, ww, wh, { alpha: 0.4 });
+    g.text(wx + ww / 2, wy + 13, "work point (light box)", { size: 11.5, bold: true, align: "center" });
+    const ay = by + bh * 0.48, ty = wy + wh * 0.55;
+    g.line([[bx + bw - 10, ay], [W * 0.5, ay], [W * 0.5, ty], [wx, ty]], { color: LA ? "s8" : "ink2", lw: LA ? 3 : 1.5 });
+    const terms = [["L in", LA ? "live" : "dead"], ["to sw", LA ? "live" : "dead"], ["switched", LA && st.sw ? "live" : "dead"], ["N", st.nb && LB ? "warn" : "dead"]];
+    if (st.through) terms.push(["L (B)", LB ? "live" : "dead"]);
+    terms.forEach(([lab, s], i) => {
+      const x = wx + ww * (0.1 + 0.78 * i / Math.max(1, terms.length - 1)), y = ty;
+      g.dot(x, y, s === "dead" ? 6 : 9, { tone: s === "live" ? "s8" : s === "warn" ? "s4" : "ink2", alpha: s === "dead" ? 0.4 : 1 });
+      g.text(x, y + 20, lab, { size: 11, align: "center", bold: s !== "dead" });
+    });
+    if (st.through) g.line([[bx + bw - 10, by + bh * 0.8], [W * 0.54, by + bh * 0.8], [W * 0.54, wy + wh - 8], [wx + ww * 0.88, wy + wh - 8], [wx + ww * 0.88, ty + 32]], { color: LB ? "s8" : "ink2", lw: LB ? 3 : 1.5 });
+    const lit = LA && st.sw;
+    g.dot(wx + ww * 0.8, wy + wh + 26, 12, { tone: lit ? "s4" : "ink2", alpha: lit ? 1 : 0.3 });
+    g.text(wx + ww * 0.8, wy + wh + 50, lit ? "lamp on" : "lamp off", { size: 11, align: "center" });
+    g.chip(wx, wy + wh + 26, "wall switch " + (st.sw ? "on" : "off"), { tone: st.hl === "sw" ? "s4" : null, align: "left" });
+    return { wx, ww, ty };
+  };
+  const steps = [
+    { how: 0, title: "Find the right circuit", dur: 4,
+      text: "Turn the light on, then switch off the breaker you think feeds it. The lamp goes out: breaker A controls this light. Labels can be wrong, so watch, don't assume.",
+      draw(g, p) { const off = p > 0.5; frame(g, { main: 1, A: !off, B: 1, sw: 1, hl: "A" }); } },
+    { how: 1, title: "The wall switch is not isolation", dur: 4.5,
+      text: "With the wall switch off the lamp is dark, but 2 terminals in the box (the permanent live and the wire to the switch) are still at mains voltage. Only the breaker, or the main switch, opens the path upstream.",
+      draw(g, p) { const f = frame(g, { main: 1, A: 1, B: 1, sw: 0, hl: "sw" }); g.chip(f.wx + f.ww * 0.3, f.ty - 34, "still live!", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 2, title: "Switch off, lock off and tag", dur: 4,
+      text: "Switch breaker A off. Fit a lockout device and padlock, hang a tag with your name and keep the key in your pocket, so nobody can switch it back on while you work.",
+      draw(g, p) { frame(g, { main: 1, A: p < 0.25, B: 1, sw: 0, lock: p > 0.5, hl: "A" }); } },
+    { how: 3, title: "Look for other feeds", dur: 4.5,
+      text: "This box also carries circuit B, and B's lamp returns through A's neutral. With A off, B's live is still live and the neutral would become live if disconnected. Switch B off too, or use the main switch.",
+      draw(g, p) { const f = frame(g, { main: 1, A: 0, B: 1, sw: 0, through: 1, nb: 1, lock: 1 }); g.chip(f.wx + f.ww * 0.45, f.ty - 34, "B still live, N can become live", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 4, title: "Prove dead before you touch", dur: 4,
+      text: "Main switch off (or A and B off). Prove the tester on a known live source, test every pair of conductors at the work point (L–N, L–E, N–E: 0 V each), then prove the tester again. Only now is it safe to touch.",
+      draw(g, p) { const f = frame(g, { main: 0, A: 0, B: 0, sw: 0, through: 1, nb: 1, lock: 1 });
+        const pairs = ["L–N 0 V", "L–E 0 V", "N–E 0 V"];
+        pairs.forEach((s, i) => { if (p > 0.2 + i * 0.22) g.chip(g.W * 0.35 + i * g.W * 0.2, g.H * 0.92, s, { tone: "s3" }); }); } },
+  ];
+  L.flow({ title: "Watch a circuit being isolated", steps, height: (w) => Math.max(320, Math.min(400, w * 0.6)) });
+})();
+init(); draw();
+</script>
+</body></html>

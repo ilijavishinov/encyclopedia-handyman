@@ -38,6 +38,21 @@ window.CATS = /*CATS*/{
 // Area `dir` = its folder: topics/<dir>/<slug>/ holds the page (index.html) and, on sites with Python, its script.
 // `year` (or null) places the page on the timeline; `who` and `paper` are the historical anchors (may be empty).
 window.TOPICS = [
+  { slug: "isolating-power", cat: "safety", year: null, title: "Switching off and isolating power",
+    who: "", paper: "",
+    blurb: "A light switch is not isolation: find the right breaker, switch it off, lock it off, look for other feeds and prove the work point dead." },
+  { slug: "proving-dead", cat: "safety", year: null, title: "Proving dead: test before you touch",
+    who: "", paper: "",
+    blurb: "Prove the tester on a known live source, test every pair of conductors, prove the tester again: the only way to know a wire is dead." },
+  { slug: "ladder-safety", cat: "safety", year: null, title: "Ladders and working at height",
+    who: "", paper: "",
+    blurb: "Why a ladder slides out or tips over, why the 1-in-4 angle and the belt-buckle rule work, and when a tower, scaffold or professional is the right answer." },
+  { slug: "asbestos-awareness", cat: "safety", year: null, title: "Asbestos awareness",
+    who: "", paper: "",
+    blurb: "Where asbestos hides in older homes, why intact material is low risk while drilling, sanding or breaking it releases fibres, and how surveys and licensed removal work." },
+  { slug: "gas-leak", cat: "safety", year: null, title: "If you smell gas",
+    who: "", paper: "",
+    blurb: "Why gas smells, how a leak builds up toward the explosive range, and what to do: no switches or flames, open windows, turn off at the meter if safe, get out and call from outside." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

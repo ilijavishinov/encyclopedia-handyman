@@ -84,5 +84,28 @@
   G("permit", "Permission from the local building or permit office to start controlled work, usually followed by an inspection before the work is covered up. The rules are set town by town in the USA and Canada.", "when-to-call-a-pro");
   G("special location", "In the UK wiring rules, a place where the shock risk is higher and extra rules apply: the zones around a bath or shower, and rooms containing a swimming pool or sauna. Electrical work there is notifiable.", "when-to-call-a-pro");
 
+  G("bimetal strip|bimetallic strip", "Two metals bonded together that expand by different amounts when heated, so the strip bends as it warms. In a circuit breaker it bends with the current's heat and trips it on a sustained overload.", "fuses-breakers");
+  G("time–current curve|time-current curve|trip curve|tripping curve", "A chart of how long a fuse or breaker takes to open at each current: slow for small overloads, almost instant for short circuits.", "fuses-breakers");
+  G("thermal trip", "The slow part of a circuit breaker: a bimetal strip heated by the current that trips it after seconds to minutes on an overload.", "fuses-breakers");
+  G("magnetic trip|instantaneous trip", "The fast part of a circuit breaker: a coil whose pull snaps the breaker open within milliseconds when the current is many times its rating, as in a short circuit.", "fuses-breakers");
+  G("rewirable fuse|semi-enclosed fuse|fuse wire", "An old type of fuse (BS 3036 in the UK) where a piece of fuse wire across a carrier melts on overcurrent. Slow, imprecise and easy to replace with the wrong wire.", "fuses-breakers");
+  G("inrush current", "The brief surge, several times the running current, that motors, transformers and some power supplies draw at the moment they are switched on.", "fuses-breakers");
+  G("RCBO", "A residual current device and a circuit breaker in one unit: it trips on earth leakage and on overload or short circuit, for a single circuit.", "rcd-gfci");
+  G("rated residual operating current|IΔn", "The leakage current an RCD is designed to trip at, such as 30 mA. It must trip at that value and must not trip at half of it.", "rcd-gfci");
+  G("earth leakage|leakage current", "Current that returns to the supply through earth instead of the neutral: from a fault, from moisture, or in small amounts from appliance filters. Residual current devices trip on it.", "rcd-gfci");
+  G("ventricular fibrillation", "A chaotic quivering of the heart's main chambers that stops it pumping. Electric current through the chest can cause it; it is the usual cause of death from mains shocks.", "rcd-gfci");
+  G("let-go current|let-go", "The largest current at which a person can still release a gripped live object; above it the muscles clamp on. Roughly 6 to 30 mA at 50 or 60 Hz.", "rcd-gfci");
+  G("nuisance tripping|nuisance trip", "A protective device operating when nothing is dangerously wrong, for example an RCD tripped by the normal leakage of many appliances added together.", "tripping-breaker");
+  G("ring final circuit|ring main|ring circuit", "The usual UK socket circuit: a cable that leaves the consumer unit, visits each socket and returns to the same breaker, so each socket is fed from both directions.", "replace-socket");
+  G("radial circuit", "A circuit that runs from the board out to its outlets and ends at the last one, without returning; the usual socket circuit outside the UK.", "replace-socket");
+  G("push-in terminal|back-stab|backstab", "A screwless hole on the back of some US receptacles where a conductor is held by a spring clip. Limited to 14 AWG solid copper on 15 A circuits, and more prone to poor contact than a screw.", "replace-socket");
+  G("pigtail", "A short piece of conductor joining a device to the circuit conductors in a wire connector, so the current for the rest of the circuit does not pass through the device's terminals.", "replace-socket");
+  G("contact resistance", "The extra resistance where two conductors touch, such as a wire under a terminal screw. Tiny when the joint is tight; a loose joint can have fifty times more, and heats as the current squared times that resistance.", "replace-socket");
+  G("torque screwdriver", "A screwdriver that tightens to a set turning force, so a terminal can be tightened to the value its maker specifies.", "replace-socket");
+  G("ceiling rose|loop-in ceiling rose", "The round fitting on a UK ceiling where the lighting cables are joined and a pendant light hangs. A loop-in rose has a terminal for the permanent lives that carry on to the next light and the switch.", "replace-light-fitting");
+  G("switch loop", "In US wiring, a two-conductor cable from a light's box down to its switch: one conductor takes the permanent hot down, the other brings the switched hot back.", "replace-light-fitting");
+  G("luminaire", "The standards' word for a complete light fitting: lamp holder, body, any driver or ballast, and its connections.", "replace-light-fitting");
+  G("junction box", "A box where cables are joined to each other. It must stay accessible and closed, and it can hold permanently live conductors.", "replace-light-fitting");
+
   window.GLOSSARY = out;
 })();

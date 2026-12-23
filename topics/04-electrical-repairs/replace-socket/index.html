@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replacing a socket outlet or receptacle</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="replace-socket">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Isolate and prove dead.</b> Switch the circuit off at the breaker or fuse, lock it off, and prove the socket dead with a two-pole tester proved on a known live source before and after (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). A plug-in socket tester or a non-contact pen is not proof.</li>
+<li>A socket box can hold more than one circuit, and the cables that pass through it may carry current to other sockets: test every conductor in the box, not just one pair.</li>
+<li><b>Like for like only.</b> Replacing a damaged socket with the same kind is owner-level in many places. Adding a socket, extending a circuit, work in a bathroom or outdoors, and any new circuit may need notification or a permit, and in Australia every part of this job is for a licensed electrician.</li>
+<li>Stop and call an electrician if you find scorching, melted plastic, brittle or rubber insulation, aluminium wiring, no earth conductor, or cables you cannot account for.</li>
+<li>In buildings from before about 2000, do not drill or cut into textured coatings or boards around the box: they may contain asbestos (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A socket is a junction as much as an outlet. Its terminals carry the current of whatever is plugged into it, and very often the current of every socket further along the circuit too. Each terminal is a pressure joint: copper squeezed against brass by a screw. Squeezed hard, the joint has a resistance of a fraction of a milliohm and stays cool. Left loose, or clamped on the insulation instead of the copper, it can have fifty times more, and because the heat is the current squared times that resistance, a heater plugged in can turn it into a hot spot of several watts inside a plastic box. Replacing a socket safely is mostly about two things: making sure it is dead, and making every joint as good as the one the factory would make.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Isolate the circuit at the board, lock it off, and prove every conductor in the box dead.</li>
+    <li>Unscrew the faceplate, ease it out without pulling the cables, and photograph the connections; count the cables.</li>
+    <li>Disconnect the old socket, check the conductors, and trim and re-strip them to the length the new socket needs.</li>
+    <li>Connect line to line, neutral to neutral and earth to earth, every conductor fully in its terminal, and tighten each screw firmly.</li>
+    <li>Fold the cables back, fix the socket, restore the power and test it, then use it with a real load and feel for warmth.</li>
+  </ol>
+</div>
+<h2>What is behind the faceplate</h2>
+<ul>
+<li><b>UK (BS 1363 sockets).</b> One cable: the end of a radial circuit, or a spur. Two cables: a ring final circuit (or a radial passing through), so the line terminal holds two brown (or old red) conductors, the neutral two blue (or black), the earth two bare conductors that should be sleeved green-and-yellow. Three cables: a ring with a spur taken from it. The two conductors in one terminal carry the current of the rest of the ring through the socket.</li>
+<li><b>USA and Canada (duplex receptacles).</b> The hot (black, sometimes red) goes to a brass screw, the neutral (white) to a silver screw, the ground (bare or green) to the green screw. With two cables, the receptacle may be passing current on to the next receptacle through its own screws, or the conductors may be joined in a wire connector with a short "pigtail" to the receptacle, which keeps the through current off the receptacle's terminals.</li>
+<li><b>Push-in ("back-stab") holes</b> on cheap US receptacles: a spring clip instead of a screw. Leviton's product data limit them to 14 AWG solid copper, and the NEC to circuits of 15 A or less. A screw terminal or a back-wire clamp is better.</li>
+<li>Line and neutral are explained on <a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>; why the colours are not proof is there too.</li>
+</ul>
+<h2>Why a loose terminal gets hot</h2>
+$$ P = I^{2} R_{\mathrm{c}}, \qquad \Delta T \approx P \, R_{\mathrm{th}} $$
+<span class="fx"><b>In words:</b> the heat made at a terminal is the current through it squared times its contact resistance, and its temperature rises roughly in proportion to that heat. A US National Bureau of Standards study (Burns and others, 1978) ran 15 A through duplex receptacles: with the screws tightened to 6 lbf·in or more, connections behaved alike and stayed cool; at only 2 lbf·in, losses of up to 3.4 W and a 110 °F (61 K) rise of the terminal were measured. That is a contact resistance of about 15 mΩ, and a temperature rise of about 18 K per watt, the numbers the lab uses.<span class="sym">$P$ — heat made in the joint (W); $I$ — current through it (A); $R_{\mathrm{c}}$ — contact resistance of the joint (Ω, here milliohms); $\Delta T$ — temperature rise of the terminal (K); $R_{\mathrm{th}}$ — thermal resistance from the terminal to the room (K/W)</span></span>
+<p>Because the current is squared, a terminal that also carries the current of the sockets further along is hit twice: 26 A through a loose joint makes four times the heat of 13 A. That is why a ring socket with a heater on it, or a US receptacle feeding a string of others through its screws, is where scorched terminals turn up. The same physics is on <a href="../../03-electricity-basics/ohms-law/index.html">Voltage, current and resistance</a>.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Loose terminal screws</b>, from the start or after years of heating and cooling: scorched faceplate, discoloured plug pins, a smell of hot plastic, a socket that cuts in and out.</li>
+<li><b>Conductor clamped on its insulation</b> (stripped too short) or <b>bare copper showing</b> outside the terminal (stripped too long), where it can touch the box or another terminal.</li>
+<li><b>Nicked or overheated conductors</b>, broken strands, or a conductor wrapped the wrong way round a screw so that tightening pushes it out.</li>
+<li><b>Earth left off</b>, or an earth that is not sleeved and touches a live terminal.</li>
+<li><b>Mixed-up conductors</b>: line and neutral swapped (reversed polarity), or the two cables of a UK ring split between terminals so that the ring is broken.</li>
+<li><b>Worn contacts inside the socket</b>: plugs that fall out or fit loosely run hot at the pins. The fix is a new socket.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li>With a heater-sized load running for half an hour, feel the faceplate and the plug: warm-to-the-touch at the plug pins means a bad contact somewhere.</li>
+<li>Look for discolouration or melting on the faceplate, the plug or the pins. Any sign of heat means that socket should be replaced, and its wiring checked.</li>
+<li>A plug-in socket tester shows missing earth and swapped line and neutral at a glance (a first look, not proof).</li>
+<li>If several sockets on one circuit are warm or dead, the problem may be in another box or in the cable: that is an electrician's job.</li>
+</ol>
+<h2>Fix it: replacing a socket like for like (owner level)</h2>
+<p>You need: a replacement socket of the same type and size (in the US, a tamper-resistant receptacle where they are required, and a GFCI where that location now needs one), an insulated screwdriver, a two-pole voltage tester with its proving unit, wire strippers, green-and-yellow sleeving (UK), a torch, and a phone camera. A torque screwdriver if the socket's instructions give a torque.</p>
+<ol>
+<li><b>Isolate.</b> Plug a lamp into the socket and switch it on. Switch off the circuit at the board (the lamp goes out), lock it off and tag it. If you are not sure which breaker it is, switch off the main switch.</li>
+<li><b>Prove dead.</b> Prove your tester on the proving unit; unscrew the faceplate and ease it out without touching the conductors; test line&ndash;neutral, line&ndash;earth and neutral&ndash;earth on every set of conductors in the box; prove the tester again.</li>
+<li><b>Photograph and label</b> the connections from two angles before undoing anything. Count the cables.</li>
+<li><b>Disconnect</b> the old socket. Check the conductors: no nicks, no scorching, no brittle insulation. If they are damaged back to the box, stop and call an electrician.</li>
+<li><b>Re-strip</b> to the length the new socket asks for (UK sockets usually show it; US receptacles have a strip gauge on the back): copper fully under the clamp, no insulation under it, no bare copper showing outside. Twist two conductors that share a UK terminal only if the maker says so.</li>
+<li><b>Connect</b> line to L (UK brown or old red; US black to a brass screw), neutral to N (UK blue or old black; US white to a silver screw), earth to E or the green screw, with the bare earths sleeved. On a US screw, wrap the conductor clockwise, three-quarters of the way round, so tightening pulls it in. In a metal box, keep or fit the earth link to the box.</li>
+<li><b>Tighten</b> every screw firmly (to the stated torque if given) and give each conductor a gentle tug: none should move.</li>
+<li><b>Fold and fix.</b> Fold the cables back without straining the terminals, fix the socket level, and check that no conductor is trapped by a screw.</li>
+<li><b>Test.</b> Remove your lock and tag, switch on, and check with a socket tester (and the lamp). Run a heater-sized load for half an hour and feel the faceplate: it should stay at room temperature.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Adding a socket or extending a circuit, a new circuit, anything in a bathroom or outdoors, sockets that need RCD or GFCI protection that is not there yet, aluminium wiring, damaged or old wiring, and any socket that shows heat damage on a circuit you cannot check. In Australia, all of it.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>Scorching, melting or a burnt smell inside the box, or conductors that are discoloured or brittle.</li>
+<li>More conductors than you can account for, conductors from two circuits, or no earth.</li>
+<li>The socket is in a bathroom, kitchen worktop area, outdoors or a garage and you are not sure it has RCD or GFCI protection.</li>
+<li>Aluminium conductors (US homes from the 1960s and 70s), old rubber insulation, or two-pin receptacles with no ground.</li>
+<li>Your tester shows anything other than dead after you isolated it.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England:</b> replacing sockets, switches and ceiling roses like for like is not notifiable under Part P; adding a socket in the space around a bath or shower, a new circuit or a new consumer unit is (Planning Portal). Wales, Scotland and Northern Ireland have their own rules.</li>
+<li><b>Australia:</b> state regulators (Energy Safe Victoria, Queensland's Electrical Safety Office and others) say that even replacing a power point or light switch is work for a licensed electrician, with heavy fines for DIY.</li>
+<li><b>USA and Canada:</b> local codes and permits vary; replacement receptacles must meet today's rules for that location, which can mean a GFCI, an AFCI or a tamper-resistant type (NEC 406.4(D)), and a two-slot ungrounded receptacle may be replaced by a GFCI labelled "No equipment ground". 120 V; heater loads up to 1500 W (12.5 A).</li>
+<li><b>Europe:</b> 230 V radial circuits, usually 16 A, with different socket standards (Schuko, French, Italian, Swiss) and national rules on who may do what.</li>
+</ul>
+<p><b>About the model.</b> The lab puts a heater load (3 kW, 13 A in the UK; 1500 W, 12.5 A in the US) on one socket, plus a chosen current passing through to sockets further along. Each terminal's contact resistance runs from 0.3 mΩ when tightened properly to 15 mΩ when only finger-tight (the NBS loose-screw figure); a push-in contact is fixed at 3 mΩ and a conductor clamped on its insulation has four times the resistance. These contact values and the factor of four are illustrative assumptions anchored on the NBS measurements, not data for any particular product. The temperature rise is 18 K per watt at each terminal, from the same study, and grows in a straight line with the heat; real terminals also share heat with each other and with the box, and above a hundred kelvin or so the plastic softens and chars, so the largest rises are only a measure of how far past safe the joint is.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>UK double socket, screws tightened properly, a heater plugged in and 13 A passing on round the ring: the line terminal's "cable in" conductor carries 26 A, yet the whole terminal makes only 0.25 W and warms by about 5 K.</li>
+<li>Drag the tightness down to "finger-tight": the same terminal now makes about 12.7 W, and the model's straight line gives a rise of over 200 K, far past the point where the plastic chars. Set the through current to zero: 2.6 W and about 46 K, close to the NBS measurement.</li>
+<li>Switch to the US receptacle, finger-tight, with 12 A going on to the next receptacles: the hot screw that takes the cable in carries 24.5 A and makes 9 W. Tick "pigtail the through conductors": only the heater's 12.5 A reaches the receptacle, and the rise falls to about 42 K.</li>
+<li>Choose push-in holes with everything else ideal: the push-in contacts set the pace, about 0.5 W and 8 K with nothing passing through, and 1.8 W and 32 K with 12 A through.</li>
+</ul></div>
+<div class="refs">References: G. W. Burns, M. G. Scroger, G. A. Evans, R. W. Beausoliel and W. J. Meese, "Experimental determinations of temperatures and power losses at the electrical connections of some duplex receptacles", NBSIR 77-1380 (National Bureau of Standards, 1978); Leviton product data for duplex receptacles (push-in terminals: 14 AWG solid copper only) and Captain Code summaries of NEC 406.4(D) and the push-in terminal rule; NEMA, "Using torque tools for terminating building wire" (NEC 110.14(D)); Planning Portal, Electrics: Building Regulations (Part P, England); Energy Safe Victoria, "Electrical work isn't a DIY job"; Queensland Electrical Safety Office, "Don't do your own electrical work"; U.S. Consumer Product Safety Commission, GFCI fact sheet (Pub. 099); BS 1363, plugs and socket-outlets; IET, BS 7671 Requirements for Electrical Installations.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const RTH = 18;                       // K per W, from NBSIR 77-1380 (3.4 W -> 61 K)
+const R_TIGHT = 0.3e-3, R_LOOSE = 15e-3, R_PUSH = 3e-3, SHORT_X = 4;
+const ui = L.controls("#ctl", {
+  kind: { type: "select", label: "socket", options: { uk: "UK double socket (BS 1363), 230 V", us: "US duplex receptacle, 120 V" }, value: "uk" },
+  tight: { label: "how tight the terminal screws are", min: 0, max: 1, step: 0.01, value: 1, fmt: (v) => v >= 0.99 ? "to the maker's torque" : v <= 0.01 ? "finger-tight" : Math.round(v * 100) + "% of the way" },
+  strip: { type: "select", label: "stripped length", options: { ok: "correct (copper fully in the clamp)", short: "too short (clamp on the insulation)", long: "too long (bare copper showing)" }, value: "ok" },
+  conn: { type: "select", label: "how the wires go in", options: { screw: "under the screws / clamps", push: "push-in holes (US back-stab)" }, value: "screw" },
+  thru: { label: "current passing on to other sockets", min: 0, max: 20, step: 0.5, value: 13, fmt: (v) => v + " A" },
+  pig: { type: "check", label: "pigtail the through conductors (US)", value: false },
+}, () => draw());
+const rc = (tight) => R_TIGHT * Math.pow(R_LOOSE / R_TIGHT, 1 - tight);
+function model() {
+  const uk = ui.v.kind === "uk", Iload = uk ? 3000 / 230 : 1500 / 120, thru = ui.v.thru;
+  const push = !uk && ui.v.conn === "push";
+  let R = push ? R_PUSH : rc(ui.v.tight);
+  if (ui.v.strip === "short") R *= SHORT_X;
+  const pig = !uk && ui.v.pig;
+  // contacts: [name, current]; UK: both conductors in one clamp; US: two screws per side
+  const contacts = [];
+  const add = (term, label, I) => contacts.push({ term, label, I, P: I * I * R });
+  if (uk) { add("L", "L, cable in", Iload + thru); add("L", "L, cable on", thru); add("N", "N, cable in", Iload + thru); add("N", "N, cable on", thru); }
+  else if (pig) { add("L", "hot pigtail", Iload); add("N", "neutral pigtail", Iload); }
+  else { add("L", "hot screw in", Iload + thru); add("L2", "hot screw on", thru); add("N", "neutral screw in", Iload + thru); add("N2", "neutral screw on", thru); }
+  const terms = {};
+  contacts.forEach((c) => { (terms[c.term] ||= { P: 0, I: 0 }); terms[c.term].P += c.P; terms[c.term].I = Math.max(terms[c.term].I, c.I); });
+  Object.values(terms).forEach((t) => (t.dT = t.P * RTH));
+  const hot = Object.entries(terms).sort((a, b) => b[1].dT - a[1].dT)[0];
+  return { uk, Iload, thru, R, terms, hot, push, pig, contacts };
+}
+const verdict = (dT) => dT < 10 ? "cool" : dT < 30 ? "warm" : dT < 60 ? "hot: plastic ageing" : dT < 150 ? "scorching: fire risk" : "melting: far beyond the model";
+
+// ---- drawing ---------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 260, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function heatCol(dT) { const t = L.clamp(dT / 100, 0, 1), h = (c) => L.hex2rgb(L.col(c)); return L.rgbStr(t < 0.3 ? L.mix(h("s3"), h("s4"), t / 0.3) : L.mix(h("s4"), h("s8"), (t - 0.3) / 0.7)); }
+function drawSocket(g, m, o = {}) {
+  const W = g.W, H = g.H, x0 = W * 0.22, y0 = H * 0.12, w = W * 0.56, h = H * 0.62;
+  g.box(x0, y0, w, h, { fill: "surface", stroke: "ink2", r: 10, lw: 2 });
+  g.text(x0 + w / 2, y0 + 14, m.uk ? "back of a UK double socket" : "US duplex receptacle, from the side", { size: 11, color: "ink2" });
+  const cols = { L: "s8", N: "s1", E: "s3" };
+  const pos = m.uk ? { L: [0.3, 0.55], N: [0.7, 0.55], E: [0.5, 0.3] } : m.pig ? { L: [0.3, 0.5], N: [0.7, 0.5], E: [0.5, 0.82] } : { L: [0.3, 0.38], L2: [0.3, 0.72], N: [0.7, 0.38], N2: [0.7, 0.72], E: [0.5, 0.82] };
+  const terms = Object.assign({ E: { P: 0, dT: 0, I: 0 } }, m.terms);
+  Object.entries(pos).forEach(([k, [u, v]]) => {
+    const t = terms[k] || { dT: 0, P: 0, I: 0 }, cx = x0 + u * w, cy = y0 + v * h, base = k[0];
+    // wires coming in from the side
+    const side = u < 0.5 ? x0 - 30 : x0 + w + 30, n = m.uk && base !== "E" ? 2 : m.uk ? 2 : 1;
+    for (let j = 0; j < n; j++) { const dy = (j - (n - 1) / 2) * 8; g.line([[side, cy + dy + (u < 0.5 ? -14 : 14)], [cx, cy + dy]], { color: cols[base], lw: 4 }); }
+    // heat glow
+    const r = 16 + Math.min(26, t.dT * 0.35);
+    const grd = g.ctx.createRadialGradient(cx, cy, 2, cx, cy, r);
+    grd.addColorStop(0, heatCol(t.dT)); grd.addColorStop(1, "rgba(0,0,0,0)");
+    g.ctx.save(); g.ctx.globalAlpha = 0.9; g.ctx.fillStyle = grd; g.ctx.beginPath(); g.ctx.arc(cx, cy, r, 0, 2 * Math.PI); g.ctx.fill(); g.ctx.restore();
+    g.box(cx - 13, cy - 9, 26, 18, { fill: base === "E" ? "surface" : "surface", stroke: "ink", r: 3, text: base, size: 11 });
+    if (base !== "E") g.text(cx, cy + 22, "+" + L.fmt(t.dT, t.dT < 10 ? 1 : 0) + " K", { size: 11.5, bold: true, color: t.dT >= 30 ? "s8" : "ink" });
+    if (ui.v.strip === "long" && base !== "E") g.line([[cx + (u < 0.5 ? -13 : 13), cy], [cx + (u < 0.5 ? -24 : 24), cy]], { color: "s4", lw: 4 });
+  });
+  if (m.pig) { [["L", 0.3], ["N", 0.7]].forEach(([k, u]) => { const cx = x0 + u * w, cy = y0 + 0.5 * h, wx = u < 0.5 ? x0 - 24 : x0 + w + 24; g.dot(wx, cy, 7, { tone: "s6" }); g.text(wx, cy - 14, "connector", { size: 10.5, color: "ink2" }); }); }
+  if (ui.v.strip === "long") g.chip(x0 + w / 2, y0 + h + 18, "bare copper outside the terminal: shock and short-circuit risk", { tone: "s4" });
+  g.text(x0 + w / 2, H - 14, (m.uk ? "heater 3 kW = " : "heater 1500 W = ") + L.fmt(m.Iload, 1) + " A, plus " + m.thru + " A to other sockets" + (m.pig ? " (through the connectors)" : ""), { size: 11, color: "ink2" });
+}
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, 1], ylim: [0, 120], pad: { l: 52, b: 40, r: 12, t: 10 } });
+function hotAt(tight) { const save = ui.v.tight; ui.v.tight = tight; const m = model(); ui.v.tight = save; return m.hot[1].dT; }
+function draw() {
+  const m = model();
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; drawSocket(K, m);
+  const xs = L.linspace(0, 1, 60), ys = xs.map(hotAt), top = Math.max(60, Math.min(400, Math.max(...ys) * 1.15));
+  P2.setLimits([0, 1], [0, top]);
+  P2.clear().axes({ xlabel: "terminal screws: finger-tight → maker's torque", ylabel: "hottest rise (K)", xticks: [0, 0.5, 1], xfmt: (v) => (v === 0 ? "loose" : v === 1 ? "tight" : "half") });
+  P2.rect(0, 30, 1, top, { fill: L.col("s8"), alpha: 0.07 });
+  P2.hline(30, { color: L.col("s8"), dash: [4, 4] }); P2.text("hot", 0.02, 30, { size: 10.5, align: "left", dy: -8, color: L.col("s8") });
+  P2.line(xs, ys, { color: L.col("s2"), width: 2.4 });
+  P2.dot(ui.v.tight, m.hot[1].dT, { r: 6, color: L.col("s8") });
+  L.readout("#ro", {
+    "contact resistance per joint": L.fmt(m.R * 1000, 2) + " mΩ",
+    "hottest terminal": m.hot[0][0] === "L" ? (m.uk ? "line (L)" : "hot") : (m.uk ? "neutral (N)" : "neutral"),
+    "current through it": L.fmt(m.hot[1].I, 1) + " A",
+    "heat in it": L.fmt(m.hot[1].P, 2) + " W",
+    "temperature rise": L.fmt(m.hot[1].dT, m.hot[1].dT < 10 ? 1 : 0) + " K" + (m.hot[1].dT > 150 ? " (on paper)" : ""),
+    "verdict": verdict(m.hot[1].dT) + (ui.v.strip === "long" ? "; bare copper showing" : ""),
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "line / hot", color: L.col("s8"), kind: "line" }, { label: "neutral", color: L.col("s1"), kind: "line" }, { label: "earth / ground", color: L.col("s3"), kind: "line" }, { label: "terminal: cool", color: heatCol(0), kind: "box" }, { label: "warm", color: heatCol(30), kind: "box" }, { label: "hot", color: heatCol(100), kind: "box" }, { label: "bare copper", color: L.col("s4"), kind: "line" }]);
+L.legend("#leg2", [{ label: "hottest terminal vs tightness", color: L.col("s2"), kind: "line" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+function init() {}
+
+// ---- mechanism flow: the replacement, step by step ------------------------------------
+(() => {
+  const face = (g, o) => { const W = g.W, H = g.H, x = W * 0.3, y = H * 0.14, w = W * 0.4, h = H * 0.56;
+    g.box(x - 14, y - 14, w + 28, h + 28, { fill: "surface", stroke: "axis", r: 6, dash: [4, 3] }); g.text(x + w / 2, y - 24, "wall box", { size: 10.5, color: "ink2" });
+    return { x, y, w, h }; };
+  const wires = (g, b, o) => { const cols = { L: "s8", N: "s1", E: "s3" }; const ys = [0.35, 0.55, 0.75];
+    ["L", "N", "E"].forEach((k, i) => { for (let j = 0; j < 2; j++) { const yy = b.y + b.h * ys[i] + (j ? 6 : -6), xe = o.conn ? b.x + b.w * (0.32 + 0.18 * i) : b.x - 2;
+      g.line([[b.x - 44, yy + (j ? 24 : -24) * 0.3], [xe, yy]], { color: cols[k], lw: 4, alpha: o.dim ? 0.5 : 1 }); } }); };
+  const steps = [
+    { how: 0, title: "Isolate and prove dead", dur: 4.5,
+      text: "Breaker off, lock on, tag on. Then the tester: proved on the proving unit, line–neutral, line–earth and neutral–earth on both cables in the box (0 V each), proved again.",
+      draw(g, p) { const b = face(g); wires(g, b, { conn: true }); g.box(b.x, b.y, b.w, b.h, { fill: "surface", stroke: "ink2", r: 8, alpha: 0.85 });
+        const tests = ["prove on unit: ✓", "L–N: 0 V", "L–E: 0 V", "N–E: 0 V", "prove again: ✓"]; tests.forEach((t, i) => g.chip(g.W * 0.86, 40 + i * 30, t, { tone: i === 0 || i === 4 ? "s4" : "s3", alpha: g.seg(p, i * 0.17, i * 0.17 + 0.15) }));
+        g.chip(g.W * 0.12, 40, "breaker locked off", { tone: "s1", alpha: g.seg(p, 0, 0.2) }); } },
+    { how: 1, title: "Ease it out and photograph", dur: 3.5,
+      text: "Two cables: this UK socket is on a ring. Each terminal holds two conductors; the photograph records which pair went where before anything is undone.",
+      draw(g, p) { const b = face(g); wires(g, b, { conn: true }); const off = g.seg(p, 0, 0.5) * 26; g.box(b.x + off, b.y + off, b.w, b.h, { fill: "surface", stroke: "ink2", r: 8, alpha: 0.55 });
+        if (p > 0.6) { g.box(g.W * 0.78, g.H * 0.2, 70, 50, { tone: "s7", text: "photo", size: 12 }); g.text(g.W * 0.78 + 35, g.H * 0.2 + 64, "2 cables = ring", { size: 11, color: "ink" }); } } },
+    { how: 2, title: "Check and re-strip", dur: 4,
+      text: "Old socket off. Conductors checked for nicks and heat damage, then trimmed and stripped so the copper goes fully into the clamp with no insulation under it and no bare copper showing.",
+      draw(g, p) { const b = face(g); wires(g, b, { conn: false }); const x = g.W * 0.12, y = g.H * 0.82; g.line([[x, y], [x + 120, y]], { color: "s8", lw: 8 }); g.line([[x + 120, y], [x + 120 + 30 * g.seg(p, 0.2, 0.8), y]], { color: "s4", lw: 4 });
+        g.text(x + 160, y, "strip to the gauge", { size: 11, align: "left", color: "ink" }); } },
+    { how: 3, title: "Connect and tighten", dur: 4.5,
+      text: "Both browns into L, both blues into N, both earths (sleeved green-and-yellow) into E. Each screw firmly tightened, each conductor tugged. A tight joint is about 0.3 mΩ: at 26 A it makes 0.2 W.",
+      draw(g, p) { const b = face(g); wires(g, b, { conn: true }); g.box(b.x, b.y, b.w, b.h, { fill: "surface", stroke: "ink2", r: 8, alpha: 0.25 });
+        ["L", "N", "E"].forEach((k, i) => { const cx = b.x + b.w * (0.32 + 0.18 * i), cy = b.y + b.h * [0.35, 0.55, 0.75][i]; g.box(cx - 12, cy - 10, 24, 20, { fill: "surface", stroke: "ink", text: k, size: 11 }); if (p > 0.3 + i * 0.2) g.chip(cx + 18, cy, "✓ tight", { tone: "s3", align: "left" }); }); } },
+    { how: 4, title: "Fix, switch on, test", dur: 4,
+      text: "Fold the cables back, fix the socket, remove the lock and switch on. A socket tester shows correct wiring; a heater run for half an hour leaves the faceplate cool.",
+      draw(g, p) { const b = face(g); g.box(b.x, b.y, b.w, b.h, { fill: "surface", stroke: "ink2", r: 8 }); g.box(b.x + b.w * 0.12, b.y + b.h * 0.3, b.w * 0.3, b.h * 0.4, { fill: "surface", stroke: "axis", r: 4 }); g.box(b.x + b.w * 0.58, b.y + b.h * 0.3, b.w * 0.3, b.h * 0.4, { fill: "surface", stroke: "axis", r: 4 });
+        g.chip(g.W * 0.5, g.H * 0.86, p < 0.5 ? "switching on…" : "tester: correct · faceplate cool after 30 min", { tone: p < 0.5 ? "ink2" : "s3" }); } },
+  ];
+  L.flow({ title: "Watch a socket being replaced safely", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

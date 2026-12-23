@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RCDs and GFCIs</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="rcd-gfci">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Press the test button regularly</b>: at least once a month for a US GFCI (and after a power cut), every six months for an RCD in a UK consumer unit, or as the label on the device says. If it does not trip, or will not reset, call an electrician.</li>
+<li>An RCD or GFCI reduces the chance that a shock kills you; it does not make live work safe. Before any work on wiring, isolate the circuit, lock it off and prove it dead (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>It cannot see a shock from line to neutral: if you hold both conductors and are not touching earth, it does nothing.</li>
+<li>An RCD that keeps tripping is reporting a fault. Do not hold it in, tape it, or have it bypassed; find the cause (<a href="../../04-electrical-repairs/tripping-breaker/index.html">Diagnosing a tripping breaker or RCD</a>).</li>
+<li>Fitting or replacing an RCD, an RCBO or a GFCI breaker in the consumer unit or panel is a job for a licensed electrician. A plug-in RCD or a portable GFCI for outdoor tools is something anyone can use.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Everything that flows out to an appliance along the line has to come back along the neutral &mdash; unless it has found another way home. That other way is almost always through earth: a damaged cable touching a metal case, water in a heating element, or a person holding something live while standing on the floor. A residual current device (an RCD in Britain, Europe and Australia; a GFCI in North America) does one thing: it keeps comparing the current going out with the current coming back. If the two differ by more than a few milliamps, some current is leaking where it should not, and it switches the circuit off in a few hundredths of a second &mdash; quickly enough that the current through a person usually stays below the level that stops the heart.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Line and neutral both pass through a ring-shaped iron core. Normally the current out equals the current back, so their magnetic effects on the core cancel.</li>
+    <li>If some current leaks to earth, through a person or a faulty appliance, less comes back on the neutral than went out on the line.</li>
+    <li>That difference magnetises the core and induces a small voltage in a sensing coil wound around it.</li>
+    <li>Above the trip level the device releases its mechanism and opens both line and neutral, within tens of milliseconds.</li>
+    <li>The test button sends a small current around the core through a resistor, faking a leak, so you can check that the mechanism still moves.</li>
+  </ol>
+</div>
+<h2>What it measures: the residual current</h2>
+$$ I_{\Delta} = I_{\mathrm{L}} - I_{\mathrm{N}} $$
+<span class="fx"><b>In words:</b> the residual current is whatever went out on the line and did not come back on the neutral. A kettle drawing 10 A gives 10 A out and 10 A back: a residual of zero, however big the load. A person leaking 0.03 A to earth gives 10.03 A out and 10.00 A back: a residual of 30 mA, which is what the device trips on. It does not care about the load current at all.<span class="sym">$I_{\Delta}$ — residual current (A, usually quoted in mA); $I_{\mathrm{L}}$ — current in the line conductor (A); $I_{\mathrm{N}}$ — current in the neutral conductor (A)</span></span>
+<p>The current through a person who touches a live part is set by Ohm's law (<a href="../../03-electricity-basics/ohms-law/index.html">Voltage, current and resistance</a>): the touch voltage divided by the resistance of the path through skin, body, shoes and floor. That resistance varies enormously. MIT's safety office gives about 100 000 Ω for dry skin, as low as 1000 Ω for wet skin, and about 10 000 Ω as a typical value.</p>
+$$ I_{\mathrm{body}} = \frac{U}{R_{\mathrm{path}}} $$
+<span class="fx"><b>In words:</b> 230 V across a wet 1000 Ω path drives 230 mA through you; across a dry 100 000 Ω path, 2.3 mA. The same socket can give one person a tingle and kill another. Real skin also breaks down at mains voltage, so the dry figure is optimistic.<span class="sym">$I_{\mathrm{body}}$ — current through the body (A); $U$ — touch voltage (V, up to the full 230 or 120 V); $R_{\mathrm{path}}$ — resistance of the whole path (Ω)</span></span>
+<h2>How much current, for how long</h2>
+<p>OSHA's table (after Kouwenhoven, for one second, hand to foot) puts the threshold of feeling at about 1 mA, a painful shock that you can still let go of at 5 mA, the "cannot let go" range at 6&ndash;25 mA for women and 9&ndash;30 mA for men, and extreme pain, respiratory arrest and possible death at 50&ndash;150 mA. Whether the heart goes into fibrillation depends on the time as well as the current. Charles Dalziel's experiments led to a widely used limit, adopted in IEEE Std 80, for the current that 99.5% of people of 50 kg body weight would survive:</p>
+$$ I_{\mathrm{fib}} = \frac{0.116\ \mathrm{A}}{\sqrt{t/\mathrm{s}}} \qquad (0.03\ \mathrm{s} \le t \le 3\ \mathrm{s}) $$
+<span class="fx"><b>In words:</b> the shorter the shock, the more current the heart can survive. For 3 s the limit is about 67 mA; for 0.3 s about 212 mA; for 0.04 s about 580 mA. That is the whole idea of residual-current protection: you cannot stop the current from flowing, but you can stop it quickly.<span class="sym">$I_{\mathrm{fib}}$ — body current that a 50 kg person survives with 99.5% probability (A); $t$ — duration of the shock (s)</span></span>
+<h2>30 mA or 5 mA: RCDs and GFCIs</h2>
+<ul>
+<li><b>RCDs (UK, Europe, Australia).</b> The rating is the rated residual operating current, $I_{\Delta n}$: 30 mA for protecting people, sometimes 10 mA, and 100 mA or 300 mA for other jobs (fire protection, or protection against faults where the earth path is poor). A general-purpose RCD to BS EN 61008 or 61009 must not trip at 50% of its rating, must trip within 300 ms at 100%, and a 30 mA device used for additional protection must trip within 40 ms at five times its rating. So a 30 mA RCD trips somewhere between 15 and 30 mA. Devices above 30 mA, or time-delayed "S" types, must not be relied on to protect people.</li>
+<li><b>GFCIs (USA, Canada).</b> Trip at about 5 mA (OSHA: 5 mA plus or minus 1 mA; the CPSC: as little as 0.006 A) and can act within as little as 1/40 of a second. UL 943 allows an inverse-time trip, roughly $(20/I)^{1.43}$ seconds with $I$ in mA, between 6 and 264 mA: about 1 s at 20 mA and about 25 ms at 264 mA. Real devices are usually much faster than that limit.</li>
+<li><b>Where they are found.</b> In UK homes, BS 7671 now asks for 30 mA protection on socket-outlets for general use, on circuits in bathrooms, for mobile equipment used outdoors and for all lighting, so a modern consumer unit has RCDs or RCBOs on almost every circuit. In the US the NEC has added locations step by step (CPSC): underwater pool lighting in 1968, outdoor receptacles in 1973, bathrooms in 1975, garages in 1978, kitchens in 1987, crawl spaces and unfinished basements in 1990, wet bar sinks in 1993, laundry and utility sinks in 2005, with more since.</li>
+<li><b>Forms.</b> An RCCB protects a group of circuits; an RCBO is an RCD and a circuit breaker in one (<a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>); there are RCD sockets, GFCI receptacles (which also protect the receptacles wired "downstream" of them) and plug-in or cord-mounted portable units.</li>
+<li><b>Types.</b> The IET notes that a type AC RCD only detects plain sinusoidal residual current; DC from electronics can blind it, so modern installations mostly use type A or better.</li>
+</ul>
+<h2>What it does not do</h2>
+<ul>
+<li><b>Line to neutral:</b> current through a person from line to neutral goes out and comes back through the core. The residual is zero and the device stays on.</li>
+<li><b>Overcurrent:</b> an RCCB does not trip on overload or short circuit; that is the breaker's job (an RCBO does both).</li>
+<li><b>Make up for a missing earth?</b> Partly: it still trips when current leaks through a person, which is why replacing an old two-pin US receptacle with a GFCI is allowed. But on a circuit with no earth, a fault to a metal case leaks nothing until someone touches it.</li>
+<li><b>Prove its own speed:</b> the test button only shows that the mechanism moves. Only an electrician's RCD tester measures the trip time.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>It trips with nobody touching anything.</b> Some leakage is normal: filters in computers and appliances leak a little to earth, and a heating element that has absorbed moisture leaks more when cold. Too many leaky loads on one RCD can add up past its trip level; the IET names exactly these causes. A real fault (water in an outdoor socket, a nail through a cable, a failed element) trips it too.</li>
+<li><b>It does not trip when tested.</b> A stuck mechanism, more likely in devices that are never exercised; a GFCI damaged by a surge; or (in the US) a receptacle wired with line and load swapped.</li>
+<li><b>No RCD at all.</b> Older UK boards and older US homes may have none, or only on some circuits.</li>
+</ul>
+<h2>Diagnose: test it</h2>
+<ol>
+<li>Find every RCD, RCBO and GFCI: the consumer unit or panel, GFCI receptacles in kitchens, bathrooms, garages and outdoors, and any plug-in units.</li>
+<li>Warn the household, and switch off computers and anything that would not like losing power.</li>
+<li><b>US GFCI receptacle (CPSC's method):</b> plug in a lamp and switch it on, press TEST: the lamp must go out. Press RESET: it must come back. If it does not go out, the GFCI is not working or is wired wrongly; if it does not reset, it needs replacing.</li>
+<li><b>UK consumer unit:</b> press the button marked T or Test on each RCD or RCBO. It must snap off and cut its circuits. Switch it back on.</li>
+<li>Write down the date. Many newer GFCIs (manufactured since 2015) also test themselves and show a light, but the makers still ask for the monthly manual test.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>If it tripped:</b> unplug the appliances on the affected circuits, reset it once, then reconnect them one at a time; the one that trips it is faulty (full method on <a href="../../04-electrical-repairs/tripping-breaker/index.html">Diagnosing a tripping breaker or RCD</a>). If it trips with everything unplugged, leave it off and call an electrician.</li>
+<li><b>If it fails the test:</b> leave the circuit on only if you must, stop using it for anything near water or outdoors, and call an electrician.</li>
+<li><b>No RCD on a circuit you use outdoors or in a workshop:</b> use a plug-in RCD (or portable GFCI) between the socket and the tool until an electrician can add proper protection.</li>
+<li>Replacing a GFCI receptacle with a new one is possible for a careful owner in the US where local rules allow it (CPSC), with the circuit isolated and proved dead, and line and load connected exactly as the instructions say; it is the same work as <a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket outlet or receptacle</a>. Anything in the panel is not.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Adding RCD protection to a board, replacing an RCD, RCBO or GFCI breaker, upgrading a consumer unit, measuring trip times, and finding a fault in the fixed wiring. In England a new or replacement consumer unit is notifiable under Part P; in Australia all of this needs a licensed electrician.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>An RCD or GFCI that does not trip on test, will not reset, or trips with everything unplugged.</li>
+<li>A board with no RCD protection, or with RCDs only on some circuits, especially in a bathroom, kitchen or for outdoor sockets.</li>
+<li>Repeated trips you cannot trace to an appliance, or trips that happen in wet weather (water getting into an outside socket, light or cable).</li>
+<li>Anyone who got a shock: get them medical attention, and get the installation inspected before it is used again.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V; 30 mA RCDs and RCBOs to BS EN 61008 and 61009; BS 7671 asks for a notice telling the user to test them six-monthly (it used to say quarterly).</li>
+<li><b>Europe and Australia:</b> 230 V; the same IEC devices, usually 30 mA for socket and lighting circuits (Australians often call them safety switches); in Australia only a licensed electrician may install them.</li>
+<li><b>USA and Canada:</b> 120 V; GFCIs at about 5 mA to UL 943, as receptacles, breakers and portable units, required in the locations the NEC lists for new work; test monthly.</li>
+</ul>
+<p><b>About the model.</b> The lab's person is a fixed resistance from a live part to earth; real body impedance falls as the voltage rises and depends on the path and the contact area. The RCDs trip at 75% of their rating (a real one may trip anywhere from 50% to 100%) and take the slowest time their standard allows: 300 ms below five times the rating and 40 ms from five times up. The GFCI trips from 5 mA and takes the UL 943 limit, $(20/I)^{1.43}$ s, but never less than 25 ms. Where no device trips, the chart assumes the shock lasts 3 s or more. The fibrillation line is the IEEE Std 80 limit for a 50 kg person and is only defined between 0.03 and 3 s.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>With a 30 mA RCD at 230 V and wet skin (1 kΩ), touch the live part: 230 mA flows through the body, the RCD sees 232 mA (with 2 mA of background leakage) and trips within 40 ms; the point sits below the fibrillation line (580 mA at 40 ms).</li>
+<li>Choose "no residual-current device": the same 230 mA now lasts until something else stops it, far above the 67 mA limit for 3 s. Then choose the 100 mA RCD: it takes up to 300 ms, and 230 mA for 0.3 s is just above the 212 mA limit &mdash; why 100 mA devices are not for protecting people.</li>
+<li>Back on the 30 mA RCD, choose "line and neutral at once": the residual drops to the 2 mA background, nothing trips, and 230 mA flows through you for as long as you hold on.</li>
+<li>Set the background leakage to 25 mA, with nobody touching anything: the 30 mA RCD trips as soon as it is switched on. Leakage from many appliances adds up.</li>
+<li>Switch to a GFCI at 120 V with a typical 10 kΩ path: 12 mA through you (14 mA residual with the background), inside the "cannot let go" range; the UL 943 limit lets it take up to 1.7 s, still well below the fibrillation limit of about 90 mA for that time.</li>
+</ul></div>
+<div class="refs">References: IET, "Inspection and testing of electrical installations: residual current devices" (Wiring Matters) and IET BS 7671 FAQs on consumer units and protective devices (six-monthly test notice, 30 mA protection of luminaires, type AC devices); Hager, "Guidance for testing RCCBs" (BS EN 61008-1 break times); OSHA 3075, "Controlling Electrical Hazards" (current effects after W. B. Kouwenhoven; GFCIs and the 5 mA level); OSHA Construction eTool, Ground-fault circuit interrupters; U.S. Consumer Product Safety Commission, "GFCI fact sheet" (Pub. 099: how to test, NEC requirement dates); Schneider Electric FAQ FA105578 (UL 943 trip-time formula, 6 to 264 mA); MIT Environment, Health and Safety, Electrical safety (body resistance); IEEE Std 80, Guide for safety in AC substation grounding (Dalziel's body-current limit); Leviton, self-testing GFCIs and UL 943 (2015 revision).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const DEVS = {
+  gfci: { name: "GFCI", kind: "gfci", In: 5 },
+  r10: { name: "10 mA RCD", kind: "rcd", In: 10 },
+  r30: { name: "30 mA RCD", kind: "rcd", In: 30 },
+  r100: { name: "100 mA RCD", kind: "rcd", In: 100 },
+  none: { name: "no device", kind: "none", In: 0 },
+};
+const ui = L.controls("#ctl", {
+  dev: { type: "select", label: "protection", options: { r30: "RCD 30 mA (UK / EU usual)", r10: "RCD 10 mA", r100: "RCD 100 mA", gfci: "GFCI (US, about 5 mA)", none: "no residual-current device" }, value: "r30" },
+  V: { type: "select", label: "supply", options: { 230: "230 V (UK, EU, AU)", 120: "120 V (US, Canada)" }, value: "230" },
+  touch: { type: "select", label: "what you touch", options: { le: "a live part, standing on a wet floor (line to earth)", ln: "line and neutral at once, on a dry rug (no path to earth)" }, value: "le" },
+  R: { label: "resistance of the path through you", min: Math.log10(500), max: Math.log10(200000), step: 0.01, value: 3, fmt: (v) => { const r = Math.pow(10, v); return (r >= 1000 ? L.fmt(r / 1000, 1) + " kΩ" : L.fmt(r, 0) + " Ω") + (Math.abs(v - 3) < 0.03 ? " (wet skin)" : Math.abs(v - 4) < 0.03 ? " (typical)" : Math.abs(v - 5) < 0.03 ? " (dry skin)" : ""); } },
+  leak: { label: "background leakage of the circuit", min: 0, max: 25, step: 0.5, value: 2, fmt: (v) => v + " mA" },
+  btns: { type: "buttons", items: [{ label: "▶ Touch it", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+const DALZ = (t) => 116 / Math.sqrt(L.clamp(t, 0.03, 3));     // mA, IEEE Std 80, 50 kg
+function tripOf(d, res) {          // residual in mA -> {trips, t (s), band}
+  if (d.kind === "none") return { trips: false, t: Infinity };
+  if (d.kind === "gfci") { if (res < 5) return { trips: false, t: Infinity }; return { trips: true, t: Math.max(0.025, Math.pow(20 / res, 1.43)) }; }
+  const at = 0.75 * d.In;
+  if (res < at) return { trips: false, t: Infinity, maybe: res >= 0.5 * d.In };
+  return { trips: true, t: res >= 5 * d.In ? 0.04 : 0.3, maybe: res < d.In };
+}
+function state() {
+  const d = DEVS[ui.v.dev], V = +ui.v.V, R = Math.pow(10, ui.v.R), leak = ui.v.leak;
+  const Ib = (V / R) * 1000, toEarth = ui.v.touch === "le";
+  const res = (toEarth ? Ib : 0) + leak;
+  const tr = tripOf(d, res), idle = tripOf(d, leak);
+  const dur = tr.trips ? tr.t : Infinity;
+  const lim = DALZ(isFinite(dur) ? dur : 3);
+  return { d, V, R, leak, Ib, toEarth, res, tr, idle, dur, lim, fib: Ib > lim };
+}
+
+// ---- animation of one touch -------------------------------------------------
+let tSim = 0, phase = 0, opened = false;
+function init() { tSim = 0; phase = 0; opened = false; }
+function step(dt) {
+  const s = state(); phase += dt;
+  if (s.idle.trips) { opened = true; return false; }
+  tSim += dt * 0.25;                                   // slow motion: 1 s on screen = 0.25 s of shock
+  if (s.tr.trips && tSim >= s.dur) { opened = true; tSim = s.dur; return false; }
+  if (!s.tr.trips && tSim >= 3) return false;
+  return true;
+}
+
+// ---- drawing: circuit with the core ---------------------------------------
+const P = new L.Plot("#c", { height: 270, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(P.ctx);
+function drawCircuit(g, s, o) {
+  const W = g.W, H = g.H, yL = H * 0.2, yN = H * 0.46, x0 = W * 0.04, x1 = W * 0.95;
+  const cxr = W * 0.3, open = o.open;
+  const flowing = !open;
+  // supply
+  g.box(x0, yL - 16, W * 0.12, yN - yL + 32, { tone: "s4", text: s.V + " V", sub: "supply", size: 12 });
+  // conductors
+  const lineC = flowing ? "s8" : "axis", neuC = flowing ? "s1" : "axis";
+  g.line([[x0 + W * 0.12, yL], [cxr - 30, yL]], { color: "s8", lw: 3 });
+  g.line([[x0 + W * 0.12, yN], [cxr - 30, yN]], { color: "s1", lw: 3 });
+  g.line([[cxr + 34, yL], [x1 - W * 0.17, yL]], { color: lineC, lw: 3 });
+  g.line([[cxr + 34, yN], [x1 - W * 0.17, yN]], { color: neuC, lw: 3 });
+  // contacts of the device (open both poles)
+  [yL, yN].forEach((y) => { const a = open ? -0.5 : 0; g.line([[cxr + 34, y], [cxr + 34 + 26 * Math.cos(a), y + 26 * Math.sin(a)]], { color: "ink", lw: 2.5 }); });
+  g.line([[cxr + 60, yL], [cxr + 70, yL]], { color: lineC, lw: 3 }); g.line([[cxr + 60, yN], [cxr + 70, yN]], { color: neuC, lw: 3 });
+  // the core: an ellipse around both conductors
+  const mag = L.clamp(o.imb / Math.max(1, s.d.In || 30), 0, 1.5);
+  g.ctx.save(); g.ctx.beginPath(); g.ctx.ellipse(cxr, (yL + yN) / 2, 16, (yN - yL) / 2 + 14, 0, 0, 2 * Math.PI);
+  g.ctx.lineWidth = 7; g.ctx.strokeStyle = mag > 0.05 && s.d.kind !== "none" ? g.c("s7") : g.c("ink2"); g.ctx.stroke(); g.ctx.restore();
+  g.line([[cxr - 30, yL], [cxr + 34, yL]], { color: "s8", lw: 3 }); g.line([[cxr - 30, yN], [cxr + 34, yN]], { color: "s1", lw: 3 });
+  g.text(cxr, yN + 36, s.d.kind === "none" ? "no device" : s.d.name + (open ? ": tripped" : ""), { size: 11.5, bold: true, color: open ? "s3" : "ink" });
+  if (s.d.kind !== "none") g.text(cxr, yL - 30, "core sees " + L.fmt(o.imb, o.imb < 10 ? 1 : 0) + " mA", { size: 11, color: mag > 0.05 ? "s7" : "ink2" });
+  // the load
+  g.box(x1 - W * 0.17, yL - 14, W * 0.13, yN - yL + 28, { text: "appliance", sub: "leaks " + s.leak + " mA", size: 11.5 });
+  // the person
+  const px = W * 0.66, pTop = yL, ground = H * 0.9;
+  const tone = flowing && o.Ib > 0 ? (o.Ib > 30 ? "s8" : "s4") : "ink2";
+  const headY = H * 0.62;
+  g.dot(px, headY - 22, 9, { tone });
+  g.line([[px, headY - 13], [px, headY + 22]], { color: tone, lw: 3 });
+  g.line([[px, headY + 22], [px - 10, ground - 6]], { color: tone, lw: 3 }); g.line([[px, headY + 22], [px + 10, ground - 6]], { color: tone, lw: 3 });
+  if (s.toEarth) {
+    g.line([[px, headY - 6], [px - 18, yL + 6], [px - 18, yL]], { color: tone, lw: 3 });       // arm to the line
+    g.line([[px, headY - 6], [px + 16, headY + 8]], { color: tone, lw: 3 });
+    g.line([[W * 0.1, ground], [W * 0.9, ground]], { color: "s3", lw: 2, dash: [6, 4] });
+    g.text(W * 0.5, ground + 12, "earth: back to the supply's neutral–earth link, outside the core", { size: 10.5, color: "s3" });
+    g.line([[W * 0.1, ground], [W * 0.1, yN + 16]], { color: "s3", lw: 2, dash: [6, 4] });
+  } else {
+    g.line([[px, headY - 6], [px - 18, yL + 6], [px - 18, yL]], { color: tone, lw: 3 });
+    g.line([[px, headY - 6], [px + 18, yN + 6], [px + 18, yN]], { color: tone, lw: 3 });
+    g.line([[px - 30, ground], [px + 30, ground]], { color: "ink2", lw: 6 });
+    g.text(px, ground + 12, "dry rug: no path to earth", { size: 10.5, color: "ink2" });
+  }
+  g.text(px + 16, headY + 8, flowing ? L.fmt(o.Ib, o.Ib < 10 ? 1 : 0) + " mA through you" : "0 mA", { size: 11.5, align: "left", bold: true, color: tone });
+  // moving charges on the line
+  if (flowing) for (let k = 0; k < 6; k++) { const u = ((k / 6 + o.phase * 0.35) % 1); g.dot(g.lerp(x0 + W * 0.12, x1 - W * 0.17, u), yL, 3.5, { tone: "s2" }); g.dot(g.lerp(x1 - W * 0.17, x0 + W * 0.12, u), yN, 3.5, { tone: "s2" }); }
+  g.text(x0 + W * 0.13, yL - 12, "line out", { size: 10.5, align: "left", color: "ink2" });
+  g.text(x0 + W * 0.13, yN + 14, "neutral back", { size: 10.5, align: "left", color: "ink2" });
+}
+
+// ---- body-current chart -----------------------------------------------------
+const P2 = new L.Plot("#c2", { height: 280, xlim: [-1, Math.log10(3000)], ylim: [1, 4], pad: { l: 56, b: 40, r: 12, t: 10 } });
+const lg = Math.log10;
+function draw() {
+  const s = state();
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H;
+  const shown = opened || s.idle.trips;
+  drawCircuit(K, s, { open: shown, imb: shown ? 0 : s.res, Ib: shown ? 0 : s.Ib, phase });
+  P2.clear().axes({ xlabel: "current through the body (mA, log scale)", ylabel: "duration (log scale)", xticks: [-1, 0, 1, 2, 3], xfmt: (v) => L.fmt(Math.pow(10, v), v < 0 ? 1 : 0), yticks: [1, 2, 3, 4], yfmt: (v) => ["10 ms", "100 ms", "1 s", "10 s"][Math.round(v) - 1] });
+  // zones
+  P2.rect(lg(6), 1, lg(30), 4, { fill: L.col("s4"), alpha: 0.13 });
+  P2.text("← cannot let go (6–30 mA)", lg(30), 3.86, { size: 10.5, align: "left", dx: 4, color: L.col("s4") });
+  P2.vline(0, { color: L.col("ink2"), dash: [3, 4] }); P2.text("feel it (1 mA)", 0, 1.12, { size: 10.5, align: "left", dx: 4, color: L.col("ink2") });
+  const ts = L.linspace(Math.log10(30), Math.log10(3000), 60);          // ms
+  const xs = ts.map((lt) => lg(DALZ(Math.pow(10, lt) / 1000)));
+  P2.line(xs, ts, { color: L.col("s8"), width: 2.5 });
+  P2.text("fibrillation limit (50 kg)", xs[30], ts[30], { size: 10.5, align: "left", dx: 8, color: L.col("s8") });
+  // device trip curve
+  const d = s.d;
+  if (d.kind === "rcd") {
+    P2.rect(lg(0.5 * d.In), 1, lg(d.In), 4, { fill: L.col("s7"), alpha: 0.1 });
+    P2.line([lg(0.75 * d.In), lg(0.75 * d.In), lg(5 * d.In), lg(5 * d.In), 3.5], [4, lg(300), lg(300), lg(40), lg(40)], { color: L.col("s1"), width: 2.2 });
+  } else if (d.kind === "gfci") {
+    const cs = L.linspace(lg(5), 3.47, 80); P2.line(cs, cs.map((c) => lg(1000 * Math.max(0.025, Math.pow(20 / Math.pow(10, c), 1.43)))).map((y) => Math.min(4, y)), { color: L.col("s1"), width: 2.2 });
+  }
+  // the shock
+  const bx = L.clamp(lg(Math.max(0.1, s.Ib)), -1, 3.47);
+  if (s.idle.trips) P2.text("trips before anyone touches it", 1.2, 2.5, { size: 12, align: "center", color: L.col("s3"), weight: 700 });
+  else if (isFinite(s.dur)) P2.dot(bx, lg(s.dur * 1000), { r: 7, color: L.col(s.fib ? "s8" : "s3") });
+  else { P2.arrow(bx, 3.6, bx, 3.97, { color: L.col("s8"), width: 2.2, head: 8 }); P2.dot(bx, lg(3000), { r: 7, color: L.col(s.fib ? "s8" : "s4") }); }
+  const fmtT = (t) => !isFinite(t) ? "no trip" : t < 1 ? L.fmt(t * 1000, 0) + " ms" : L.fmt(t, 1) + " s";
+  const zone = s.Ib < 1 ? "below feeling" : s.Ib < 6 ? "felt, can let go" : s.Ib < 30 ? "may not be able to let go" : "severe";
+  L.readout("#ro", {
+    "current through you": L.fmt(s.Ib, s.Ib < 10 ? 1 : 0) + " mA",
+    "residual the device sees": L.fmt(s.res, s.res < 10 ? 1 : 0) + " mA",
+    "device": s.idle.trips ? "trips with nobody touching (" + s.leak + " mA leakage)" : s.tr.trips ? "trips in " + fmtT(s.tr.t) + (s.tr.maybe ? " (inside the 50–100% band: a real one may not)" : "") : (s.tr.maybe ? "inside its 50–100% band: may or may not trip" : "does not trip"),
+    "effect": s.idle.trips ? "power off" : zone + (s.fib ? ", above the fibrillation limit" : ", below the fibrillation limit"),
+    "fibrillation limit for that time": L.fmt(s.lim, 0) + " mA",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "line", color: L.col("s8"), kind: "line" }, { label: "neutral", color: L.col("s1"), kind: "line" }, { label: "path through earth", color: L.col("s3"), kind: "dash" }, { label: "core (lit when it sees an imbalance)", color: L.col("s7"), kind: "box" }]);
+L.legend("#leg2", [{ label: "device's slowest allowed trip", color: L.col("s1"), kind: "line" }, { label: "fibrillation limit (IEEE Std 80, 50 kg)", color: L.col("s8"), kind: "line" }, { label: "let-go range", color: L.col("s4"), kind: "box" }, { label: "this shock", color: L.col("s3"), kind: "dot" }]);
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) return false; });
+L.playButton(ui.els.play, loop, ["▶ Touch it", "⏸ Pause"]);
+
+// ---- mechanism flow ------------------------------------------------------------
+(() => {
+  const IL = 10, Ib = 230, leakN = 2;
+  const frame = (g, o) => {
+    const W = g.W, H = g.H, yL = H * 0.3, yN = H * 0.56, cx = W * 0.34;
+    g.box(W * 0.03, yL - 18, W * 0.11, yN - yL + 36, { tone: "s4", text: "230 V", size: 12 });
+    const lc = o.open ? "axis" : "s8", nc = o.open ? "axis" : "s1";
+    g.line([[W * 0.14, yL], [W * 0.78, yL]], { color: lc, lw: 3 }); g.line([[W * 0.14, yN], [W * 0.78, yN]], { color: nc, lw: 3 });
+    g.box(W * 0.78, yL - 16, W * 0.18, yN - yL + 32, { text: "kettle", sub: "10 A", size: 12 });
+    g.ctx.save(); g.ctx.beginPath(); g.ctx.ellipse(cx, (yL + yN) / 2, 18, (yN - yL) / 2 + 16, 0, 0, 2 * Math.PI);
+    g.ctx.lineWidth = 8; g.ctx.strokeStyle = o.mag ? g.c("s7") : g.c("ink2"); if (o.mag) { g.ctx.shadowColor = g.c("s7"); g.ctx.shadowBlur = 12 * o.mag; } g.ctx.stroke(); g.ctx.restore();
+    if (o.coil) { for (let k = 0; k < 5; k++) g.line([[cx + 12 + k * 4, yN + 22], [cx + 16 + k * 4, yN + 36]], { color: "s7", lw: 1.6 }); g.text(cx + 34, yN + 46, "sensing coil", { size: 11, color: "s7", align: "left" }); }
+    if (o.open) { [yL, yN].forEach((y) => { g.ctx.save(); g.ctx.fillStyle = g.c("surface"); g.ctx.fillRect(W * 0.46, y - 4, 22, 8); g.ctx.restore(); g.line([[W * 0.46, y], [W * 0.46 + 20, y - 12]], { color: "ink", lw: 2.5 }); }); g.text(W * 0.48, yL - 26, "both poles open", { size: 11.5, color: "s3", bold: true }); }
+    return { yL, yN, cx };
+  };
+  const tokens = (g, a, b, y, p, n, tone) => { for (let k = 0; k < n; k++) { const u = (k / n + p) % 1; g.dot(g.lerp(a, b, u), y, 4, { tone }); } };
+  const body = (g, px, tone) => { const H = g.H, hy = H * 0.69; g.dot(px, hy, 8, { tone }); g.line([[px, hy + 8], [px, H * 0.83]], { color: tone, lw: 3 });
+    g.line([[px, H * 0.83], [px - 9, H * 0.9]], { color: tone, lw: 3 }); g.line([[px, H * 0.83], [px + 9, H * 0.9]], { color: tone, lw: 3 }); return H * 0.75; };
+  const person = (g, y0, tone, to) => { const px = g.W * 0.64, gy = g.H * 0.9, sh = body(g, px, tone); g.line([[px, sh], [px - 22, y0]], { color: tone, lw: 3 }); g.line([[px, sh], [px + 16, sh + 14]], { color: tone, lw: 3 });
+    if (to === "earth") { g.line([[g.W * 0.06, gy], [g.W * 0.9, gy]], { color: "s3", lw: 2, dash: [6, 4] }); g.line([[g.W * 0.06, gy], [g.W * 0.06, g.H * 0.56 + 20]], { color: "s3", lw: 2, dash: [6, 4] }); } return px; };
+  const steps = [
+    { how: 0, title: "Out and back: the fields cancel", dur: 3.5,
+      text: "A kettle draws 10 A. The same 10 A goes out on the line and comes back on the neutral, both through the core, so the core feels nothing.",
+      draw(g, p) { const f = frame(g, {}); tokens(g, g.W * 0.14, g.W * 0.78, f.yL, p * 0.6, 9, "s2"); tokens(g, g.W * 0.78, g.W * 0.14, f.yN, p * 0.6, 9, "s2");
+        g.chip(f.cx, f.yL - 34, "out 10 A − back 10 A = 0", { tone: "ink2", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "Some current takes another way home", dur: 4,
+      text: "Someone with wet hands touches a live part while standing on a wet floor. About " + Ib + " mA flows through them into the earth and back to the supply outside the core: " + (IL + Ib / 1000).toFixed(2) + " A goes out, only 10.00 A comes back.",
+      draw(g, p) { const f = frame(g, {}); tokens(g, g.W * 0.14, g.W * 0.78, f.yL, p * 0.6, 9, "s2"); tokens(g, g.W * 0.78, g.W * 0.14, f.yN, p * 0.6, 9, "s2");
+        person(g, f.yL, "s8", "earth"); const u = g.seg(p, 0.2, 1); g.dot(g.W * 0.64, g.lerp(g.H * 0.76, g.H * 0.88, (u * 3) % 1), 4.5, { tone: "s2" });
+        g.chip(g.W * 0.8, g.H * 0.74, Ib + " mA through the body", { tone: "s8", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 2, title: "The core feels the difference", dur: 3.5,
+      text: "The " + Ib + " mA difference is a magnetic field the neutral no longer cancels. It induces a small voltage in the sensing coil: the signal the device acts on. A 30 mA RCD must react by 15 to 30 mA; this is many times more.",
+      draw(g, p) { const f = frame(g, { mag: g.seg(p, 0, 0.5), coil: true }); person(g, f.yL, "s8", "earth");
+        g.chip(f.cx, f.yL - 34, "imbalance " + Ib + " mA", { tone: "s7", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 3, title: "Both poles open in milliseconds", dur: 4,
+      text: "At five times its rating a 30 mA RCD used for protecting people must open within 40 ms; a GFCI is allowed about 30 ms at this current. Line and neutral both open. 230 mA for 40 ms is well under the fibrillation limit of about 580 mA for that time.",
+      draw(g, p) { const op = p > 0.35; const f = frame(g, { open: op, mag: op ? 0 : 1, coil: true }); person(g, f.yL, op ? "ink2" : "s8", "earth");
+        g.chip(g.W * 0.8, g.H * 0.74, op ? "0 mA after ≤ 40 ms" : "230 mA…", { tone: op ? "s3" : "s8" }); } },
+    { how: 4, title: "The test button fakes a leak", dur: 4,
+      text: "Pressing TEST connects line to neutral through a resistor on a path that bypasses the core on one side, so a small current goes out without coming back through it. A healthy device trips. It proves the mechanism moves; it does not measure the trip time.",
+      draw(g, p) { const f = frame(g, { mag: g.seg(p, 0.3, 0.5) * (p < 0.65 ? 1 : 0), open: p >= 0.65 });
+        const x1 = f.cx + 40, x2 = f.cx - 40, y = f.yN + 40;
+        g.line([[x1, f.yL], [x1, y], [x2, y], [x2, f.yN]], { color: "s4", lw: 2.2, dash: [5, 3] });
+        g.box((x1 + x2) / 2 - 20, y - 8, 40, 16, { tone: "s4", text: "R", size: 11 });
+        g.chip((x1 + x2) / 2, y + 26, "TEST pressed", { tone: "s4", alpha: g.seg(p, 0.05, 0.25) }); } },
+    { how: 1, title: "What it cannot see", dur: 4,
+      text: "Now a person holds line and neutral at once, standing on a dry rug. The current goes out through the core and comes back through the core: the difference is zero, and nothing trips. Only isolation stops this shock.",
+      draw(g, p) { const f = frame(g, {}); const px = g.W * 0.64, sh = body(g, px, "s8");
+        g.line([[px, sh], [px - 22, f.yL]], { color: "s8", lw: 3 }); g.line([[px, sh], [px + 22, f.yN]], { color: "s8", lw: 3 }); g.line([[px - 34, g.H * 0.91], [px + 34, g.H * 0.91]], { color: "ink2", lw: 6 }); g.text(px + 40, g.H * 0.91, "dry rug", { size: 11, align: "left", color: "ink2" });
+        tokens(g, g.W * 0.14, g.W * 0.6, f.yL, p * 0.6, 6, "s2"); tokens(g, g.W * 0.6, g.W * 0.14, f.yN, p * 0.6, 6, "s2");
+        g.chip(f.cx, f.yL - 34, "out − back = 0: no trip", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+  ];
+  L.flow({ title: "Watch an RCD catch a leak", steps, height: (w) => Math.max(280, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

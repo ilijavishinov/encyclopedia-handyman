@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnosing a tripping breaker or RCD</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="tripping-breaker">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Reset once.</b> If a breaker or RCD trips again with everything on that circuit unplugged, the fault is in the fixed wiring: leave it off and call an electrician. Never hold a breaker or RCD in the on position, tape it, or swap it for a bigger one.</li>
+<li>Before you touch the consumer unit or panel, look at it: scorch marks, a smell of burning, heat, buzzing or water near the board mean you leave it alone, keep everyone away and call an electrician (if there is smoke or fire, get out and call the fire service).</li>
+<li>Unplug appliances with dry hands, by the plug, with the appliance switched off. Do not open up an appliance that tripped the power; take it out of use.</li>
+<li>Everything on this page is done from outside the board: switching breakers and RCDs, and plugging things in and out. Opening the consumer unit or panel, or any work on the fixed wiring, is for a licensed electrician.</li>
+<li>If the trip happened with water about (a leak, a flood, rain getting into an outdoor socket or light), leave the affected circuits off until they have been dried out and checked.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A trip is a message, and the device that tripped and the moment it tripped tell you most of what it says. A single breaker that drops <b>the instant</b> something is switched on has seen a short circuit. A breaker that holds for a minute or several and then drops has seen an <b>overload</b>: too much load for too long. An <b>RCD</b> that drops, taking several circuits with it, has seen current leaking to earth &mdash; often from one damp or damaged appliance, sometimes from many small, normal leaks adding up. Once you know which kind of fault it is, finding the culprit is a matter of taking things away until it stops, then putting them back one at a time until it starts again.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Look at the board: is one breaker down (one circuit) or an RCD (a group of circuits)? Note what was running when it went.</li>
+    <li>Read the timing: instant on switch-on is a short circuit or a large inrush; after minutes of running is an overload; an RCD is earth leakage.</li>
+    <li>Switch off and unplug everything on the affected circuits, then reset the device once.</li>
+    <li>If it holds, plug the appliances back in and switch them on one at a time: the one that trips it is the culprit. Halving (half the circuits, then half of those) finds it faster.</li>
+    <li>If it trips again with everything unplugged, the fault is in the fixed wiring: leave that circuit off and call an electrician.</li>
+  </ol>
+</div>
+<h2>Three ways to trip</h2>
+<ul>
+<li><b>Short circuit: instant.</b> Line touches neutral (or earth) through almost no resistance: a damaged flex, a failed appliance, a nail through a cable. Hundreds of amps flow and the breaker's magnetic trip opens it within milliseconds, often with a bang or a flash at the faulty item. How breakers do this is on <a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>.</li>
+<li><b>Overload: after a while.</b> The current is somewhat above the breaker's rating, say a heater, a tumble dryer and an iron on one 20 A circuit. The breaker's bimetal strip warms and trips it after seconds to many minutes, the further over the sooner. Nothing is broken; there is simply too much on the circuit.</li>
+<li><b>Earth leakage: the RCD.</b> Some current returns through earth instead of the neutral (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>). A 30 mA RCD will trip somewhere between 15 and 30 mA of residual current. The leak can be one faulty item &mdash; the IET mentions heating elements that absorb moisture when cold &mdash; or the sum of many small, normal leaks from computers, chargers and appliances with filters.</li>
+</ul>
+$$ I_{\Delta} = \sum_{k} I_{\mathrm{leak},k} $$
+<span class="fx"><b>In words:</b> the RCD does not see which appliance is leaking, only the total of all the leaks on every circuit it protects. Twelve appliances leaking 1.5 mA each add up to 18 mA, already inside a 30 mA RCD's trip band, with nothing faulty at all; then one slightly damp kettle tips it over. That is why one RCD across a whole house trips more often, and takes more with it, than an RCBO on each circuit.<span class="sym">$I_{\Delta}$ — residual current seen by one RCD (mA); $I_{\mathrm{leak},k}$ — leakage to earth of each appliance and cable on the circuits it protects (mA)</span></span>
+<h2>Searching: one at a time, or by halves</h2>
+<p>Reconnecting appliances one at a time finds a single culprit among $n$ suspects in up to $n$ tries. Halving finds it faster when there are many suspects: switch off half the circuits and reset; whichever half keeps tripping holds the fault; halve again.</p>
+$$ \text{tries} \approx \lceil \log_{2} n \rceil $$
+<span class="fx"><b>In words:</b> every try halves the number of suspects, so 4 circuits take 2 tries to narrow down to one, and 16 appliances take 4. It works for a single fault; with leakage that is spread over many appliances, the trip moves around as the total changes, and the honest answer is to split the load across more RCDs (an electrician's job).<span class="sym">$n$ — number of suspects (circuits or appliances); $\lceil\,\rceil$ — round up</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Appliances that trip RCDs:</b> kettles, washing machines, dishwashers, immersion heaters and ovens (water and heating elements), outdoor tools and lights after rain, old fridges and freezers, extension leads left outside.</li>
+<li><b>Appliances that trip breakers:</b> heaters, tumble dryers, irons, kettles and washing machines all on one circuit (overload); a damaged flex or a failing motor (short circuit); a lamp blowing on a lighting circuit can trip a breaker at the moment it fails.</li>
+<li><b>Faults in the fixed wiring:</b> a nail or screw through a cable, a rodent-damaged cable, water in a back box or an outdoor socket, a loose connection that has overheated. These trip with everything unplugged.</li>
+<li><b>Too much normal leakage</b> on one RCD, especially in homes with many computers and chargers: no single culprit, trips that come and go.</li>
+<li><b>A worn device</b> that trips at a lower current than it should: only testing with an RCD tester shows it.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Which device?</b> One breaker: overload or short on that circuit. An RCD (or RCBO): leakage. In the US, also check GFCI receptacles in bathrooms, kitchens, garages and outdoors: one tripped GFCI can switch off other receptacles wired after it.</li>
+<li><b>When?</b> Instant, at the moment something was switched on: short circuit (or a big inrush on a type B breaker). After minutes: overload. Only in wet weather, or first thing in the morning: moisture.</li>
+<li><b>What was running?</b> Add up the load on that circuit: watts divided by volts. More than the breaker's rating for a long time means overload.</li>
+<li><b>Does it trip with nothing plugged in?</b> Then it is the wiring or something permanently connected (a fixed heater, a cooker, an immersion heater, lights): call an electrician.</li>
+</ol>
+<h2>Fix it: finding the culprit (owner level)</h2>
+<ol>
+<li>Switch off and unplug every appliance on the circuits that went off. Switch off fixed appliances at their own switches where they have them.</li>
+<li>Look at the board without opening it. If anything is hot, scorched or smells burnt, stop and call an electrician.</li>
+<li>Reset the breaker or RCD once (push it fully off, then firmly on). If it trips again with everything unplugged, stop: leave it off and call an electrician.</li>
+<li>If it holds, plug the appliances back in and switch them on one at a time, waiting a minute or two each (and running heating appliances for longer, since overloads take time). When it trips, the last one you connected is the suspect.</li>
+<li>Take the suspect out of use and label it. Confirm by trying it on another RCD-protected circuit only if you are sure it is not damaged; better, have it repaired or PAT-tested.</li>
+<li>For an overload, the fix is spreading the load: move the heater to another circuit, do not run the dryer and the iron at the same time. Never fit a bigger breaker.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Finding and repairing faults in the fixed wiring, testing RCD trip times and insulation resistance, splitting circuits across more RCDs or changing to RCBOs, and anything inside the consumer unit or panel. Tell the electrician which device trips, when, how often, and what you have already ruled out.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>It trips with everything unplugged, or trips again straight after a reset.</li>
+<li>It trips in wet weather, after a leak, or with water anywhere near the board, a socket or a light.</li>
+<li>You smell burning, see scorching, or a socket, switch or the board is warm.</li>
+<li>It trips now and then with no pattern you can find, or several RCDs trip together.</li>
+<li>Your board has no RCD protection, or one RCD for the whole house and frequent trips: ask about RCBOs or a split board.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Ireland:</b> a consumer unit with 30 mA RCDs (often two, each covering half the circuits, or an RCBO per circuit) and type B breakers; UK plugs also have their own fuse, so a blown plug fuse can look like a dead appliance.</li>
+<li><b>Europe and Australia:</b> the same idea; in Australia the RCD is usually called a safety switch, and any work on the board needs a licensed electrician.</li>
+<li><b>USA and Canada:</b> 15 A and 20 A breakers, with GFCI protection either in the panel or as GFCI receptacles in wet locations; newer homes also have AFCI breakers, which trip on the signature of arcing. A tripped GFCI receptacle elsewhere is a common reason for a "dead" outlet.</li>
+</ul>
+<p><b>About the model.</b> The lab is a UK-style board at 230 V with four circuits and a dozen appliances. Each healthy appliance leaks a small, fixed current (the slider sets the average; computers and fridges leak more), the RCD trips at 24 mA (a real 30 mA device trips anywhere between 15 and 30 mA), and an overload trips its breaker after the time given by the toy thermal model of <a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a> (trip above 1.3 times the rating). A short circuit trips its breaker instantly. One fault is hidden in each house; "Reveal" shows it.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The house opens with the RCD tripped by a leaking appliance (fault "one appliance leaks"). It leaks 39.8 mA in total. Press "Unplug everything", then click the RCD to reset it: it holds, with 2 mA of wiring leakage.</li>
+<li>Now click the appliances one at a time to plug them back in, watching the leakage bar. With eleven of them back the bar reads 11.3 mA and the RCD holds; the leaky one (the kettle in this house) takes it to 39.8 mA and everything goes off.</li>
+<li>Choose "short circuit in an appliance": only the kitchen breaker trips, instantly. Choose "overload": the utility circuit carries 30.9 A on its 20 A breaker and trips after 2.5 minutes; unplug the iron, switch everything back on, and at 20.4 A it holds.</li>
+<li>Choose "fault in the fixed wiring" and unplug everything: the RCD still trips. With "an RCBO on every circuit", only the outside circuit goes off and the rest of the house stays on.</li>
+<li>Set the everyday leakage to 2.0 mA per appliance with no fault at all ("no fault"): with one RCD for the whole house it trips anyway (26.4 mA); with RCBOs, where no circuit leaks more than 9.3 mA, everything holds.</li>
+</ul></div>
+<div class="refs">References: IET, "Inspection and testing of electrical installations: residual current devices" (unwanted operation: protective conductor currents, moisture in heating elements); Electrical Safety First, "If my RCD keeps tripping, what action is required?"; Hager, "Guidance for testing RCCBs"; IEC/BS EN 60898-1 and UL 489 breaker characteristics (see <a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>); U.S. Consumer Product Safety Commission, GFCI fact sheet (Pub. 099); OSHA 3075, "Controlling Electrical Hazards" (fuses, breakers, GFCIs and arc-fault devices).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const V = 230, RCD_TRIP = 24, K_OL = 1.3, TAU = 120;
+const CIRC = [
+  { name: "Kitchen sockets", In: 32, wire: 0.5, apps: [["kettle", 3000, 0.6], ["toaster", 900, 0.6], ["microwave", 1200, 1], ["fridge", 150, 1.2]] },
+  { name: "Utility", In: 20, wire: 0.5, apps: [["washer", 2200, 1.2], ["dryer", 2500, 1], ["iron", 2400, 0.6]] },
+  { name: "Living room", In: 32, wire: 0.5, apps: [["heater", 2000, 0.6], ["TV", 100, 1], ["computer", 200, 2.5], ["lamp", 60, 0.3]] },
+  { name: "Outside & garage", In: 20, wire: 0.5, apps: [["freezer", 150, 1.2], ["pond pump", 100, 1], ["mower", 1200, 0.6]] },
+];
+const ui = L.controls("#ctl", {
+  fault: { type: "select", label: "hidden fault", options: { leak: "one appliance leaks to earth", short: "short circuit in an appliance", overload: "overload on one circuit", wiring: "fault in the fixed wiring", none: "no fault" }, value: "leak" },
+  prot: { type: "select", label: "protection", options: { one: "one 30 mA RCD for the whole board", rcbo: "an RCBO on every circuit" }, value: "one" },
+  lk: { label: "everyday leakage per appliance (average)", min: 0, max: 3, step: 0.1, value: 0.8, fmt: (v) => v.toFixed(1) + " mA" },
+  btns: { type: "buttons", items: [
+    { label: "Unplug everything", onClick: () => { unplugAll(); draw(); } },
+    { label: "Switch all back on", primary: true, onClick: () => { resetAll(); draw(); } },
+    { label: "Reveal", onClick: () => { reveal = !reveal; draw(); } },
+    { label: "New house", onClick: () => { seed++; init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+let seed = 3, plug = [], brk = [], rcd = [], fault = null, reveal = false, tries = 0, msg = "";
+function init() {
+  const R = L.Random(seed), f = ui.v.fault;
+  plug = CIRC.map((c, i) => c.apps.map((a) => !(i === 3 && a[0] === "mower") && !(i === 1 && a[0] === "iron")));
+  brk = CIRC.map(() => true); rcd = CIRC.map(() => true); reveal = false; tries = 0; msg = "";
+  fault = { type: f, c: -1, a: -1 };
+  if (f === "leak") { const cands = [[0, 0], [1, 0], [2, 0], [0, 1], [3, 0], [1, 1]]; const [c, a] = seed === 3 ? [0, 0] : R.choice(cands); fault.c = c; fault.a = a; }
+  if (f === "short") { const cands = [[0, 1], [2, 3], [0, 2], [2, 0], [3, 2]]; const [c, a] = seed === 3 ? [0, 1] : R.choice(cands); fault.c = c; fault.a = a; plug[c][a] = true; }
+  if (f === "overload") { fault.c = 1; plug[1] = [true, true, true]; }
+  if (f === "wiring") fault.c = seed === 3 ? 3 : R.int(4);
+  evaluate("The house as you find it");
+  tries = 0;
+}
+const amps = (w) => w / V;
+function leakOf(c) {          // mA that circuit c leaks when its breaker is on
+  let s = CIRC[c].wire;
+  CIRC[c].apps.forEach((a, i) => { if (plug[c][i]) s += a[2] * ui.v.lk; });
+  CIRC[c].apps.forEach((a, i) => { if (plug[c][i] && fault.type === "leak" && fault.c === c && fault.a === i) s += 28; });
+  if (fault.type === "wiring" && fault.c === c) s += 32;
+  return s;
+}
+function loadOf(c) { let s = 0; CIRC[c].apps.forEach((a, i) => { if (plug[c][i]) s += amps(a[1]); }); return s; }
+const groupOf = (c) => (ui.v.prot === "one" ? 0 : c);
+function groups() { const g = {}; CIRC.forEach((_, c) => { (g[groupOf(c)] ||= []).push(c); }); return g; }
+function residual(gk) { return groups()[gk].reduce((s, c) => s + (brk[c] ? leakOf(c) : 0), 0); }
+const live = (c) => brk[c] && rcd[groupOf(c)];
+function olTime(x) { return x <= K_OL ? Infinity : TAU * Math.log((x * x) / (x * x - K_OL * K_OL)); }
+function evaluate(what) {
+  const ev = [];
+  // 1. short circuits: instant
+  CIRC.forEach((c, k) => { if (live(k) && fault.type === "short" && fault.c === k && plug[k][fault.a]) { brk[k] = false; ev.push("“" + c.name + "” breaker tripped instantly: short circuit"); } });
+  // 2. RCDs: leakage
+  Object.keys(groups()).forEach((gk) => { if (rcd[gk] && residual(gk) >= RCD_TRIP && groups()[gk].some((c) => brk[c])) { rcd[gk] = false; ev.push((ui.v.prot === "one" ? "The RCD" : "RCBO “" + CIRC[gk].name + "”") + " tripped: " + L.fmt(residual(gk), 1) + " mA leaking to earth"); } });
+  // 3. overloads: after a while
+  CIRC.forEach((c, k) => { if (live(k)) { const x = loadOf(k) / c.In, t = olTime(x); if (isFinite(t)) { brk[k] = false; ev.push("“" + c.name + "” breaker tripped after " + (t < 120 ? L.fmt(t, 0) + " s" : L.fmt(t / 60, 1) + " min") + ": overload, " + L.fmt(loadOf(k), 1) + " A on " + c.In + " A"); } } });
+  msg = (what ? what + ": " : "") + (ev.length ? ev.join("; ") : "everything that is switched on stays on");
+  return ev.length;
+}
+function act(what) { tries++; evaluate(what); }
+function toggleApp(c, i) { plug[c][i] = !plug[c][i]; if (plug[c][i]) act("Plugged in the " + CIRC[c].apps[i][0]); else { msg = "Unplugged the " + CIRC[c].apps[i][0]; } }
+function toggleBreaker(c) { brk[c] = !brk[c]; if (brk[c]) act("Switched on “" + CIRC[c].name + "”"); else msg = "Switched off “" + CIRC[c].name + "”"; }
+function resetRcd(gk) { if (rcd[gk]) { rcd[gk] = false; msg = "Switched the RCD off"; return; } rcd[gk] = true; act("Reset " + (ui.v.prot === "one" ? "the RCD" : "RCBO “" + CIRC[gk].name + "”")); }
+function unplugAll() { plug = plug.map((r) => r.map(() => false)); msg = "Unplugged everything"; }
+function resetAll() { brk = brk.map(() => true); rcd = rcd.map(() => true); act("Switched everything back on"); }
+
+// ---- drawing ------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+let hits = [];
+function drawBoard(g) {
+  hits = [];
+  const W = g.W, H = g.H, n = CIRC.length, colW = (W - 20) / n, top = 54;
+  const one = ui.v.prot === "one";
+  // board outline
+  g.box(6, 6, W - 12, 92, { fill: "surface", stroke: "axis", r: 6 });
+  g.text(14, 18, "consumer unit", { size: 11, align: "left", color: "ink2" });
+  if (one) {
+    const x = 14, w = W - 28, on = rcd[0];
+    g.box(x + w * 0.3, 26, w * 0.4, 22, { tone: on ? "s3" : "s8", text: on ? "30 mA RCD: on" : "30 mA RCD: TRIPPED (click to reset)", size: 11.5, glow: on ? 0 : 0.8 });
+    hits.push({ x: x + w * 0.3, y: 26, w: w * 0.4, h: 22, f: () => resetRcd(0) });
+  }
+  CIRC.forEach((c, k) => {
+    const x = 10 + k * colW + 4, w = colW - 8;
+    if (!one) { const on = rcd[k]; g.box(x, 26, w, 22, { tone: on ? "s3" : "s8", text: on ? "RCBO on" : "RCBO tripped", size: 11, glow: on ? 0 : 0.8 }); hits.push({ x, y: 26, w, h: 22, f: () => resetRcd(k) }); }
+    const on = brk[k], liv = live(k);
+    g.box(x, top + 2, w, 30, { tone: on ? (liv ? "s1" : "ink2") : "s8", text: c.In + " A " + (on ? "on" : "OFF"), sub: c.name, size: 11.5 });
+    hits.push({ x, y: top + 2, w, h: 30, f: () => toggleBreaker(k) });
+    // load on this circuit
+    const I = loadOf(k);
+    g.text(x + w / 2, 112, L.fmt(I, 1) + " A of " + c.In + " A", { size: 11, color: I > c.In * K_OL ? "s8" : "ink2", bold: I > c.In * K_OL });
+    c.apps.forEach((a, i) => {
+      const y = 128 + i * 44, pl = plug[k][i], bad = reveal && ((fault.type === "leak" || fault.type === "short") && fault.c === k && fault.a === i);
+      g.box(x, y, w, 36, { fill: pl ? (liv ? g.a("s2", L.isDark() ? 0.35 : 0.2) : g.a("ink2", 0.15)) : "surface", stroke: bad ? "s8" : pl ? "s2" : "axis", lw: bad ? 3 : 1.5, dash: pl ? null : [4, 3], text: a[0], sub: pl ? L.fmt(a[1], 0) + " W" + (liv ? "" : ", no power") : "unplugged", size: 11.5 });
+      hits.push({ x, y, w, h: 36, f: () => toggleApp(k, i) });
+    });
+    if (reveal && fault.type === "wiring" && fault.c === k) g.chip(x + w / 2, top - 8, "wiring fault here", { tone: "s8" });
+    if (reveal && fault.type === "overload" && fault.c === k) g.chip(x + w / 2, top - 8, "too much load", { tone: "s8" });
+  });
+  g.wrap(10, H - 26, msg, W - 20, { size: 11.5, color: "ink", maxLines: 2 });
+}
+P.interact({ click(x, y) { const px = P.X(x), py = P.Y(y); const h = hits.find((b) => px >= b.x && px <= b.x + b.w && py >= b.y && py <= b.y + b.h); if (h) { h.f(); draw(); } } });
+
+const P2 = new L.Plot("#c2", { height: 190, xlim: [0, 50], ylim: [0, 4.6], pad: { l: 120, b: 36, r: 14, t: 8 } });
+function draw() {
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; drawBoard(K);
+  const gs = groups(), keys = Object.keys(gs);
+  const top = Math.max(50, ...keys.map((k) => residual(k) * 1.15));
+  P2.setLimits([0, top], [0, keys.length + 0.6]);
+  P2.clear().axes({ xlabel: "leakage to earth seen by the RCD (mA), with breakers as set", yticks: [], grid: false });
+  P2.rect(15, 0, 30, keys.length + 0.6, { fill: L.col("s7"), alpha: 0.12 });
+  P2.vline(RCD_TRIP, { color: L.col("s8"), dash: [5, 4], width: 1.6 });
+  P2.text("trip band 15–30 mA", 22.5, keys.length + 0.45, { size: 10.5, align: "center", color: L.col("s7") });
+  keys.forEach((gk, r) => {
+    const y = keys.length - r - 0.5; let x0 = 0;
+    gs[gk].forEach((c) => { if (!brk[c]) return; const v = leakOf(c); P2.rect(x0, y - 0.32, x0 + v, y + 0.32, { fill: L.series(c), alpha: 0.75, stroke: L.col("surface"), width: 1 }); x0 += v; });
+    P2.text(ui.v.prot === "one" ? "whole board" : CIRC[gk].name, 0, y, { size: 11, align: "right", dx: -8, color: L.col("ink") });
+    P2.text(L.fmt(x0, 1) + " mA", x0, y, { size: 11, align: "left", dx: 6, color: L.col(x0 >= RCD_TRIP ? "s8" : "ink2"), weight: 700 });
+  });
+  const anyOff = brk.some((b) => !b) || rcd.some((r) => !r);
+  L.readout("#ro", {
+    "switch-on attempts": tries,
+    "circuits with power": CIRC.filter((_, k) => live(k)).length + " of " + CIRC.length,
+    "status": anyOff ? "something is off" : "all on",
+    "biggest leak (if all on)": L.fmt(Math.max(...keys.map((k) => gs[k].reduce((s, c) => s + leakOf(c), 0))), 1) + " mA",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "plugged in (click to unplug)", color: L.col("s2"), kind: "box" }, { label: "breaker on (click to switch)", color: L.col("s1"), kind: "box" }, { label: "tripped / off", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg2", CIRC.map((c, k) => ({ label: c.name, color: L.series(k), kind: "box" })).concat([{ label: "this RCD trips (24 mA)", color: L.col("s8"), kind: "dash" }]));
+
+// ---- mechanism flow --------------------------------------------------------------
+(() => {
+  const names = ["Kitchen", "Utility", "Living", "Outside"];
+  const board = (g, o) => {
+    const W = g.W, n = 4, x0 = W * 0.06, cw = (W * 0.88) / n;
+    g.box(x0 - 8, 10, W * 0.88 + 16, 88, { fill: "surface", stroke: "axis", r: 6 });
+    g.box(x0 + W * 0.25, 18, W * 0.38, 22, { tone: o.rcd === false ? "s8" : "s3", text: o.rcd === false ? "RCD tripped" : "RCD on", size: 11.5, glow: o.rcd === false ? 0.8 : 0 });
+    for (let k = 0; k < n; k++) { const off = o.off && o.off.includes(k); g.box(x0 + k * cw + 4, 52, cw - 8, 34, { tone: off ? "s8" : o.rcd === false ? "ink2" : "s1", text: names[k], sub: off ? "OFF" : "on", size: 11.5 }); }
+    return { x0, cw };
+  };
+  const apps = (g, x, y, list) => list.forEach((a, i) => g.box(x, y + i * 34, 96, 28, { fill: a.on ? g.a(a.bad ? "s8" : "s2", 0.25) : "surface", stroke: a.bad ? "s8" : a.on ? "s2" : "axis", dash: a.on ? null : [4, 3], text: a.name, size: 11, lw: a.bad ? 2.5 : 1.5 }));
+  const steps = [
+    { how: 0, title: "Look at the board", dur: 3.5,
+      text: "Much of the house went dark. At the board the RCD is down and every breaker it covers has no power: that points to earth leakage, not to one circuit.",
+      draw(g, p) { const b = board(g, { rcd: p < 0.4 }); g.wrap(g.W * 0.06, 120, p < 0.4 ? "Before: everything working…" : "One RCD down, four circuits dead: earth leakage somewhere on them.", g.W * 0.88, { size: 12.5, color: p < 0.4 ? "ink2" : "s8" }); } },
+    { how: 1, title: "Read the timing", dur: 5,
+      text: "Three signatures: a breaker that drops the instant something is switched on (short circuit), a breaker that drops after minutes (overload: 30.9 A on a 20 A circuit trips the lab's breaker after 2.5 min), and an RCD (leakage above its 15–30 mA band).",
+      draw(g, p) { const W = g.W, rows = [["short circuit", "breaker, instantly", 0.02, "s8"], ["overload", "breaker, after minutes", 0.72, "s4"], ["earth leakage", "RCD, within 40–300 ms", 0.05, "s7"]];
+        rows.forEach((r, i) => { const y = 40 + i * 62; g.text(W * 0.05, y, r[0], { size: 12.5, bold: true, align: "left" }); g.text(W * 0.05, y + 18, r[1], { size: 11.5, color: "ink2", align: "left" });
+          g.line([[W * 0.38, y + 8], [W * 0.95, y + 8]], { color: "axis", lw: 2 }); const u = g.seg(p, 0.1, 0.9); const tx = W * 0.38 + Math.min(u, r[2]) * W * 0.57; g.line([[W * 0.38, y + 8], [tx, y + 8]], { color: r[3], lw: 5 });
+          if (u >= r[2]) g.chip(tx, y - 8, "trip", { tone: r[3] }); });
+        g.text(W * 0.38, 228, "switch on", { size: 11, color: "ink2", align: "left" }); g.text(W * 0.95, 228, "minutes →", { size: 11, color: "ink2", align: "right" }); } },
+    { how: 2, title: "Unplug everything, reset once", dur: 4,
+      text: "Switch off and unplug everything on those circuits, then reset the RCD once. It holds: the 2 mA left is the normal leakage of the wiring itself. The fault is in something that was plugged in.",
+      draw(g, p) { const b = board(g, { rcd: p > 0.5 }); apps(g, g.W * 0.06, 116, [{ name: "kettle", on: p < 0.25 }, { name: "toaster", on: p < 0.25 }, { name: "fridge", on: p < 0.25 }]);
+        g.wrap(g.W * 0.3, 120, p > 0.5 ? "Reset once: it holds, 2 mA of wiring leakage." : "Unplugging…", g.W * 0.64, { size: 12.5, color: p > 0.5 ? "s3" : "ink2" }); } },
+    { how: 3, title: "Back in, one at a time", dur: 5,
+      text: "Plug things back in one by one. The fridge: fine. The toaster: fine. The kettle, whose element has taken in moisture: the leakage jumps by 28 mA and the RCD trips. The kettle is the culprit.",
+      draw(g, p) { const k = Math.min(3, Math.floor(p * 3.6)), tripped = p > 0.85; board(g, { rcd: !tripped });
+        apps(g, g.W * 0.06, 116, [{ name: "fridge", on: k >= 1 }, { name: "toaster", on: k >= 2 }, { name: "kettle", on: k >= 3, bad: tripped }]);
+        const leak = [2, 2.96, 3.44, 31.92][k]; g.text(g.W * 0.3, 130, "leakage " + leak.toFixed(1) + " mA", { size: 13, bold: true, align: "left", color: leak >= 24 ? "s8" : "ink" });
+        g.line([[g.W * 0.3, 150], [g.W * 0.94, 150]], { color: "axis", lw: 10 }); g.line([[g.W * 0.3, 150], [g.W * 0.3 + Math.min(1, leak / 40) * g.W * 0.64, 150]], { color: leak >= 24 ? "s8" : "s2", lw: 10 });
+        g.line([[g.W * 0.3 + (24 / 40) * g.W * 0.64, 140], [g.W * 0.3 + (24 / 40) * g.W * 0.64, 160]], { color: "s8", lw: 2 }); } },
+    { how: 4, title: "Trips with nothing plugged in", dur: 4.5,
+      text: "In another house the RCD trips again even with everything unplugged: 34 mA, with nothing connected. The leak is in the fixed wiring (here water in an outdoor socket). Leave that circuit off and call an electrician.",
+      draw(g, p) { board(g, { rcd: p < 0.45 ? true : false }); g.wrap(g.W * 0.06, 120, p < 0.45 ? "Everything unplugged, reset…" : "Tripped again with nothing connected: fixed wiring. Leave it off, call an electrician.", g.W * 0.88, { size: 12.5, color: p < 0.45 ? "ink2" : "s8" });
+        if (p > 0.45) g.chip(g.W * 0.5, 190, "do not keep resetting", { tone: "s8" }); } },
+  ];
+  L.flow({ title: "Watch a trip being tracked down", steps, height: (w) => Math.max(250, Math.min(300, w * 0.46)) });
+})();
+init(); draw();
+</script>
+</body></html>

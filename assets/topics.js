@@ -68,6 +68,21 @@ window.TOPICS = [
   { slug: "when-to-call-a-pro", cat: "safety", year: null, title: "When to call a professional",
     who: "", paper: "",
     blurb: "Four questions decide every job: is it legally restricted, does it need a permit, can it hurt you today, and would a mistake stay hidden until it becomes a fire or a flood." },
+  { slug: "fuses-breakers", cat: "elec", year: null, title: "Fuses and circuit breakers",
+    who: "", paper: "",
+    blurb: "How a fuse melts and a breaker trips: a bimetal strip for slow overloads, an electromagnet for short circuits, the B, C and D curves, and why the rating protects the cable, not the appliance." },
+  { slug: "rcd-gfci", cat: "elec", year: null, title: "RCDs and GFCIs",
+    who: "", paper: "",
+    blurb: "How a residual current device compares the current going out with the current coming back, trips in milliseconds when a few milliamps leak through a person, and why you press its test button." },
+  { slug: "tripping-breaker", cat: "elecfix", year: null, title: "Diagnosing a tripping breaker or RCD",
+    who: "", paper: "",
+    blurb: "Telling an overload, a short circuit and earth leakage apart from what tripped and when, and finding the culprit by unplugging everything and reconnecting one item at a time." },
+  { slug: "replace-socket", cat: "elecfix", year: null, title: "Replacing a socket outlet or receptacle",
+    who: "", paper: "",
+    blurb: "A like-for-like socket swap done safely: isolate and prove dead, photograph the wiring, strip and tighten properly, connect the earth, test afterwards, and see why a loose terminal turns into a heater." },
+  { slug: "replace-light-fitting", cat: "elecfix", year: null, title: "Replacing a ceiling light fitting",
+    who: "", paper: "",
+    blurb: "Why a ceiling rose or junction box holds a permanent live, neutrals, a switch wire and earths, how to identify each group before you disconnect it, and how to connect, support and earth a new fitting." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

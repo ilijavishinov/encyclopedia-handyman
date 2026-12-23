@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuses and circuit breakers</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="fuses-breakers">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never fit a bigger fuse or breaker</b> to stop it tripping, and never bridge a fuse with wire, foil or a nail. The rating is chosen to protect the cable behind it: a bigger one lets that cable overheat inside the wall without anything noticing.</li>
+<li>A breaker that trips is telling you something. Reset it once; if it trips again straight away, or again and again, leave it off and find out why (<a href="../../04-electrical-repairs/tripping-breaker/index.html">Diagnosing a tripping breaker or RCD</a>).</li>
+<li>Switching a breaker off is how you isolate a circuit, but it is only the first step: lock it off and prove the circuit dead at the work point (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>Anything inside the consumer unit or panel &mdash; changing a breaker, swapping fuses for breakers, adding a circuit &mdash; is a job for a licensed electrician, and in many countries it is notifiable or licence-only. The owner-level jobs are resetting a breaker and changing the fuse in a UK plug.</li>
+<li>Scorch marks, a burning smell, a hot or buzzing breaker, or an old fuse board with fuse wire: stop and call an electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Every cable in a house can carry a certain current before it gets too hot. A fuse or a breaker is a deliberately weak point in the line conductor, sized just below that limit: when too much current flows, it opens the circuit before the cable is harmed. A fuse does it by melting a thin wire, once. A circuit breaker does it twice over, with two separate mechanisms in one small box: a <b>bimetal strip</b> that slowly warms and bends when the current is a bit too high for too long (an overload), and an <b>electromagnet</b> that snaps the contacts open within a few thousandths of a second when the current is enormous (a short circuit). Neither knows what is plugged in. They watch the current, because the current is what heats the cable.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>At normal load the current passes through the coil and the bimetal strip to the contacts; the strip warms a little but stays clear of the latch.</li>
+    <li>On an overload the strip, two metals that expand by different amounts, heats up and bends further; after seconds to minutes (the more current, the sooner) it pushes the latch and the breaker trips.</li>
+    <li>On a short circuit the current is many times the rating; the coil's magnetic pull throws a plunger against the latch within milliseconds, long before the strip could warm.</li>
+    <li>Either way a spring snaps the contacts apart; the arc that forms between them is drawn into a stack of plates and put out, and the current stops.</li>
+    <li>The rating is matched to the cable, not the appliance: a breaker that is too big for its cable lets the cable carry more than it should for ever.</li>
+  </ol>
+</div>
+<h2>From fuse wire to the miniature circuit breaker</h2>
+<p>The first protection in house wiring was the fuse: a short piece of thin wire that melts when the current is too high. It works, but it has to be replaced every time, and people replace it with whatever is to hand. In 1924 Hugo Stotz and his engineer Heinrich Schachtner in Mannheim patented a small breaker that combined a thermal trip and a magnetic trip and could simply be switched back on; the firm, later part of ABB, still calls it the first miniature circuit breaker (MCB). Today almost every new consumer unit or panel uses breakers, often combined with residual-current protection (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>), while fuses survive in UK plugs, in older fuse boards and in the supply company's cut-out.</p>
+<h2>Why a breaker protects the cable</h2>
+<p>A cable heats up as the current squared times its resistance (the $I^{2}R$ of <a href="../../03-electricity-basics/ohms-law/index.html">Voltage, current and resistance</a>), and its insulation is only good up to a certain temperature. The protective device is chosen so that the cable never runs hotter than that for long. BS 7671 (Regulation 433.1.1) writes it as two inequalities:</p>
+$$ I_{\mathrm{b}} \le I_{\mathrm{n}} \le I_{\mathrm{z}}, \qquad I_{2} \le 1.45\, I_{\mathrm{z}} $$
+<span class="fx"><b>In words:</b> the device's rating must be at least what the circuit is designed to carry, and no more than the cable can carry continuously. And the current that is sure to trip the device within the conventional time must be no more than 1.45 times the cable's capacity, because a cable can stand a modest overload for a while but not for ever. A breaker to BS EN 60898 meets the second condition automatically, since its sure-trip current is 1.45 times its rating; a rewirable fuse to BS 3036 needs up to twice its rating to blow, so BS 7671 asks for its rating to be no more than 0.725 times the cable's capacity.<span class="sym">$I_{\mathrm{b}}$ — design current of the circuit (A); $I_{\mathrm{n}}$ — rated current of the fuse or breaker (A); $I_{\mathrm{z}}$ — current-carrying capacity of the cable as installed (A); $I_{2}$ — current that reliably operates the device within the conventional time (A)</span></span>
+<p>That is why a bigger breaker is never the fix for nuisance tripping. A 32 A breaker on a cable that should have a 20 A one will happily let 30 A flow for ever; the cable then makes $(30/20)^{2} \approx 2.3$ times the heat it was designed for, buried in insulation where nobody sees it.</p>
+<h2>The two trips, and the B, C and D curves</h2>
+<p>A breaker's behaviour is drawn as a <b>time&ndash;current curve</b>: for each current, how long until it trips. The upper, sloping part is the bimetal strip; the vertical drop is the magnet. The product standard for household breakers (IEC/BS EN 60898-1) does not fix one curve but a band that every breaker of a type must fall within, tested at a reference temperature of 30 °C:</p>
+<ul>
+<li><b>1.13 times the rating:</b> must <i>not</i> trip within one hour. <b>1.45 times:</b> must trip within one hour. <b>2.55 times:</b> must trip within 1 to 60 s (ratings up to 32 A).</li>
+<li><b>Type B</b>: the magnet must not act below 3 times the rating and must act (within 0.1 s) at 5 times. The usual type for homes.</li>
+<li><b>Type C</b>: 5 to 10 times. For motors and transformers with a large switch-on (inrush) current.</li>
+<li><b>Type D</b>: 10 to 20 times. For very high inrush loads, rarely in homes.</li>
+<li><b>North America (UL 489):</b> a breaker must carry 100% of its rating, trip within an hour at 135% (ratings up to 50 A) and within 2 minutes at 200% (ratings up to 30 A). The magnetic point is set by the manufacturer; Schneider Electric gives about 8 to 10 times the rating for its standard 15 A and 20 A QO breakers.</li>
+</ul>
+<p>The lab's breaker uses a toy thermal model for the bimetal strip: its temperature rise follows the current squared and approaches its steady value with a single time constant. With the strip starting cold, the time to reach the trip temperature is</p>
+$$ t_{\mathrm{trip}} = \tau \,\ln\!\frac{x^{2}}{x^{2} - k^{2}}, \qquad x = \frac{I}{I_{\mathrm{n}}} $$
+<span class="fx"><b>In words:</b> the strip would settle at a temperature rise proportional to $x^{2}$ and trips when its rise reaches the value it would settle at for a current of $k$ times the rating. Below $k$ it never gets there, however long you wait; just above $k$ it creeps towards the latch and takes a long time; far above, it shoots past the trip temperature quickly. The time constant $\tau$ sets how sluggish the strip is.<span class="sym">$t_{\mathrm{trip}}$ — time to trip (s); $\tau$ — thermal time constant of the strip (s; the lab uses 120 s for 60898 breakers and 150 s for the US one); $x$ — current as a multiple of the rating; $k$ — the multiple at which the strip just reaches its trip point (the lab uses 1.3, between the standard's 1.13 and 1.45, and 1.2 for the US breaker, between 1.0 and 1.35)</span></span>
+<h2>Fuses</h2>
+<ul>
+<li><b>Plug fuses (UK, BS 1362).</b> Every BS 1363 plug has a cartridge fuse that protects the appliance's flex. Use the rating the manufacturer gives, commonly 3 A for appliances up to about 700 W and 13 A above. Changing one is owner-level: unplug first, open the plug, swap like for like.</li>
+<li><b>Rewirable fuses (BS 3036).</b> A carrier with fuse wire across it, in old fuse boards. Slow, inaccurate (it may need twice its rating to blow) and easy to "repair" with the wrong wire. A board with these is a strong sign the installation needs inspection and, usually, a new consumer unit with RCD protection.</li>
+<li><b>Cartridge fuses in the board, and the supply company's main fuse.</b> Sealed, more precise, but still one-shot. The main fuse in the cut-out belongs to the network operator: never touch it.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Overload.</b> Too many heaters, kettles and dryers on one circuit: the breaker trips after a minute or several, often while everything is running.</li>
+<li><b>Short circuit.</b> Line touching neutral (a crushed flex, a nail through a cable, a failed appliance): instant trip, often with a bang or a flash at the faulty item.</li>
+<li><b>Inrush.</b> A large motor, a transformer or a bank of LED drivers draws many times its running current for a fraction of a second at switch-on and can trip a type B breaker magnetically, although nothing is wrong. Changing the type is the electrician's decision, because a type C needs a lower loop impedance to trip quickly on a fault.</li>
+<li><b>Wrong or tampered protection.</b> A bigger fuse wire, a 32 A breaker on a lighting cable, a fuse bridged with foil: nothing trips, and the cable cooks.</li>
+<li><b>A worn or loose breaker.</b> A breaker that is warm to the touch, buzzes, or trips when you lean on the panel door may have a loose connection on its terminal: a job for an electrician.</li>
+</ul>
+<h2>Diagnose: what the trip is telling you</h2>
+<ol>
+<li><b>Which device operated?</b> A single breaker (one circuit) points to overload or a short on that circuit; an RCD (several circuits at once) points to earth leakage (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>).</li>
+<li><b>When did it trip?</b> The instant something was switched on: probably a short circuit or an inrush. After minutes of running: overload.</li>
+<li><b>Add up the load.</b> Watts divided by volts: two 3 kW heaters on 230 V are 26 A, more than a 20 A circuit should carry and over 1.6 times a 16 A breaker.</li>
+<li>The full search, unplugging and reconnecting appliances one at a time, is on <a href="../../04-electrical-repairs/tripping-breaker/index.html">Diagnosing a tripping breaker or RCD</a>.</li>
+</ol>
+<h2>Fix it: resetting a breaker and changing a plug fuse (owner level)</h2>
+<ol>
+<li>Switch off and unplug what you think caused the trip (or everything on that circuit).</li>
+<li>Look at the board without touching anything inside it: if anything is scorched, smells burnt or is hot, leave it and call an electrician.</li>
+<li>Push the tripped breaker fully off (some, especially in North America, rest in a middle position when tripped), then firmly on. Reset <b>once</b>.</li>
+<li>If it holds, reconnect the appliances one by one; if it trips again with nothing connected, leave it off and call an electrician.</li>
+<li>For a UK plug fuse: unplug, open the plug, replace the fuse with one of the rating the appliance's instructions give (look for the BS 1362 mark), close the plug fully. If the new fuse blows too, the appliance or its flex is faulty: stop using it.</li>
+<li>Never replace a breaker, fit a bigger one, or rewire a fuse carrier yourself: that is work inside the consumer unit.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Replacing or changing breakers, converting a fuse board to breakers or a new consumer unit, changing a breaker's type or rating, and anything to do with the supply company's main fuse. In England a new or replacement consumer unit is notifiable under Part P; in Australia all fixed-wiring work needs a licensed electrician; in the US and Canada, permits and who may do the work are set by the state, province or city.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>A breaker or fuse that operates again with everything unplugged, or that trips repeatedly with a normal load.</li>
+<li>Any sign of heat: a warm or discoloured breaker, a smell of burning, scorching around the board, a buzzing sound.</li>
+<li>An old board with rewirable fuses, no RCD, or labels you cannot match to the circuits.</li>
+<li>You want more sockets or a bigger load on a circuit (a new heater, an EV charger, a shower): the circuit may need redesigning, not a bigger breaker.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V; breakers to BS EN 60898 (types B and C in homes), ring final socket circuits on 32 A, fused plugs to BS 1363 with BS 1362 fuses. Old boards may have BS 3036 rewirable fuses.</li>
+<li><b>Continental Europe and Australia:</b> 230 V; the same IEC breaker types; plugs are not fused, so the breaker protects both the fixed cable and, as far as it can, the cords; Australia requires a licensed electrician for all fixed-wiring work.</li>
+<li><b>USA and Canada:</b> 120/240 V; breakers to UL 489, mostly 15 A and 20 A on 120 V circuits, two-pole breakers for 240 V loads; no fuses in plugs; older homes may have screw-in Edison-base fuses. Codes (the NEC, the Canadian Electrical Code) and permits are local.</li>
+</ul>
+<p><b>About the model.</b> The lab's breaker has a single-time-constant thermal element and a magnetic trip at a fixed multiple in the middle of each band (4, 7.5 and 15 times the rating for B, C and D; 9 times for the US breaker, inside the 8&ndash;10 times Schneider gives for its QO breakers). Real breakers have curves of a different shape, vary from maker to maker, and run faster when warm and slower when cold. The grey marks on the chart are the test points of the standards, which every real breaker must meet; the toy curve meets them too. The short-circuit button uses 230 V over a loop impedance of 0.8 Ω (288 A) or 120 V over 0.4 Ω (300 A), plausible but illustrative values.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave the 16 A type B breaker and press "Two 3 kW heaters" (26.1 A, 1.63 times the rating), then ▶: the strip bends slowly and the breaker trips after about 2 minutes (121 s).</li>
+<li>Drag the current down to 20 A (1.25 times the rating): the lab says it never trips. The standard allows a real breaker either to hold or to trip here, which is why a circuit run at 125% for hours is a bad plan.</li>
+<li>Set 80 A, five times the rating, as a motor's switch-on surge might be: the type B breaker trips magnetically at once, while a type C on the same rating would let it pass and only trip thermally after 8 s &mdash; long after the surge is over.</li>
+<li>Press "Short circuit" (288 A, 18 times a 16 A rating): every type, even D, trips magnetically in about 10 ms. Then switch to the US breaker on 20 A and press "Two heaters" (two 1500 W heaters on 120 V, 25 A, 1.25 times the rating): it trips after about 6 minutes (382 s); on a 15 A breaker the same load trips it in 110 s.</li>
+</ul></div>
+<div class="refs">References: IEC/BS EN 60898-1, Circuit-breakers for overcurrent protection for household and similar installations (test currents 1.13, 1.45 and 2.55 times the rating; instantaneous ranges of types B, C and D), as summarised in Eaton's and Schneider Electric's technical data; ABB, "What you need to know about MCB trip curves"; UL 489, Molded-case circuit breakers (calibration at 100%, 135% and 200%), as summarised in Optifuse, "UL Circuit Breakers"; Schneider Electric FAQ FA96714, magnetic trip point of QO115 and QO120 breakers; BS 7671 Requirements for Electrical Installations, Regulations 433.1.1, 433.1.201 and 433.1.202, as summarised by Voltimum, "Overload protection requirements"; ABB, "Miniature circuit breaker 'hidden hero' marks 100 years" (Stotz and Schachtner, 1924); Planning Portal, Electrics: Building Regulations (Part P); OSHA 3075, "Controlling Electrical Hazards" (fuses and breakers protect conductors).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const DEV = {
+  B: { name: "type B", k: 1.3, tau: 120, m: 4, band: [3, 5], std: "iec", V: 230, Z: 0.8 },
+  C: { name: "type C", k: 1.3, tau: 120, m: 7.5, band: [5, 10], std: "iec", V: 230, Z: 0.8 },
+  D: { name: "type D", k: 1.3, tau: 120, m: 15, band: [10, 20], std: "iec", V: 230, Z: 0.8 },
+  US: { name: "US breaker", k: 1.2, tau: 150, m: 9, band: [8, 10], std: "ul", V: 120, Z: 0.4 },
+};
+const MAG_T = 0.01;   // seconds for the magnetic trip (about half a cycle)
+function tripTime(d, x) {
+  if (x >= d.m) return MAG_T;
+  if (x <= d.k) return Infinity;
+  return d.tau * Math.log((x * x) / (x * x - d.k * d.k));
+}
+const ui = L.controls("#ctl", {
+  dev: { type: "select", label: "breaker", options: { B: "Type B (UK / EU)", C: "Type C (UK / EU)", D: "Type D (UK / EU)", US: "US thermal-magnetic (UL 489)" }, value: "B" },
+  In: { type: "select", label: "rating", options: { 6: "6 A", 10: "10 A", 15: "15 A", 16: "16 A", 20: "20 A", 32: "32 A" }, value: "16" },
+  lg: { label: "current through it", min: 0, max: 3, step: 0.005, value: Math.log10(26.09), fmt: (v) => L.fmt(Math.pow(10, v), 1) + " A" },
+  btns: { type: "buttons", items: [
+    { label: "▶ Switch on and wait", primary: true, id: "play" },
+    { label: "Two heaters", onClick: () => { const d = DEV[ui.v.dev]; setI(d.std === "ul" ? 3000 / 120 : 6000 / 230); } },
+    { label: "Short circuit", onClick: () => { const d = DEV[ui.v.dev]; setI(d.V / d.Z); } },
+    { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+function setI(a) { ui.set("lg", Math.log10(a), false); init(); draw(); }
+const cur = () => Math.pow(10, ui.v.lg);
+function state() {
+  const d = DEV[ui.v.dev], In = +ui.v.In, I = cur(), x = I / In;
+  return { d, In, I, x, t: tripTime(d, x) };
+}
+
+// ---- simulation of one switch-on ------------------------------------------
+let th = 0, simT = 0, tripped = false, by = "", plunger = 0, arc = 0;
+function init() { th = 0; simT = 0; tripped = false; by = ""; plunger = 0; arc = 0; }
+function step(dtReal) {
+  const s = state();
+  if (tripped) { arc = Math.max(0, arc - dtReal * 3); return false; }
+  if (s.x >= s.d.m) {                       // magnetic: the plunger flies, the contacts open
+    plunger = Math.min(1, plunger + dtReal * 4);
+    simT = Math.min(MAG_T, simT + dtReal * 0.03);
+    if (plunger >= 1) { tripped = true; by = "magnet"; simT = MAG_T; arc = 1; }
+    return true;
+  }
+  const speed = isFinite(s.t) ? Math.max(1, s.t / 5) : 120;
+  const dt = dtReal * speed, x2 = s.x * s.x;
+  th = x2 + (th - x2) * Math.exp(-dt / s.d.tau); simT += dt;
+  if (th >= s.d.k * s.d.k) { tripped = true; by = "bimetal strip"; simT = s.t; arc = 1; }
+  if (!isFinite(s.t) && simT >= 3600) return false;
+  return true;
+}
+
+// ---- the mechanism picture, shared by the lab and the flow ------------------
+function drawMech(g, x0, y0, w, h, st) {
+  const ctx = g.ctx, heat = L.clamp(st.heat, 0, 1.2), open = st.open, hot = heat > 0.85;
+  const cx = (u) => x0 + u * w, cy = (v) => y0 + v * h;
+  // wires: in at the top left, out at the bottom right
+  const wireC = st.flow ? (st.big ? "s8" : "s2") : "axis";
+  g.line([[cx(0.03), cy(0.12)], [cx(0.12), cy(0.12)]], { color: wireC, lw: 3 });
+  g.text(cx(0.03), cy(0.05), "in (line)", { size: 10.5, align: "left", color: "ink2" });
+  // coil
+  g.box(cx(0.12), cy(0.04), w * 0.22, h * 0.2, { fill: "surface", stroke: st.mag ? "s7" : "axis", lw: st.mag ? 2.5 : 1.5, r: 4 });
+  for (let k = 0; k < 7; k++) { const xx = cx(0.14 + k * 0.027); g.line([[xx, cy(0.05)], [xx + w * 0.014, cy(0.23)]], { color: st.mag ? "s7" : "ink2", lw: 1.4 }); }
+  const px = cx(0.17 + 0.16 * st.plunger);
+  g.box(px, cy(0.115), w * 0.12, h * 0.05, { fill: st.mag ? "s7" : "ink2", stroke: st.mag ? "s7" : "ink2", r: 2 });
+  g.text(cx(0.23), cy(0.29), "coil (magnetic trip)", { size: 10.5, color: st.mag ? "s7" : "ink2", bold: !!st.mag });
+  // wire from coil down to the bimetal anchor
+  g.line([[cx(0.34), cy(0.12)], [cx(0.5), cy(0.12)], [cx(0.5), cy(0.36)]], { color: wireC, lw: 3 });
+  // bimetal strip: anchored at the top, bends right with heat
+  const bx = cx(0.5), btop = cy(0.36), blen = h * 0.38, defl = w * 0.11 * heat;
+  const pts = [], pts2 = [];
+  for (let k = 0; k <= 16; k++) { const u = k / 16, yy = btop + u * blen, xx = bx + defl * u * u; pts.push([xx - 3, yy]); pts2.push([xx + 3, yy]); }
+  g.line(pts, { color: hot ? "s8" : "s2", lw: 5 });
+  g.line(pts2, { color: hot ? "s8" : "s1", lw: 5 });
+  g.text(bx - 10, btop + blen * 0.45, "bimetal", { size: 10.5, align: "right", color: hot ? "s8" : "ink2", bold: hot });
+  g.text(bx - 10, btop + blen * 0.45 + 13, "strip", { size: 10.5, align: "right", color: hot ? "s8" : "ink2", bold: hot });
+  // latch / trip bar on the right of the strip tip, also hit by the plunger
+  const lx = bx + w * 0.11 + 6, latchShift = open ? w * 0.04 : 0;
+  g.line([[lx + latchShift, cy(0.1)], [lx + latchShift, btop + blen]], { color: open ? "s3" : "ink", lw: 3 });
+  g.text(lx + latchShift + 8, cy(0.4), "latch", { size: 10.5, align: "left", color: open ? "s3" : "ink2", bold: open });
+  // contacts at the bottom: fixed contact and a moving arm
+  const fx = cx(0.72), fy = cy(0.86);
+  g.box(fx - 6, fy - 4, 14, 14, { fill: "ink2", stroke: "ink2", r: 2 });
+  const pivot = [cx(0.5), btop + blen + 8], ang = open ? -0.55 : 0;
+  const tip = [pivot[0] + Math.cos(ang) * (fx - pivot[0]), pivot[1] + Math.sin(ang) * (fx - pivot[0]) + (fy - pivot[1]) * (open ? 0 : 1)];
+  g.line([pivot, tip], { color: wireC, lw: 4 });
+  g.dot(pivot[0], pivot[1], 4, { tone: "ink2" });
+  if (st.arc > 0) { // the arc, drawn into the splitter plates
+    for (let k = 0; k < 5; k++) g.line([[cx(0.8) + k * 7, cy(0.62)], [cx(0.8) + k * 7, cy(0.8)]], { color: "ink2", lw: 2 });
+    g.line([[tip[0], tip[1]], [cx(0.78), cy(0.7)], [cx(0.84), cy(0.72)], [cx(0.9), cy(0.69)]], { color: "s4", lw: 2.5, alpha: st.arc });
+    g.text(cx(0.86), cy(0.56), "arc chute", { size: 10.5, color: "ink2" });
+  }
+  g.line([[fx + 8, fy + 3], [cx(0.97), fy + 3]], { color: open ? "axis" : wireC, lw: 3 });
+  g.text(cx(0.97), fy + 18, "out to the cable", { size: 10.5, align: "right", color: "ink2" });
+  g.text(cx(0.6), fy + 18, open ? "contacts open: 0 A" : "contacts closed", { size: 10.5, color: open ? "s3" : "ink2", bold: open });
+}
+
+// ---- lab drawing -----------------------------------------------------------
+const P = new L.Plot("#c", { height: 300, xlim: [Math.log10(0.8), Math.log10(40)], ylim: [-2.3, 4.2], pad: { l: 58, b: 40, r: 12, t: 10 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const K2 = L.flow.kit(P2.ctx);
+const lg = Math.log10, XT = [1, 2, 3, 5, 10, 20, 40], YT = [0.01, 0.1, 1, 10, 100, 1000, 3600];
+const yfmt = (t) => (t >= 3600 ? "1 h" : t >= 1 ? t + " s" : t + " s");
+function curve(d) {
+  const xs = [], ys = [];
+  for (let i = 0; i <= 160; i++) { const x = d.k * Math.pow(d.m / d.k, i / 160) * (i === 0 ? 1.0004 : 1); const t = tripTime(d, Math.min(x, d.m * 0.9999)); if (t < 2e4) { xs.push(lg(x)); ys.push(lg(t)); } }
+  xs.push(lg(d.m), lg(d.m), lg(40)); ys.push(ys[ys.length - 1], lg(MAG_T), lg(MAG_T));
+  return [xs, ys];
+}
+function draw() {
+  const s = state(), d = s.d;
+  P.clear().axes({ xlabel: "current, as a multiple of the rating (log scale)", ylabel: "time to trip (log scale)", xticks: XT.map(lg), xfmt: (v) => Math.round(Math.pow(10, v)) + "×", yticks: YT.map(lg), yfmt: (v) => yfmt(+Math.pow(10, v).toPrecision(2)) });
+  // the standard's test points (grey)
+  const ink2 = L.col("ink2");
+  P.rect(lg(d.band[0]), -2.3, lg(d.band[1]), -1, { fill: L.col("s7"), alpha: 0.16, stroke: L.col("s7"), width: 1 });
+  P.text("magnetic band " + d.band[0] + "–" + d.band[1] + "×", lg(Math.sqrt(d.band[0] * d.band[1])), -1.12, { size: 10.5, align: "center", color: L.col("s7"), baseline: "bottom" });
+  if (d.std === "iec") {
+    P.line([lg(1.13), lg(1.13)], [lg(3600), 4.2], { color: ink2, width: 2 }); P.marker(lg(1.13), lg(3600), { r: 5, color: ink2 });
+    P.dot(lg(1.45), lg(3600), { r: 5, color: ink2 }); P.line([lg(1.45), lg(1.45)], [-2.3, lg(3600)], { color: ink2, dash: [2, 4], width: 1 });
+    P.line([lg(2.55), lg(2.55)], [0, lg(60)], { color: ink2, width: 4 });
+    P.text("1.13×: hold 1 h", lg(1.13), 4.05, { size: 10.5, align: "left", dx: 5, color: ink2 });
+    P.text("1.45×: trip < 1 h", lg(1.45), lg(3600), { size: 10.5, align: "left", dx: 7, dy: 10, color: ink2 });
+    P.text("2.55×: 1–60 s", lg(2.55), lg(60), { size: 10.5, align: "left", dx: 6, dy: -4, color: ink2 });
+  } else {
+    P.line([lg(1.0), lg(1.0)], [lg(3600), 4.2], { color: ink2, width: 2 });
+    P.dot(lg(1.35), lg(3600), { r: 5, color: ink2 }); P.dot(lg(2.0), lg(120), { r: 5, color: ink2 });
+    P.text("100%: hold", lg(1.0), 4.05, { size: 10.5, align: "left", dx: 5, color: ink2 });
+    P.text("135%: trip < 1 h", lg(1.35), lg(3600), { size: 10.5, align: "left", dx: 7, dy: 10, color: ink2 });
+    P.text("200%: trip < 2 min", lg(2.0), lg(120), { size: 10.5, align: "left", dx: 7, color: ink2 });
+  }
+  const [cx, cy] = curve(d);
+  P.line(cx, cy, { color: L.col("s1"), width: 2.5 });
+  // operating point
+  const xp = L.clamp(lg(s.x), lg(0.8), lg(40));
+  if (isFinite(s.t)) { P.dot(xp, lg(s.t), { r: 7, color: L.col("s8") }); }
+  else { P.arrow(xp, 3.7, xp, 4.15, { color: L.col("s3"), width: 2, head: 8 }); P.text("never trips", xp, 3.55, { size: 11, align: "center", color: L.col("s3"), weight: 700 }); }
+  P.vline(xp, { color: L.col("s8"), dash: [3, 4], width: 1 });
+  // mechanism
+  P2.clear(); K2.colors = {}; K2.W = P2.W; K2.H = P2.H;
+  const heatFrac = th / (d.k * d.k);
+  drawMech(K2, 10, 8, P2.W - 20, P2.H - 30, { heat: heatFrac, plunger, mag: s.x >= d.m && (plunger > 0 || tripped), open: tripped, arc, flow: !tripped, big: s.x > 1 });
+  const tTxt = (t) => !isFinite(t) ? "never (strip stops short of the latch)" : t < 0.1 ? "about 10 ms, magnetic" : t < 120 ? L.fmt(t, 0) + " s, thermal" : L.fmt(t / 60, 1) + " min, thermal";
+  L.readout("#ro", {
+    "current": L.fmt(s.I, 1) + " A",
+    "multiple of the rating": L.fmt(s.x, 2) + "×",
+    "time to trip (toy curve)": tTxt(s.t),
+    "simulated time since switch-on": simT < 1 ? L.fmt(simT * 1000, 0) + " ms" : simT < 120 ? L.fmt(simT, 0) + " s" : L.fmt(simT / 60, 1) + " min",
+    "strip temperature, of the trip point": L.pct(Math.min(heatFrac, 9.99), 0),
+    "state": tripped ? "tripped by the " + by : (simT > 0 ? "on, carrying the current" : "on"),
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "this breaker (toy curve)", color: L.col("s1"), kind: "line" }, { label: "the standard's test points", color: L.col("ink2"), kind: "dot" }, { label: "magnetic band", color: L.col("s7"), kind: "box" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go && arc <= 0) return false; });
+L.playButton(ui.els.play, loop, ["▶ Switch on and wait", "⏸ Pause"]);
+
+// ---- mechanism flow ---------------------------------------------------------
+(() => {
+  const d = DEV.B, In = 16, I1 = 3000 / 230, I2 = 6000 / 230, Isc = 230 / 0.8;
+  const x1 = I1 / In, x2 = I2 / In, t2 = tripTime(d, x2), xsc = Isc / In;
+  const th1 = (x1 * x1) / (d.k * d.k);
+  const heatAt = (t) => (x2 * x2 * (1 - Math.exp(-t / d.tau))) / (d.k * d.k);
+  const M = (g) => [g.W * 0.04, 10, g.W * 0.6, g.H - 34];
+  const side = (g, lines, tone) => { let y = 24; lines.forEach((l, k) => { g.text(g.W * 0.68, y, l, { size: k ? 11.5 : 12.5, align: "left", bold: k === 0, color: k ? "ink" : tone || "ink", max: g.W * 0.31 }); y += k ? 18 : 22; }); return y; };
+  const steps = [
+    { how: 0, title: "Normal load", dur: 3.5,
+      text: "A 16 A type B breaker feeds one 3 kW heater: " + I1.toFixed(1) + " A, " + x1.toFixed(2) + " times the rating. The strip settles at " + Math.round(th1 * 100) + "% of the temperature that would trip it, and stays there.",
+      draw(g, p) { drawMech(g, ...M(g), { heat: th1 * g.seg(p, 0, 0.8), plunger: 0, open: false, arc: 0, flow: true, big: false });
+        side(g, ["16 A type B", "one heater: " + I1.toFixed(1) + " A", "strip: " + Math.round(th1 * 100 * g.seg(p, 0, 0.8)) + "% of trip", "nothing happens"]); } },
+    { how: 1, title: "An overload bends the strip", dur: 5,
+      text: "Switch on a second heater: " + I2.toFixed(1) + " A, " + x2.toFixed(2) + " times the rating. The strip heats as the current squared and bends towards the latch; in the toy model it reaches it after " + t2.toFixed(0) + " s.",
+      draw(g, p) { const t = t2 * p, h = heatAt(t), done = p >= 1; drawMech(g, ...M(g), { heat: Math.min(1, h), plunger: 0, open: done, arc: done ? 0.6 : 0, flow: !done, big: true });
+        side(g, ["overload", "two heaters: " + I2.toFixed(1) + " A", "time: " + t.toFixed(0) + " s", "strip: " + Math.round(Math.min(1, h) * 100) + "% of trip", done ? "latch released: trip" : "bending…"], done ? "s3" : "s2"); } },
+    { how: 2, title: "A short circuit fires the coil", dur: 4,
+      text: "A crushed flex shorts line to neutral: about " + Isc.toFixed(0) + " A, " + xsc.toFixed(0) + " times the rating, far above the type B band of 3–5 times. The coil's pull throws the plunger at the latch in about 10 ms; the strip has no time to warm at all.",
+      draw(g, p) { const pl = g.seg(p, 0.15, 0.45), done = pl >= 1; drawMech(g, ...M(g), { heat: 0.05, plunger: pl, mag: true, open: done, arc: done ? 1 : 0, flow: !done, big: true });
+        side(g, ["short circuit", "about " + Isc.toFixed(0) + " A = " + xsc.toFixed(0) + "×", "magnetic band: 3–5×", done ? "tripped in ~10 ms" : "coil pulls…"], "s7"); } },
+    { how: 3, title: "The contacts open and the arc is put out", dur: 4,
+      text: "A spring snaps the contacts apart. The current tries to keep flowing as an arc; the arc is driven into a stack of steel plates that split and cool it, and within a few milliseconds the current is zero.",
+      draw(g, p) { drawMech(g, ...M(g), { heat: 0.05, plunger: 1, mag: false, open: true, arc: 1 - g.seg(p, 0.3, 0.9), flow: false, big: false });
+        side(g, ["contacts open", "arc split and cooled", "current: " + (p < 0.9 ? "falling" : "0 A"), "reset by hand once fixed"], "s3"); } },
+    { how: 4, title: "Sized for the cable", dur: 5,
+      text: "Fit a 32 A breaker on a cable meant for 20 A and run 30 A through it: 0.94 times the new rating, so it never trips. The cable now makes (30/20)² ≈ 2.3 times its design heat, for as long as the load runs.",
+      draw(g, p) { const W = g.W, H = g.H, y = H * 0.42;
+        g.box(W * 0.04, y - 26, W * 0.2, 52, { tone: "s1", text: "32 A breaker", sub: "holds at 30 A" });
+        g.line([[W * 0.24, y], [W * 0.92, y]], { color: "s8", lw: 6 + 6 * g.seg(p, 0.2, 0.8) });
+        g.text(W * 0.58, y - 26, "cable rated 20 A, carrying 30 A", { size: 12, color: "ink" });
+        g.chip(W * 0.58, y + 34, "heat × " + (2.25 * g.seg(p, 0.2, 0.8) + 1 * (1 - g.seg(p, 0.2, 0.8))).toFixed(2), { tone: "s8" });
+        g.wrap(W * 0.06, H * 0.72, "A breaker cannot know what the cable can stand. Match the rating to the cable, and treat nuisance trips as a message, not a nuisance.", W * 0.88, { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch a breaker trip: overload and short circuit", steps, height: (w) => Math.max(270, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -15,7 +15,7 @@
 <div class="callout safety"><b>Safety first</b><ul>
 <li>Everything on this page is about understanding a circuit, not about working on one. Mains electricity kills: 230 V in the UK, Europe, Australia and most of the world, 120 V in North America, and both are lethal.</li>
 <li>Before touching any fixed wiring, switch the circuit off at the breaker or fuse and lock it off (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>), then prove it dead at the work point with a two-pole tester you prove before and after (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
-<li>Never measure current by putting a meter across a live supply, and never guess a fuse rating "to stop it blowing": the fuse protects the cable, not the appliance.</li>
+<li>Never measure current by putting a meter across a live supply, and never guess a <a href="../../03-electricity-basics/fuses-breakers/index.html">fuse rating</a> "to stop it blowing": the fuse protects the cable, not the appliance.</li>
 <li>Anything inside the consumer unit or panel, any new circuit, and any wiring you do not understand: stop and call a licensed electrician.</li>
 </ul></div>
 <div class="intuition"><b>The intuition</b>
@@ -40,13 +40,13 @@ $$ P = V I = I^{2} R $$
 <h2>Where the water analogy helps, and where it breaks</h2>
 <ul>
 <li><b>It helps:</b> voltage as pressure (a difference between two points, never an absolute at one point); current as flow (the same all the way round a single loop); resistance as a narrow pipe; a burst pipe as a short circuit; a closed tap as an open circuit.</li>
-<li><b>It breaks</b> because water can spill out of a broken pipe on its own, but current only flows in a complete loop: electricity "leaking" to earth is still a loop, through the earth and back to the supply transformer. That is what an RCD or GFCI detects.</li>
+<li><b>It breaks</b> because water can spill out of a broken pipe on its own, but current only flows in a complete loop: electricity "leaking" to earth is still a loop, through the earth and back to the supply transformer. That is what <a href="../../03-electricity-basics/rcd-gfci/index.html">an RCD or GFCI</a> detects.</li>
 <li><b>It breaks</b> for alternating current: the mains reverses 50 or 60 times a second, so the charges only jog back and forth. The energy still travels; the electrons barely do.</li>
 <li><b>It breaks</b> for most real loads: Ohm's law holds for metals at a steady temperature, but a filament lamp's resistance rises several times over as it heats, a motor draws a large current until it starts turning, and electronic power supplies draw current in short pulses.</li>
 </ul>
 <h2>What goes wrong</h2>
 <ul>
-<li><b>Too much current.</b> Too many appliances on one circuit or one extension lead: the cable warms up, the breaker trips, or (if the protection is wrong) the cable cooks inside a wall or a coiled reel.</li>
+<li><b>Too much current.</b> Too many appliances on one circuit or one extension lead: the cable warms up, <a href="../../03-electricity-basics/fuses-breakers/index.html">the breaker trips</a>, or (if the protection is wrong) the cable cooks inside a wall or a coiled reel.</li>
 <li><b>Resistance where it should not be.</b> A loose terminal, a corroded joint or a crushed cable adds a few ohms in series with the load. The appliance works, more or less, but that joint now has the whole current going through it and makes heat at $I^{2}R$: the classic cause of scorched sockets and burnt-out junction boxes.</li>
 <li><b>Voltage drop.</b> On a long run or a thin cable, the voltage left at the far end is lower than at the board. Lights dim when the kettle starts, motors run hot, and the installation may fail its design limits (BS 7671 asks for no more than 3% drop for lighting and 5% for other uses on a supply from the public network).</li>
 <li><b>A short circuit.</b> Line touching neutral or earth means almost no resistance, so the current is enormous and the protective device must open in a fraction of a second.</li>
@@ -67,13 +67,13 @@ $$ P = V I = I^{2} R $$
 <li>Compare with what the lead or circuit is rated for. A UK 13 A plug and a 13 A extension lead is the ceiling for the whole lead, not per socket. A US 15 A branch circuit should be loaded to no more than 12 A continuously (the NEC's 80% rule for continuous loads).</li>
 <li>Uncoil extension reels completely before using them at full load: coiled up, the heat cannot escape and the rating drops, often to a quarter of the uncoiled figure printed on the reel.</li>
 <li>Never run a heater, kettle, iron, washing machine or tumble dryer through a thin "daisy chain" of leads or a travel adaptor.</li>
-<li>Fit the right fuse in a UK plug: the fuse protects the flex, so use the rating the appliance manufacturer specifies (commonly 3 A up to about 700 W and 13 A above that). Never fit a larger one to stop it blowing &mdash; find out why it is blowing.</li>
+<li>Fit the right <a href="../../03-electricity-basics/fuses-breakers/index.html">fuse</a> in a UK plug: the fuse protects the flex, so use the rating the appliance manufacturer specifies (commonly 3 A up to about 700 W and 13 A above that). Never fit a larger one to stop it blowing &mdash; find out why it is blowing.</li>
 </ol>
 <h2>Ohm's law and shocks</h2>
-<p>Turn the law around and it says how much resistance it takes to keep a current small. The current that stops you letting go of a live part is in the region of 10 to 30 mA (OSHA puts the "freezing" range at 6&ndash;25 mA for women and 9&ndash;30 mA for men, with 50&ndash;150 mA causing extreme pain and possible respiratory arrest). For 230 V to drive less than 10 mA through you, the whole path &mdash; skin, body, shoes, floor &mdash; would have to be more than 23 kΩ; at 120 V, more than 12 kΩ. Dry, intact skin on a small contact can be that high. Wet skin, a firm grip on a metal part, or bare feet on a wet floor are not, which is why the same voltage that gives one person a nasty tingle kills another. Body impedance is not a fixed number: IEC 60479-1 tabulates how it falls with touch voltage, contact area and moisture. Protective devices exist because you cannot rely on it: an RCD or GFCI watches for current leaving the circuit instead of trusting your skin.</p>
+<p>Turn the law around and it says how much resistance it takes to keep a current small. The current that stops you letting go of a live part is in the region of 10 to 30 mA (OSHA puts the "freezing" range at 6&ndash;25 mA for women and 9&ndash;30 mA for men, with 50&ndash;150 mA causing extreme pain and possible respiratory arrest). For 230 V to drive less than 10 mA through you, the whole path &mdash; skin, body, shoes, floor &mdash; would have to be more than 23 kΩ; at 120 V, more than 12 kΩ. Dry, intact skin on a small contact can be that high. Wet skin, a firm grip on a metal part, or bare feet on a wet floor are not, which is why the same voltage that gives one person a nasty tingle kills another. Body impedance is not a fixed number: IEC 60479-1 tabulates how it falls with touch voltage, contact area and moisture. Protective devices exist because you cannot rely on it: <a href="../../03-electricity-basics/rcd-gfci/index.html">an RCD or GFCI</a> watches for current leaving the circuit instead of trusting your skin.</p>
 <h2>When to call a professional</h2>
 <ul>
-<li>A breaker or fuse that keeps operating, or an RCD that will not stay in: something is wrong, and a bigger fuse is never the answer.</li>
+<li>A <a href="../../03-electricity-basics/fuses-breakers/index.html">breaker or fuse</a> that keeps operating, or an RCD that will not stay in: something is wrong, and a bigger fuse is never the answer.</li>
 <li>Warm, discoloured or crackling sockets, switches or plugs; a smell of hot plastic; lights that dim badly when an appliance starts.</li>
 <li>Adding circuits or sockets, anything inside the consumer unit or panel, and any work in a bathroom or outdoors.</li>
 <li>Any installation whose cable sizes, protection or earthing you cannot account for &mdash; that is a job for an inspection and test, not a guess.</li>

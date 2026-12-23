@@ -22,7 +22,7 @@
   G("non-contact voltage detector|non-contact pen|volt stick|voltage stick", "A pen-shaped tester that beeps near a live conductor by sensing its electric field. Useful for finding live wires; not acceptable for proving anything dead.", "proving-dead");
   G("prove–test–prove|prove-test-prove", "The routine for proving dead: prove the tester on a known live source, test every pair of conductors, then prove the tester again.", "proving-dead");
   G("GS38", "HSE guidance note on electrical test equipment for low-voltage systems: insulated probes with finger guards and short tips, fused leads for multimeters, and proving testers before and after use.", "proving-dead");
-  G("measurement category|CAT rating", "The rating (CAT II, III or IV) that says which part of an electrical installation a tester can safely be connected to; higher categories withstand bigger voltage surges.", "proving-dead");
+  G("measurement category|CAT rating", "The rating (CAT II, III or IV) that says which part of an electrical installation a tester can safely be connected to; higher categories withstand bigger voltage surges.", "multimeter");
   G("neutral conductor", "The conductor that carries current back from the load to the supply. It is normally close to earth potential, but can be live in a fault, such as a borrowed neutral.", "live-neutral-earth");
   G("stile", "One of the two long side rails of a ladder, between which the rungs are fixed.", "ladder-safety");
   G("three points of contact", "Two feet and one hand (or two hands and one foot) on the ladder at all times while climbing.", "ladder-safety");
@@ -52,6 +52,37 @@
   G("BS 7671|IET Wiring Regulations", "The UK standard for electrical installations in buildings.", "permits-codes");
   G("National Electrical Code|NEC", "The US model code for electrical installations, adopted with local changes by states and cities.", "permits-codes");
   G("Part P", "The part of the Building Regulations in England (Wales has its own version) on electrical safety in dwellings; it makes some electrical work notifiable to building control.", "permits-codes");
+
+  G("carboxyhaemoglobin|COHb|carboxyhemoglobin", "Haemoglobin with carbon monoxide stuck to it instead of oxygen. Given as a percentage of all the haemoglobin in the blood; it cannot carry oxygen, and it clears only slowly in fresh air.", "carbon-monoxide");
+  G("flue|chimney flue", "The duct or chimney that carries the products of combustion from a fuel-burning appliance to the outside. Blocked, leaking or badly terminated flues are a main cause of carbon monoxide in homes.", "carbon-monoxide");
+  G("spillage", "Combustion products coming back into the room instead of going up the flue, for example when the flue is blocked or an extractor fan pulls the gases back down.", "carbon-monoxide");
+  G("room-sealed appliance|room-sealed|balanced flue", "An appliance that takes its combustion air from outside and sends its products straight outside through a sealed duct, so the room air never touches the flame. Safer than an open-flue appliance, which draws air from the room.", "carbon-monoxide");
+  G("EN 50291", "The European standard for domestic carbon monoxide alarms: it sets how quickly an alarm must sound at 50, 100 and 300 ppm, and that it must stay silent at 30 ppm for at least two hours.", "carbon-monoxide");
+  G("UL 2034", "The North American standard for domestic carbon monoxide alarms: it sets alarm windows at 70, 150 and 400 ppm and requires silence below 30 ppm.", "carbon-monoxide");
+
+  G("multimeter|DMM|digital multimeter", "A hand-held instrument that measures voltage, resistance and current with one pair of leads and a rotary switch. It is a diagnostic tool, not a device for proving a circuit dead.", "multimeter");
+  G("clamp meter", "A meter that measures the current in a conductor from the magnetic field around it, by clamping jaws around the cable, without becoming part of the circuit.", "multimeter");
+  G("HRC fuse|high breaking capacity fuse", "A sand-filled fuse able to interrupt a very large fault current safely. The fuse inside a meter's current input must be of this type and the specified rating, or the meter loses its protection.", "multimeter");
+  G("ghost voltage|phantom voltage", "A voltage a high-impedance meter shows on a disconnected conductor, picked up by capacitance from a live cable running alongside. It is real but carries almost no current, and it disappears on a two-pole tester.", "multimeter");
+  G("root mean square|RMS|true-RMS", "The steady (DC) value that would produce the same heating as an alternating waveform. Mains \"230 V\" is an RMS value; the peaks reach about 325 V.", "multimeter");
+
+  G("voltage drop", "The voltage lost along a cable or through a joint because of its own resistance, so that less than the supply voltage arrives at the appliance. It grows with the current and with the length and thinness of the cable.", "ohms-law");
+  G("short circuit", "A fault where live and neutral (or live and earth) touch directly, with almost no resistance in between, so a very large current flows until the fuse or breaker opens the circuit.", "ohms-law");
+  G("open circuit", "A break in the path, so no current can flow at all. A meter on the resistance range shows \"OL\" across an open circuit.", "ohms-law");
+  G("watt", "The unit of power: one joule of energy per second. An appliance's rating in watts, divided by the supply voltage, gives the current it draws.", "ohms-law");
+  G("ampere|amp", "The unit of electric current: how much charge passes a point each second.", "ohms-law");
+
+  G("line conductor|live conductor|hot conductor", "The conductor held at mains voltage above earth: brown in the UK and Europe, black (or red or blue) in North America. Switches, fuses and single-pole breakers belong in this one.", "live-neutral-earth");
+  G("protective conductor|earth conductor|equipment grounding conductor|CPC", "The wire that bonds exposed metalwork to the supply's earth. It carries no current in normal use; its job is to turn a fault to metal into a large current that trips the protection.", "live-neutral-earth");
+  G("reversed polarity", "A wiring fault where line and neutral have been swapped. Everything still works, but switches and fuses now sit in the neutral, so appliances stay live when switched off.", "live-neutral-earth");
+  G("earth fault loop impedance|Zs", "The total resistance of the path a line-to-earth fault current takes: out along the line, through the fault and back through the protective conductor and the supply. It must be low enough for the breaker or fuse to operate quickly.", "live-neutral-earth");
+  G("switch wire|switch line", "In a lighting circuit, the conductor that runs from the switch back up to the lamp. It is a line conductor and should be sleeved brown, even though the cable core is often blue or black.", "live-neutral-earth");
+  G("double insulated|class II", "An appliance or fitting built with two layers of insulation instead of an earth connection, marked with a square-inside-a-square symbol. It needs no protective conductor.", "live-neutral-earth");
+
+  G("notifiable work", "Building work you must tell building control about before you start, or have certified by an installer registered with a competent person scheme. In England that includes new electrical circuits and a replacement consumer unit.", "when-to-call-a-pro");
+  G("competent person scheme", "A registration scheme whose members may certify their own work as meeting the building regulations instead of notifying building control for each job.", "when-to-call-a-pro");
+  G("permit", "Permission from the local building or permit office to start controlled work, usually followed by an inspection before the work is covered up. The rules are set town by town in the USA and Canada.", "when-to-call-a-pro");
+  G("special location", "In the UK wiring rules, a place where the shock risk is higher and extra rules apply: the zones around a bath or shower, and rooms containing a swimming pool or sauna. Electrical work there is notifiable.", "when-to-call-a-pro");
 
   window.GLOSSARY = out;
 })();

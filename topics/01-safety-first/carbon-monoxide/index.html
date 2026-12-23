@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carbon monoxide: the poison you cannot smell</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="carbon-monoxide">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>If a CO alarm sounds, or anyone feels ill near a fuel-burning appliance: stop using the appliance, open doors and windows, get everyone outside into fresh air, and call the gas emergency number from outside (UK 0800 111 999; in the US and Canada call 911 or your gas utility). Do not go back in until you have been told it is safe.</li>
+<li>Fit a CO alarm certified to EN 50291 (UK and Europe) or UL 2034 (US and Canada) in every room with a fuel-burning appliance, and near sleeping areas. Test it with its test button every month and replace it by the date printed on it (typically 5 to 10 years).</li>
+<li>Never run an engine, generator, barbecue, camping stove or patio heater inside a house, garage, tent or caravan: these are a common cause of fatal poisoning.</li>
+<li>Carbon monoxide has no colour, no smell and no taste. Your nose cannot warn you, and the early symptoms feel like flu.</li>
+<li>Servicing, adjusting or repairing any fuel-burning appliance or its flue is a job for a registered professional, never a DIY job. Tell a doctor if you suspect CO poisoning.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A flame with plenty of air turns every carbon atom in the fuel into carbon dioxide. Starve the flame of air, or chill it on a cold surface, and some carbon atoms stop half-way as carbon monoxide: one oxygen atom short, and shaped just right to jam into the place in your blood where oxygen should go. A good flue carries these products outside. When the flue is blocked, or the burner is sooty, the products come into the room instead, and the carbon monoxide builds up until the little that leaks out of the room balances what comes in. You cannot smell any of it, so the only thing standing between you and a slow suffocation is an alarm.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Fuel burns. With enough air, carbon ends as carbon dioxide; starved of air or cooled by a cold surface, some of it stops at carbon monoxide.</li>
+    <li>A working flue takes the products outside. A blocked, leaking or missing flue spills a fraction of them back into the room.</li>
+    <li>In the room the level rises until what leaks out with the ventilation air matches what spills in: the equilibrium level.</li>
+    <li>You breathe it in. Carbon monoxide binds to haemoglobin about 245 times more strongly than oxygen does, making carboxyhaemoglobin (COHb) that cannot carry oxygen.</li>
+    <li>The blood level climbs slowly towards its own equilibrium, with a half-time of around five hours at rest: a headache first, then nausea and dizziness, then confusion and collapse.</li>
+    <li>An alarm watching the room air sounds while the blood level is still low. Fresh air clears it, slowly; oxygen from the ambulance clears it four times faster.</li>
+  </ol>
+</div>
+<h2>Where the carbon monoxide comes from</h2>
+<p>Every fuel that contains carbon &mdash; natural gas, LPG, oil, coal, wood, charcoal, petrol, diesel &mdash; makes carbon monoxide when it burns badly. "Badly" means too little air for the amount of fuel, a flame touching a cold surface before it has finished burning, or combustion products being drawn back through the flame. On a gas appliance the visible sign is a lazy yellow or orange flame instead of a crisp blue one, and sooty marks around the appliance.</p>
+<p>How dirty a flame is can be measured as the ratio of carbon monoxide to carbon dioxide in the flue gas. A well set up domestic appliance runs below about 0.002; the work behind the British code of practice BS 7967 proposed a "safety action level" of 0.008 for flued appliances, above which something must be put right. A badly faulty appliance can be ten times worse again. The manufacturer's own figure always takes precedence, and taking this measurement is a job for a registered engineer with a flue gas analyser.</p>
+<h2>How a room fills up</h2>
+<p>Think of the room as a bucket with a hole: carbon monoxide pours in from the spillage and leaks out with the ventilation air. The level settles where the two match. The calculation behind the British safety action levels works exactly this way, for a "stirred room" with a steady leak:</p>
+$$ C_{\mathrm{eq}} = \frac{10^{6}\, r\, S\, \dot V_{\mathrm{gas}}}{n\,V}, \qquad \dot V_{\mathrm{gas}} = \frac{3.6\,H}{39} $$
+<span class="fx"><b>In words:</b> the steady level in the room is what spills in divided by how fast the room's air is replaced. Double the dirtiness of the flame, or double the fraction that spills, and the level doubles; double the ventilation or the room size and it halves. The second part just turns the appliance's heat output into a gas flow rate, using the energy in a cubic metre of natural gas.<span class="sym">$C_{\mathrm{eq}}$ — steady carbon monoxide level in the room (ppm); $r$ — CO/CO₂ ratio of the flue gas (dimensionless); $S$ — fraction of the products that spill into the room; $\dot V_{\mathrm{gas}}$ — gas burned (m³/h); $H$ — heat input (kW); 39 — energy in a cubic metre of natural gas (MJ/m³); $n$ — air changes per hour (1/h); $V$ — room volume (m³)</span></span>
+$$ C(t) = C_{\mathrm{eq}}\left(1 - e^{-n t}\right) $$
+<span class="fx"><b>In words:</b> the room does not jump to the steady level, it creeps up to it. The speed depends only on the air change rate, not on the size of the room: at one air change per hour the level is about 63% of the way there after one hour, and 86% after two.<span class="sym">$C(t)$ — level after time $t$ (ppm); $t$ — time since the appliance was lit (h)</span></span>
+<h2>Why it poisons you</h2>
+<p>Carbon monoxide crosses from the lungs into the blood as easily as oxygen does, but the bond it makes with haemoglobin is about 245 times stronger (UKHSA). So even a trace in the air wins a large share of the haemoglobin, and that share &mdash; the carboxyhaemoglobin or COHb level, given as a percentage &mdash; can no longer carry oxygen. Worse, the haemoglobin that is still free holds its oxygen more tightly, so less of it is released to the tissues. John Scott Haldane described the competition in the 1890s, and it still gives the equilibrium level:</p>
+$$ \frac{[\mathrm{COHb}]}{[\mathrm{O_2Hb}]} = M\,\frac{P_{\mathrm{CO}}}{P_{\mathrm{O_2}}} $$
+<span class="fx"><b>In words:</b> the two gases share out the haemoglobin in proportion to their partial pressures in the lung, but carbon monoxide gets a 245-fold head start. With the oxygen pressure in the lung fixed, the blood level ends up almost proportional to the level in the air: around 1.6% COHb at 10 ppm, around 14% at 100 ppm.<span class="sym">$[\mathrm{COHb}]$, $[\mathrm{O_2Hb}]$ — haemoglobin bound to carbon monoxide and to oxygen; $M$ — Haldane affinity ratio, about 245; $P_{\mathrm{CO}}$, $P_{\mathrm{O_2}}$ — partial pressures of the two gases in the lung (mmHg)</span></span>
+<p>Getting there takes hours. The blood level approaches its equilibrium with a half-time of about 320 minutes at rest, and falls back with the same half-time in fresh air: 80 minutes on 100% oxygen, 23 minutes in a hyperbaric chamber (UKHSA). That is why people can sleep through a dangerous exposure, and why treatment starts with oxygen.</p>
+<h2>What goes wrong: the symptoms</h2>
+<p>In acute poisoning the UK Health Security Agency reports headache in about 90% of cases, nausea and vomiting in about 50%, vertigo in about 50%, altered consciousness in about 30% and weakness in about 20%. The pattern that should make you suspicious:</p>
+<ul>
+<li>Several people, or the pets, feel ill at the same time, with headache, nausea or tiredness that has no obvious cause.</li>
+<li>The symptoms get better when you leave the house and come back when you return.</li>
+<li>It is not accompanied by a fever (unlike real flu) and it coincides with the heating season or with using one particular appliance.</li>
+<li>Physical signs on the appliance: yellow or orange rather than blue flames, soot or brown staining on or above the appliance, a pilot light that keeps going out, increased condensation on the windows.</li>
+</ul>
+<p>Blood COHb levels are a poor guide to how badly someone has been hurt (UKHSA), partly because the level has already begun to fall by the time it is measured. Below 6% no adverse effect has been reliably shown in healthy people, but 2 to 6% may already worsen existing heart disease, which is why the WHO indoor air guidelines are set to keep healthy adults below 2%.</p>
+<h2>What an alarm must do</h2>
+<p>A CO alarm is not a smoke alarm and does not replace one. Certified alarms must stay silent at low levels &mdash; so they can be left on all year &mdash; and must sound before a dangerous dose builds up:</p>
+<ul>
+<li><b>EN 50291 (UK, Europe):</b> no alarm within 120 minutes at 30 ppm; alarm within 60 to 90 minutes at 50 ppm; within 10 to 40 minutes at 100 ppm; within 3 minutes at 300 ppm.</li>
+<li><b>UL 2034 (US, Canada):</b> alarm within 60 to 240 minutes at 70 ppm; within 10 to 50 minutes at 150 ppm; within 4 to 15 minutes at 400 ppm; and no alarm below 30 ppm for 30 days.</li>
+</ul>
+<p>Both standards deliberately let a low level sit for a while, because the blood level needs hours to build. An alarm with a digital display is useful: it shows the peak level it has seen, which tells the engineer something.</p>
+<h2>Diagnose: is my house at risk?</h2>
+<ol>
+<li>List every appliance that burns something: boiler, water heater, gas fire, cooker, wood stove, open fire, oil heater, and anything with a chimney. Note when each was last serviced by a registered engineer.</li>
+<li>Look at the flames: blue and crisp is right, lazy yellow or orange is wrong.</li>
+<li>Look for soot, brown or yellow staining, and scorch marks around the appliance and its flue.</li>
+<li>Check that air vents and grilles serving the appliance are not blocked by furniture, insulation, draught-proofing or a new extractor fan. A powerful cooker hood or bathroom fan can pull flue gases back down an open flue.</li>
+<li>Look at the outside of the chimney or flue terminal: nests, leaves and snow block flues, and so do collapsed liners.</li>
+<li>Check the alarms: are there any, are they in the right rooms, do they pass the test button, and are they past their replacement date?</li>
+</ol>
+<div class="callout pro"><b>Job for a registered professional</b>Adjusting, repairing or servicing any fuel-burning appliance, and anything inside a flue or chimney, is not a DIY job: in the UK it must be a Gas Safe registered engineer for gas, an OFTEC technician for oil, or a HETAS installer for solid fuel; in the US and Canada, a licensed gas fitter, plumber or HVAC contractor, and a certified chimney sweep for chimneys. Measuring the CO/CO₂ ratio needs a calibrated flue gas analyser and the training to interpret it. This page explains how carbon monoxide is produced and recognised; it is not an instruction for working on the appliance.</div>
+<h2>Fix it: the part that is yours</h2>
+<p>You need: CO alarms certified to EN 50291 or UL 2034 (and the smoke alarms you should already have), a screwdriver, and the appliance manuals.</p>
+<ol>
+<li>Fit an alarm in every room with a fuel-burning appliance, plus one near the sleeping areas. On a wall, put it roughly at head height or higher and at least 150 mm below the ceiling; on a ceiling, at least 300 mm from any wall. Between 1 m and 3 m horizontally from the appliance is the usual guidance (BS EN 50292 in the UK). Follow the instructions that come with your alarm: they are specific to that model.</li>
+<li>Do not put one directly above a cooker or sink, inside an enclosed space or cupboard, where it will be covered by curtains, next to an extractor fan, window or vent, or anywhere colder than its stated range.</li>
+<li>Press the test button after fitting, then every month. Write the replacement date on the alarm.</li>
+<li>Book an annual service for every fuel-burning appliance with a registered engineer, and a sweep for every chimney in use.</li>
+<li>Clear vents and grilles and keep them clear. If you have draught-proofed or insulated recently, check that you have not sealed up a vent that an appliance needs.</li>
+<li>Never bring outdoor burning indoors: generators, barbecues, patio heaters, camping stoves, and never run a car in an attached garage.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li><b>Immediately, after getting out:</b> the alarm sounds, you smell fumes, you see soot or staining, or anyone feels ill near an appliance.</li>
+<li>Any flame that is yellow or lazy, a pilot light that keeps going out, or a boiler that keeps locking out.</li>
+<li>Anything in or on a flue or chimney, including a suspected blockage.</li>
+<li>Any appliance that has not been serviced in the last year, or that you have just inherited with a house.</li>
+<li>For medical advice: call 999 or 911 if anyone is breathless, confused, weak or unconscious; otherwise call NHS 111 (UK) or your doctor and say you suspect carbon monoxide.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> gas work only by a Gas Safe registered engineer. Landlords must service gas appliances yearly and (since October 2022 in England) fit a CO alarm in every room with a fixed combustion appliance other than a gas cooker; Scotland and Wales have their own, broadly similar rules. Alarms to BS EN 50291, positioned following BS EN 50292. Gas emergency: 0800 111 999.</li>
+<li><b>USA and Canada:</b> alarms to UL 2034 (US) or CSA 6.19 (Canada); the International Residential Code and most states require CO alarms outside each separate sleeping area and on every storey of a dwelling with fuel-burning appliances or an attached garage. Call 911 or the gas utility's emergency line.</li>
+<li><b>Europe and Australia:</b> requirements vary by country and state; EN 50291 applies across the EU, and several countries now require alarms with solid-fuel or gas appliances. Check your own building regulations and rental rules.</li>
+<li>Everywhere: the WHO indoor air quality guidelines for carbon monoxide are 100 mg/m³ (about 87 ppm) for 15 minutes, 35 mg/m³ (about 30 ppm) for 1 hour, 10 mg/m³ (about 9 ppm) for 8 hours and 7 mg/m³ (about 6 ppm) for 24 hours, chosen to keep COHb below 2%.</li>
+</ul>
+<p><b>About the model.</b> The lab uses the "stirred room" continuity equation behind the British safety action levels: one appliance spilling a fixed fraction of its products into a 30 m³ room whose air is replaced at a steady rate, with no stratification (the real levels differ with height, which is why measurements are specified at 2 m). The blood curve is the Haldane equilibrium (affinity ratio 245, lung oxygen pressure 107 mmHg, which reproduces the published equilibrium table) approached exponentially with the 320-minute resting half-time, and never allowed below the 0.8% that the body makes itself (the endogenous production term of the full CFK equation is not modelled); exercise speeds both the uptake and the clearance up considerably. Startup spillage, a cold flue and wind effects can all make the first minutes worse than the model says. Alarm lines are the standards' <i>test</i> levels, not a promise about your alarm.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the gas fire, a flue in good order and 1 air change per hour: the room settles at about 1.7 ppm and the blood stays at its 0.8% baseline &mdash; below every alarm line. Now block the flue completely: the same burner drives the room to about 172 ppm and the blood to about 13.5% after eight hours.</li>
+<li>With the flue fully blocked, switch the burner from "needs servicing" to "badly faulty": the room climbs to about 1077 ppm and passes the 300 ppm EN 50291 line after about 20 minutes.</li>
+<li>Put the flue back to "partly blocked" and slide the ventilation from 0.2 to 2 air changes per hour: the steady level falls from about 172 ppm to about 17 ppm, and the curve also gets there faster &mdash; ventilation changes both the height and the speed.</li>
+<li>Switch the standard from EN 50291 to UL 2034 and watch the lines move up: an American alarm's lowest test level is 70 ppm, a European one's is 50 ppm.</li>
+</ul></div>
+<div class="refs">References: World Health Organization, "WHO Guidelines for Indoor Air Quality: Selected Pollutants" (2010), carbon monoxide chapter; UK Health Security Agency, "Carbon monoxide: toxicological overview" (gov.uk); B. Cheyney and J. Cotton, "Combustion performance safety action levels for domestic gas appliances", Advantica report R5205 for HSE (2002); BS 7967, Carbon monoxide in dwellings and the combustion performance of gas appliances; EN 50291-1, Electrical apparatus for the detection of carbon monoxide in domestic premises; BS EN 50292, guide on selection, installation, use and maintenance of CO alarms; UL 2034, Single and Multiple Station Carbon Monoxide Alarms; R. F. Coburn, R. E. Forster and P. B. Kane, "Considerations of the physiological variables that determine the blood carboxyhemoglobin concentration in man", Journal of Clinical Investigation 44:1899&ndash;1910 (1965); NHS, "Carbon monoxide poisoning"; US CDC, "About carbon monoxide poisoning".</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- the model (see "About the model") -------------------------------------
+const VROOM = 30;              // m3, a small living room
+const CVGAS = 39;              // MJ per m3 of natural gas
+const MHAL = 245;              // Haldane affinity ratio, CO vs O2 (UKHSA)
+const PO2 = 107;               // mmHg, mean lung oxygen pressure (fits the COMEAP table)
+const PDRY = 713;              // mmHg, dry gas pressure in the alveoli (760 - 47)
+const THALF = 320;             // minutes, COHb half-time at rest (UKHSA)
+const COHB0 = 0.8;             // %, endogenous baseline in a non-smoker
+const TEND = 8;                // hours shown
+const EN = [[30, "30 ppm · no alarm"], [50, "50 ppm · 60-90 min"], [100, "100 ppm · 10-40 min"], [300, "300 ppm · 3 min"]];
+const UL = [[30, "30 ppm · no alarm"], [70, "70 ppm · 60-240 min"], [150, "150 ppm · 10-50 min"], [400, "400 ppm · 4-15 min"]];
+
+const ui = L.controls("#ctl", {
+  appl: { type: "select", label: "appliance (heat input)", options: { f7: "gas fire, 7 kW", w10: "water heater, 10 kW", b24: "boiler, 24 kW" }, value: "f7" },
+  burn: { type: "select", label: "burner condition (CO/CO₂ ratio)", options: { good: "well set up, 0.002", serv: "needs servicing, 0.008", bad: "badly faulty, 0.05" }, value: "serv" },
+  flue: { type: "select", label: "flue", options: { sealed: "room-sealed, tiny leak (0.5%)", clear: "open flue, in order (1%)", part: "partly blocked (20%)", block: "fully blocked (100%)" }, value: "part" },
+  vent: { label: "ventilation (air changes per hour)", min: 0.2, max: 5, step: 0.1, value: 1, fmt: (v) => v.toFixed(1) + " /h" },
+  std: { type: "select", label: "alarm standard", options: { en: "EN 50291 (UK, EU)", ul: "UL 2034 (US, Canada)" }, value: "en" },
+  btns: { type: "buttons", items: [{ label: "▶ Let it run for 8 hours", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+const HEAT = { f7: 7, w10: 10, b24: 24 };
+const RATIO = { good: 0.002, serv: 0.008, bad: 0.05 };
+const SPILL = { sealed: 0.005, clear: 0.01, part: 0.2, block: 1 };
+// steady room level in ppm
+function ceq() {
+  const H = HEAT[ui.v.appl], r = RATIO[ui.v.burn], S = SPILL[ui.v.flue], n = ui.v.vent;
+  return 1e6 * r * S * (3.6 * H / CVGAS) / (n * VROOM);
+}
+const coAt = (t) => ceq() * (1 - Math.exp(-ui.v.vent * t));          // ppm after t hours
+// Haldane equilibrium blood level (%) for a room level in ppm
+function cohbEq(ppm) { const R = MHAL * (ppm * 1e-6 * PDRY) / PO2; return Math.max(COHB0, 100 * R / (1 + R)); }
+const K = Math.LN2 / THALF;   // per minute, towards the Haldane equilibrium
+let tnow = 0, series = [], bseries = [];
+function init() {
+  tnow = 0; series = []; bseries = [];
+  let b = COHB0;
+  for (let m = 0; m <= TEND * 60; m++) {
+    const t = m / 60;
+    if (m > 0) b += (cohbEq(coAt((m - 0.5) / 60)) - b) * K;
+    series.push([t, coAt(t)]); bseries.push([t, b]);
+  }
+}
+const valAt = (arr, t) => arr[Math.min(arr.length - 1, Math.round(t * 60))][1];
+
+const P = new L.Plot("#c", { height: 250, xlim: [0, TEND], ylim: [0, 100], pad: { l: 58, b: 34, r: 10, t: 10 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, TEND], ylim: [0, 25], pad: { l: 58, b: 34, r: 10, t: 10 } });
+
+function draw() {
+  const lines = ui.v.std === "en" ? EN : UL, top = Math.max(lines[lines.length - 1][0] * 1.25, valAt(series, TEND) * 1.15, 20);
+  P.setLimits([0, TEND], [0, top]);
+  P.clear().axes({ xlabel: "hours since the appliance was lit", ylabel: "CO in the room (ppm)" });
+  lines.forEach(([v, lab], i) => {
+    if (v > top) return;
+    P.hline(v, { color: L.col(i === 0 ? "s3" : i === 1 ? "s4" : i === 2 ? "s2" : "s8"), dash: [5, 4], width: 1.5 });
+    P.text(lab, 0.12, v + top * (i === 0 ? -0.05 : 0.02), { size: 10.5, align: "left", color: L.col("ink2") });
+  });
+  P.line(series.map((p) => p[0]), series.map((p) => p[1]), { color: L.col("s1"), width: 2.5 });
+  const cNow = valAt(series, tnow);
+  P.dot(tnow, cNow, { r: 5, color: L.col("s1") });
+
+  const btop = Math.max(10, valAt(bseries, TEND) * 1.2);
+  P2.setLimits([0, TEND], [0, btop]);
+  P2.clear().axes({ xlabel: "hours", ylabel: "blood COHb (%)" });
+  [[2, "2% · WHO guideline basis", "s3"], [6, "6% · no clear effect below this", "s4"], [20, "20% · severe", "s8"]].forEach(([v, lab, c]) => {
+    if (v > btop) return;
+    P2.hline(v, { color: L.col(c), dash: [5, 4], width: 1.5 });
+    P2.text(lab, 0.12, v + btop * 0.025, { size: 10.5, align: "left", color: L.col("ink2") });
+  });
+  P2.line(bseries.map((p) => p[0]), bseries.map((p) => p[1]), { color: L.col("s8"), width: 2.5 });
+  const bNow = valAt(bseries, tnow);
+  P2.dot(tnow, bNow, { r: 5, color: L.col("s8") });
+
+  // first crossing of the standard's lowest alarm test level
+  const trig = lines[1][0];
+  let cross = null;
+  for (const [t, v] of series) if (v >= trig) { cross = t; break; }
+  L.readout("#ro", {
+    "time": tnow.toFixed(2) + " h",
+    "CO now": L.fmt(cNow, 1) + " ppm",
+    "CO at equilibrium": L.fmt(ceq(), 1) + " ppm",
+    "blood COHb now": bNow.toFixed(1) + " %",
+    ["reaches " + trig + " ppm"]: cross === null ? "never" : cross < 1 / 60 ? "at once" : "after " + (cross * 60).toFixed(0) + " min",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "CO in the room", color: L.col("s1"), kind: "line" }, { label: "alarm test levels", color: L.col("s2"), kind: "dash" }, { label: "now", color: L.col("s1"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "blood COHb", color: L.col("s8"), kind: "line" }, { label: "health marks", color: L.col("s4"), kind: "dash" }]);
+
+const loop = L.loop((dt) => { tnow = Math.min(TEND, tnow + 1.2 * dt); draw(); if (tnow >= TEND) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let it run for 8 hours", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------
+(() => {
+  const H = 7, r = 0.008, S = 1, n = 1, V = 30;                    // the blocked-flue example
+  const ce = 1e6 * r * S * (3.6 * H / CVGAS) / (n * V);
+  const co = (t) => ce * (1 - Math.exp(-n * t));
+  const eqB = (ppm) => { const R = MHAL * (ppm * 1e-6 * PDRY) / PO2; return Math.max(COHB0, 100 * R / (1 + R)); };
+  const bAt = (t) => { let b = COHB0; for (let m = 0; m < t * 60; m++) b += (eqB(co((m + 0.5) / 60)) - b) * K; return b; };
+  const b2 = bAt(2), b8 = bAt(8);
+  const room = (g) => [g.W * 0.08, g.H * 0.30, g.W * 0.56, g.H * 0.52];
+  const scene = (g, hl, spill) => {
+    const [x, y, w, h] = room(g);
+    g.box(x, y, w, h, { tone: null, stroke: "axis", alpha: 1 });
+    g.text(x + 10, y + 16, "living room, 30 m³", { size: 10.5, color: "ink2" });
+    // appliance
+    g.box(x + 14, y + h - 62, 74, 52, { tone: hl === "burn" ? "s4" : null, text: "gas fire", sub: H + " kW", glow: hl === "burn" ? 1 : 0, size: 11 });
+    // flue
+    const fx = x + 51;
+    g.line([[fx, y + h - 62], [fx, y - 26]], { color: g.c(hl === "flue" ? "s8" : "axis"), lw: 4 });
+    g.text(fx + 10, y - 16, "flue", { size: 10.5, color: "ink2" });
+    if (spill) { g.chip(fx, y + h - 74, "blocked", { tone: "s8" }); }
+    return [x, y, w, h];
+  };
+  const steps = [
+    { how: 0, title: "The flame makes CO", dur: 3.5,
+      text: "A 7 kW gas fire burns about 0.65 m³ of gas an hour. Well set up, its flue gas carries a CO/CO₂ ratio under 0.002; here it is 0.008, the British safety action level: with 8% carbon dioxide in the flue gas, that is 640 ppm of carbon monoxide.",
+      draw(g, p) { const [x, y, w, h] = scene(g, "burn", false);
+        g.chip(x + 150, y + h - 92, "CO₂ 8%", { tone: "s2", align: "left", alpha: g.seg(p, 0.1, 0.5) });
+        g.chip(x + 150, y + h - 62, "CO 640 ppm", { tone: "s8", align: "left", alpha: g.seg(p, 0.4, 0.9) });
+        g.text(x + 150, y + h - 30, "ratio CO/CO₂ = 0.008", { size: 11, color: "ink2", max: w - 160 }); } },
+    { how: 1, title: "The flue is blocked", dur: 3.5,
+      text: "A nest, a collapsed liner or soot closes the flue. Now the products have nowhere to go but back into the room: the spillage fraction goes from about 1% to 100%.",
+      draw(g, p) { const [x, y, w, h] = scene(g, "flue", true);
+        const pts = [[x + 51, y + h - 70], [x + 51, y + h - 110], [x + 140, y + h - 120]];
+        g.arrow(pts[0][0], pts[0][1], pts[2][0], pts[2][1], { p, color: "s8", lw: 2.5, bend: -0.3 });
+        g.text(x + 150, y + h - 130, "100% spills into the room", { size: 11, color: "s8" }); } },
+    { how: 2, title: "The room fills up", dur: 4.5,
+      text: "The room is a bucket with a hole: CO pours in, and one air change an hour carries it out. The level settles where the two match, at " + ce.toFixed(0) + " ppm, and gets 63% of the way there in the first hour.",
+      draw(g, p) { const [x, y, w, h] = scene(g, null, true);
+        const t = g.seg(p, 0, 1) * 4, c = co(t);
+        g.ctx.save(); g.ctx.globalAlpha = 0.10 + 0.5 * c / ce; g.ctx.fillStyle = g.c("s8"); g.ctx.fillRect(x + 1, y + 1, w - 2, h - 2); g.ctx.restore();
+        const bx = x + w + 24, bw = g.W - bx - 16;
+        g.bars(bx, y + 28, bw, h - 50, [c, ce], { tone: "s8", labels: ["now", "steady"] });
+        g.text(bx, y + 18, "CO in the room: " + c.toFixed(0) + " ppm  (after " + t.toFixed(1) + " h)", { size: 11, color: "ink", max: bw }); } },
+    { how: 3, title: "It jams your blood", dur: 4,
+      text: "Carbon monoxide binds haemoglobin about 245 times harder than oxygen. At " + ce.toFixed(0) + " ppm in the air the blood would settle at about " + eqB(ce).toFixed(0) + "% carboxyhaemoglobin: that share of the blood carries no oxygen at all.",
+      draw(g, p) { const nHb = 24, nco = Math.round(nHb * eqB(ce) / 100 * g.seg(p, 0.1, 1));
+        g.text(g.W / 2, 26, "haemoglobin in the blood", { size: 12, align: "center", color: "ink" });
+        for (let i = 0; i < nHb; i++) {
+          const cx = g.W * 0.16 + (i % 8) * (g.W * 0.095), cy = 70 + Math.floor(i / 8) * 46;
+          g.dot(cx, cy, 15, { tone: i < nco ? "s8" : "s1", label: i < nco ? "CO" : "O₂" });
+        }
+        g.text(g.W / 2, g.H - 26, "about " + eqB(ce).toFixed(0) + "% of the sites blocked (" + nco + " of " + nHb + " shown)", { size: 12, align: "center", color: "s8" }); } },
+    { how: 4, title: "Hours, not minutes", dur: 4,
+      text: "The blood level creeps up with a half-time of about 320 minutes at rest: about " + b2.toFixed(1) + "% after 2 hours, about " + b8.toFixed(1) + "% after 8. A headache comes first; someone asleep may never notice.",
+      draw(g, p) { const w = g.W - 90, x0 = 60, y0 = 44, hh = g.H - 110, mx = Math.max(b8 * 1.15, 10);
+        g.ctx.save(); g.ctx.strokeStyle = g.c("axis"); g.ctx.lineWidth = 1.5;
+        g.ctx.beginPath(); g.ctx.moveTo(x0, y0); g.ctx.lineTo(x0, y0 + hh); g.ctx.lineTo(x0 + w, y0 + hh); g.ctx.stroke(); g.ctx.restore();
+        const pts = [];
+        for (let i = 0; i <= 48; i++) { const t = i / 6; pts.push([x0 + w * t / 8, y0 + hh - hh * Math.min(1, bAt(t) / mx)]); }
+        const cut = Math.max(2, Math.round(g.seg(p, 0, 1) * pts.length));
+        g.line(pts.slice(0, cut), { color: "s8", lw: 2.5 });
+        g.text(x0 - 6, y0 + 4, mx.toFixed(0) + "%", { size: 10.5, align: "right", color: "ink2" });
+        g.text(x0 - 6, y0 + hh, "0%", { size: 10.5, align: "right", color: "ink2" });
+        g.text(x0 + w, y0 + hh + 16, "8 h", { size: 10.5, align: "right", color: "ink2" });
+        g.text(x0 + w, y0 + 6, "blood COHb, rising", { size: 11, align: "right", color: "ink2" }); } },
+    { how: 5, title: "The alarm, and fresh air", dur: 4,
+      text: "An EN 50291 alarm must sound within 10 to 40 minutes once the room passes 100 ppm, which happens here after about " + (Math.log(1 / (1 - 100 / ce)) * 60).toFixed(0) + " minutes: long before the blood level is dangerous. Outside, the blood clears with the same 320-minute half-time; on oxygen, 80 minutes.",
+      draw(g, p) { const [x, y, w, h] = scene(g, null, true);
+        const on = g.seg(p, 0.15, 0.4);
+        g.box(x + w - 96, y + 26, 84, 40, { tone: on > 0.5 ? "s8" : null, text: "CO alarm", glow: on, size: 11 });
+        if (on > 0.5) g.ring(x + w - 54, y + 46, 30 + 16 * g.seg(p, 0.4, 1), { tone: "s8", lw: 2 });
+        g.arrow(x + w * 0.5, y + h * 0.6, g.W - 30, y + h * 0.6, { p: g.seg(p, 0.5, 1), color: "s3", lw: 2.5 });
+        g.text(g.W - 30, y + h * 0.6 - 14, "out, into fresh air", { size: 11, align: "right", color: "s3" }); } },
+  ];
+  L.flow({ title: "Watch a blocked flue poison a room", steps, height: (w) => Math.max(300, Math.min(390, w * 0.6)) });
+})();
+init(); draw();
+</script>
+</body></html>

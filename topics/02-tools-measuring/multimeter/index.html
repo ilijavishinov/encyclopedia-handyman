@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The multimeter</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="multimeter">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Use a meter <b>and</b> leads rated for where you are working: CAT II for sockets and appliance circuits, CAT III at the consumer unit or panel, CAT IV at the service head and meter. The rating must appear on the meter <i>and</i> on the probes, with a voltage (for example "CAT III 600 V").</li>
+<li>A multimeter does not prove a circuit dead. Use a two-pole voltage indicator and the prove&ndash;test&ndash;prove routine (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>); HSE's HSG85 does not recommend multimeters for proving dead.</li>
+<li>Never touch the metal of the probes, keep your fingers behind the guards, and use probes with no more than 4 mm of exposed tip (GS38 recommends 2 mm or shrouded tips).</li>
+<li><b>The one mistake that hurts:</b> leads left in the amps (A) jack and then put across a live supply. That is a dead short through the meter. Make it a habit to move the lead back to the VΩ jack the moment you finish a current measurement.</li>
+<li>Measure resistance and continuity only on a circuit that is isolated, proved dead and disconnected at one end (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>). Inside the consumer unit or panel: call an electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A multimeter does three different jobs with the same two leads, and the dial decides which. As a voltmeter it is a very poor conductor &mdash; about ten million ohms &mdash; that you hang <i>across</i> two points to see the difference in push between them, without disturbing anything. As an ohmmeter it switches off its own politeness, sends a small current of its own through whatever is between the probes and sees how hard it was; that only means something if nothing else is powering the circuit. As an ammeter it becomes a piece of wire, almost zero ohms, that must be put <i>into</i> a break in the circuit so that all the current goes through it. Those three personalities are why the same wrong setting can give you a meaningless reading on one range and an explosion on another.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pick the job: volts across a thing, ohms through a dead thing, or amps along the path.</li>
+    <li>Put the black lead in COM and the red lead in the right jack: VΩ for volts and ohms, the A jack only for current.</li>
+    <li>Set the dial, and on volts choose AC or DC to match the supply: the wrong one reads near zero on a live wire.</li>
+    <li>Touch the probes where that job belongs: across the part for volts and ohms, in a break in the circuit for amps.</li>
+    <li>Read the display &mdash; and read the units. "OL" or "1" on the left means over range: open circuit on ohms, or a voltage bigger than the range.</li>
+    <li>Sanity-check the answer against what you expected. A reading that makes no sense usually means the meter is in the wrong personality, not that physics has changed.</li>
+  </ol>
+</div>
+<h2>A short history</h2>
+<p>Donald Macadie, a Post Office engineer, was tired of carrying three instruments, so around 1920 he built one that measured amperes, volts and ohms with a single moving-coil movement and a rotary switch. The Automatic Coil Winder and Electrical Equipment Company put it on sale in 1923 as the AVOmeter, and the name became the British word for the instrument. Digital meters replaced the needle in the 1970s; what changed most since is not the measuring but the safety: the modern standard IEC 61010 is about surviving the transient, not about the last digit.</p>
+<h2>Volts: across, and with a huge resistance</h2>
+<p>A voltmeter must take almost no current, or it changes the thing it is measuring. A digital meter's input is typically 10 MΩ:</p>
+$$ V_{\mathrm{meas}} = V_{\mathrm{true}}\,\frac{R_{\mathrm{in}}}{R_{\mathrm{in}} + R_{\mathrm{s}}} $$
+<span class="fx"><b>In words:</b> the meter and the circuit share the voltage like two resistors in series, so the meter reads the true value only when its own resistance is much larger than whatever it is connected through. Across a mains cable (a few ohms) the error is nothing at all. Across something very high-resistance it matters, and it works the other way too: with 10 MΩ a meter will happily show a "ghost" voltage of tens of volts picked up by a disconnected cable lying next to a live one, which is one more reason a multimeter must not be used to prove a circuit dead.<span class="sym">$V_{\mathrm{meas}}$ — what the meter shows (V); $V_{\mathrm{true}}$ — the voltage that was there (V); $R_{\mathrm{in}}$ — the meter's input resistance (Ω, typically 10 MΩ); $R_{\mathrm{s}}$ — resistance of the source and the path (Ω)</span></span>
+<p>AC or DC is not a detail. A meter on the DC volts range measures the average, and the average of a mains sine wave is zero, so a live 230 V conductor can read close to 0.0 V. On the AC range the meter shows the root-mean-square value: 230 V means a waveform whose peaks reach about 325 V.</p>
+<h2>Amps: in a break, and with almost no resistance</h2>
+<p>To measure current the meter must carry it, so inside the A jack sits a shunt of a few hundredths of an ohm. That makes the meter, on that jack, a piece of wire. Put a piece of wire across a 230 V supply and:</p>
+$$ I_{\mathrm{fault}} = \frac{V}{Z_{\mathrm{supply}} + R_{\mathrm{leads}} + R_{\mathrm{shunt}}} $$
+<span class="fx"><b>In words:</b> nothing in the meter limits the current &mdash; only the supply's own impedance does, and in a house that is a fraction of an ohm, so the current is hundreds or thousands of amps. A properly rated meter contains that energy in a high-breaking-capacity (HRC) sand-filled fuse; a meter with the wrong fuse, or no fuse, vaporises its shunt and the arc comes out of the case at your hands and face.<span class="sym">$I_{\mathrm{fault}}$ — the current that flows (A); $Z_{\mathrm{supply}}$ — impedance of the supply and the circuit back to the transformer (Ω, often 0.1 to 0.8 Ω in a house); $R_{\mathrm{shunt}}$ — the meter's current shunt (Ω, typically 0.01 to 0.1)</span></span>
+<p>Note that the shunt is wired across the A and COM jacks whatever the dial says. Leads in the A jack plus probes across a live supply is a short circuit <i>even if the dial is on volts</i>. For currents in fixed wiring, use a clamp meter instead: it measures the magnetic field around one conductor and never becomes part of the circuit.</p>
+<h2>Ohms and continuity: only on a dead, disconnected circuit</h2>
+<p>On the ohms range the meter supplies its own small voltage and measures the current that comes back. Anything else feeding the circuit makes the answer meaningless, and on a live mains circuit it can destroy the meter (GS38 warns that a meter on the resistance or current range can draw a heavy current through the probes and cause an arc). Two more traps: a part still connected in parallel with something else gives you the resistance of the pair, not of the part; and the continuity buzzer sounds below a threshold of its own (commonly 30&ndash;50 Ω), so a "beep" means "a path", not "a good path".</p>
+<h2>What the CAT rating means</h2>
+<p>The danger in an electrical installation is not only the steady voltage, it is the transient: a spike from a lightning strike or a motor switching, which rides in on the wiring. The closer you are to the incoming supply, the more energy is behind that spike, because there is less wiring between you and the transformer to damp it. IEC 61010 divides the world into measurement categories and tests meters with a defined spike from a defined source impedance:</p>
+<ul>
+<li><b>CAT I</b> &mdash; electronics not connected to the mains at all (a battery circuit, a signal lead).</li>
+<li><b>CAT II</b> &mdash; single-phase receptacle-connected loads: sockets, plugs, appliances and portable tools.</li>
+<li><b>CAT III</b> &mdash; fixed installation: distribution boards, consumer units, fixed equipment, circuits in the walls, three-phase and commercial lighting.</li>
+<li><b>CAT IV</b> &mdash; the origin of the installation: the service head, the meter tails, overhead lines and underground supply.</li>
+</ul>
+<p>The two numbers go together. A CAT II 600 V meter is tested against a 4 kV spike from a 12 Ω source; a CAT III 600 V meter against 6 kV from a 2 Ω source (Fluke's published summary of the IEC tests). The lower source impedance is the important part: the same spike can deliver far more current, so a CAT III meter needs bigger clearances and better protection. A CAT III 600 V meter is <i>safer</i> at a panel than a CAT II 1000 V one, even though the voltage number is smaller. Manufacturers may self-certify, so look for an independent mark (UL, CSA, TÜV, Intertek) as well as the printed rating.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Leads in the A jack.</b> The commonest destructive mistake; see above. Some meters warn or block it, most do not.</li>
+<li><b>Wrong AC/DC range.</b> A live wire reading 0.0 V because the meter was on DC volts. Never conclude "dead" from a multimeter.</li>
+<li><b>Measuring resistance on a live circuit.</b> At best nonsense, at worst a blown meter and an arc.</li>
+<li><b>Ghost voltages.</b> A 10 MΩ input picks up capacitively coupled voltage from a neighbouring live cable; the reading is real but carries no current. A low-impedance (LoZ) range or a two-pole tester makes it disappear.</li>
+<li><b>Worn probes and the wrong fuse.</b> Cracked insulation, long exposed tips, or a replacement fuse that is not the specified HRC type: all remove the protection that the rating promised.</li>
+<li><b>Flat battery.</b> A dying meter battery gives low or drifting readings long before the display complains.</li>
+</ul>
+<h2>Diagnose with it: the three everyday checks</h2>
+<ol>
+<li><b>Is there voltage here?</b> AC volts, leads in COM and VΩ, probes on the two conductors. Confirm the meter works on a known live source first and after &mdash; and for a safety decision use a two-pole tester, not this.</li>
+<li><b>Is this flex broken?</b> Unplug it. Ohms or continuity, one probe on the plug pin, the other on the corresponding end of the flex. A good core reads under about 1 Ω; "OL" means broken. Flex the cable while you watch: a reading that jumps is a broken core.</li>
+<li><b>Is this element or fuse good?</b> Isolated and disconnected: a 13 A plug fuse reads near 0 Ω good, "OL" blown. A 2.6 kW kettle element reads about 20 Ω, a 3 kW immersion heater about 18 Ω; "OL" means the element has failed open.</li>
+</ol>
+<h2>Fix it: using the meter safely, step by step</h2>
+<p>You need: a meter with the right CAT rating for the job and its original leads, and for anything on fixed wiring, a two-pole voltage indicator as well.</p>
+<ol>
+<li>Inspect the meter and leads: cracked case, damaged insulation, bent or long tips, a corroded battery compartment. Any damage means do not use it.</li>
+<li>For resistance, continuity and current work on a circuit: isolate it at the breaker, lock it off, and prove it dead at the work point with the two-pole tester.</li>
+<li>Black lead in COM. Red lead in VΩ for voltage and resistance. Only move it to the A jack for a current measurement, and move it straight back afterwards.</li>
+<li>Set the dial before you touch anything, and set it to the highest sensible range if the meter is not auto-ranging.</li>
+<li>Connect the black probe first and remove it last. Keep one hand in your pocket on anything live.</li>
+<li>For current, break the circuit and put the meter in the gap &mdash; never across a supply. In fixed wiring, use a clamp meter instead.</li>
+<li>Read, then check the units and the decimal point: 0.02 on the volts range may be 20 mV or 20 V depending on the range.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Anything that needs the cover off a consumer unit or panel, or measurements on the supply side of the main switch.</li>
+<li>Any installation test that gives a number with a legal meaning: earth loop impedance, insulation resistance, RCD trip times, continuity of protective conductors. These need a calibrated installation tester and someone competent to interpret and certify the result.</li>
+<li>Fault-finding on a circuit that trips, shocks or smells hot, or where you find damaged, undersized or unidentifiable cable.</li>
+<li>Any job where you would have to work live to measure. Working live is for trained people with a reason, not for owners.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> meters and leads to IEC/BS EN 61010-1 and 61010-2-030; probe and lead requirements in HSE guidance note GS38; two-pole indicators to BS EN 61243-3 for proving dead. Typical mains 230 V, prospective fault currents at a domestic board are commonly a few kiloamps.</li>
+<li><b>USA and Canada:</b> the same IEC 61010 categories, usually with a UL or CSA listing; NFPA 70E requires rated test instruments and tells workers to verify absence of voltage with a tested instrument. Mains 120 V, with 240 V split-phase &mdash; remember that two hots can be 240 V apart even though each is 120 V to ground.</li>
+<li><b>Australia and New Zealand:</b> AS/NZS 3000 and licensing rules mean that most fixed-wiring work and testing is for licensed electricians; the meter standards are the same IEC ones.</li>
+<li>Everywhere: a CAT rating is about transients, not just voltage, and the leads must carry the same rating as the meter.</li>
+</ul>
+<p><b>About the model.</b> The lab is a simplified meter: one battery circuit (a 9 V battery, a switch and a 18 Ω lamp) and two mains points (a 230 V socket and the consumer unit), with a meter whose input is 10 MΩ on volts, whose shunt is 0.01 Ω on amps, and whose continuity buzzer sounds below 50 Ω; the battery is given 2 Ω of internal resistance and the mains supply 0.2 Ω of loop impedance. Real meters add auto-ranging, true-RMS or averaging AC measurement, input protection that sometimes saves you, and a dozen more ranges. The fault currents shown are typical domestic values, not a calculation for your supply; the point is the order of magnitude.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave the dial on AC volts and probe the socket: 230.0 V. Switch the dial to DC volts and probe the same live socket: 0.0 V. That silent zero on a live conductor is why a multimeter must never be used to decide that something is dead.</li>
+<li>Set the dial to ohms and probe the lamp with the battery circuit switched on: the display shows nonsense and the verdict warns you. Switch the circuit off and disconnect the lamp: 18.0 Ω, and continuity beeps.</li>
+<li>Move the red lead to the A jack and probe the 230 V socket &mdash; with the dial still on volts. The verdict is the same as with the dial on amps: a dead short through the meter, about 885 A, and the HRC fuse is what stands between you and an arc.</li>
+<li>Put the dial on amps with the leads in the A jack and probe the gap in the battery circuit, switched on: 0.50 A, the honest way to use the amps range.</li>
+</ul></div>
+<div class="refs">References: IEC 61010-1 and IEC 61010-2-030, Safety requirements for electrical equipment for measurement, control and laboratory use (measurement categories); Fluke Corporation, "Electrical safety standards" and "ABCs of multimeter safety" (published summary of the IEC category tests); Health and Safety Executive, "Electrical test equipment for use on low voltage electrical systems" GS38 (4th edition, 2015); HSE, "Electricity at work: Safe working practices" HSG85 (3rd edition, 2013); NFPA 70E, Standard for Electrical Safety in the Workplace; BS EN 61243-3, two-pole low-voltage voltage detectors; Science Museum Group collection, AVOmeter (Automatic Coil Winder and Electrical Equipment Co., 1923).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const RIN = 1e7, RSHUNT = 0.01, BUZZ = 50;          // meter: 10 MΩ input, 0.01 Ω shunt, 50 Ω buzzer
+const VBAT = 9, RLAMP = 18, ZSUP = 0.2, RBATINT = 2;   // battery circuit (PP3 internal resistance) and a typical supply impedance
+const POINTS = {
+  bat: { label: "across the 9 V battery", cat: 1, ac: false },
+  lamp: { label: "across the lamp (in circuit)", cat: 1, ac: false },
+  sw: { label: "across the switch", cat: 1, ac: false },
+  gap: { label: "in a break in the battery circuit", cat: 1, ac: false },
+  off: { label: "the lamp, disconnected", cat: 1, ac: false },
+  sock: { label: "line–neutral at a 230 V socket", cat: 2, ac: true },
+  board: { label: "line–neutral at the consumer unit", cat: 3, ac: true },
+};
+const ui = L.controls("#ctl", {
+  dial: { type: "select", label: "dial", options: { vac: "V~  (AC volts)", vdc: "V⎓  (DC volts)", ohm: "Ω  (resistance)", cont: "•)))  (continuity)", amp: "A  (current)" }, value: "vac" },
+  jack: { type: "select", label: "red lead is in", options: { v: "the VΩ jack", a: "the A jack" }, value: "v" },
+  where: { type: "select", label: "probes touch", options: Object.fromEntries(Object.entries(POINTS).map(([k, v]) => [k, v.label])), value: "sock" },
+  live: { type: "check", label: "circuit energised", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Try every dial position", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => draw());
+
+// what the meter shows, and how dangerous it is: 0 fine, 1 useless, 2 damaging, 3 dangerous
+function reading() {
+  const d = ui.v.dial, w = ui.v.where, live = ui.v.live, p = POINTS[w], inA = ui.v.jack === "a";
+  const mains = w === "sock" || w === "board";
+  const V = mains ? (live ? 230 : 0) : w === "bat" ? VBAT : w === "lamp" ? (live ? VBAT : 0) : w === "sw" ? (live ? 0 : VBAT) : 0;
+  // leads in the A jack across anything with a voltage = a short through the shunt
+  if (inA && (w === "bat" || mains) && V > 0) {
+    const I = mains ? V / (ZSUP + RSHUNT + 0.05) : VBAT / (RBATINT + RSHUNT);
+    return { show: mains ? "— — —" : L.fmt(I, 1), unit: mains ? "" : "A",
+      note: mains ? "SHORT CIRCUIT through the meter: about " + L.fmt(I, 0) + " A. The HRC fuse must clear it; an unrated meter arcs."
+                  : "Short circuit across the battery: about " + L.fmt(I, 1) + " A through the shunt, and the meter's fuse blows.",
+      risk: mains ? 3 : 2 };
+  }
+  if (inA && d !== "amp") return { show: "0.0", unit: "", note: "The red lead is in the A jack, so the meter is a piece of wire whatever the dial says. Nothing here to read.", risk: 1 };
+  if (d === "amp") {
+    if (!inA) return { show: "0.00", unit: "A", note: "Dial on amps but the red lead is still in the VΩ jack: no path for the current, so it reads nothing.", risk: 1 };
+    if (w === "gap") return live ? { show: (VBAT / RLAMP).toFixed(2), unit: "A", note: "Correct use: the meter is in a break in the circuit, carrying all the current. I = 9 V / 18 Ω.", risk: 0 }
+                                 : { show: "0.00", unit: "A", note: "In the break, but the circuit is switched off: no current to measure.", risk: 0 };
+    return { show: "0.00", unit: "A", note: "The meter is across the part, not in the path: the current goes round it. Current is measured in a break, or with a clamp meter.", risk: 1 };
+  }
+  if (d === "vac") {
+    if (p.ac) return { show: V.toFixed(1), unit: "V~", note: live ? "AC volts on an AC circuit: the RMS value, peaks about ±325 V. A reading, not a proof of anything being dead." : "Nothing measured here now — but a multimeter still cannot prove a circuit dead.", risk: live ? 0 : 1 };
+    return { show: "0.0", unit: "V~", note: "AC range on a DC circuit: the meter is AC-coupled, so a steady " + V.toFixed(1) + " V reads as nothing.", risk: 1 };
+  }
+  if (d === "vdc") {
+    if (p.ac) return { show: "0.0", unit: "V⎓", note: live ? "DANGER: this conductor is at 230 V AC, but the DC range averages the sine wave to zero. The meter says 0.0 V and the wire can kill you." : "Nothing here — but the DC range would read 0.0 V even if there were.", risk: live ? 3 : 1 };
+    return { show: V.toFixed(1), unit: "V⎓", note: w === "sw" && !live ? "Across the open switch you measure the whole battery voltage: an open switch does not make a circuit safe." : "DC volts across the part: the straightforward measurement.", risk: 0 };
+  }
+  // ohms and continuity
+  const energised = (mains && live) || (!mains && live && w !== "off");
+  if (energised) return { show: "---", unit: d === "ohm" ? "Ω" : "", note: "Never measure resistance on a live circuit: the reading is meaningless and GS38 warns the meter can draw a heavy current and arc." + (mains ? " On 230 V this destroys the meter." : ""), risk: mains ? 3 : 2 };
+  const R = w === "off" ? RLAMP : w === "lamp" ? RLAMP : w === "sw" ? (live ? 0.02 : Infinity) : w === "bat" ? Infinity : w === "gap" ? Infinity : Infinity;
+  if (d === "ohm") return { show: R === Infinity ? "OL" : R.toFixed(1), unit: "Ω", note: R === Infinity ? "Over range: no path between the probes (open circuit)." : "Resistance measured on a dead, disconnected part: " + R.toFixed(1) + " Ω is a healthy 9 V lamp.", risk: 0 };
+  return { show: R <= BUZZ ? "•))) " + R.toFixed(1) : "OL", unit: "Ω", note: R <= BUZZ ? "The buzzer sounds below about " + BUZZ + " Ω: it means 'a path', not 'a good path'." : "No beep: no path between the probes.", risk: 0 };
+}
+
+const P = new L.Plot("#c", { height: 300, xlim: [0, 100], ylim: [0, 62], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const P2 = new L.Plot("#c2", { height: 120, xlim: [0, 100], ylim: [0, 34], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const DIALS = [["vac", "V~"], ["vdc", "V⎓"], ["ohm", "Ω"], ["cont", "•)))"], ["amp", "A"]];
+const RISKC = ["s3", "s4", "s2", "s8"];
+
+function draw() {
+  const r = reading(), d = ui.v.dial;
+  P.clear();
+  // ---- the meter ----
+  P.rect(4, 6, 46, 58, { fill: L.col("neutral"), alpha: 0.5, stroke: L.col("ink2"), width: 1.5 });
+  P.rect(8, 44, 42, 55, { fill: L.col("surface"), alpha: 1, stroke: L.col("ink2"), width: 1 });
+  P.text(r.show, 40, 50.5, { size: 22, align: "right", weight: 700, color: L.col(r.risk >= 2 ? "s8" : "ink") });
+  P.text(r.unit, 11, 50.5, { size: 13, align: "left", weight: 700, color: L.col("ink2") });
+  // dial
+  const cx = 25, cy = 28, rad = 11;
+  P.marker(cx, cy, { r: rad, color: L.col("ink2") });
+  DIALS.forEach(([k, lab], i) => {
+    const a = Math.PI * (1 - i * 0.25), px = cx + Math.cos(a) * (rad + 5), py = cy + Math.sin(a) * (rad + 5) * 0.92;
+    P.text(lab, px, py, { size: 11, align: "center", weight: k === d ? 700 : 400, color: L.col(k === d ? "accent" : "ink2") });
+    if (k === d) P.arrow(cx, cy, cx + Math.cos(a) * rad, cy + Math.sin(a) * rad * 0.92, { color: L.col("accent"), width: 2.5, head: 7 });
+  });
+  // jacks
+  [["COM", 14, 11, false], ["VΩ", 24, 11, ui.v.jack === "v"], ["A", 34, 11, ui.v.jack === "a"]].forEach(([lab, x, y, on]) => {
+    P.dot(x, y, { r: 4, color: L.col(on ? "s8" : "ink2") });
+    P.text(lab, x, y - 4.5, { size: 10, align: "center", color: L.col("ink2") });
+  });
+  P.text("black", 14, 4.5, { size: 10, align: "center", color: L.col("ink2") });
+  P.text(ui.v.jack === "v" ? "red" : "", 24, 4.5, { size: 10, align: "center", color: L.col("s8") });
+  P.text(ui.v.jack === "a" ? "red" : "", 34, 4.5, { size: 10, align: "center", color: L.col("s8") });
+  // ---- what the probes touch ----
+  P.text("probes on: " + POINTS[ui.v.where].label, 73, 57, { size: 11.5, align: "center", weight: 700, color: L.col("ink") });
+  if (ui.v.where === "sock" || ui.v.where === "board") {
+    P.rect(60, 28, 88, 48, { fill: L.col("s4"), alpha: 0.25, stroke: L.col("ink2"), width: 1.2 });
+    P.text(ui.v.where === "sock" ? "230 V socket" : "consumer unit", 74, 43, { size: 11.5, align: "center", color: L.col("ink") });
+    P.text(ui.v.live ? "LIVE" : "isolated", 74, 37, { size: 12, align: "center", weight: 700, color: L.col(ui.v.live ? "s8" : "s3") });
+    P.text("CAT " + (ui.v.where === "sock" ? "II" : "III") + " here", 74, 31.5, { size: 11, align: "center", color: L.col("ink2") });
+  } else {
+    const pts = [[58, 14], [58, 40], [92, 40], [92, 14], [58, 14]];
+    P.polyline(pts, { color: L.col("ink2"), width: 2 });
+    P.rect(55, 23, 61, 31, { fill: L.col("s4"), alpha: 0.8, stroke: L.col("ink"), width: 1 });
+    P.text("9 V", 58, 27, { size: 10.5, align: "center", weight: 700, color: L.col("ink") });
+    P.rect(89, 23, 95, 31, { fill: L.col(ui.v.live && ui.v.where !== "off" ? "s4" : "neutral"), alpha: 0.9, stroke: L.col("ink"), width: 1 });
+    P.text("lamp", 92, 27, { size: 10, align: "center", color: L.col("ink") });
+    P.text("18 Ω", 92, 20, { size: 10, align: "center", color: L.col("ink2") });
+    P.text(ui.v.live ? "switch closed" : "switch open", 75, 42.5, { size: 10.5, align: "center", color: L.col(ui.v.live ? "s8" : "s3") });
+    P.dot(75, 40, { r: 3.5, color: L.col(ui.v.live ? "s8" : "ink2") });
+    if (ui.v.where === "gap") { P.text("meter in the break", 75, 10, { size: 10.5, align: "center", color: L.col("s2") }); P.dot(75, 14, { r: 3.5, color: L.col("s2") }); }
+    if (ui.v.where === "off") P.text("lamp disconnected", 75, 10, { size: 10.5, align: "center", color: L.col("s3") });
+    P.text("CAT I (not mains)", 75, 46.5, { size: 11, align: "center", color: L.col("ink2") });
+  }
+  // ---- the category ladder ----
+  const here = POINTS[ui.v.where].cat;
+  P.text("measurement categories", 73, 24, { size: 11, align: "center", color: L.col("ink2") });
+  [["IV  service head", 4], ["III  board", 3], ["II  socket", 2], ["I  battery", 1]].forEach(([lab, c], i) => {
+    const x = 52 + i * 11.6, on = c === here;
+    P.rect(x, 10, x + 10.6, 20, { fill: L.col(on ? "accent" : "neutral"), alpha: on ? 0.35 : 0.5, stroke: L.col(on ? "accent" : "ink2"), width: on ? 1.8 : 1 });
+    P.text(lab.split("  ")[0], x + 5.3, 16.5, { size: 11, align: "center", weight: on ? 700 : 400, color: L.col("ink") });
+    P.text(lab.split("  ")[1], x + 5.3, 12, { size: 9.5, align: "center", color: L.col("ink2") });
+  });
+  P.text("more energy behind a transient →", 52, 6, { size: 10, align: "left", color: L.col("ink2") });
+  // ---- verdict panel ----
+  P2.clear();
+  P2.rect(2, 2, 98, 32, { fill: L.col(RISKC[r.risk]), alpha: 0.14, stroke: L.col(RISKC[r.risk]), width: 1.5 });
+  P2.text(["correct use", "no useful reading", "the meter will be damaged", "DANGEROUS"][r.risk], 5, 27, { size: 12.5, align: "left", weight: 700, color: L.col(RISKC[r.risk]) });
+  const words = r.note.split(" ");
+  let line = "", y = 20;
+  words.forEach((wd) => {
+    if ((line + " " + wd).length > 62) { P2.text(line, 5, y, { size: 11.5, align: "left", color: L.col("ink") }); line = wd; y -= 6; }
+    else line = line ? line + " " + wd : wd;
+  });
+  P2.text(line, 5, y, { size: 11.5, align: "left", color: L.col("ink") });
+  L.readout("#ro", { "display": r.show + " " + r.unit, "verdict": ["correct use", "no useful reading", "damages the meter", "dangerous"][r.risk], "category here": "CAT " + ["I", "I", "II", "III"][POINTS[ui.v.where].cat] });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "live / hazard", color: L.col("s8"), kind: "box" }, { label: "safe or isolated", color: L.col("s3"), kind: "box" }, { label: "meter path", color: L.col("s2"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "correct", color: L.col("s3"), kind: "box" }, { label: "useless", color: L.col("s4"), kind: "box" }, { label: "damaging", color: L.col("s2"), kind: "box" }, { label: "dangerous", color: L.col("s8"), kind: "box" }]);
+let k = 0, acc = 0;
+const loop = L.loop((dt) => {
+  acc += dt;
+  if (acc < 1.1) return true;
+  acc = 0; k = (k + 1) % DIALS.length; ui.set("dial", DIALS[k][0], false); draw();
+  return k !== 0;
+});
+L.playButton(ui.els.play, loop, ["▶ Try every dial position", "⏸ Pause"]);
+function init() { k = 0; acc = 0; ui.set("dial", "vac", false); }
+
+// ---- mechanism flow --------------------------------------------------------
+(() => {
+  const Ifault = 230 / (ZSUP + RSHUNT + 0.05);
+  const meter = (g, x, y, w, h, disp, tone, jackA) => {
+    g.box(x, y, w, h, { tone: tone || "ink2", alpha: 0.18 });
+    g.box(x + 10, y + 10, w - 20, 30, { tone: "surface", text: disp, size: 15 });
+    g.dot(x + w * 0.3, y + h - 16, 6, { tone: "ink2", label: "COM" });
+    g.dot(x + w * 0.55, y + h - 16, 6, { tone: jackA ? "ink2" : "s8", label: "VΩ" });
+    g.dot(x + w * 0.8, y + h - 16, 6, { tone: jackA ? "s8" : "ink2", label: "A" });
+  };
+  const steps = [
+    { how: 0, title: "Choose the job", dur: 3,
+      text: "Volts across a thing, ohms through a dead thing, amps along the path. The dial does not only pick a number: it changes what the meter is.",
+      draw(g, p) { const w = Math.min(230, g.W * 0.42);
+        meter(g, 20, 40, w, g.H - 90, "— — —", null, false);
+        ["volts: 10 MΩ, hangs across", "ohms: sends its own current", "amps: 0.01 Ω, sits in the path"].forEach((s, i) => {
+          g.chip(g.W * 0.52, 60 + i * 44, s, { tone: ["s1", "s3", "s2"][i], align: "left", alpha: g.seg(p, i * 0.22, i * 0.22 + 0.35) });
+        }); } },
+    { how: 1, title: "The jacks decide the path", dur: 3.5,
+      text: "The shunt sits between the A and COM jacks whatever the dial says. A lead left in A turns the meter into a 0.01 Ω link.",
+      draw(g, p) { const w = Math.min(230, g.W * 0.42);
+        meter(g, 20, 40, w, g.H - 90, "0.01 Ω", null, g.seg(p, 0.4, 1) > 0.5);
+        g.chip(g.W * 0.52, 70, g.seg(p, 0.4, 1) > 0.5 ? "red lead in A: a piece of wire" : "red lead in VΩ: 10 MΩ", { tone: g.seg(p, 0.4, 1) > 0.5 ? "s8" : "s1", align: "left" }); } },
+    { how: 2, title: "AC or DC", dur: 4,
+      text: "A live 230 V conductor read on the DC volts range shows 0.0 V, because the average of a sine wave is zero. The wire is just as live as before.",
+      draw(g, p) { const w = Math.min(230, g.W * 0.42), dc = g.seg(p, 0.45, 1) > 0.5;
+        meter(g, 20, 40, w, g.H - 90, dc ? "0.0 V⎓" : "230.0 V~", null, false);
+        const ox = g.W * 0.56, oy = g.H * 0.5, amp = 34;
+        const pts = []; for (let i = 0; i <= 60; i++) pts.push([ox + i * (g.W * 0.38) / 60, oy - amp * Math.sin(i / 60 * Math.PI * 4)]);
+        g.line(pts, { color: g.c("s2"), lw: 2 });
+        g.line([[ox, oy], [ox + g.W * 0.38, oy]], { color: g.c(dc ? "s8" : "ink2"), lw: dc ? 2.5 : 1, dash: dc ? null : [4, 4] });
+        g.text(ox, oy + amp + 24, dc ? "DC range: the average, 0 V" : "AC range: the RMS value, 230 V", { size: 11.5, color: dc ? "s8" : "ink" }); } },
+    { how: 3, title: "Probes in the right place", dur: 4,
+      text: "Across the lamp for volts; in a break for amps. Put the amps range across the supply instead and the only thing limiting the current is the supply itself: about " + Ifault.toFixed(0) + " A.",
+      draw(g, p) { const y = g.H * 0.62, x0 = g.W * 0.22, x1 = g.W * 0.86, mx = (x0 + x1) / 2;
+        g.box(10, y - 34, 70, 68, { tone: "s4", text: "230 V", sub: "supply", size: 11 });
+        g.line([[80, y - 16], [x1, y - 16]], { color: g.c("axis"), lw: 3 });
+        g.line([[80, y + 16], [x1, y + 16]], { color: g.c("axis"), lw: 3 });
+        const bad = g.seg(p, 0.35, 1) > 0.4;
+        const my = y - 110;
+        g.box(mx - 55, my, 110, 54, { tone: bad ? "s8" : "s1", text: bad ? "A jack" : "V jack", sub: bad ? "0.01 Ω" : "10 MΩ", size: 11 });
+        g.line([[mx - 30, my + 54], [mx - 30, y - 16]], { color: g.c(bad ? "s8" : "s1"), lw: 2.5 });
+        g.line([[mx + 30, my + 54], [mx + 30, y + 16]], { color: g.c(bad ? "s8" : "s1"), lw: 2.5 });
+        if (bad) { const path = [[90, y + 16], [mx + 30, y + 16], [mx + 30, my + 54], [mx - 30, my + 54], [mx - 30, y - 16], [90, y - 16]];
+          for (let i = 0; i < 14; i++) { const q = g.along(path, (i / 14 + p * 1.6) % 1); g.dot(q[0], q[1], 5, { tone: "s8" }); }
+          g.chip(mx, y + 48, Ifault.toFixed(0) + " A through the meter", { tone: "s8" }); }
+        else g.chip(mx, y + 48, "10 MΩ hanging across: harmless", { tone: "s1" }); } },
+    { how: 4, title: "Read the display and the units", dur: 3,
+      text: "\"OL\" means over range: on ohms, an open circuit. A number without its unit and range means nothing: 0.02 on one range is 20 mV, on another 20 V.",
+      draw(g, p) { const w = Math.min(230, g.W * 0.42);
+        meter(g, 20, 40, w, g.H - 90, ["OL", "18.0 Ω", "0.50 A"][Math.min(2, Math.floor(p * 3))], null, false);
+        g.chip(g.W * 0.56, g.H * 0.45, ["open circuit", "a healthy lamp", "current in the break"][Math.min(2, Math.floor(p * 3))], { tone: "s3", align: "left" }); } },
+    { how: 5, title: "Does the answer make sense?", dur: 3.5,
+      text: "A reading that surprises you usually means the meter is in the wrong personality. For a safety decision, use a two-pole indicator and prove it before and after.",
+      draw(g, p) { g.chip(g.W * 0.5, g.H * 0.35, "0.0 V on a conductor you expected to be live?", { tone: "s4", alpha: g.seg(p, 0, 0.4) });
+        g.chip(g.W * 0.5, g.H * 0.55, "check the range, the jack and the battery", { tone: "s2", alpha: g.seg(p, 0.3, 0.7) });
+        g.chip(g.W * 0.5, g.H * 0.75, "and never call it dead on a multimeter alone", { tone: "s8", alpha: g.seg(p, 0.6, 1) }); } },
+  ];
+  L.flow({ title: "Watch the meter change personality", steps, height: (w) => Math.max(290, Math.min(370, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

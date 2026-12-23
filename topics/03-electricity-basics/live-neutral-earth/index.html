@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live, neutral and earth</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="live-neutral-earth">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never assume from the colour.</b> Old installations use other colours, amateur work uses whatever was in the van, and a "neutral" can be live. Isolate the circuit (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>) and prove every conductor dead with a two-pole tester before touching it (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>Switching a lamp or an appliance off does <i>not</i> make its terminals safe. If the switch is in the wrong conductor, or the supply polarity is reversed, everything inside the fitting stays at mains voltage with the switch off.</li>
+<li>The neutral is not a safe wire. It is joined to earth back at the supply, but it carries the full load current, and if it breaks anywhere upstream it rises to full mains voltage.</li>
+<li>If you find a metal fitting with no earth connection, a green-and-yellow wire left unconnected, or wiring whose colours you cannot account for: stop and get an electrician to inspect and test the installation.</li>
+<li>Anything inside the consumer unit or panel, and any new circuit, is for a licensed electrician; in many countries it is also a legal requirement.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A home circuit is a loop with three wires, and only two of them carry the working current. The <b>line</b> (the one people call "live") is held at mains voltage above the ground you stand on, so it is the dangerous one. The <b>neutral</b> is the return: joined to earth back at the supply transformer, so it normally sits close to the ground's voltage, but carrying every bit of the current that the line delivers. The <b>earth</b> (ground) normally carries nothing at all; it is a spare path, bolted to all the exposed metal, that exists only so that a fault has somewhere to go &mdash; and goes there so hard that the breaker trips. That is why switches and fuses belong in the line: opening the line separates the appliance from the dangerous conductor, while opening the neutral leaves everything inside it still connected to mains voltage.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The supply holds the line at mains voltage with respect to earth, and holds the neutral at earth voltage by joining the two together at the source.</li>
+    <li>Current flows out along the line, through the appliance and back along the neutral &mdash; the same current in both.</li>
+    <li>A switch or fuse is put in the line, so that opening it leaves nothing inside the appliance connected to the dangerous conductor.</li>
+    <li>The earth conductor is connected to every piece of exposed metal, and carries nothing while all is well.</li>
+    <li>If a line conductor touches that metal, the earth gives the fault a low-resistance path back to the source, so a very large current flows and the breaker or fuse opens in a fraction of a second.</li>
+    <li>Get the colours or the polarity wrong and all of this quietly inverts: the switch opens the neutral, the fitting stays live, and nothing looks any different.</li>
+  </ol>
+</div>
+<h2>The three conductors, and what each one does</h2>
+<ul>
+<li><b>Line (live, hot, phase).</b> Carries the supply voltage with respect to earth: 230 V in the UK, Europe and Australia; 120 V in North America (two lines 240 V apart for large appliances). Touching it while in contact with earth is what kills people. Switches, fuses and the single poles of breakers go here.</li>
+<li><b>Neutral.</b> The return conductor, bonded to earth at the supply transformer or at the service. It normally sits within a few volts of earth, but it carries the whole current, and a break in it upstream of your appliance puts the full supply voltage on it. Treat it as live until proved dead.</li>
+<li><b>Earth (protective conductor, ground).</b> No current in normal use. It bonds exposed metalwork together and to the supply's earth, so that any fault to metal becomes a short circuit that the protective device clears, and so that two metal things you can touch at once are never at different voltages.</li>
+</ul>
+<h2>Recognising them: colours, old and new</h2>
+<ul>
+<li><b>UK and Europe, from 2004&ndash;2006:</b> line <b>brown</b>, neutral <b>blue</b>, protective conductor <b>green-and-yellow</b>. Three-phase lines are brown, black and grey. The change came with Amendment 2 to BS 7671:2001; installations started after 31 March 2006 had to use the harmonised colours, and a warning notice is required at the board where old and new colours are both present.</li>
+<li><b>UK, before that:</b> line <b>red</b>, neutral <b>black</b>, earth green (or, in twin-and-earth cable, a bare conductor you sleeve in green-and-yellow at the ends). Three-phase was red, yellow and blue with a black neutral &mdash; note that <b>black and blue mean opposite things</b> in the old and new systems, which is exactly why mixed installations are dangerous.</li>
+<li><b>USA and Canada:</b> the grounded (neutral) conductor is <b>white or grey</b>, or has three white or grey stripes (NEC 200.6); the equipment grounding conductor is <b>green, green with a yellow stripe, or bare</b> (NEC 250.119); the ungrounded (hot) conductors are any other colour, in practice black, red or blue. Green may never be used for anything else.</li>
+<li><b>Flexible cords, worldwide:</b> brown, blue and green-and-yellow &mdash; this did not change, which is why old UK fixed wiring (red/black) and the flex of an appliance did not match for decades.</li>
+</ul>
+<div class="callout"><b>Pitfall</b>A white or grey conductor in the US, and a blue one in older UK three-phase work, may have been <i>re-identified</i> as a line conductor with tape or a sleeve at both ends. In UK lighting, the old black (or new blue) "switch wire" coming back from the switch is a line conductor and should carry brown sleeving &mdash; it very often does not. The colour tells you someone's intention, not the truth.</div>
+<h2>Why the switch goes in the line</h2>
+<p>If the switch opens the line, then with the switch off nothing inside the lamp or appliance is connected to the dangerous conductor: the lamp contacts sit at the neutral's voltage, close to zero. If the switch opens the neutral instead, the line reaches the appliance all the time; with the switch "off" every contact inside it is at mains voltage, through the lamp filament or the heating element. The lamp is dark and the thing is as lethal as ever.</p>
+<p>Both codes say so. NEC 404.2(B) states that switches and circuit breakers shall not disconnect the grounded conductor, unless they disconnect all conductors of the circuit at the same time. BS 7671 requires single-pole switching devices and protective devices to be connected in the line conductor only. The same reasoning puts the fuse in the line: a fuse in the neutral would blow and leave the appliance still connected to mains voltage, with no obvious sign.</p>
+<h2>Reversed polarity, and what it does</h2>
+<p>Reversed polarity means line and neutral have been swapped somewhere: at a socket, in a plug, in a junction box, or at the board. Nothing stops working. A lamp still lights, a heater still heats. But:</p>
+<ul>
+<li>Every single-pole switch in the installation now opens the neutral instead of the line, so everything downstream stays live when switched off.</li>
+<li>In an Edison screw lamp holder, the outer screw shell &mdash; the part your fingers touch when changing a bulb &mdash; becomes the live part instead of the recessed centre contact.</li>
+<li>A fuse in a plug now protects nothing: the line reaches the appliance by the unfused route.</li>
+<li>A plug-in socket tester can detect it at a socket, but it cannot see a reversal further along, and on a circuit with no earth it cannot tell you much at all. Only testing at the work point tells you what you are holding.</li>
+</ul>
+<h2>Why the earth has to be a good one</h2>
+<p>An earth that is connected but high-resistance is almost as bad as none at all, because the whole point is to make the fault current big enough to operate the protective device quickly:</p>
+$$ I_{\mathrm{f}} = \frac{U_{0}}{Z_{\mathrm{s}}} $$
+<span class="fx"><b>In words:</b> a line-to-earth fault is just Ohm's law again. The supply voltage divided by the resistance of the whole loop &mdash; out along the line, through the fault, back along the protective conductor and through the supply's earth &mdash; gives the current that flows. The smaller that loop impedance, the bigger the current and the faster the breaker opens. A type B circuit breaker to BS EN 60898 trips magnetically (in about 0.1 s) somewhere between three and five times its rated current, so a 32 A type B breaker needs at least 160 A of fault current, which on a 230 V supply means a loop impedance below about 1.4 Ω.<span class="sym">$I_{\mathrm{f}}$ — earth fault current (A); $U_{0}$ — line voltage to earth (V, 230 or 120); $Z_{\mathrm{s}}$ — earth fault loop impedance (Ω)</span></span>
+<p>Where the loop impedance cannot be made low enough &mdash; or where there is no earth at all &mdash; the answer is residual-current protection, which watches for current going astray rather than relying on a big fault current. That is also why an RCD or GFCI protects you on a circuit with no earth, while a plain breaker does not.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>No earth at the fitting.</b> Common in UK lighting circuits wired before the mid-1960s, and in US two-wire wiring before grounding was required: a metal light fitting or a metal-bodied appliance has nothing to take a fault away.</li>
+<li><b>Borrowed or shared neutrals</b>, where another circuit's current returns through "your" neutral, so it is live even when your breaker is off.</li>
+<li><b>Earth used as a neutral</b> (or neutral and earth joined at a socket) &mdash; an old bodge that puts load current on the protective conductor and the whole fitting at a few volts above earth, or far worse if a connection fails.</li>
+<li><b>Re-identified cores that were never re-identified</b>: a blue or black conductor used as a line without sleeving.</li>
+<li><b>Lost neutral</b> on the supply side: the neutral breaks somewhere, and the appliances of one phase push its voltage up towards the line voltage. This is a supply fault &mdash; call the distribution network operator's emergency line.</li>
+</ul>
+<h2>Diagnose: find out what you actually have</h2>
+<ol>
+<li>Switch off and lock off the circuit, then prove dead at the point you will work: line&ndash;neutral, line&ndash;earth and neutral&ndash;earth, with a two-pole tester you prove before and after. Any reading at all means stop.</li>
+<li>Count the cores and identify each one by where it goes, not by its colour: trace it, or ask an electrician to test continuity on a dead circuit.</li>
+<li>At a socket, a plug-in socket tester shows missing earth and the common wiring errors in a few seconds &mdash; useful as a first look, never as a proof.</li>
+<li>Look at the age of the installation: rubber or cloth insulation, a wooden fuse board, round-pin sockets or no earth at the lights mean the whole installation needs inspection, not a repair.</li>
+<li>If a metal fitting has no earth core available, do not fit a metal fitting: either have the circuit rewired or fit a double-insulated (class II) fitting marked with the double-square symbol.</li>
+</ol>
+<h2>Fix it: replacing a ceiling rose or light fitting (owner level)</h2>
+<p>You need: the circuit isolated and locked off, a two-pole voltage indicator and its proving unit, a screwdriver, brown and blue sleeving, green-and-yellow sleeving, and a phone with a camera.</p>
+<ol>
+<li>Switch off at the breaker or fuse for the lighting circuit, lock or tag it off and keep the key with you.</li>
+<li>At the fitting, remove the cover without touching the conductors, and prove every pair dead with the tester, proved before and after on a known source.</li>
+<li><b>Photograph the connections before you undo anything</b>, from two angles. A ceiling rose with a loop-in arrangement has permanent lines, neutrals and a switch wire in its terminals, and they are not interchangeable.</li>
+<li>Identify the switch wire: the conductor that goes down to the switch and comes back to the lamp. In old wiring it is black or blue; sleeve it brown so the next person knows.</li>
+<li>Connect the new fitting core for core, earth included, with no bare conductor showing outside the terminal and no copper strands left out.</li>
+<li>If the new fitting is metal and there is no earth core, stop and call an electrician.</li>
+<li>Close up, restore the supply, and check that the switch controls the lamp and that nothing trips. If you can, have the circuit tested.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>No earth at a metal fitting, an earth that looks corroded or undersized, or a protective conductor you find disconnected.</li>
+<li>Any sign of reversed polarity, a borrowed neutral, or a neutral that shows voltage to earth.</li>
+<li>Rubber, lead or cloth-insulated wiring, a fuse board with rewirable fuses and no RCD, or anything you cannot identify.</li>
+<li>Any work inside the consumer unit or panel, any new circuit, and any work that your country's rules make notifiable or licence-only.</li>
+<li>A suspected lost neutral on the supply (lights going bright and dim across the house): call the network operator's emergency number, not an electrician.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> BS 7671 colours as above; most homes are TN-C-S (PME), where the supply's neutral and earth are combined up to the service head. In England, new circuits and consumer unit work are notifiable under Part P. Supply emergency (lost neutral, damaged service): 105 in England, Scotland and Wales.</li>
+<li><b>Continental Europe:</b> the same harmonised colours under IEC 60364 and the national rules; older installations in many countries have no protective conductor on lighting or on older socket circuits.</li>
+<li><b>USA and Canada:</b> NEC/CEC colours as above; a 120/240 V split-phase service means a device can see 120 V from either hot to neutral and 240 V between the two hots. Grounding-type receptacles have been required for decades, but older two-wire circuits may legally be replaced with GFCI protection marked "No Equipment Ground".</li>
+<li><b>Australia and New Zealand:</b> AS/NZS 3000 colours follow the harmonised scheme (brown/blue/green-yellow, with older red/black/green still in service), and fixed wiring work is restricted to licensed electricians.</li>
+</ul>
+<p><b>About the model.</b> The lab shows one lamp fitting on one circuit, with ideal conductors: the supply is a perfect source, the neutral is exactly at earth voltage at the source, and the lamp is a plain resistance. It shows the steady voltage of each part relative to earth, so you can see which parts can shock you; it does not model fault currents, cable impedance or what an RCD would do. "No earth" means the fitting's metal has no protective conductor, as in much pre-1966 UK lighting.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave everything correct (switch in the line, polarity correct) and switch the lamp off: both lamp contacts drop to 0 V, nothing in the fitting is live, and the verdict is "safe to work on once proved dead".</li>
+<li>Now move the switch into the neutral and switch off again: the lamp goes dark, but both lamp contacts and the switch wire sit at 230 V — three live parts, two of which you touch while changing the bulb.</li>
+<li>Put the switch back in the line and choose "supply polarity reversed": exactly the same danger returns, with the wiring looking perfectly correct from the outside.</li>
+<li>With the switch in the neutral <i>and</i> the polarity reversed, everything is safe again &mdash; two faults cancelling. Nothing you can see tells you which of these four situations you are in: only a tester does.</li>
+<li>Switch to the US colours and 120 V: the colours and the voltage change, the physics does not. Then select "no earth at the fitting" and make the lamp faulty: the metal body goes to full mains voltage and stays there, waiting for a hand.</li>
+</ul></div>
+<div class="refs">References: BS 7671 Requirements for Electrical Installations (IET Wiring Regulations), harmonised cable core colours (Amendment 2 to BS 7671:2001) and requirements for switching devices; IET, "Harmonised cable core colours and alphanumeric marking" guidance; NFPA 70 National Electrical Code, 200.6 (identification of grounded conductors), 250.119 (identification of equipment grounding conductors), 404.2(B) (switches and the grounded conductor), 406.4(D) (replacing non-grounding receptacles); BS EN 60898-1, circuit breakers for household use (type B, C and D tripping ranges); IEC 60364, Low-voltage electrical installations; AS/NZS 3000, Wiring Rules; Energy Networks Association, the 105 power cut and emergency number.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const REG = {
+  uk: { V: 230, line: "brown", neutral: "blue", earth: "green-and-yellow", names: ["line", "neutral", "earth"], old: ["red", "black", "green"] },
+  us: { V: 120, line: "black", neutral: "white", earth: "green or bare", names: ["hot", "neutral", "ground"], old: ["black", "white", "none (two-wire)"] },
+};
+const ui = L.controls("#ctl", {
+  reg: { type: "select", label: "where", options: { uk: "UK / Europe, 230 V", us: "USA / Canada, 120 V" }, value: "uk" },
+  sw: { type: "select", label: "the switch is wired in the", options: { line: "line (correct)", neut: "neutral (wrong)" }, value: "line" },
+  pol: { type: "select", label: "supply polarity", options: { ok: "correct", rev: "reversed (line and neutral swapped)" }, value: "ok" },
+  on: { type: "check", label: "switch closed (lamp on)", value: false },
+  fault: { type: "select", label: "the fitting", options: { ok: "sound, earthed", noe: "sound, no earth (old wiring)", fe: "faulty: line touching the metal, earthed", fn: "faulty: line touching the metal, no earth" }, value: "ok" },
+  btns: { type: "buttons", items: [{ label: "▶ Try the four wirings", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => draw());
+
+// Potentials relative to earth. The installation's "line" core is at V unless the polarity is reversed.
+function model() {
+  const R = REG[ui.v.reg], V = R.V, rev = ui.v.pol === "rev";
+  const vLineCore = rev ? 0 : V, vNeutCore = rev ? V : 0;   // what the two cores really sit at
+  const swInLine = ui.v.sw === "line", closed = ui.v.on;
+  // the lamp sits between the two cores; one side goes through the switch
+  const switched = swInLine ? vLineCore : vNeutCore;        // the core the switch is in
+  const direct = swInLine ? vNeutCore : vLineCore;          // the core wired straight to the lamp
+  // with the switch open the lamp's filament ties both of its contacts to the direct core
+  const vA = closed ? switched : direct;                    // lamp contact on the switched side
+  const vB = direct;                                        // lamp contact on the direct side
+  const vSwitchWire = closed ? switched : direct;           // the wire between switch and lamp
+  const earthed = ui.v.fault === "ok" || ui.v.fault === "fe";
+  const faulty = ui.v.fault === "fe" || ui.v.fault === "fn";
+  // a fault to the metal body: with an earth it is cleared (body at 0 V, breaker trips); without, the body follows the line
+  const vBody = !faulty ? 0 : earthed ? 0 : V;   // with an earth the fault is cleared; without one the body follows the line
+  const parts = [["lamp contact A", vA], ["lamp contact B", vB], ["switch wire", vSwitchWire], ["metal body", vBody]];
+  const liveParts = parts.filter(([, v]) => v > 1);
+  return { R, V, vLineCore, vNeutCore, vA, vB, vSwitchWire, vBody, earthed, faulty, parts, liveParts, closed, swInLine, rev,
+    tripped: faulty && earthed };
+}
+function verdict(m) {
+  if (m.faulty && !m.earthed) return ["the metal body is at " + m.V + " V and nothing will trip: lethal", "s8"];
+  if (m.faulty && m.earthed) return ["fault to earth: large current, the breaker trips and the body stays at 0 V", "s3"];
+  if (m.closed) return ["lamp on: the live parts are live, as expected", "s4"];
+  if (m.liveParts.length) return ["switched OFF, but " + m.liveParts.length + " parts are still at " + m.V + " V", "s8"];
+  return ["switched off and nothing inside is live — still prove dead before touching", "s3"];
+}
+
+const P = new L.Plot("#c", { height: 300, xlim: [0, 100], ylim: [14, 60], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const P2 = new L.Plot("#c2", { height: 150, xlim: [0, 100], ylim: [0, 30], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const vcol = (v) => L.col(v > 1 ? "s8" : "s3");
+
+function draw() {
+  const m = model(), R = m.R;
+  P.clear();
+  // ---- supply end ----
+  P.text("supply", 9, 57, { size: 11.5, align: "center", weight: 700, color: L.col("ink") });
+  const rows = [[46, m.vLineCore, "core marked " + R.line], [34, m.vNeutCore, "core marked " + R.neutral], [22, 0, "core " + R.earth]];
+  rows.forEach(([y, v, lab]) => {
+    P.line([3, 17], [y, y], { color: vcol(v), width: 3 });
+    P.text(lab, 3, y + 2.2, { size: 10, align: "left", color: L.col("ink2") });
+    P.text(L.fmt(v, 0) + " V", 3, y - 4.2, { size: 11, align: "left", weight: 700, color: vcol(v) });
+  });
+  if (m.rev) P.text("polarity REVERSED: the two cores are swapped", 3, 16, { size: 10.5, align: "left", color: L.col("s8"), weight: 700 });
+  // ---- the switch ----
+  const sy = m.swInLine ? 46 : 34;
+  P.line([17, 34], [sy, sy], { color: vcol(m.swInLine ? m.vLineCore : m.vNeutCore), width: 3 });
+  P.text("switch", 38, sy + 10.5, { size: 11, align: "center", weight: 700, color: L.col("ink") });
+  P.text(m.closed ? "closed" : "OPEN", 38, sy + 6.5, { size: 10.5, align: "center", color: L.col(m.closed ? "s4" : "ink2") });
+  P.dot(34, sy, { r: 3, color: L.col("ink2") }); P.dot(42, sy, { r: 3, color: L.col("ink2") });
+  if (m.closed) P.line([34, 42], [sy, sy], { color: vcol(m.swInLine ? m.vLineCore : m.vNeutCore), width: 3 });
+  else P.line([34, 41], [sy, sy + 5], { color: L.col("ink2"), width: 2 });
+  P.text("in the " + (m.swInLine ? "line" : "NEUTRAL") + " conductor", 38, sy - 6, { size: 10, align: "center", color: L.col(m.swInLine ? "ink2" : "s8") });
+  // the other core runs straight through
+  const oy = m.swInLine ? 34 : 46;
+  P.line([17, 62], [oy, oy], { color: vcol(m.swInLine ? m.vNeutCore : m.vLineCore), width: 3 });
+  P.line([42, 62], [sy, sy], { color: vcol(m.vSwitchWire), width: 3 });
+  P.line([17, 62], [22, 22], { color: L.col(m.earthed ? "s3" : "ink2"), width: 3, dash: m.earthed ? null : [4, 4] });
+  if (!m.earthed) P.text("no earth at the fitting", 40, 23.5, { size: 10.5, align: "center", color: L.col("s8") });
+  // ---- the fitting ----
+  P.rect(62, 16, 96, 52, { fill: L.col(m.faulty && !m.earthed ? "s8" : "neutral"), alpha: m.faulty && !m.earthed ? 0.2 : 0.45, stroke: L.col("ink2"), width: 1.5 });
+  P.text("the lamp fitting", 79, 54, { size: 11.5, align: "center", weight: 700, color: L.col("ink") });
+  P.text("metal body " + L.fmt(m.vBody, 0) + " V", 79, 19, { size: 11, align: "center", weight: 700, color: vcol(m.vBody) });
+  P.dot(66, 46, { r: 4.5, color: vcol(m.vA) }); P.text("contact A  " + L.fmt(m.vA, 0) + " V", 69, 45.5, { size: 10.5, align: "left", color: vcol(m.vA) });
+  P.dot(66, 34, { r: 4.5, color: vcol(m.vB) }); P.text("contact B  " + L.fmt(m.vB, 0) + " V", 69, 33.5, { size: 10.5, align: "left", color: vcol(m.vB) });
+  P.line([66, 66], [34, 46], { color: L.col(m.closed && !m.faulty ? "s4" : "ink2"), width: m.closed ? 3.5 : 2 });
+  P.text(m.closed && m.vA !== m.vB ? "lamp lit" : "lamp dark", 68.5, 40, { size: 10, align: "left", color: L.col("ink2") });
+  if (m.faulty) { P.line([66, 79], [40, 24], { color: L.col("s8"), width: 2, dash: [3, 3] }); P.text("fault", 73, 29, { size: 10, align: "center", color: L.col("s8") }); }
+  // ---- verdict ----
+  const [txt, tone] = verdict(m);
+  P2.clear();
+  P2.rect(2, 14, 98, 28, { fill: L.col(tone), alpha: 0.15, stroke: L.col(tone), width: 1.5 });
+  P2.text(txt, 5, 20, { size: 12, align: "left", weight: 700, color: L.col(tone) });
+  // colour key for the region
+  P2.text("colours here: line " + R.line + " · neutral " + R.neutral + " · earth " + R.earth, 5, 8.5, { size: 11, align: "left", color: L.col("ink2") });
+  P2.text("older: " + R.old.join(" · "), 5, 3.5, { size: 10.5, align: "left", color: L.col("ink2") });
+  L.readout("#ro", {
+    "live parts you could touch": m.liveParts.length,
+    "contact A": L.fmt(m.vA, 0) + " V", "contact B": L.fmt(m.vB, 0) + " V", "metal body": L.fmt(m.vBody, 0) + " V",
+    "protection": m.tripped ? "breaker trips" : m.faulty ? "nothing trips" : "—",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "at mains voltage", color: L.col("s8"), kind: "line" }, { label: "at 0 V", color: L.col("s3"), kind: "line" }, { label: "no earth", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "safe", color: L.col("s3"), kind: "box" }, { label: "working normally", color: L.col("s4"), kind: "box" }, { label: "dangerous", color: L.col("s8"), kind: "box" }]);
+const SEQ = [["line", "ok"], ["neut", "ok"], ["line", "rev"], ["neut", "rev"]];
+let step = 0, acc = 0;
+const loop = L.loop((dt) => {
+  acc += dt; if (acc < 1.6) return true;
+  acc = 0; step = (step + 1) % SEQ.length;
+  ui.set("sw", SEQ[step][0], false); ui.set("pol", SEQ[step][1], false); ui.set("on", false, false); draw();
+  return step !== 0;
+});
+L.playButton(ui.els.play, loop, ["▶ Try the four wirings", "⏸ Pause"]);
+function init() { step = 0; acc = 0; ui.set("sw", "line", false); ui.set("pol", "ok", false); ui.set("on", false, false); ui.set("fault", "ok", false); }
+
+// ---- mechanism flow --------------------------------------------------------
+(() => {
+  const V = 230;
+  const scene = (g, opts) => {
+    const y1 = g.H * 0.30, y2 = g.H * 0.50, y3 = g.H * 0.70, xL = g.W * 0.10, xR = g.W * 0.78;
+    g.box(xL - 60, y1 - 26, 58, 94, { tone: "s4", text: "supply", size: 11 });
+    const colr = (v) => (v > 1 ? "s8" : "s3");
+    g.line([[xL, y1], [opts.swOpen && opts.swRow === 1 ? g.W * 0.44 : xR, y1]], { color: g.c(colr(opts.v1)), lw: 3 });
+    g.line([[xL, y2], [opts.swOpen && opts.swRow === 2 ? g.W * 0.44 : xR, y2]], { color: g.c(colr(opts.v2)), lw: 3 });
+    if (opts.swOpen) { const yy = opts.swRow === 1 ? y1 : y2; g.line([[g.W * 0.50, yy], [xR, yy]], { color: g.c(colr(opts.vAfter)), lw: 3 }); g.text(g.W * 0.47, yy - 14, "switch open", { size: 10.5, align: "center", color: "ink2" }); }
+    g.line([[xL, y3], [xR, y3]], { color: g.c(opts.earth === false ? "ink2" : "s3"), lw: 3, dash: opts.earth === false ? [5, 4] : null });
+    g.text(xL + 8, y1 - 10, "line " + opts.v1 + " V", { size: 10.5, color: colr(opts.v1) });
+    g.text(xL + 8, y2 - 10, "neutral " + opts.v2 + " V", { size: 10.5, color: colr(opts.v2) });
+    g.text(xL + 8, y3 - 10, opts.earth === false ? "no earth" : "earth 0 V", { size: 10.5, color: opts.earth === false ? "ink2" : "s3" });
+    g.box(xR, y1 - 26, 86, 94, { tone: opts.bodyLive ? "s8" : null, text: "lamp", sub: opts.sub || (opts.lit ? "lit" : "dark"), glow: opts.bodyLive ? 1 : 0, size: 11 });
+    return { y1, y2, y3, xL, xR };
+  };
+  const steps = [
+    { how: 0, title: "Line above earth, neutral at earth", dur: 3.5,
+      text: "The supply holds the line 230 V above the earth you stand on, and ties the neutral to earth at the source. That is the whole asymmetry: one of the two working conductors is dangerous and the other is not.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: false, swOpen: false });
+        g.chip(g.W * 0.45, g.H * 0.86, "the difference between them is what does the work", { tone: "ink2", alpha: g.seg(p, 0.3, 1) }); } },
+    { how: 1, title: "Current out and back", dur: 3.5,
+      text: "Switch on and the same current leaves along the line and returns along the neutral. The earth conductor carries nothing at all.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: true, swOpen: false });
+        for (let i = 0; i < 10; i++) { const u = (i / 10 + p) % 1;
+          g.dot(s.xL + (s.xR - s.xL) * u, s.y1, 5, { tone: "s8" });
+          g.dot(s.xR - (s.xR - s.xL) * u, s.y2, 5, { tone: "s3" }); } } },
+    { how: 2, title: "The switch goes in the line", dur: 4,
+      text: "Open the switch in the line and the lamp's contacts fall back to the neutral's voltage through the filament: 0 V. Nothing inside the fitting is live.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: false, swOpen: true, swRow: 1, vAfter: 0 });
+        g.chip(g.W * 0.45, g.H * 0.86, "both lamp contacts: 0 V", { tone: "s3", alpha: g.seg(p, 0.2, 0.7) }); } },
+    { how: 3, title: "The earth bonds the metal", dur: 3.5,
+      text: "The protective conductor is bolted to every piece of exposed metal. In normal use it is an idle wire; its job starts only when something goes wrong.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: true, swOpen: false });
+        g.arrow(s.xR + 40, s.y1 + 70, s.xR + 40, s.y3, { p, color: "s3", lw: 2.5 });
+        g.text(g.W - 6, s.y3 + 16, "metal body bonded to earth", { size: 10.5, align: "right", color: "s3" }); } },
+    { how: 4, title: "A fault finds the earth", dur: 4.5,
+      text: "If the line touches the metal body, the earth gives it a path of a fraction of an ohm back to the source. Hundreds of amps flow, so the breaker opens in about a tenth of a second and the body never gets above a few volts.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: false, swOpen: false });
+        const path = [[s.xR + 20, s.y1], [s.xR + 20, s.y3], [s.xL, s.y3]];
+        for (let i = 0; i < 12; i++) { const q = g.along(path, (i / 12 + p * 2) % 1); g.dot(q[0], q[1], 5, { tone: "s8" }); }
+        g.chip(g.W * 0.45, g.H * 0.86, p > 0.6 ? "breaker tripped: body back to 0 V" : "fault current: hundreds of amps", { tone: p > 0.6 ? "s3" : "s8" }); } },
+    { how: 5, title: "Get it wrong and it all inverts", dur: 4.5,
+      text: "Put the switch in the neutral, or swap line and neutral anywhere upstream, and the switch now opens the return. The lamp is dark and every contact inside it is still at 230 V. Nothing you can see has changed.",
+      draw(g, p) { const s = scene(g, { v1: V, v2: 0, lit: false, swOpen: true, swRow: 2, vAfter: V, sub: "dark, live inside", bodyLive: g.seg(p, 0.35, 1) > 0.3 });
+        g.chip(g.W * 0.45, g.H * 0.86, "switched OFF, contacts at 230 V", { tone: "s8", alpha: g.seg(p, 0.3, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch the three conductors do their jobs", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+init(); draw();
+</script>
+</body></html>

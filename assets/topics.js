@@ -53,6 +53,21 @@ window.TOPICS = [
   { slug: "gas-leak", cat: "safety", year: null, title: "If you smell gas",
     who: "", paper: "",
     blurb: "Why gas smells, how a leak builds up toward the explosive range, and what to do: no switches or flames, open windows, turn off at the meter if safe, get out and call from outside." },
+  { slug: "carbon-monoxide", cat: "safety", year: null, title: "Carbon monoxide: the poison you cannot smell",
+    who: "", paper: "",
+    blurb: "Starved of air, a flame makes carbon monoxide instead of carbon dioxide; it sticks to your blood 245 times harder than oxygen, and only an alarm tells you it is there." },
+  { slug: "multimeter", cat: "tools", year: null, title: "The multimeter",
+    who: "Donald Macadie's AVO meter (1923)", paper: "",
+    blurb: "One dial, three jobs: volts across a thing, ohms with the power off, amps through a break — and one mistake that turns the meter into a fuse." },
+  { slug: "ohms-law", cat: "elec", year: null, title: "Voltage, current and resistance",
+    who: "Georg Simon Ohm (1827)", paper: "Die galvanische Kette, mathematisch bearbeitet (1827)",
+    blurb: "Voltage pushes, resistance holds back, current is what gets through — and wherever current meets resistance, something gets hot." },
+  { slug: "live-neutral-earth", cat: "elec", year: null, title: "Live, neutral and earth",
+    who: "", paper: "",
+    blurb: "Three wires with three different jobs — and the colours only tell you what somebody intended, which is why you test instead of assuming." },
+  { slug: "when-to-call-a-pro", cat: "safety", year: null, title: "When to call a professional",
+    who: "", paper: "",
+    blurb: "Four questions decide every job: is it legally restricted, does it need a permit, can it hurt you today, and would a mistake stay hidden until it becomes a fire or a flood." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

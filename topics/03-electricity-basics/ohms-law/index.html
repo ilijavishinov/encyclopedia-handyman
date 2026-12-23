@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltage, current and resistance</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ohms-law">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Everything on this page is about understanding a circuit, not about working on one. Mains electricity kills: 230 V in the UK, Europe, Australia and most of the world, 120 V in North America, and both are lethal.</li>
+<li>Before touching any fixed wiring, switch the circuit off at the breaker or fuse and lock it off (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>), then prove it dead at the work point with a two-pole tester you prove before and after (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>Never measure current by putting a meter across a live supply, and never guess a fuse rating "to stop it blowing": the fuse protects the cable, not the appliance.</li>
+<li>Anything inside the consumer unit or panel, any new circuit, and any wiring you do not understand: stop and call a licensed electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Picture water in a pipe. A tank high above pushes: that height is the voltage. A narrow, rough pipe holds the flow back: that is the resistance. What actually gets through each second is the flow: the current. Raise the tank and more flows; narrow the pipe and less flows. The rule Georg Ohm found in 1827 is exactly that proportion, and almost everything that goes wrong in a home's wiring is one of its consequences: a cable too thin for the job, a joint that has worked loose, a lead that is too long, an appliance drawing more than the circuit was built for.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The supply holds a fixed voltage between its two wires: 230 V, 120 V or the 12 V of a battery. That is the push.</li>
+    <li>The load's resistance decides how much current that push can drive through it: current equals voltage divided by resistance.</li>
+    <li>The same current flows right around the loop: through the cable, through every joint, through the load and back.</li>
+    <li>Wherever current meets resistance, electrical energy turns into heat, as the current squared times that resistance. The heater is meant to get hot; the cable and the joints are not.</li>
+    <li>If the current is more than the cable can carry, the fuse or breaker opens the loop first, before the cable itself gets hot enough to start a fire.</li>
+  </ol>
+</div>
+<h2>Ohm (1827), and why it still matters</h2>
+<p>Georg Simon Ohm measured the current through wires of different lengths and thicknesses and found that it was simply proportional to the driving voltage and inversely proportional to a property of the wire that he called resistance. His countrymen ignored the work for years; today it is the first line of every circuit calculation.</p>
+$$ I = \frac{V}{R} $$
+<span class="fx"><b>In words:</b> the current is the push divided by what holds it back. Double the voltage and twice as much current flows; double the resistance and half as much flows. Rearranged, it also says what a given current costs you in voltage: $V = I R$.<span class="sym">$I$ — current in amperes (A); $V$ — voltage in volts (V); $R$ — resistance in ohms (Ω)</span></span>
+<p>Resistance is a property of the thing, not of the electricity. For a wire it grows with length and falls with cross-section: a 1.5 mm² copper cable has about 0.0121 Ω per metre of conductor at 20 °C, so a 25 m extension lead has about 0.6 Ω in its two conductors together. A loose or corroded terminal can have more resistance than metres of cable.</p>
+$$ P = V I = I^{2} R $$
+<span class="fx"><b>In words:</b> the power turned into heat is the push times the flow. Written the second way it says something more useful: because the current is squared, twice the current makes four times the heating in the same wire or joint. That is why an overloaded extension reel, a loose terminal screw or an undersized cable gets hot, while the same cable carrying half the current stays cool.<span class="sym">$P$ — power in watts (W), one watt being one joule per second</span></span>
+<p>Two appliances of the same power need very different currents depending on the supply. A 2.6 kW kettle on 230 V draws about 11 A; the same 2.6 kW on 120 V would need about 22 A, which is why North American kettles are usually smaller and slower, and why big appliances there get their own 240 V split-phase circuit.</p>
+<h2>Where the water analogy helps, and where it breaks</h2>
+<ul>
+<li><b>It helps:</b> voltage as pressure (a difference between two points, never an absolute at one point); current as flow (the same all the way round a single loop); resistance as a narrow pipe; a burst pipe as a short circuit; a closed tap as an open circuit.</li>
+<li><b>It breaks</b> because water can spill out of a broken pipe on its own, but current only flows in a complete loop: electricity "leaking" to earth is still a loop, through the earth and back to the supply transformer. That is what an RCD or GFCI detects.</li>
+<li><b>It breaks</b> for alternating current: the mains reverses 50 or 60 times a second, so the charges only jog back and forth. The energy still travels; the electrons barely do.</li>
+<li><b>It breaks</b> for most real loads: Ohm's law holds for metals at a steady temperature, but a filament lamp's resistance rises several times over as it heats, a motor draws a large current until it starts turning, and electronic power supplies draw current in short pulses.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Too much current.</b> Too many appliances on one circuit or one extension lead: the cable warms up, the breaker trips, or (if the protection is wrong) the cable cooks inside a wall or a coiled reel.</li>
+<li><b>Resistance where it should not be.</b> A loose terminal, a corroded joint or a crushed cable adds a few ohms in series with the load. The appliance works, more or less, but that joint now has the whole current going through it and makes heat at $I^{2}R$: the classic cause of scorched sockets and burnt-out junction boxes.</li>
+<li><b>Voltage drop.</b> On a long run or a thin cable, the voltage left at the far end is lower than at the board. Lights dim when the kettle starts, motors run hot, and the installation may fail its design limits (BS 7671 asks for no more than 3% drop for lighting and 5% for other uses on a supply from the public network).</li>
+<li><b>A short circuit.</b> Line touching neutral or earth means almost no resistance, so the current is enormous and the protective device must open in a fraction of a second.</li>
+</ul>
+<h2>Diagnose: what to measure, and where</h2>
+<ol>
+<li><b>Voltage is measured across</b> a thing: both probes, one on each side, with the circuit live. A reading close to the supply voltage across a switch means the switch is open; close to zero means it is closed.</li>
+<li><b>Current is measured through</b> a circuit: the meter goes in series, or better, you use a clamp meter around one conductor. Never put a meter on its current range across a live supply.</li>
+<li><b>Resistance is measured with the power off</b> and the part disconnected, or the reading means nothing. A heating element of a 2.6 kW kettle should read about 20 Ω; an open-circuit element reads infinite; a flex with a broken core reads infinite on one conductor.</li>
+<li><b>Suspect a bad joint</b> when a socket, plug or fitting is warm, discoloured or smells of hot plastic. The way to find it is to measure the voltage across the suspect joint while the load is running: a healthy joint drops a few millivolts, a bad one drops volts.</li>
+</ol>
+<p>How to use the meter itself, and the safety ratings it must carry, are on <a href="../../02-tools-measuring/multimeter/index.html">The multimeter</a>.</p>
+<h2>Fix it: matching loads to circuits</h2>
+<p>The owner-level job here is arithmetic, not wiring: work out what you are asking a circuit to carry. You need the appliance rating plates and the rating printed on the extension lead or socket.</p>
+<ol>
+<li>Read the power in watts from each appliance's rating plate (or the current in amps, if that is what it gives).</li>
+<li>Divide the total watts by your supply voltage to get the current: 3000 W on 230 V is 13 A; 1800 W on 120 V is 15 A.</li>
+<li>Compare with what the lead or circuit is rated for. A UK 13 A plug and a 13 A extension lead is the ceiling for the whole lead, not per socket. A US 15 A branch circuit should be loaded to no more than 12 A continuously (the NEC's 80% rule for continuous loads).</li>
+<li>Uncoil extension reels completely before using them at full load: coiled up, the heat cannot escape and the rating drops, often to a quarter of the uncoiled figure printed on the reel.</li>
+<li>Never run a heater, kettle, iron, washing machine or tumble dryer through a thin "daisy chain" of leads or a travel adaptor.</li>
+<li>Fit the right fuse in a UK plug: the fuse protects the flex, so use the rating the appliance manufacturer specifies (commonly 3 A up to about 700 W and 13 A above that). Never fit a larger one to stop it blowing &mdash; find out why it is blowing.</li>
+</ol>
+<h2>Ohm's law and shocks</h2>
+<p>Turn the law around and it says how much resistance it takes to keep a current small. The current that stops you letting go of a live part is in the region of 10 to 30 mA (OSHA puts the "freezing" range at 6&ndash;25 mA for women and 9&ndash;30 mA for men, with 50&ndash;150 mA causing extreme pain and possible respiratory arrest). For 230 V to drive less than 10 mA through you, the whole path &mdash; skin, body, shoes, floor &mdash; would have to be more than 23 kΩ; at 120 V, more than 12 kΩ. Dry, intact skin on a small contact can be that high. Wet skin, a firm grip on a metal part, or bare feet on a wet floor are not, which is why the same voltage that gives one person a nasty tingle kills another. Body impedance is not a fixed number: IEC 60479-1 tabulates how it falls with touch voltage, contact area and moisture. Protective devices exist because you cannot rely on it: an RCD or GFCI watches for current leaving the circuit instead of trusting your skin.</p>
+<h2>When to call a professional</h2>
+<ul>
+<li>A breaker or fuse that keeps operating, or an RCD that will not stay in: something is wrong, and a bigger fuse is never the answer.</li>
+<li>Warm, discoloured or crackling sockets, switches or plugs; a smell of hot plastic; lights that dim badly when an appliance starts.</li>
+<li>Adding circuits or sockets, anything inside the consumer unit or panel, and any work in a bathroom or outdoors.</li>
+<li>Any installation whose cable sizes, protection or earthing you cannot account for &mdash; that is a job for an inspection and test, not a guess.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Ireland (230 V, 50 Hz):</b> ring final circuits protected at 32 A, with a fuse in every BS 1363 plug sized for the appliance flex. Design limits and cable sizing come from BS 7671.</li>
+<li><b>Continental Europe and Australia (230 V, 50 Hz):</b> radial circuits, typically 16 A, no fuse in the plug; cable size and breaker are matched at the board (IEC 60364, AS/NZS 3000).</li>
+<li><b>USA and Canada (120 V, 60 Hz):</b> 15 A and 20 A branch circuits, with 240 V split-phase circuits for cookers, dryers and water heaters. Because the voltage is half, the same power needs twice the current and so thicker cable; the NEC limits continuous loads to 80% of the breaker rating.</li>
+<li><b>Japan:</b> 100 V, at 50 Hz in the east and 60 Hz in the west.</li>
+<li>Everywhere: the voltage is nominal, with a tolerance (230 V +10%/&minus;6% in much of Europe), and the real voltage at your socket moves with the load on the network.</li>
+</ul>
+<p><b>About the model.</b> The lab is a pure resistive circuit: a perfect supply, one load and one lump of "everything else" (lead plus joints), all at a fixed temperature. Real loads change their resistance as they heat, alternating current adds reactance for motors and transformers, and a real supply sags under load. The water picture scales the tank height with the voltage and the pipe bore with the square root of the conductance, so the picture of "narrower pipe, less flow" is right while the exact geometry is not a hydraulic calculation.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Set 230 V with a 20 Ω load and a negligible 0.1 Ω lead: the current is 11.4 A, the load gets 2619 W and the lead wastes 13 W. Switch the supply to 120 V without touching anything else: the current nearly halves to 5.97 A, but the load now gets only 713 W &mdash; a quarter of the heat, because power follows the voltage squared.</li>
+<li>Back at 230 V and 20 Ω, drag the lead-and-joint resistance up to 2 Ω, about what a badly loose terminal can be: the current falls to 10.5 A, but that one joint is now burning 219 W &mdash; more than a soldering iron, inside a wall box.</li>
+<li>Set the load to 2000 Ω (a small lamp) with the same bad 2 Ω joint: the current is only 0.11 A and the joint makes 0.03 W. The same fault is harmless on a small load and dangerous on a big one, which is why faults show up when the kettle goes on.</li>
+<li>Watch the current-versus-resistance curves: at 10 Ω (with the lead left at 0.10 Ω) the 230 V supply drives 22.8 A while the 12 V battery drives 1.19 A. Same resistance, almost twenty times the current.</li>
+</ul></div>
+<div class="refs">References: G. S. Ohm, "Die galvanische Kette, mathematisch bearbeitet" (1827); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics" (Wiley), chapters on current, resistance and circuits; BS 7671 Requirements for Electrical Installations (IET Wiring Regulations), appendix on voltage drop and cable resistance; NFPA 70 National Electrical Code, article 210 (branch circuits, continuous loads); OSHA, "Controlling Electrical Hazards" OSHA 3075 (2002), current-versus-effect table after W. B. Kouwenhoven; IEC 60479-1, Effects of current on human beings and livestock.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const VOLTS = { v12: 12, v120: 120, v230: 230 };
+const ui = L.controls("#ctl", {
+  sup: { type: "select", label: "supply", options: { v12: "12 V battery", v120: "120 V mains (North America)", v230: "230 V mains (UK, EU, AU)" }, value: "v230" },
+  rl: { label: "load resistance R", min: 0, max: 3.5, step: 0.01, value: 1.3, fmt: (v) => L.fmt(Math.pow(10, v), 1) + " Ω" },
+  rc: { label: "lead and joints", min: 0, max: 4, step: 0.05, value: 0.1, fmt: (v) => v.toFixed(2) + " Ω" },
+  btns: { type: "buttons", items: [{ label: "▶ Watch the current flow", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => draw());
+const supplyV = () => VOLTS[ui.v.sup];
+const loadR = () => Math.pow(10, ui.v.rl);
+function state() {
+  const V = supplyV(), R = loadR(), Rc = ui.v.rc, I = V / (R + Rc);
+  return { V, R, Rc, I, Pl: I * I * R, Pc: I * I * Rc, Vl: I * R };
+}
+let phase = 0;
+
+const P = new L.Plot("#c", { height: 300, xlim: [0, 100], ylim: [0, 62], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, 3.5], ylim: [0, 1], pad: { l: 56, b: 36, r: 12, t: 10 } });
+
+// ---- picture: circuit on the left, water analogy on the right ---------------
+function drawCircuit(s) {
+  const x0 = 6, x1 = 46, yTop = 50, yBot = 12;
+  // wires
+  const seg = [[x0 + 6, yBot], [x0 + 6, yTop], [x1 - 6, yTop], [x1 - 6, yBot], [x0 + 6, yBot]];
+  P.polyline(seg, { color: L.col("ink2"), width: 2 });
+  // supply
+  P.rect(x0 + 1, 26, x0 + 11, 36, { fill: L.col("s4"), alpha: 0.9, stroke: L.col("ink"), width: 1 });
+  P.text(s.V + " V", x0 + 6, 31, { size: 11.5, align: "center", weight: 700, color: L.col("ink") });
+  P.text("supply", x0 + 6, 22, { size: 10.5, align: "center", color: L.col("ink2") });
+  // load
+  P.rect(x1 - 13, 25, x1 - 1, 37, { fill: L.col("s1"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  P.text(L.fmt(s.R, 1) + " Ω", x1 - 7, 33, { size: 11, align: "center", weight: 700, color: L.col("ink") });
+  P.text(L.fmt(s.Pl, 0) + " W", x1 - 7, 28.5, { size: 10.5, align: "center", color: L.col("ink") });
+  P.text("load", x1 - 7, 21, { size: 10.5, align: "center", color: L.col("ink2") });
+  // the joint on the top wire
+  const jx = (x0 + x1) / 2, hot = Math.min(1, s.Pc / 60);
+  P.dot(jx, yTop, { r: 4 + 6 * hot, color: L.col(hot > 0.35 ? "s8" : hot > 0.08 ? "s4" : "ink2") });
+  P.text("lead + joints  " + s.Rc.toFixed(2) + " Ω", jx, yTop + 4.5, { size: 10.5, align: "center", color: L.col("ink2") });
+  P.text(L.fmt(s.Pc, 1) + " W here", jx, yTop - 5.5, { size: 10.5, align: "center", color: L.col(hot > 0.35 ? "s8" : "ink2"), weight: hot > 0.35 ? 700 : 400 });
+  // charge tokens going round
+  const n = 14, u = (phase % 1);
+  for (let k = 0; k < n; k++) {
+    const t = (k / n + u) % 1, pt = alongPath(seg, t);
+    P.dot(pt[0], pt[1], { r: 3.2, color: L.col("s2"), ring: false });
+  }
+  P.text("current " + L.fmt(s.I, 2) + " A everywhere in the loop", (x0 + x1) / 2, yBot - 5, { size: 11, align: "center", color: L.col("s2"), weight: 700 });
+}
+function alongPath(pts, t) {
+  let tot = 0; const segs = [];
+  for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], (pts[i][1] - pts[i - 1][1]) * 0.6); segs.push(d); tot += d; }
+  let want = t * tot;
+  for (let i = 0; i < segs.length; i++) {
+    if (want <= segs[i]) { const f = want / segs[i]; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; }
+    want -= segs[i];
+  }
+  return pts[pts.length - 1];
+}
+function drawWater(s) {
+  const x0 = 54, x1 = 96, base = 12;
+  const h = base + 34 * Math.log10(1 + s.V) / Math.log10(231);         // tank height tracks the voltage
+  P.rect(x0 + 3, base, x0 + 12, h, { fill: L.col("s1"), alpha: 0.22, stroke: L.col("s1"), width: 1.5 });
+  P.text("head = " + s.V + " V", x0 + 7.5, h + 3, { size: 10.5, align: "center", color: L.col("ink2") });
+  P.text("tank", x0 + 7.5, base - 4, { size: 10.5, align: "center", color: L.col("ink2") });
+  // pipe: bore from the conductance
+  const bore = 1.1 + 5.5 * Math.min(1, Math.sqrt(1 / (s.R + s.Rc)) / Math.sqrt(1 / 2));
+  P.rect(x0 + 12, base + 2 - bore / 2, x1 - 2, base + 2 + bore / 2, { fill: L.col("s2"), alpha: 0.3, stroke: L.col("s2"), width: 1.2 });
+  P.text("pipe bore ← 1/R", (x0 + 16 + x1) / 2, base + 2 + bore / 2 + 3.5, { size: 10.5, align: "center", color: L.col("ink2") });
+  const n = 10, u = (phase % 1);
+  for (let k = 0; k < n; k++) {
+    const xx = x0 + 13 + (((k / n + u) % 1) * (x1 - x0 - 15));
+    P.dot(xx, base + 2, { r: Math.max(1.6, bore / 2.6), color: L.col("s2"), ring: false });
+  }
+  P.text("flow = " + L.fmt(s.I, 2) + " A", (x0 + x1) / 2, h + 3, { size: 11, align: "center", color: L.col("s2"), weight: 700 });
+  P.text("the water picture", (x0 + x1) / 2, 56, { size: 11, align: "center", color: L.col("ink2") });
+}
+function draw() {
+  const s = state();
+  P.clear();
+  drawCircuit(s); drawWater(s);
+  // I vs R curves
+  const top = Math.max(2, Math.min(80, supplyV() / (loadR() + ui.v.rc) * 1.8));
+  P2.setLimits([0, 3.5], [0, top]);
+  P2.clear().axes({ xlabel: "load resistance R (Ω, log scale)", ylabel: "current I (A)", xfmt: (v) => L.fmt(Math.pow(10, v), 0), xticks: [0, 1, 2, 3] });
+  ["v12", "v120", "v230"].forEach((k, i) => {
+    P2.fn((x) => Math.min(top * 1.2, VOLTS[k] / (Math.pow(10, x) + ui.v.rc)), { from: 0, to: 3.5, n: 160, color: L.series(i), width: ui.v.sup === k ? 2.6 : 1.4, dash: ui.v.sup === k ? null : [5, 4] });
+  });
+  P2.dot(ui.v.rl, s.I, { r: 5.5, color: L.col("s2") });
+  L.readout("#ro", {
+    "current I": L.fmt(s.I, 2) + " A",
+    "power in the load": L.fmt(s.Pl, 0) + " W",
+    "wasted in lead + joints": L.fmt(s.Pc, 2) + " W",
+    "volts reaching the load": L.fmt(s.Vl, 1) + " V",
+    "verdict": s.Pc > 20 ? "that joint is a fire risk" : s.Pc > 5 ? "the joint is getting warm" : "healthy",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "charge / water in motion", color: L.col("s2"), kind: "dot" }, { label: "supply", color: L.col("s4"), kind: "box" }, { label: "load", color: L.col("s1"), kind: "box" }]);
+L.legend("#leg2", [{ label: "12 V", color: L.series(0), kind: "dash" }, { label: "120 V", color: L.series(1), kind: "dash" }, { label: "230 V", color: L.series(2), kind: "line" }, { label: "now", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => { phase += dt * Math.min(2.5, 0.12 * state().I + 0.12); draw(); });
+L.playButton(ui.els.play, loop, ["▶ Watch the current flow", "⏸ Pause"]);
+function init() { phase = 0; }
+
+// ---- mechanism flow: a kettle, a loose terminal, and the breaker ------------
+(() => {
+  const V = 230, R = 20, Rc0 = 0.1, Rc1 = 2;
+  const I0 = V / (R + Rc0), I1 = V / (R + Rc1);
+  const P0 = I0 * I0 * R, Pj = I1 * I1 * Rc1;
+  const loopPts = (g) => { const x0 = g.W * 0.14, x1 = g.W * 0.80, y0 = g.H * 0.26, y1 = g.H * 0.74; return [[x0, y1], [x0, y0], [x1, y0], [x1, y1], [x0, y1]]; };
+  const frame = (g, hl, rc) => {
+    const pts = loopPts(g), x0 = pts[0][0], x1 = pts[2][0], y0 = pts[1][1], y1 = pts[0][1];
+    g.line(pts, { color: hl === "wire" ? "s2" : "axis", lw: 3 });
+    g.box(x0 - 36, (y0 + y1) / 2 - 28, 72, 56, { tone: hl === "sup" ? "s4" : null, text: "supply", sub: V + " V", glow: hl === "sup" ? 1 : 0, size: 11 });
+    g.box(x1 - 36, (y0 + y1) / 2 - 28, 72, 56, { tone: hl === "load" ? "s1" : null, text: "kettle", sub: R + " Ω", glow: hl === "load" ? 1 : 0, size: 11 });
+    if (rc) { g.dot((x0 + x1) / 2, y0, 9, { tone: "s8" }); g.text((x0 + x1) / 2, y0 - 40, "loose terminal, " + rc + " Ω", { size: 11, align: "center", color: "s8" }); }
+    return pts;
+  };
+  const tokens = (g, pts, p, n, tone) => { for (let k = 0; k < n; k++) { const q = g.along(pts, (k / n + p) % 1); g.dot(q[0], q[1], 5, { tone: tone || "s2" }); } };
+  const steps = [
+    { how: 0, title: "The supply pushes", dur: 3,
+      text: "The socket holds 230 V between line and neutral. On its own that does nothing: it is a difference of pressure waiting for a path.",
+      draw(g, p) { const pts = frame(g, "sup", 0); g.arrow(pts[0][0] + 58, g.H * 0.62, pts[0][0] + 58, g.H * 0.38, { p, color: "s4", lw: 2.5 });
+        g.chip(g.W * 0.5, g.H * 0.5, "no path yet: no current", { tone: "ink2", alpha: 1 - g.seg(p, 0.6, 1) }); } },
+    { how: 1, title: "Resistance sets the current", dur: 4,
+      text: "Plug in the kettle and the loop is closed. Its element is about " + R + " Ω, so the current is 230 / " + (R + Rc0) + " = " + I0.toFixed(1) + " A.",
+      draw(g, p) { const pts = frame(g, "load", 0); tokens(g, pts, p * 0.5, 12);
+        g.chip(g.W * 0.5, g.H * 0.5, "I = V / R = " + I0.toFixed(1) + " A", { tone: "s2", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 2, title: "The same current everywhere", dur: 3.5,
+      text: "Nothing is used up on the way: the same " + I0.toFixed(1) + " A passes through the plug, the flex, the element and back down the neutral.",
+      draw(g, p) { const pts = frame(g, "wire", 0); tokens(g, pts, p * 0.7, 12);
+        [0.25, 0.5, 0.75].forEach((u) => { const q = g.along(pts, u); g.chip(q[0], q[1] - 16, I0.toFixed(1) + " A", { tone: "s2", alpha: g.seg(p, 0.1, 0.5) }); }); } },
+    { how: 3, title: "A loose terminal gets hot", dur: 4.5,
+      text: "Now a terminal screw has worked loose and adds " + Rc1 + " Ω. The kettle barely notices: the current only falls to " + I1.toFixed(1) + " A. But that joint now turns I²R = " + Pj.toFixed(0) + " W into heat in a space the size of a fingernail.",
+      draw(g, p) { const pts = frame(g, null, Rc1); tokens(g, pts, p * 0.6, 12);
+        const cx = (pts[0][0] + pts[2][0]) / 2, cy = pts[1][1];
+        g.ring(cx, cy, 12 + 22 * g.seg(p, 0.2, 1), { tone: "s8", lw: 2 });
+        g.chip(g.W * 0.5, g.H * 0.5, Pj.toFixed(0) + " W in the joint, " + (I1 * I1 * R).toFixed(0) + " W in the kettle", { tone: "s8", alpha: g.seg(p, 0.3, 0.8) }); } },
+    { how: 4, title: "Protection opens the loop", dur: 4,
+      text: "A short circuit is the extreme case: almost no resistance, so the current would be hundreds of amps. The breaker or fuse opens the loop in a fraction of a second, before the cable can set fire to anything.",
+      draw(g, p) { const pts = frame(g, null, 0);
+        const cx = (pts[0][0] + pts[2][0]) / 2, cy = pts[1][1];
+        if (p < 0.45) { tokens(g, pts, p * 2.4, 18, "s8"); g.chip(g.W * 0.5, g.H * 0.5, "short circuit: hundreds of amps", { tone: "s8" }); }
+        else { g.box(cx - 34, cy - 20, 68, 40, { tone: "s3", text: "breaker", sub: "tripped", glow: 1, size: 11 });
+          g.chip(g.W * 0.5, g.H * 0.5, "loop open, current 0 A", { tone: "s3" }); } } },
+  ];
+  L.flow({ title: "Watch a circuit, a bad joint and a breaker", steps, height: (w) => Math.max(290, Math.min(370, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

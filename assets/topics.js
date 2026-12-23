@@ -17,6 +17,21 @@ window.SITE = /*SITE*/{
 // Areas in learning order: written by tools/import_curriculum.py from research/curriculum.md (JSON between the CATS markers).
 //   key: { name, short (timeline lanes and buttons), dir (folder under topics/), color (theme series slot "s1".."s8") }
 window.CATS = /*CATS*/{
+  "safety": {"name": "Safety first", "short": "Safety first", "dir": "01-safety-first", "color": "s1"},
+  "tools": {"name": "Tools & measuring", "short": "Tools & measuring", "dir": "02-tools-measuring", "color": "s2"},
+  "elec": {"name": "Electricity basics", "short": "Electricity basics", "dir": "03-electricity-basics", "color": "s3"},
+  "elecfix": {"name": "Electrical repairs & fault-finding", "short": "Electrical repairs", "dir": "04-electrical-repairs", "color": "s4"},
+  "plumb": {"name": "Plumbing systems & hot water", "short": "Plumbing systems", "dir": "05-plumbing-systems", "color": "s5"},
+  "plumbfix": {"name": "Plumbing repairs", "short": "Plumbing repairs", "dir": "06-plumbing-repairs", "color": "s6"},
+  "heat": {"name": "Heating & cooling", "short": "Heating & cooling", "dir": "07-heating-cooling", "color": "s7"},
+  "damp": {"name": "Damp, mould & indoor air", "short": "Damp, mould", "dir": "08-damp-mould", "color": "s8"},
+  "walls": {"name": "Walls, ceilings & surfaces", "short": "Walls, ceilings", "dir": "09-walls-surfaces", "color": "s1"},
+  "carp": {"name": "Basic carpentry", "short": "Basic carpentry", "dir": "10-carpentry", "color": "s2"},
+  "doors": {"name": "Doors & windows", "short": "Doors & windows", "dir": "11-doors-windows", "color": "s3"},
+  "floors": {"name": "Floors & stairs", "short": "Floors & stairs", "dir": "12-floors-stairs", "color": "s4"},
+  "roof": {"name": "Roofs, gutters & outside", "short": "Roofs, gutters", "dir": "13-roofs-outside", "color": "s5"},
+  "appl": {"name": "Appliances", "short": "Appliances", "dir": "14-appliances", "color": "s6"},
+  "energy": {"name": "Energy efficiency & insulation", "short": "Energy efficiency", "dir": "15-energy-efficiency", "color": "s7"}
 }/*CATS*/;
 
 // Registry of every topic page, appended by tools/newpage.py. Array order = the learning path (prev/next links).

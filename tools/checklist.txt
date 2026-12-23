@@ -1,2 +1,199 @@
 # Topic wishlist: "## Area" headings, then "Name | description | slug" lines (slug = the page, once built).
 # Written by tools/import_curriculum.py from research/curriculum.md; tools/newpage.py fills in the slugs.
+
+## Safety first
+Sizing up a job: hazards and controls | Before any repair, list what could hurt you (electricity, height, dust, gas, water, blades, heat) and deal with each hazard in a fixed order of preference: remove it, swap to something safer, guard it, change how you work, and only then rely on protective gear.
+Switching off and isolating power | How to find the right fuse or breaker, switch it off, lock or tag it off and label it, and why a light switch, a smart plug or a single breaker may not isolate everything in a box.
+Proving dead: test before you touch | The prove–test–prove routine with a two-pole voltage indicator (prove it on a known live source, test every pair of conductors, prove it again) and why non-contact pens, plug-in lamps and multimeters on the wrong range can say "dead" when a wire is live.
+Before you drill: hidden cables and pipes | Where cables and pipes are allowed to run inside walls and floors (UK safe zones in line with sockets and switches and near corners and ceilings; US rules keeping cables 32 mm from stud edges or behind steel plates) and why detectors are only a second check.
+Protective gear that protects | Matching eye, ear, lung and hand protection to the hazard: impact-rated glasses, hearing protection and the daily noise dose, FFP2/FFP3 or N95/P100 respirators that seal on your face, and gloves for cuts or chemicals but never near spinning tools.
+Ladders and working at height | How to choose, set up and climb a ladder: the 1-in-4 angle (about 75°), firm level footing, about 1 m (3 ft) above the landing, three points of contact and your belt buckle between the stiles, and when a tower, scaffold or professional is the right answer.
+Asbestos awareness | Which materials in homes built or refurbished before 2000 (UK) or before the 1980s (US) may contain asbestos (textured ceilings, floor tiles and their glue, pipe lagging, insulating board, cement sheets, vermiculite loft fill), why intact material is low risk while drilling, sanding or breaking it releases fibres, and how sampling and licensed removal work.
+Lead paint and lead pipes | Why old paint (US homes built before 1978, older UK homes where lead paint was common before the 1960s) and old lead water pipes are a hazard, how sanding and heat spread lead dust, and the lead-safe methods: wet scraping, no dry sanding or open flame, plastic sheeting, HEPA vacuum and wet-wipe clean-up, and testing the water.
+If you smell gas | What the gas smell is (an odorant added so a leak is noticed long before the gas can burn), why a leak can explode between about 5 % and 15 % gas in air, and what to do: no switches or flames, open doors and windows, turn the supply off at the meter if it is safe to reach, get out and call the emergency number from outside.
+Carbon monoxide | How incomplete burning and blocked flues make carbon monoxide, why it binds to blood about 200 times more strongly than oxygen, its flu-like symptoms, and how CO alarms (where to fit them, when they must sound) and yearly servicing protect you.
+Smoke alarms and fire safety | How ionisation, optical (photoelectric) and heat alarms sense a fire, where to fit them and why to interlink them, the fire triangle, and which extinguisher or fire blanket suits which fire (never water on burning fat or live electrics).
+Household chemicals and fumes | Why bleach must never meet ammonia or acid cleaners, how caustic drain cleaners burn skin and eyes, why solvent fumes build up in closed rooms, and how airing the room dilutes them.
+When to call a professional | A decision framework for any job: whether it is legally restricted (gas, notifiable electrical work, unvented hot water, structural changes), too dangerous for an amateur (height, asbestos, large mould areas, sewage) or hidden enough that a mistake only shows later as a fire or a flood.
+Permits, codes and inspections | What building and wiring codes are (BS 7671 and the Building Regulations in England and Wales, the NEC, IRC and plumbing codes in the US, national rules across the EU), why permits and inspections exist, and what unpermitted work means for insurance and for selling a home.
+
+## Tools & measuring
+Measuring and marking out | How to read a tape (and why its hook slides), mark with a knife or a sharp pencil, check a corner with the 3-4-5 rule or equal diagonals, and why a small angle error grows across a room.
+Levels, plumb lines and lasers | How a spirit level's bubble finds the top of its curved vial, how to check a level by turning it end for end, what plumb means, and what a laser's accuracy figure (such as ±0.3 mm per metre) means across a room.
+Screwdrivers and cam-out | Slotted, Phillips, Pozidriv, Torx and square drives, how to tell PH from PZ, and why the wrong driver rides up out of the recess and chews the screw head.
+Stud finders and detectors | How capacitive stud sensors feel a change in density behind the board, how metal and live-cable detectors differ, why plaster dabs, lath, foil-backed board and damp patches give false edges, and how to confirm a stud before drilling.
+Drills and bits | Choosing the bit and speed for wood, metal, masonry, tile and glass, when to use hammer action (never on tiles), why pilot holes matter, and how to stop a bit wandering or overheating.
+The multimeter | How to measure voltage across a part, current through it (in series) and resistance or continuity with the power off, what the CAT ratings mean, and the classic mistake of putting the amps range across a supply.
+Clamp meters | How a clamp meter reads the magnetic field around one conductor, why clamping a whole cable reads almost zero, and how an earth-leakage clamp finds the few milliamps that trip an RCD.
+Infrared thermometers and thermal cameras | What an infrared thermometer really measures, why shiny surfaces mislead (emissivity and reflected heat), and how thermal images reveal missing insulation, draughts, leaks, underfloor pipes and hot electrical connections.
+
+## Electricity basics
+Voltage, current and resistance | Voltage is the push, current is the flow and resistance limits it, and Ohm's law (current equals voltage divided by resistance) links them, with a water-pipe picture showing where the analogy works and where it breaks.
+Power, energy and kilowatt-hours | Watts measure how fast energy is used and kilowatt-hours how much, why a 3 kW kettle draws about 13 A at 230 V but would need 25 A at 120 V, and how that sets plug, fuse and cable sizes.
+AC mains around the world | What alternating current is, peak versus RMS voltage, 230 V 50 Hz single phase in the UK and EU, 120/240 V 60 Hz split phase in North America, and 230/400 V three phase in many continental homes.
+Series and parallel circuits | Why every appliance and lamp in a home is connected in parallel across the supply, what happens in a series string, and how branch currents add up in a circuit's cable.
+Live, neutral and earth | What each conductor does, how to recognise them (brown, blue and green-yellow in the UK and EU; older UK red and black; black, white and green or bare in the US), why switches and fuses go in the live, and what reversed polarity means.
+Electric shock and the body | Why the current through the body, its path and how long it flows decide the harm, how wet skin lowers the body's resistance, the let-go and heart-fibrillation thresholds, and why 230 V mains is more dangerous than 120 V.
+Cables, current and heat | Why current heats a wire (the power lost is the current squared times the resistance), how a cable's size (mm² or AWG) and the way it is installed (clipped to a wall, buried in insulation) limit its safe current, and why the fuse or breaker must match the cable.
+Voltage drop on long runs | Every metre of cable has resistance, so a long run to a garage or garden office delivers less voltage; how to estimate the drop, and the usual limits of 3 % for lighting and 5 % for other loads.
+Ring and radial circuits | How power reaches sockets and lights: UK ring final circuits (32 A on 2.5 mm² cable that loops back to the board) and radials, US 15 A and 20 A branch circuits, lighting circuits, and dedicated circuits for cookers, showers and chargers.
+Fuses and circuit breakers | How fuses melt and breakers trip, with a bimetal strip for slow overloads and an electromagnet for short circuits, what the B, C and D curves mean, and why a breaker protects the cable rather than the appliance.
+Earthing and grounding | How the protective earth carries fault current back to the supply so the breaker trips fast, the earthing systems (TN-S, TN-C-S or PME, TT), the US neutral-to-ground bond at the main panel, and what bonding to metal pipes does.
+RCDs and GFCIs | How a residual current device compares the current going out on the live with the current coming back on the neutral and trips within milliseconds when a few milliamps leak through a person, UK and EU 30 mA RCDs against US GFCIs at about 5 mA, and why you press the test button.
+Arc faults: AFCIs and AFDDs | Why loose terminals and crushed cords make sparks that ordinary breakers cannot see, how arc-fault detectors recognise an arc's signature in the current, and where the NEC requires AFCIs and BS 7671 requires or recommends AFDDs.
+The consumer unit or breaker panel | What is inside (the supplier's fuse and meter, the main switch, breakers, RCDs or RCBOs, the busbar and the neutral and earth bars), how circuits are grouped, and what a householder may do (switch, reset, test) and must not (open the cover).
+Special locations: bathrooms and outdoors | Why water changes the rules: bathroom zones and IP ratings in the UK and EU, the locations where the NEC asks for GFCI protection, extra-low-voltage fittings near baths, and why ordinary sockets are kept well away from baths and showers.
+
+## Electrical repairs & fault-finding
+Wiring a plug and choosing its fuse | How a UK BS 1363 plug is wired (brown to the fused live pin, blue to neutral, green-yellow to earth, the cord grip on the outer sheath), how to choose a 3 A or 13 A fuse, and why US and EU plugs carry no fuse at all.
+Extension leads, adaptors and hot plugs | Why plugs, sockets and connections overheat (overloaded extension leads, cable reels left coiled, loose terminals, worn plugs) and what discoloured or scorched fittings mean.
+Socket testers and what they miss | How plug-in socket testers check polarity and earth with three lamps, which wiring faults their lights cannot show (a neutral–earth swap, a borrowed earth, a high-resistance earth), and what an electrician's loop and RCD tester adds.
+Diagnosing a tripping breaker or RCD | Telling an overload (trips after a while), a short circuit (trips instantly) and earth leakage (the RCD trips) apart, and finding the culprit by unplugging everything and reconnecting appliances one at a time or halving the circuits.
+Replacing a socket outlet or receptacle | Like-for-like replacement step by step: isolate and prove dead, photograph and note which conductors go where (two sets on a UK ring, pigtails in a US box), strip and tighten correctly, connect the earth, and test afterwards.
+GFCI and RCD sockets | How a GFCI receptacle (or a UK RCD socket) protects itself and the outlets fed from it, why its LINE and LOAD terminals must not be swapped, and how to test it.
+Replacing a light switch | How one-way, two-way (US three-way) and intermediate (US four-way) switches are wired, how to label the wires before disconnecting them, and the common mistakes: mixing up the common terminal, losing the strappers, switching the neutral.
+Replacing a ceiling light fitting | How loop-in ceiling roses and junction boxes carry a permanent live, neutrals, a switched live and earth, how to identify each group before disconnecting it, and how to support the fitting's weight and earth any metal parts.
+Dimmers, LEDs and ghosting | Why LED lamps flicker, buzz or glow faintly when switched off: the dimmer's type (leading or trailing edge), its minimum load, and the tiny current that illuminated or smart switches leak through the lamp.
+Flickering lights and the lost neutral | Sorting harmless flicker (a failing lamp, an unsuitable dimmer, the fridge starting) from serious faults: a loose connection, or a lost neutral in a US split-phase supply that makes some lights go bright and others dim.
+Doorbells and low-voltage wiring | How a bell transformer steps mains down to about 8–24 V, how the push button completes the circuit, and why video doorbells need enough voltage and power from the transformer.
+New circuits: what the electrician does | Why adding circuits is notifiable or permitted work in most countries, and what the electrician checks: cable sizing, the protective device, RCD protection and the test sequence (continuity, insulation resistance, earth loop impedance, RCD trip time) that ends in a certificate.
+
+## Plumbing systems & hot water
+How water gets into your home | The service pipe, the water meter, the main stopcock or shutoff valve, and the difference between a mains-fed (direct) system and the UK system with a cold-water tank in the loft (indirect).
+Water pressure and flow | Pressure (bar, psi or metres of head) pushes water and flow (litres per minute) is how much arrives; height gives pressure (10 m of water is about 1 bar), while pipe size, length and other open taps steal flow.
+Stopcocks and isolating valves | How gate, globe (stopcock), ball and service valves work inside, why a stopcock has a flow arrow and a washer, and why old valves seize or leak at the spindle.
+Pipes, fittings and expansion | Copper, PEX and multilayer plastic, CPVC and PVC, old galvanised steel and lead; soldered, compression, push-fit and crimped joints; and why hot pipes need room to grow.
+Water hammer and noisy pipes | Why pipes bang when a valve snaps shut: the moving water's momentum turns into a pressure wave that echoes along the pipe, worse with fast valves, long runs and high pressure, and tamed by arrestors, slower valves and well-clipped pipes.
+Drains and vents | How waste water falls by gravity through gently sloping pipes to the soil stack and the sewer, and why the drain-waste-vent system needs vents (or air admittance valves) to let air in behind the water.
+Traps and trap seals | Why every sink, bath, shower and toilet has a water-filled bend whose seal stops sewer gas, and the ways the seal is lost: siphonage, evaporation, wind and blockage.
+Septic tanks | How a septic tank lets solids settle and scum float, how the drainage field treats the outflow, why tanks are emptied every few years, and what not to send down the drain.
+Water heaters: tank, tankless and combi | How a storage tank heats and layers its water (dip tube, thermostat, element or burner, anode rod), how tankless and combi heaters must heat water as fast as it flows, and how to size each for a household.
+Scalding, legionella and relief valves | The balance between storing water hot enough to stop legionella (60 °C) and delivering it cool enough not to scald (about 50 °C, or 120 °F in the US), how thermostatic mixing valves help, and why a heated tank needs a temperature-and-pressure relief valve and room to expand.
+Hard water and limescale | Where hardness comes from, why scale forms faster in hotter water, what it does to kettles, heaters, showerheads and boilers, and how softeners and scale inhibitors work.
+
+## Plumbing repairs
+Leak emergency: stopping the water | The first minutes of a leak or burst: shut the main stopcock, switch off the water heating and any electrics near the water, open cold taps to drain the pipes, and contain the water.
+Leaking joints and emergency repairs | How compression, push-fit and threaded joints seal, why a quarter turn can stop a weeping compression joint while overtightening crushes it, and which temporary fixes work (repair clamps, epoxy putty, self-amalgamating tape).
+Fixing a dripping tap or faucet | How compression taps seal with a rubber washer pressed onto a seat, how ceramic-disc and cartridge taps seal with ground discs, and how to tell which you have and replace the worn part.
+A toilet that keeps running | How a cistern fills and flushes (fill valve and float, flapper or drop valve, siphon, overflow), and how to find why water keeps trickling into the bowl.
+A toilet that blocks or flushes weakly | How the bowl's siphon clears waste, why a low cistern level, blocked rim holes, a partial blockage or a poor vent give a weak flush, and how to use a plunger and a toilet auger properly.
+Clearing a blocked sink, bath or shower | Finding where the blockage is, cleaning the trap, plunging properly (seal the overflow first), using a drain snake, and why grease, wipes and caustic cleaners make things worse.
+Low water pressure: finding the cause | A step-by-step diagnosis: one tap or all, hot or cold or both, sudden or gradual; then aerators, showerheads, part-closed valves, pressure-reducing valves, corroded pipes, hidden leaks or the supplier.
+Finding hidden leaks with the water meter | How to use the meter as a leak detector with every tap off, how small leaks show up on its dial, and how stains, damp patches and sounds point to the source.
+Frozen and burst pipes | Why pipes burst between the ice plug and a closed tap rather than where the ice is, how insulation, heat and a dripping tap prevent it, and how to thaw a pipe safely.
+Shower mixers and temperature swings | Why a shower goes cold or scalding when someone flushes, how pressure-balancing and thermostatic mixing valves correct it, and how electric showers (common in the UK) heat the water as it flows.
+Water heater care: sediment, anode and relief valve | Owner-level care of storage water heaters: why sediment builds up (rumbling, slow heating), how the sacrificial anode protects the tank, and how to test the relief valve and drain the tank.
+
+## Heating & cooling
+How heat moves | The three ways heat leaves a warm room (conduction, convection and radiation), with everyday examples: a cold window pane, a draught, a radiator warming you across the room.
+Heat loss and U-values | How each layer of a wall, roof or window resists heat, how the resistances add up to a U-value, and why the first few centimetres of insulation save the most.
+How much heat a room needs | Adding up the heat lost through every surface and by air leaking in gives the heat a room needs on the coldest day, which is what sizes radiators and heat pumps.
+How central heating works | How a boiler or heat pump, a pump, pipes, radiators, valves, an expansion vessel and controls make one loop, and the difference between sealed (pressurised) and open-vented systems.
+Radiator output and flow temperature | How a radiator's output depends on the difference between its average water temperature and the room (rated at a 50 °C difference), and why lower flow temperatures need bigger radiators.
+Bleeding radiators | Why air collects at the top of a radiator (cold top, warm bottom), how to bleed it safely, and how to tell trapped air from sludge (cold bottom) or a stuck valve (cold all over).
+Balancing radiators | Why radiators near the boiler get hot while distant ones stay lukewarm, and how setting the lockshield valves shares the flow so that every radiator cools the water by about the same amount.
+Boiler pressure and the expansion vessel | Why a sealed system sits at about 1–1.5 bar cold and rises when hot, how the expansion vessel's air cushion absorbs the water's growth, and what low pressure (a leak, bleeding) and high pressure (overfilling, a flat vessel) mean.
+Thermostats, timers and radiator valves | How a room thermostat switches the heat on and off around its set point (with a dead band), how a thermostatic radiator valve's wax capsule throttles one radiator, and why placement matters.
+Gas supply: meter, pipes and pressure | How gas reaches appliances through the meter, the emergency control valve and pipework sized so that the pressure at each appliance stays high enough for it to burn cleanly.
+Combustion, flues and air supply | How a gas or oil burner mixes fuel with air, why too little air makes carbon monoxide and soot, how a flue carries the fumes away, and why servicing and clear air vents matter.
+Boilers: types, condensing and flow temperature | How combi, system and regular boilers differ, how a condensing boiler recovers heat from the water vapour in its flue gas only when the returning water is cool enough (below about 55 °C), and why a lower flow temperature saves gas.
+Boiler faults you can check safely | A safe checklist for "no heating" or "no hot water": power, timer and thermostat settings, the system pressure, a frozen condensate pipe, whether other gas appliances work and the fault code, then when to stop and call an engineer.
+Heat pumps: moving heat uphill | How a refrigerant cycle pumps heat from cold outdoor air or the ground into a warm house, what the coefficient of performance (COP) means, why it falls as the gap between outdoor and flow temperature grows, and running costs against a boiler.
+Air conditioning and split systems | How an air conditioner pumps heat out of a room with the same refrigeration cycle, what cooling capacity (kW or BTU per hour) and efficiency ratings mean, and the owner's jobs: clean filters, clear coils and unblocked condensate drains.
+Furnaces, ducts and filters | How a furnace or air handler heats or cools air and blows it through ducts, and why a higher filter rating (MERV) or a dirty filter raises the resistance and cuts the airflow.
+Stoves, open fires and chimneys | How a chimney draws by the stack effect, why a cold or short flue or a running extractor fan makes smoke spill back, and why soot, tar (creosote) and nests cause chimney fires and carbon monoxide.
+
+## Damp, mould & indoor air
+Humidity and indoor moisture | Relative humidity compares the water vapour in the air with the most it could hold at that temperature, which is why warm air holds more, and breathing, cooking, showers and drying clothes add several litres of water a day to a home.
+Dew point and condensation | Every parcel of air has a dew point, and any surface colder than it gets wet, which is why windows, outside-wall corners and the backs of wardrobes stream with water in winter.
+Ventilation: extractor fans and trickle vents | How extraction removes moisture where it is made, the extract rates required (in England about 15 litres per second for a bathroom and 30–60 for a kitchen), why replacement air must get in, and how long to run a fan.
+Mould: what it needs and why it matters | Mould grows where surfaces stay damp (around 80 % surface humidity) for days on end, feeds on dust, paper facings and paint, and harms the airways, especially of children, older people and anyone with asthma or a weak immune system.
+Cleaning small mould patches | The EPA rule of thumb: patches under about 10 sq ft (1 m²) on hard surfaces can be cleaned by the occupant with detergent and water, gloves, goggles and an N95 or FFP2 mask once the moisture source is fixed, while porous items that stay mouldy are thrown away.
+Large mould problems | When mould covers about 10 sq ft (1 m²) or more, hides inside walls or ducts, or follows sewage or flood water, and how professionals contain the area under negative pressure, remove material, clean with HEPA filters and check the result.
+Moisture meters and their traps | How pin and pinless meters read the moisture content of wood, why their readings in brick and plaster are only relative, and why salts and foil-backed boards give false "damp" readings.
+Penetrating damp | Rain gets in through cracked render, failed pointing, overflowing gutters, bad flashings or a bridged cavity, and its timing (after rain, on the weather side) differs from condensation's cold-weather pattern.
+Rising damp | Ground water rises by capillarity into masonry whose damp-proof course is missing or bridged, usually to below about 1–1.5 m with a salty tide mark, and sealing the wall's surface can push it higher.
+Diagnosing damp | A step-by-step diagnosis that tells condensation, leaks, rising damp and penetrating damp apart from where the damp is, when it appears, whether there are salts or black mould, what a meter shows and whether the surface is colder than the dew point.
+Wood rot and woodworm | Timber rots only when its moisture content stays above about 20 %, wet rot differs from dry rot (which can spread through masonry), and active woodworm can be told from old holes.
+Drying out after a flood | What to do after a flood: electrical safety first, removing the water and wet materials, then drying with heat, airflow and dehumidifiers within the 24–48 hours before mould starts.
+Radon and soil gas | Radon is a radioactive gas from the ground that collects indoors in some regions, with action levels of 4 pCi/L in the US and 200 Bq/m³ in the UK, a simple test, and sub-slab sump fans to lower it.
+
+## Walls, ceilings & surfaces
+What your walls are made of | How to tell solid brick or block, cavity walls, timber or metal stud partitions, plasterboard on dabs and lath and plaster apart, and why the build decides fixings, damp behaviour and insulation.
+Wall anchors and fixings | Matching the fixing to the wall (plugs in masonry, screws into studs, spring toggles, metal cavity anchors and plasterboard plugs in hollow walls), shear versus pull-out, and why leverage loads the top fixings most.
+Patching plasterboard and drywall | Small holes are filled, medium ones get a mesh or paper-backed patch and large ones are cut back to the studs for a new piece, then taped and finished with thin coats of joint compound feathered out wide.
+Cracks in walls and ceilings | Reading cracks: hairline shrinkage cracks, cracks along board joints, seasonal movement and diagonal tapering cracks from foundation movement, the BRE damage categories by width, and monitoring a crack with a tell-tale.
+Preparing to paint | Cleaning, sanding, priming and drying: why paint peels from dusty or glossy surfaces, why new plaster needs a thinned mist coat, why stains bleed through, and why old paint must be tested for lead before sanding.
+Painting: coverage and coats | How much paint a room needs (the spreading rate in square metres per litre), why two thin coats beat one thick one, how a big colour change adds coats, and how to avoid lap marks.
+Tiling: setting out and adhesive | Planning a tile layout from the centre so that edge cuts are not slivers, choosing the adhesive and notched trowel, getting full adhesive coverage, and cutting tiles cleanly.
+Grout and movement joints | What grout does, why it cracks where walls meet floors or the building moves, why corners and perimeters need flexible sealant instead, and how floor tiles "tent" when there is no movement joint.
+Resealing a bath or shower | Removing old silicone and mould, choosing sanitary silicone, why you fill the bath before sealing, and how the joint's width limits how much movement the seal survives.
+Ceilings: cracks, sags and leaks | Why ceilings crack along board joints, why nail and screw pops appear, why a water-filled bulge is dangerous, and how old lath-and-plaster ceilings fail.
+Load-bearing walls | How loads travel from the roof and floors down through walls to the foundations, how to recognise a load-bearing wall, and what removing one involves: a beam, temporary props, an engineer's calculations and building control approval.
+
+## Basic carpentry
+Wood movement: grain and moisture | Wood takes up and gives off moisture with the seasons and swells mostly across the grain, which is why doors stick in summer and gaps open between floorboards in winter.
+Saws and cutting safely | Choosing a handsaw, jigsaw, circular saw or mitre saw, cutting on the waste side of the line, supporting the work so the cut opens rather than pinches, and why a pinched blade kicks back.
+Screws, nails and pilot holes | How screws grip by their threads and nails by friction, why pilot holes prevent splits, and how to choose length and gauge for sideways (shear) and pulling (withdrawal) loads.
+Wood joints | How butt, lap, dowel, pocket-screw and mortise-and-tenon joints carry load, why glue on long grain is stronger than the wood while end grain glues poorly, and which joint suits frames, boxes and shelves.
+Shelves that hold | How shelf sag grows with the fourth power of the span, why thickness matters more than depth, how MDF, pine, plywood and glass compare, and how brackets and fixings share the load.
+Stud frames and boxing in | How to build a square, rigid stud frame (studs, noggins, bracing or a board facing) to box in pipes or make a small partition, and why a frame racks sideways without diagonals or boards.
+Cabinet hinges and drawer runners | How concealed cup hinges adjust in three directions (side, depth and height), why cabinet doors sag or rub, and how drawer runners and soft-close dampers work.
+Sanding and finishing wood | The grit sequence, sanding with the grain, raising the grain, and how oils, varnishes and paints keep moisture out of wood.
+
+## Doors & windows
+How a door hangs | The top hinge is pulled away from the frame and the bottom one pushed into it, which is why loose top-hinge screws make a door drop and rub at its far top corner, and what the gaps around a door should be.
+Fixing a sticking or sagging door | Finding where the door rubs, tightening or lengthening the hinge screws into the frame or stud, packing a hinge, and planing only after checking for seasonal swelling.
+Latches, strike plates and locks | Why a door won't latch (a misaligned strike plate, a latch that is too short), how a pin-tumbler cylinder works, and what anti-snap cylinders and multipoint locks add.
+Adjusting uPVC doors and windows | How uPVC friction stays, flag hinges, locking bars and keeps work, why a uPVC door drops and becomes hard to lock, and how hinge and keep adjustments bring it back.
+Draughts: finding and sealing air leaks | How wind and the warm-air stack effect push air through gaps around doors, windows, letterboxes, loft hatches and floors, and which draught strip suits which gap.
+How windows lose heat | Why a sealed gap of air or argon insulates, why there is a best gap width, how low-emissivity coatings block radiant heat, and why frames and spacers matter too.
+Condensation on double glazing | Water on the room side means humid air meeting a cold pane, water on the outside of efficient glazing is a good sign, and water between the panes means the sealed unit has failed and needs replacing.
+Sash windows: cords and weights | How box sash windows balance each sash with hidden counterweights, why a broken cord makes a sash drop or jam, and how the spiral balances in newer sashes work.
+Garage doors and their springs | How torsion and extension springs balance a heavy up-and-over or sectional door, why a balanced door stays put halfway, and why the springs store enough energy to injure.
+
+## Floors & stairs
+Floor joists, spans and bounce | Joists carry a floor like a row of beams, and their depth, spacing and span set how far they bend and how bouncy the floor feels.
+Notching and drilling joists | Where you may cut a joist for pipes and cables (UK guidance: shallow notches in the top edge near the ends, holes on the centre line between a quarter and four-tenths of the span; US rules are similar) and why cutting the middle of the top or bottom edge weakens it most.
+Squeaky floors | Floors squeak when boards or the subfloor rub against nails or each other as they flex, and are fixed from below (shims, blocks, screws) or from above (screws into the joists, squeak-repair kits).
+Laminate and wood floors: gaps and buckling | Wood and laminate swell with humidity: floating floors need an expansion gap at the walls, solid boards cup when wetter underneath than on top, and gaps open in dry winters.
+Cracked and hollow floor tiles | Why floor tiles crack (a bouncy subfloor, patchy adhesive, missing movement joints), the tap test for hollow tiles, and replacing a single tile.
+Levelling a floor | How to measure flatness with a straightedge, when to use self-levelling compound, a feather finish or a plywood overlay, and how much compound a floor needs.
+Suspended floors and air bricks | Why the void under a suspended timber floor needs cross-ventilation through air bricks, and how blocked vents or raised ground outside lead to damp joists and rot.
+Stairs: creaks, spindles and safe steps | Why stairs creak (loose wedges and glue blocks), how to fix wobbly spindles and handrails, and the rise-and-going rules that make steps safe to use.
+
+## Roofs, gutters & outside
+Gutters and downpipes | How big a gutter must be for its roof area and a heavy downpour, why it needs a slight fall toward the outlets, and how blockages make it overflow down the wall.
+How a pitched roof keeps water out | Tiles and slates shed water by overlap and slope, the underlay behind them is a second line of defence, and flashings seal the joints where roofs meet walls and chimneys.
+Finding a roof leak | Water gets in at one point and runs along the underlay, rafters or ceiling before it shows, so the stain is rarely under the hole, and flashings, valleys, vents and slipped tiles are the usual culprits.
+Flat roofs and ponding | How felt, EPDM rubber and GRP flat roofs drain (they still need a fall), why water ponds where the deck sags, how ponding feeds on itself, and how to spot blisters and splits.
+Loft ventilation and ice dams | Why cold lofts need airflow at the eaves, how warm, damp air leaking into a loft condenses on the roof, and how in snowy climates it builds ice dams that force water under shingles.
+Brick, mortar and repointing | Why mortar should be weaker than the bricks, how hard cement pointing on old soft bricks makes the bricks crumble, and what good pointing looks like.
+Drainage and sump pumps | Keeping the ground sloping away from the walls and below the damp-proof course, French drains, and how sump pumps keep basements dry.
+Subsidence, settlement and trees | How shrinkable clay soils dry and sink under thirsty trees, how this differs from a new house settling, how crack patterns hint at it, and why it is a job for insurers and engineers.
+Fences, decks and outdoor timber | Why fence posts rot at ground level, how wind loads a fence panel, and how to set posts and fix deck boards so they last.
+
+## Appliances
+Inside appliances: the parts that fail | The handful of parts behind most faults (heating elements, thermostats and thermistors, motors, pumps, water valves, pressure switches, door locks, thermal fuses, control boards) and how to test them with a multimeter, for example a 2 kW element at 230 V should read about 26 Ω.
+Kettles, toasters and thermal cut-outs | How bimetal strips and snap discs switch off kettles, irons and toasters, and how thermal fuses stop an appliance overheating.
+Fridges: the refrigeration cycle | How a compressor, condenser, expansion device and evaporator pump heat out of the cabinet, how frost-free defrosting works, and why dusty condenser coils and worn door seals raise running costs.
+A fridge that doesn't cool | A step-by-step diagnosis: power and settings, whether the compressor runs, whether both fans run, whether the evaporator is iced over (a defrost fault), whether the start relay clicks, or whether it is a sealed-system leak.
+Washing machines: how they work | How a washing machine fills to a level set by a pressure switch, heats with an element and thermistor, drains through a pump and filter, and spins on springs and dampers, and why an unbalanced load makes it shake and walk.
+Washing machine faults | A fault tree for the common failures (won't drain, won't spin, leaks): a blocked pump filter or hose, a failed pump, the door lock, worn motor brushes or belt, a torn door seal and leaking hoses.
+Dishwashers: spray arms and filters | How the pump drives the spray arms by jet reaction, why clogged filters and nozzles leave dirty dishes, how salt and rinse aid deal with hard water, and how condensation drying works.
+Tumble dryers: airflow, lint and fire | How vented, condenser and heat-pump dryers remove water, why lint in the filter and duct cuts airflow and overheats the dryer, and why failure to clean is the leading cause of dryer fires.
+Ovens and hobs | How oven elements and thermostats hold a temperature by switching on and off, why fan ovens cook faster at the same setting, how to check an oven's real temperature, and how induction hobs heat the pan itself.
+Microwave ovens | How a magnetron fills the cavity with 2.45 GHz waves, why standing waves leave hot and cold spots about 6 cm apart (hence the turntable), why metal sparks, and why the high-voltage capacitor makes repairs dangerous.
+
+## Energy efficiency & insulation
+Where your home's energy goes | The big slices of household energy (space heating, hot water, appliances, cooking, lighting, cooling), how they change with climate and heating system, and how to read a bill in kilowatt-hours.
+Loft and attic insulation | How deep loft insulation should be (270 mm of mineral wool in the UK; about R-30 to R-60 in US attics depending on climate), why each extra layer saves less, and how squashing it or blocking the eaves spoils it.
+Wall insulation and hidden condensation | Cavity fill, internal and external wall insulation, and why insulation on the inside without a vapour control layer can let moisture condense inside the wall (the Glaser method).
+Thermal bridges and cold spots | How steel lintels, concrete floor edges and uninsulated window reveals make cold stripes where heat leaks faster and mould grows, and how the temperature factor (fRsi of at least 0.75) tests a junction.
+Air tightness and the blower-door test | How a blower door pressurises or depressurises a house to 50 Pa to measure its leakage (air changes per hour at 50 Pa), where the leaks usually are, and why the rule is "build tight, ventilate right".
+Heating schedules and setbacks | Heat loss depends on the indoor–outdoor temperature difference, so lowering the set point or setting back at night always saves energy with a boiler, while heat pumps prefer steady, lower temperatures.
+LED lighting, lumens and colour | Lumens measure light and watts measure power, how incandescent, halogen, compact fluorescent and LED lamps compare, and what colour temperature and colour rendering mean.
+Standby power and energy labels | How much devices use while "off", how to measure it with a plug-in energy meter, and what energy labels tell you.
+Big loads and the main fuse | How big loads (a 7 kW car charger, a 9–10 kW electric shower, a heat pump, an induction hob) add up against the supply's main fuse (often 60–100 A in UK homes, 100–200 A services in the US), and why load management exists.
+Solar panels: how much they make | How solar panel output depends on orientation, tilt, latitude, shading and season, and how much of it a household uses itself rather than exports.
+What to do first: payback | Ranking upgrades by cost against saving: draught-proofing, loft insulation, better controls and lower flow temperatures first, then walls, glazing and heat pumps.

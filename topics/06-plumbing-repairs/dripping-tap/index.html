@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixing a dripping tap or faucet</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="dripping-tap">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Water off and pressure released before you dismantle anything.</b> Close the isolating (service) valve on the pipe to the tap, or the main stopcock, then open the tap fully to let the pressure out and check that the flow dies away. Unscrewing the headgear of a tap that is still under pressure lets the water out at full force. Know where your stopcock is (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>).</li>
+<li><b>Hot taps can scald.</b> Let a hot tap run cold after isolating it, or wait for the water in the pipe to cool.</li>
+<li>Put the plug in the basin before you start: small screws and washers vanish down the waste.</li>
+<li>Hold the tap body while you turn the headgear, so that the force does not twist the tap or crack the basin. Wrap spanner jaws in a cloth on chrome.</li>
+<li><b>When to call a professional:</b> if the isolating valve or stopcock will not close or is seized, if the tap body is cracked or corroded, if the pipes under the basin are lead or the joints are weeping, or if you would rather have the whole tap replaced.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A closed tap holds back the full pressure of the supply with a seal no bigger than a ring around a pencil. In a traditional compression tap, turning the handle screws a rubber washer down onto a brass seat; in a modern tap, two hard ceramic discs slide over each other until their openings no longer line up. A drip means the seal has a gap, and the gap is astonishingly small: a few micrometres, a tenth of the thickness of a hair. Water squeezes through it slowly because it is viscous, and the narrower the gap, the harder that squeeze: halve the gap and the leak drops eightfold. So a washer that has hardened, split or worn a groove, or a disc with a single scratch from grit, turns into a steady drip. You cannot fix it by turning the handle harder: that only crushes the washer faster. You fix it by replacing the part that seals.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Turning the handle screws the spindle down and presses the rubber washer onto the seat (in a disc tap, it turns one disc so that the two sets of openings no longer overlap).</li>
+    <li>The supply water comes up through the seat and presses on the closed seal with the full supply pressure.</li>
+    <li>A worn washer (hard, grooved or split) or a scratched disc leaves a gap a few micrometres high.</li>
+    <li>Water squeezes through the gap; the flow grows with the cube of the gap's height.</li>
+    <li>At the spout the leak gathers into drops of about a quarter of a millilitre: 16 drops a minute is about 2000 litres a year.</li>
+    <li>A new washer or cartridge closes the gap, and the drip stops.</li>
+  </ol>
+</div>
+<h2>Which kind of tap do you have?</h2>
+<ul>
+<li><b>Compression tap</b> (traditional pillar taps, older two-handle faucets). The handle turns several times from off to fully on, and gets steadily harder to turn as it closes. Inside: a spindle on a thread, a "jumper" carrying a rubber washer, and a brass seat. A drip from the spout means a worn washer or a damaged seat; water round the spindle when the tap is open means the gland packing or O-ring on the spindle.</li>
+<li><b>Ceramic-disc tap</b> (most modern two-handle taps). The handle turns only a quarter or a half turn from off to on, and stops firmly. Inside the headgear is a cartridge with two ceramic discs. A drip means a scratched or chipped disc, limescale or grit between the discs, or a worn rubber seal at the bottom of the cartridge.</li>
+<li><b>Single-lever mixers</b> use a larger cartridge with discs that mix hot and cold; US single-handle faucets may use a cartridge or a ball with rubber seats and springs. The principle is the same: a sealing pair of surfaces, replaced as a part.</li>
+</ul>
+<h2>Why a tiny gap makes a steady drip</h2>
+<p>The gap at a worn seal is a thin slot: long around the seat, very narrow in height, and as deep as the width of the seat's rim. In such a slot the water flows smoothly and viscosity controls it:</p>
+$$ Q = \frac{w\, h^{3}\, \Delta p}{12\, \mu\, \ell} $$
+<span class="fx"><b>In words:</b> the leak grows in proportion to the pressure behind the seal and to the length of the gap around the seat, falls with the depth of the rim it has to cross and with the water's viscosity, and grows with the <i>cube</i> of the gap's height. Double the gap and eight times as much water gets through; that is why a washer that looked fine last month can start dripping quickly as it wears. Hot water is about half as viscous as cold, so a worn hot tap drips faster than a cold one with the same gap.<span class="sym">$Q$ — leak (m³/s); $w$ — length of the gap around the seat, about 41 mm for a 13 mm seat (m); $h$ — height of the gap (m, here micrometres); $\Delta p$ — supply pressure (Pa; 1 bar = 100 000 Pa); $\mu$ — viscosity of water, 1.31 mPa·s at 10 °C and 0.55 mPa·s at 50 °C (Pa·s); $\ell$ — depth of the seat's rim the water must cross, about 1 mm (m)</span></span>
+<p>For larger gaps the water also loses pressure accelerating through the opening, like any hole (the orifice law on <a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>); the lab adds that loss, so a very worn seal turns from a drip into a thin stream. To turn the leak into drops, the US Geological Survey's drip calculator uses a quarter of a millilitre per drip (4000 drips per litre), noting that there is no scientific definition and bath taps make larger drops.</p>
+$$ V_{\mathrm{year}} = n \times V_{\mathrm{drip}} \times 525\,600 $$
+<span class="fx"><b>In words:</b> the water wasted in a year is the number of drips per minute times the volume of one drip times the number of minutes in a year. At 0.25 mL a drip, one drip a second is about 7900 litres a year (about 2100 US gallons); the US EPA's WaterSense programme quotes "more than 3,000 gallons" for the same rate, which corresponds to drips of about 0.36 mL. Either way, a dripping tap wastes a bathful or more every week.<span class="sym">$V_{\mathrm{year}}$ — water wasted per year (L); $n$ — drips per minute; $V_{\mathrm{drip}}$ — volume of one drip (L, here 0.000 25)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Drip from the spout, compression tap:</b> washer hardened, split or grooved; washer missing its nut and turning on the jumper; seat pitted or cut by grit and limescale ("wire-drawn").</li>
+<li><b>Drip from the spout, disc tap:</b> grit or scale on the discs, a chipped disc, a worn rubber seal at the base of the cartridge.</li>
+<li><b>Water round the handle or spindle</b> only when the tap is on: gland packing or spindle O-ring, not the washer.</li>
+<li><b>Water at the base of a swivel spout</b> (kitchen mixers): the spout's O-rings.</li>
+<li><b>Water under the basin:</b> not the tap at all but a connector, an isolating valve or a waste joint: dry everything and watch where the first drop appears.</li>
+<li><b>A tap that has to be forced shut</b> to stop dripping: a worn washer being crushed. Forcing it wears the seat and strips the spindle thread.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Where does the water appear?</b> Spout, handle, spout base, or under the basin (see above).</li>
+<li><b>Which tap?</b> Feel the drips, or close the hot and cold isolating valves one at a time: the drip stops when you close the one that feeds it.</li>
+<li><b>Which type?</b> Count how far the handle turns: several turns and a soft stop is compression; a quarter or half turn and a hard stop is ceramic disc.</li>
+<li><b>How fast?</b> Count the drips for a minute: the lab turns that into litres a year.</li>
+</ol>
+<h2>Fix it: a new washer or cartridge (owner level)</h2>
+<p>You need: a flat screwdriver (for a slotted isolating valve), an adjustable spanner, a small screwdriver or knife for the handle cap, a cloth, replacement washers or a cartridge that matches the old one (take it to the shop: cartridges differ in length and in the number of splines on the spindle), silicone tap grease. Optional: a tap reseating tool for a damaged seat.</p>
+<ol>
+<li><b>Isolate.</b> Turn the slot of the isolating valve on the pipe to the tap a quarter turn, so it lies across the pipe. If there is none, close the main stopcock (in a UK tank-fed home, bath taps and hot taps may be fed from the loft tank: close its valve or drain the system as on <a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>).</li>
+<li><b>Release the pressure.</b> Open the tap fully and wait until it stops flowing. Put the plug in.</li>
+<li><b>Take off the handle.</b> Prise off the cap (often marked hot or cold), undo the screw under it and pull the handle off.</li>
+<li><b>Unscrew the headgear.</b> Spanner on the hexagon of the headgear, the other hand holding the tap body still; it turns anticlockwise.</li>
+<li><b>Compression tap:</b> remove the old washer from the jumper (a small nut, or pushed onto a button), fit a new one of the same size, and look at the seat with a torch. If it is pitted or cut, regrind it with a reseating tool or use a seat-and-washer repair kit; a new washer on a bad seat soon drips again.</li>
+<li><b>Disc tap:</b> fit an identical cartridge, or, if the discs only have grit or scale on them, clean them and replace the rubber seal at the base of the cartridge.</li>
+<li><b>Reassemble</b> with a smear of tap grease on the threads, hand-tight plus a little with the spanner. Close the tap (gently: compression taps need only a firm turn).</li>
+<li><b>Test.</b> Open the isolating valve slowly, check for leaks at the headgear, run the tap, close it and watch the spout for a few minutes.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The isolating valve or stopcock will not close, or passes water when closed.</li>
+<li>The headgear will not move without twisting the tap, or the tap body or basin is cracked.</li>
+<li>The tap is old and the seat is badly worn, the spindle thread is stripped, or parts are unobtainable: a new tap is often the better repair, and connecting it is a plumber's job if you are not confident with pipe joints.</li>
+<li>Lead pipes, corroded fittings or weeping joints under the basin.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> separate hot and cold pillar taps are common, and in tank-fed homes the hot (and bathroom cold) taps may run at low pressure from the loft tank. Isolating valves with a screwdriver slot are common under basins. Taps must meet the water fittings rules (WRAS-approved products are the usual evidence).</li>
+<li><b>USA and Canada:</b> single-handle cartridge and ball faucets are the most common; shutoff valves ("stops") under the sink are multi-turn or quarter-turn. Mains pressure everywhere. Parts are sold by brand and model.</li>
+<li><b>Europe:</b> wall-mounted and single-lever mixers with standard 35 mm and 40 mm cartridges are widespread; corner valves under basins serve as isolators.</li>
+<li>Water and sewerage prices differ widely between and within countries: put your own price in the lab.</li>
+</ul>
+<p><b>About the model.</b> The lab treats the gap as a uniform slot and adds the viscous (slot) and the inertial (orifice, $C_{\mathrm{d}} = 0.6$) pressure losses in series. Compression tap: gap 41 mm around a 13 mm seat, rim 1 mm deep. Disc tap: a single scratch 0.3 mm wide across a 2 mm sealing overlap, so the same leak needs a much deeper scratch. Viscosity 1.31 mPa·s for cold water at 10 °C and 0.55 mPa·s for hot at 50 °C; heating each litre from 10 to 50 °C takes 0.046 kWh. Drips are 0.25 mL (the USGS assumption), and above 4 drips a second the lab calls it a stream. Real gaps are uneven and change as the washer ages; the shapes of the curves are the lesson, the exact numbers are illustrative.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Compression tap, cold, 3 bar, a gap of 4 µm: about 12 drips a minute, 4.3 litres a day, about 1600 litres a year.</li>
+<li>Double the gap to 8 µm: eight times the leak, about one and a half drips a second and about 12 500 litres a year. Halve it to 2 µm: one drip every 40 seconds.</li>
+<li>Back at 4 µm, tick "hot tap": the same gap leaks about 2.4 times as much (the water is less viscous), and wastes about 175 kWh of heat a year as well.</li>
+<li>Choose the ceramic-disc tap with a 4 µm scratch: it barely leaks at all (one drip every 20 minutes or so). Its scratch has to be about 28 µm deep before it drips as fast as the worn washer.</li>
+<li>Set the pressure to 0.3 bar, like a tank-fed tap in a British bathroom: the leak falls tenfold, in proportion to the pressure.</li>
+</ul></div>
+<div class="refs">References: US Geological Survey Water Science School, "Drip calculator: how much water does a leaking faucet waste?" (0.25 mL per drip, 15 140 drips per gallon); US EPA WaterSense, "Fix a Leak Week" (one drip per second, more than 3,000 gallons a year); Engineering ToolBox, "Water: dynamic and kinematic viscosity" (1.306 mPa·s at 10 °C, 0.547 at 50 °C); F. M. White, "Fluid Mechanics" (McGraw-Hill), viscous flow between parallel plates; B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (Wiley), orifice flow; Water Regulations Advisory Scheme (WRAS), guidance on approved fittings.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RHO = 1000, CD = 0.6, VDRIP = 0.25e-6, MU_COLD = 1.31e-3, MU_HOT = 0.547e-3, KWH_PER_L = 4.18 * 40 / 3600;
+const GEOM = { comp: { w: Math.PI * 0.013, l: 1e-3 }, disc: { w: 0.3e-3, l: 2e-3 } };
+const ui = L.controls("#ctl", {
+  type: { type: "select", label: "kind of tap", options: { comp: "compression tap (rubber washer on a seat)", disc: "ceramic-disc tap (cartridge)" }, value: "comp" },
+  gap: { label: "gap at the seal (worn washer, or depth of a scratch)", min: 0, max: 40, step: 0.5, value: 4, fmt: (v) => v + " µm" },
+  bar: { label: "supply pressure", min: 0.2, max: 5, step: 0.1, value: 3, fmt: (v) => v.toFixed(1) + " bar" },
+  hot: { type: "check", label: "hot tap (water at 50 °C)", value: false },
+  price: { label: "your water + sewerage price per m³", min: 0.5, max: 8, step: 0.1, value: 3, fmt: (v) => v.toFixed(1) },
+  btns: { type: "buttons", items: [{ label: "▶ Watch it drip", primary: true, id: "play" }] },
+}, () => { dripT = 0; draw(); });
+function leak(type, hum, bar, hot) {
+  const h = hum * 1e-6; if (h <= 0) return 0;
+  const { w, l } = GEOM[type], mu = hot ? MU_HOT : MU_COLD, dp = bar * 1e5;
+  const a = 12 * mu * l / (w * h * h * h), b = RHO / (2 * Math.pow(CD * w * h, 2));
+  return (-a + Math.sqrt(a * a + 4 * b * dp)) / (2 * b);   // m³/s
+}
+const slotOnly = (type, hum, bar, hot) => { const h = hum * 1e-6, { w, l } = GEOM[type]; return w * h * h * h * bar * 1e5 / (12 * (hot ? MU_HOT : MU_COLD) * l); };
+const orifOnly = (type, hum, bar) => CD * GEOM[type].w * hum * 1e-6 * Math.sqrt(2 * bar * 1e5 / RHO);
+function stats() {
+  const q = leak(ui.v.type, ui.v.gap, ui.v.bar, ui.v.hot), dps = q / VDRIP, Lday = q * 1000 * 86400, Lyr = Lday * 365;
+  return { q, dps, dpm: dps * 60, Lday, Lyr, cost: Lyr / 1000 * ui.v.price, kwh: ui.v.hot ? Lyr * KWH_PER_L : 0, stream: dps > 4 };
+}
+let dripT = 0;
+
+// ---- drawing: a cut-away tap ------------------------------------------------------------
+const P = new L.Plot("#c", { height: 290, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function drawTap(g, o) {
+  const W = g.W, H = g.H, cx = W * 0.32, bw = W * 0.22, yTop = H * 0.3, yBot = H * 0.74, ySeat = H * 0.6;
+  const comp = o.type === "comp", gapPx = o.gap <= 0 ? 0 : Math.min(12, 1.5 + o.gap * (comp ? 0.7 : 0.25)), hl = o.hl ?? -1;
+  const ax = cx + bw * 0.5 + W * 0.3, ay = H * 0.6;
+  // body and spout
+  g.line([[cx - bw / 2, yTop], [cx - bw / 2, yBot], [cx - W * 0.03, yBot]], { color: "ink2", lw: 2.5 });
+  g.line([[cx + W * 0.03, yBot], [cx + bw / 2, yBot], [cx + bw / 2, H * 0.5]], { color: "ink2", lw: 2.5 });
+  g.line([[cx + bw / 2, H * 0.4], [cx + bw / 2, yTop]], { color: "ink2", lw: 2.5 });
+  g.line([[cx + bw / 2, H * 0.4], [ax + 8, H * 0.4], [ax + 8, ay]], { color: "ink2", lw: 2.5 });
+  g.line([[cx + bw / 2, H * 0.5], [ax - 8, H * 0.5], [ax - 8, ay]], { color: "ink2", lw: 2.5 });
+  // inlet pipe with water
+  g.box(cx - W * 0.03, yBot, W * 0.06, H - yBot, { fill: g.a("s1", 0.35), stroke: "ink2", r: 0, lw: 1.5 });
+  g.text(cx + W * 0.04, H * 0.92, "supply, " + o.bar.toFixed(1) + " bar", { size: 11, align: "left", color: "ink2" });
+  // seat and water below it
+  g.box(cx - bw / 2 + 2, ySeat, bw - 4, yBot - ySeat - 2, { fill: g.a("s1", 0.35), stroke: g.a("s1", 0.0), r: 0, lw: 0 });
+  g.line([[cx - bw / 2, ySeat], [cx - W * 0.035, ySeat]], { color: "ink", lw: 4 }); g.line([[cx + W * 0.035, ySeat], [cx + bw / 2, ySeat]], { color: "ink", lw: 4 });
+  if (comp) {
+    const wy = ySeat - gapPx - 9;
+    g.box(cx - W * 0.05, wy, W * 0.1, 9, { fill: hl === 2 ? "s8" : "ink", stroke: "ink", r: 2, lw: 1 });
+    g.line([[cx, wy], [cx, H * 0.12]], { color: "ink2", lw: 5 });
+    g.box(cx - W * 0.09, H * 0.06, W * 0.18, 16, { fill: "surface", stroke: "ink2", r: 5, text: "handle", size: 10.5, bold: false });
+    g.text(cx - bw / 2 - 6, wy + 2, "washer", { size: 10.5, align: "right", color: "ink" });
+    g.text(cx - bw / 2 - 6, ySeat + 12, "seat", { size: 10.5, align: "right", color: "ink2" });
+    if (gapPx > 0) g.chip(cx + bw / 2 + 8, ySeat + 16, "gap " + L.fmt(o.gap, 1) + " µm (enlarged)", { tone: "s8", size: 10.5, align: "left" });
+  } else {
+    const dy = ySeat - 12;
+    g.box(cx - W * 0.08, dy, W * 0.16, 10, { fill: "surface", stroke: "ink", r: 1, lw: 1.5 });
+    g.box(cx - W * 0.08, dy - 10 - gapPx * 0.5, W * 0.16, 10, { fill: g.a("s7", 0.35), stroke: "ink", r: 1, lw: 1.5 });
+    g.box(cx - W * 0.075, dy + 2, W * 0.03, 6, { fill: g.a("s1", 0.7), stroke: "ink2", r: 1, lw: 0.5 });
+    g.box(cx + W * 0.045, dy - 8 - gapPx * 0.5, W * 0.03, 6, { fill: "surface", stroke: "ink2", r: 1, lw: 0.5 });
+    g.line([[cx, dy - 10], [cx, H * 0.12]], { color: "ink2", lw: 5 });
+    g.box(cx - W * 0.09, H * 0.06, W * 0.18, 16, { fill: "surface", stroke: "ink2", r: 5, text: "handle", size: 10.5, bold: false });
+    g.text(cx - bw / 2 - 6, dy - 4, "ceramic discs", { size: 10.5, align: "right", color: "ink" });
+    if (o.gap > 0) { g.line([[cx - W * 0.02, dy - 1], [cx + W * 0.03, dy - 1]], { color: hl === 2 ? "s8" : "s8", lw: 2.5 }); g.chip(cx + bw / 2 + 8, ySeat + 16, "scratch " + L.fmt(o.gap, 1) + " µm deep", { tone: "s8", size: 10.5, align: "left" }); }
+  }
+  // leak path
+  if (o.q > 0 && hl !== 1) {
+    const s = Math.min(1, 0.25 + Math.log10(1 + o.q * 1e9) / 4);
+    g.arrow(cx, ySeat + 14, cx + W * 0.07, ySeat - 18, { color: "s1", lw: 1 + 2 * s, p: o.p ?? 1, head: 6 });
+  }
+  if (hl === 1) for (let k = 0; k < 4; k++) g.arrow(cx - W * 0.06 + k * W * 0.04, yBot - 4, cx - W * 0.06 + k * W * 0.04, ySeat + 8, { color: "s2", lw: 2.2, p: o.p ?? 1 });
+  // drips at the spout
+  const basinY = H * 0.9;
+  g.line([[ax - 36, basinY], [ax + 36, basinY]], { color: "ink2", lw: 2 }); g.text(ax, basinY + 12, "basin", { size: 10.5, color: "ink2" });
+  if (o.stream) g.line([[ax, ay], [ax, basinY]], { color: "s1", lw: 2.5 });
+  else if (o.q > 0) {
+    const period = 1 / Math.max(o.dps, 1e-9), ph = (o.t % period) / Math.min(period, 1.2), fall = period > 1.2 && (o.t % period) > 1.2 ? -1 : ph;
+    const grow = Math.min(1, (o.t % period) / Math.max(0.3, period - 0.4));
+    if (fall < 0 || fall < 0.6) g.dot(ax, ay + 4, 2 + 3 * (fall < 0 ? grow : 1), { tone: "s1" });
+    else g.dot(ax, ay + 4 + (basinY - ay - 6) * ((fall - 0.6) / 0.4), 4, { tone: "s1" });
+  }
+  g.text(ax + 16, ay + 6, o.q <= 0 ? "dry" : o.stream ? "a thin stream" : o.dpm >= 1 ? L.fmt(o.dpm, o.dpm < 10 ? 1 : 0) + " drips/min" : "1 drip every " + L.fmt(60 / o.dpm, 0) + " s", { size: 11.5, align: "left", bold: true, color: o.q > 0 ? "s1" : "s3" });
+}
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, 40], ylim: [-2, 4.5], pad: { l: 58, b: 40, r: 14, t: 12 } });
+const lg = (x) => Math.log10(Math.max(x, 1e-6));
+function draw() {
+  const s = stats();
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H;
+  drawTap(K, Object.assign({ type: ui.v.type, gap: ui.v.gap, bar: ui.v.bar, t: dripT }, s));
+  P2.clear().axes({ xlabel: "gap at the seal (µm)", ylabel: "leak (litres per day)", yticks: [-2, -1, 0, 1, 2, 3, 4], yfmt: (v) => (v >= 0 ? String(Math.round(Math.pow(10, v))) : Math.pow(10, v).toFixed(-v)) });
+  const day = (q) => q * 1000 * 86400, xs = L.linspace(0.5, 40, 120), t = ui.v.type, b = ui.v.bar, hot = ui.v.hot;
+  P2.clip(true);
+  P2.line(xs, xs.map((h) => lg(day(slotOnly(t, h, b, hot)))), { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  P2.line(xs, xs.map((h) => lg(day(orifOnly(t, h, b)))), { color: L.col("s7"), width: 1.2, dash: [2, 3] });
+  P2.line(xs, xs.map((h) => lg(day(leak(t, h, b, hot)))), { color: L.col("s1"), width: 2.4 });
+  P2.clip(false);
+  P2.hline(lg(VDRIP * 4 * 1000 * 86400), { color: L.col("s2"), dash: [5, 4] }); P2.text("stream", 39.5, lg(VDRIP * 4 * 1000 * 86400), { size: 10.5, align: "right", dy: -8, color: L.col("s2") });
+  if (ui.v.gap > 0) P2.dot(ui.v.gap, lg(s.Lday), { r: 6, color: L.col("s8") });
+  L.readout("#ro", {
+    "drips": s.q <= 0 ? "none" : s.stream ? "a stream (" + L.fmt(s.dps, 1) + " drips/s)" : L.fmt(s.dpm, s.dpm < 10 ? 1 : 0) + " per minute",
+    "per day": L.fmt(s.Lday, s.Lday < 10 ? 2 : 0) + " L",
+    "per year": Math.round(s.Lyr).toLocaleString("en-GB") + " L",
+    "water cost per year": L.fmt(s.cost, 2),
+    "heat wasted": ui.v.hot ? L.fmt(s.kwh, 0) + " kWh/yr" : "– (cold tap)",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "supply water", color: L.col("s1"), kind: "box" }, { label: "gap or scratch", color: L.col("s8"), kind: "line" }, { label: "leak path", color: L.col("s1"), kind: "line" }]);
+L.legend("#leg2", [{ label: "slot + orifice (the lab)", color: L.col("s1"), kind: "line" }, { label: "viscous slot only (∝ h³)", color: L.col("ink2"), kind: "dash" }, { label: "orifice only (∝ h)", color: L.col("s7"), kind: "dash" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+const loop = L.loop((dt) => { dripT += dt; draw(); if (dripT > 40) { dripT = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Watch it drip", "⏸ Pause"]);
+function init() { dripT = 0; }
+
+// ---- mechanism flow: why a worn washer drips --------------------------------------------
+(() => {
+  const q4 = leak("comp", 4, 3, false), d4 = q4 / VDRIP * 60, y4 = q4 * 1000 * 86400 * 365, q8 = leak("comp", 8, 3, false);
+  const base = { type: "comp", bar: 3, t: 0 };
+  const st = (gap, extra) => Object.assign({}, base, { gap, q: leak("comp", gap, 3, false), dps: leak("comp", gap, 3, false) / VDRIP, dpm: leak("comp", gap, 3, false) / VDRIP * 60, stream: false }, extra);
+  const steps = [
+    { how: 0, title: "Closing the tap", dur: 3.5, text: "Turning the handle screws the spindle down and presses the rubber washer onto the brass seat. A new washer seals completely.",
+      draw(g, p) { drawTap(g, st(0, { q: 0 })); g.arrow(g.W * 0.38, g.H * 0.14, g.W * 0.38, g.H * 0.27, { p, color: "s3", lw: 2.5 }); } },
+    { how: 1, title: "Pressure under the seal", dur: 3.5, text: "Supply water at 3 bar comes up through the seat and pushes on the washer: about 40 N on a 13 mm seat.",
+      draw(g, p) { drawTap(g, st(0, { q: 0, hl: 1, p })); } },
+    { how: 2, title: "The washer wears", dur: 3.5, text: "Years of squeezing harden the rubber and cut a groove; grit and scale nick the seat. The seal now leaves a gap of about 4 µm.",
+      draw(g, p) { drawTap(g, st(4 * p, { q: 0, hl: 2 })); } },
+    { how: 3, title: "Water squeezes through", dur: 4, text: `Through a 4 µm gap, at 3 bar, about ${L.fmt(q4 * 1e6 * 60, 1)} mL a minute gets past. A gap of 8 µm would pass ${Math.round(q8 / q4)} times as much: the cube law.`,
+      draw(g, p) { drawTap(g, st(4, { p, dps: 0, q: q4 })); } },
+    { how: 4, title: "Drops at the spout", dur: 5, text: `The leak gathers into drops of about 0.25 mL: ${Math.round(d4)} a minute, about ${Math.round(y4 / 100) * 100} litres a year.`,
+      draw(g, p) { drawTap(g, st(4, { t: p * 5 })); } },
+    { how: 5, title: "New washer, no drip", dur: 3.5, text: "Water off, pressure released, headgear out, a new washer on the jumper, seat checked: the gap closes and the spout stays dry.",
+      draw(g, p) { drawTap(g, st(4 * (1 - g.seg(p, 0.2, 0.7)), { q: p > 0.7 ? 0 : q4, t: p * 3 })); } },
+  ];
+  L.flow({ title: "Watch a washer start to drip", steps, height: (w) => Math.max(270, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

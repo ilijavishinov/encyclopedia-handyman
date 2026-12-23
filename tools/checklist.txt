@@ -72,12 +72,12 @@ Scalding, legionella and relief valves | The balance between storing water hot e
 Hard water and limescale | Where hardness comes from, why scale forms faster in hotter water, what it does to kettles, heaters, showerheads and boilers, and how softeners and scale inhibitors work.
 
 ## Plumbing repairs
-Leak emergency: stopping the water | The first minutes of a leak or burst: shut the main stopcock, switch off the water heating and any electrics near the water, open cold taps to drain the pipes, and contain the water.
+Leak emergency: stopping the water | The first minutes of a leak or burst: shut the main stopcock, switch off the water heating and any electrics near the water, open cold taps to drain the pipes, and contain the water. | leak-emergency
 Leaking joints and emergency repairs | How compression, push-fit and threaded joints seal, why a quarter turn can stop a weeping compression joint while overtightening crushes it, and which temporary fixes work (repair clamps, epoxy putty, self-amalgamating tape).
-Fixing a dripping tap or faucet | How compression taps seal with a rubber washer pressed onto a seat, how ceramic-disc and cartridge taps seal with ground discs, and how to tell which you have and replace the worn part.
-A toilet that keeps running | How a cistern fills and flushes (fill valve and float, flapper or drop valve, siphon, overflow), and how to find why water keeps trickling into the bowl.
+Fixing a dripping tap or faucet | How compression taps seal with a rubber washer pressed onto a seat, how ceramic-disc and cartridge taps seal with ground discs, and how to tell which you have and replace the worn part. | dripping-tap
+A toilet that keeps running | How a cistern fills and flushes (fill valve and float, flapper or drop valve, siphon, overflow), and how to find why water keeps trickling into the bowl. | running-toilet
 A toilet that blocks or flushes weakly | How the bowl's siphon clears waste, why a low cistern level, blocked rim holes, a partial blockage or a poor vent give a weak flush, and how to use a plunger and a toilet auger properly.
-Clearing a blocked sink, bath or shower | Finding where the blockage is, cleaning the trap, plunging properly (seal the overflow first), using a drain snake, and why grease, wipes and caustic cleaners make things worse.
+Clearing a blocked sink, bath or shower | Finding where the blockage is, cleaning the trap, plunging properly (seal the overflow first), using a drain snake, and why grease, wipes and caustic cleaners make things worse. | blocked-drain
 Low water pressure: finding the cause | A step-by-step diagnosis: one tap or all, hot or cold or both, sudden or gradual; then aerators, showerheads, part-closed valves, pressure-reducing valves, corroded pipes, hidden leaks or the supplier.
 Finding hidden leaks with the water meter | How to use the meter as a leak detector with every tap off, how small leaks show up on its dial, and how stains, damp patches and sounds point to the source.
 Frozen and burst pipes | Why pipes burst between the ice plug and a closed tap rather than where the ice is, how insulation, heat and a dripping tap prevent it, and how to thaw a pipe safely.
@@ -86,7 +86,7 @@ Water heater care: sediment, anode and relief valve | Owner-level care of storag
 
 ## Heating & cooling
 How heat moves | The three ways heat leaves a warm room (conduction, convection and radiation), with everyday examples: a cold window pane, a draught, a radiator warming you across the room.
-Heat loss and U-values | How each layer of a wall, roof or window resists heat, how the resistances add up to a U-value, and why the first few centimetres of insulation save the most.
+Heat loss and U-values | How each layer of a wall, roof or window resists heat, how the resistances add up to a U-value, and why the first few centimetres of insulation save the most. | u-values-heat-loss
 How much heat a room needs | Adding up the heat lost through every surface and by air leaking in gives the heat a room needs on the coldest day, which is what sizes radiators and heat pumps.
 How central heating works | How a boiler or heat pump, a pump, pipes, radiators, valves, an expansion vessel and controls make one loop, and the difference between sealed (pressurised) and open-vented systems.
 Radiator output and flow temperature | How a radiator's output depends on the difference between its average water temperature and the room (rated at a 50 °C difference), and why lower flow temperatures need bigger radiators.

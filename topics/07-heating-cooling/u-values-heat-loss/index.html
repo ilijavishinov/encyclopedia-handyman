@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat loss and U-values</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="u-values-heat-loss">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>This page explains how walls lose heat; it is not a guide to installing insulation. If you handle insulation, mineral wool irritates skin, eyes and lungs: gloves, goggles, long sleeves and a dust mask.</li>
+<li><b>Lofts and old buildings:</b> step only on joists or boards, and use a ladder safely (<a href="../../01-safety-first/ladder-safety/index.html">ladder safety</a>). Loose grey-brown granules in a loft may be vermiculite, which can contain asbestos; textured coatings and boards in buildings from before about 2000 may too. Do not disturb them (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+<li><b>Insulation and electrics:</b> cables buried in thick insulation run hotter than cables in open air, and recessed downlights need clearance unless they are rated to be covered. Ask an electrician before covering either.</li>
+<li><b>Insulation changes where moisture goes.</b> Insulating the inside of a cold wall without a vapour control layer can make water condense inside the wall, and blocking airbricks, eaves vents or trickle vents traps damp. Keep ventilation working.</li>
+<li><b>When to call a professional:</b> cavity wall insulation and external wall insulation are installed by specialist contractors; internal insulation of solid walls needs a design that deals with moisture; and in England, renovating a wall can bring it under the Building Regulations (Approved Document L), so check with building control or use a registered installer.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Heat leaks out of a warm room through the walls the way water leaks through a series of filters: each layer holds it back a little, and the holding-back adds up. A layer's resistance to heat is its thickness divided by how easily the material conducts heat. Brick conducts heat fairly well, so even a thick brick wall has little resistance; a few centimetres of insulation, which is mostly trapped still air, resist as much as a metre of brick. There is even resistance in the thin films of still air clinging to each face of the wall. Add up all the resistances, take one over the total, and you have the U-value: the watts that leak through each square metre for every degree of difference between inside and outside. Because the same heat flows through every layer in turn, the temperature drops most across the layer with the most resistance, which is how you can see on a graph which layer is doing the work. And because the U-value is one over a sum, every extra centimetre of insulation saves less than the one before.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Each layer resists heat in proportion to its thickness and in inverse proportion to its conductivity: $R = d/\lambda$.</li>
+    <li>The still air films on the two faces add resistance too: about 0.13 m²K/W inside and 0.04 m²K/W outside.</li>
+    <li>In series, the resistances simply add up; the U-value is one over the total.</li>
+    <li>The heat flow per square metre is $U$ times the temperature difference, and the same flow crosses every layer, so the temperature drops most across the layer with the largest resistance.</li>
+    <li>Adding insulation adds resistance: the first few centimetres cut the U-value the most, and each extra layer saves less.</li>
+  </ol>
+</div>
+<h2>From layers to a U-value</h2>
+$$ R = \frac{d}{\lambda} $$
+<span class="fx"><b>In words:</b> a layer's thermal resistance is its thickness divided by its thermal conductivity. Double the thickness and the resistance doubles; use a material that conducts half as well and it doubles too. 215 mm of brick ($\lambda = 0.77$) has a resistance of only 0.28 m²K/W; 100 mm of insulation with $\lambda = 0.035$ has 2.86, ten times as much.<span class="sym">$R$ — thermal resistance of the layer (m²K/W); $d$ — thickness (m); $\lambda$ — thermal conductivity of the material (W/(m·K))</span></span>
+$$ U = \frac{1}{R_{\mathrm{si}} + R_1 + R_2 + \dots + R_{\mathrm{se}}} $$
+<span class="fx"><b>In words:</b> the U-value is one over the total resistance, from the room air to the outside air: the inside surface film, every layer in turn, and the outside surface film. ISO 6946 gives conventional surface resistances of 0.13 m²K/W inside and 0.04 outside for walls, and 0.18 m²K/W for an unventilated air cavity 25 mm or wider. Because it is one over a sum, the U-value falls quickly at first and then ever more slowly as you add resistance.<span class="sym">$U$ — thermal transmittance (W/(m²·K)); $R_{\mathrm{si}}, R_{\mathrm{se}}$ — inside and outside surface resistances (m²K/W); $R_1, R_2, \dots$ — resistances of the layers (m²K/W)</span></span>
+$$ q = U\,(T_{\mathrm{in}} - T_{\mathrm{out}}), \qquad \Delta T_k = q\, R_k $$
+<span class="fx"><b>In words:</b> the heat leaking through each square metre is the U-value times the indoor–outdoor temperature difference. That same heat crosses every layer, so the temperature drop across each layer is the heat flow times that layer's resistance: the layers with the most resistance take the biggest share of the drop. A solid brick wall with 20 °C inside and 0 °C outside lets through about 42 W per square metre, and its inside surface is only about 14.6 °C, which is why such walls feel cold and attract condensation.<span class="sym">$q$ — heat flow (W/m²); $T_{\mathrm{in}}, T_{\mathrm{out}}$ — indoor and outdoor air temperatures (°C); $\Delta T_k$ — temperature drop across layer $k$ (K); $R_k$ — its resistance (m²K/W)</span></span>
+<h2>Typical walls</h2>
+<ul>
+<li><b>Solid brick</b> (most UK homes before about the 1920s, and many older homes elsewhere): about 2.1 W/m²K by calculation. Measurements on real old walls are often lower, because the brick and lime mortar of each wall differ from the book values.</li>
+<li><b>Unfilled cavity wall</b> (two leaves of masonry with a gap): about 1.4–1.5 W/m²K; filled with insulation, about 0.5.</li>
+<li><b>Timber frame:</b> the insulation sits between the studs, but the studs themselves are a weaker path. BR 443, the UK convention for U-value calculations, takes 15% of a timber-frame wall's area as timber.</li>
+<li><b>New walls today</b> in England must be no worse than 0.26 W/m²K for a new home, and 0.18 for a new wall in an extension (Approved Document L, 2021).</li>
+</ul>
+<h2>Why the first centimetres save the most</h2>
+<p>Heat loss is proportional to $U$, and $U$ is one over the total resistance. The first 50 mm of insulation on a solid brick wall takes the total resistance from about 0.48 to about 2.0 m²K/W (with the plasterboard it comes behind), cutting the heat loss by three quarters. The next 50 mm adds the same resistance again, but now to a bigger total, so it only takes the loss from about a quarter of the original to about a seventh. Every further 50 mm saves less. That is why "do the basics first" is good advice: an uninsulated wall, loft or floor gains more from its first layer of insulation than an insulated one gains from doubling it.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Gaps and compression:</b> insulation that is squashed, has gaps between boards or stops short of a corner loses much of its value; the calculation assumes a continuous layer.</li>
+<li><b>Thermal bridges:</b> lintels, floor edges, studs and wall ties carry heat around the insulation and make cold stripes where mould grows first.</li>
+<li><b>Wet insulation and wet walls</b> conduct heat far better than dry ones: a damp cavity fill or a saturated solid wall loses more heat than the book says.</li>
+<li><b>Moisture trapped by internal insulation</b>, when warm moist room air reaches the cold masonry behind it.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Cavity wall insulation (the installer should check that the wall is suitable and the outer leaf is sound), external wall insulation, and insulating the inside of solid walls.</li>
+<li>Walls that are already damp, or show mould on the inside surface: find and fix the cause first.</li>
+<li>Work that the Building Regulations cover (in England, renovating a large part of a wall's surface, a new extension), and listed buildings or conservation areas.</li>
+<li>Recessed lights, cables or flues that the insulation would cover.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England:</b> Approved Document L (2021 edition): new homes, walls 0.26 W/m²K or better; new walls in existing homes, 0.18; when a wall is renovated, it should be improved to 0.55 (cavity insulation) or 0.30 (internal or external insulation) if its U-value is worse than 0.70. Wales, Scotland and Northern Ireland publish their own standards.</li>
+<li><b>USA and Canada:</b> insulation is labelled by R-value in imperial units (ft²·°F·h/Btu): multiply an SI resistance in m²K/W by 5.678. A wall with a total R of 3.0 m²K/W is about "R-17". Energy codes (the IECC in most US states) set the minimum R-values by climate zone.</li>
+<li><b>Europe:</b> national rules under the EU's Energy Performance of Buildings Directive set the U-values; they are tighter in colder countries.</li>
+<li>Everywhere, U-values are calculated with the same method (ISO 6946 in Europe, equivalent methods elsewhere), using the declared conductivity of each product: check the product data, not a typical value.</li>
+</ul>
+<p><b>About the model.</b> Steady one-dimensional heat flow through flat layers, with ISO 6946's surface resistances (0.13 and 0.04 m²K/W) and 0.18 m²K/W for an unventilated cavity. Conductivities from BR 443: outer-leaf brick 0.77 and inner-leaf brick 0.56 W/(m·K), gypsum plaster 0.43, plasterboard 0.21, softwood studs and sheathing 0.13; the solid wall's brick is taken as 0.77. Wall ties, mortar joints and corners are left out. In the timber frame, 15% of the area is stud, combined with the insulated 85% as two parallel paths (the profile shows the insulated path). Cavity fill replaces the air gap (a 50 mm cavity, widened to fit up to 100 mm of fill; a part-filled gap keeps the ISO 6946 resistance for its remaining width), and the studs are 89 mm deep, deepened to fit up to 140 mm of insulation. The year's figure assumes 210 heating days at the chosen indoor and average outdoor temperatures and ignores sunshine and internal gains; the price is per kWh of heat delivered, in your own currency.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Solid brick wall, no insulation, 20 °C inside and 0 °C outside: U is about 2.1 W/m²K, 42 W leak through every square metre, and the inside surface is only about 14.6 °C. Look at the profile: the brick takes most of the drop, but the inside air film takes over 5 K of it.</li>
+<li>Add 50 mm of insulation ($\lambda = 0.035$) on the inside: U falls to about 0.51, a cut of three quarters, and the inside surface warms to about 18.7 °C. Now nearly all the temperature drop is across the insulation.</li>
+<li>Drag the thickness from 50 to 100 mm: U falls only from 0.51 to 0.29. From 200 to 250 mm: from 0.16 to 0.13. Watch the "next 50 mm saves" readout shrink.</li>
+<li>Choose the cavity wall and "in the cavity" at 50 mm: about 0.51, the UK's classic cavity fill. Switch the conductivity to 0.022 (a PIR-type board): the same 50 mm gives about 0.36.</li>
+</ul></div>
+<div class="refs">References: ISO 6946:2007, "Building components and building elements: thermal resistance and thermal transmittance, calculation method" (conventional surface resistances; air layers); B. Anderson, BR 443 "Conventions for U-value calculations", 2019 edition (BRE; brick 0.77 and 0.56, plasterboard 0.21, softwood 0.13, timber fraction 15%, unfilled cavity 0.18); HM Government, "Approved Document L: Conservation of fuel and power, Volume 1: Dwellings", 2021 edition incorporating 2023 amendments (limiting U-values for new dwellings, new elements and renovation); SPAB research report on in-situ U-values of traditional walls (Historic England); CIBSE Guide A, "Environmental design", thermal properties of building materials; ASHRAE Handbook of Fundamentals, unit conversions (1 m²K/W = 5.678 ft²·°F·h/Btu).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RSI = 0.13, RSE = 0.04, RCAV = 0.18, TF = 0.15, DAYS = 210, USR = 5.678;
+const ui = L.controls("#ctl", {
+  wall: { type: "select", label: "wall", options: { solid: "solid brick, 215 mm", cavity: "cavity wall: brick, 50 mm gap, brick", timber: "timber frame, brick outer leaf" }, value: "solid" },
+  where: { type: "select", label: "where the insulation goes", options: { inside: "on the inside (insulated drylining)", cavity: "in the cavity / between the studs", outside: "on the outside (rendered external insulation)" }, value: "inside" },
+  d: { label: "insulation thickness", min: 0, max: 300, step: 5, value: 0, fmt: (v) => v + " mm" },
+  lam: { label: "insulation conductivity λ", min: 0.02, max: 0.045, step: 0.001, value: 0.035, fmt: (v) => v.toFixed(3) + " W/(m·K)" },
+  tin: { label: "indoor temperature", min: 15, max: 24, step: 0.5, value: 20, fmt: (v) => v + " °C" },
+  tout: { label: "outdoor temperature (heating-season average for the year's figure)", min: -10, max: 15, step: 0.5, value: 0, fmt: (v) => v + " °C" },
+  price: { label: "price per kWh of heat", min: 0.02, max: 0.4, step: 0.01, value: 0.1, fmt: (v) => v.toFixed(2) },
+}, () => draw());
+// ISO 6946 Table 2, unventilated air layer, horizontal heat flow: thickness (mm) -> R (m²K/W)
+const AIR_T = [[0, 0], [5, 0.11], [7, 0.13], [10, 0.15], [15, 0.17], [25, 0.18], [300, 0.18]];
+function airR(mm) { for (let k = 1; k < AIR_T.length; k++) if (mm <= AIR_T[k][0]) { const [a, ra] = AIR_T[k - 1], [b, rb] = AIR_T[k]; return ra + (rb - ra) * (mm - a) / (b - a); } return 0.18; }
+// layers inside -> outside: { name, d (m), lam or R, kind }
+function layers(wall, where, dmm, lam) {
+  const d = dmm / 1000, ins = (dd) => ({ name: "insulation", d: dd, lam, kind: "ins" }), L0 = [];
+  let note = "", studs = false;
+  if (where === "inside" && d > 0) L0.push({ name: "plasterboard", d: 0.0125, lam: 0.21, kind: "pl" }, ins(d));
+  if (wall === "solid") {
+    L0.push({ name: "plaster", d: 0.013, lam: 0.43, kind: "pl" }, { name: "brick", d: 0.215, lam: 0.77, kind: "br" });
+    if (where === "cavity" && d > 0) note = "a solid wall has no cavity: nothing added";
+  } else if (wall === "cavity") {
+    const fill = where === "cavity" && d > 0, di = fill ? Math.min(d, 0.1) : 0, w = Math.max(0.05, di), gap = w - di;
+    if (fill && d > 0.1) note = "a cavity is at most 100 mm wide here";
+    L0.push({ name: "plaster", d: 0.013, lam: 0.43, kind: "pl" }, { name: "inner brick", d: 0.1025, lam: 0.56, kind: "br" });
+    if (di > 0) L0.push(ins(di));
+    if (gap > 0.0005) L0.push({ name: "air gap", d: gap, R: airR(gap * 1000), kind: "air" });
+    L0.push({ name: "outer brick", d: 0.1025, lam: 0.77, kind: "br" });
+  } else {
+    const fill = where === "cavity" && d > 0, di = fill ? Math.min(d, 0.14) : 0, w = Math.max(0.089, di), gap = w - di; studs = true;
+    if (fill && d > 0.14) note = "studs here are at most 140 mm deep";
+    L0.push({ name: "plasterboard", d: 0.0125, lam: 0.21, kind: "pl" });
+    if (di > 0) L0.push(Object.assign(ins(di), { stud: true }));
+    if (gap > 0.0005) L0.push({ name: di > 0 ? "air" : "empty studs", d: gap, R: airR(gap * 1000), kind: "air", stud: true });
+    L0.push({ name: "sheathing", d: 0.009, lam: 0.13, kind: "tb" }, { name: "cavity", d: 0.05, R: RCAV, kind: "air" }, { name: "brick", d: 0.1025, lam: 0.77, kind: "br" });
+  }
+  if (where === "outside" && d > 0) L0.push(ins(d), { name: "render", d: 0.01, lam: 1.0, kind: "pl" });
+  L0.forEach((l) => (l.R = l.R ?? l.d / l.lam));
+  return { L: L0, note, studs };
+}
+function calc(wall, where, dmm, lam) {
+  const { L: Ls, note, studs } = layers(wall, where, dmm, lam);
+  const Rpath = RSI + Ls.reduce((s, l) => s + l.R, 0) + RSE;
+  let U = 1 / Rpath;
+  if (studs) { const st = Ls.filter((l) => l.stud), dst = st.reduce((a, l) => a + l.d, 0), Rst = Rpath - st.reduce((a, l) => a + l.R, 0) + dst / 0.13; U = (1 - TF) / Rpath + TF / Rst; }
+  return { Ls, note, Rpath, U, Rtot: 1 / U };
+}
+function yearKWh(U, tin, tout) { return U * Math.max(0, tin - tout) * 24 * DAYS / 1000; }
+
+// ---- temperature profile through the wall -------------------------------------------------------
+const P = new L.Plot("#c", { height: 280, xlim: [0, 1], ylim: [-12, 26], pad: { l: 48, b: 40, r: 12, t: 16 } });
+const COLS = { pl: "neutral", br: "s2", ins: "s4", air: "s1", tb: "s6" };
+function profile(c, tin, tout) {
+  const q = c.U * (tin - tout), film = 0.03, tot = c.Ls.reduce((s, l) => s + l.d, 0);
+  // use the path's own flow for the profile (insulated path in timber frames)
+  const qp = (tin - tout) / c.Rpath; const pts = [[0, tin]]; let x = film, T = tin - qp * RSI; pts.push([x, T]);
+  const bands = [];
+  c.Ls.forEach((l) => { const x0 = x; x += l.d; const T0 = T; T -= qp * l.R; bands.push({ l, x0, x1: x, T0, T1: T }); pts.push([x, T]); });
+  pts.push([x + film, tout]);
+  return { q, qp, pts, bands, xmax: x + film, tsi: tin - qp * RSI };
+}
+function draw() {
+  const v = ui.v, c = calc(v.wall, v.where, v.d, v.lam), pr = profile(c, v.tin, v.tout);
+  const ylo = Math.min(-2, v.tout - 3), yhi = Math.max(24, v.tin + 3);
+  P.setLimits([0, pr.xmax], [ylo, yhi]);
+  P.clear();
+  pr.bands.forEach((b) => P.rect(b.x0, ylo, b.x1, yhi, { fill: L.col(COLS[b.l.kind]), alpha: b.l.kind === "pl" ? 0.5 : 0.22 }));
+  P.axes({ xlabel: "inside  →  through the wall (m)  →  outside", ylabel: "temperature (°C)", grid: true });
+  P.polyline(pr.pts, { color: L.col("s8"), width: 2.6 });
+  pr.bands.forEach((b) => { const mid = (b.x0 + b.x1) / 2, w = P.sx(b.x1 - b.x0); if (w > 26) P.text(b.l.name, mid, yhi - 1.5, { size: 10.5, color: L.col("ink") }); if (w > 26) P.text("−" + L.fmt(b.T0 - b.T1, 1) + " K", mid, (b.T0 + b.T1) / 2 + 2.2, { size: 10.5, color: L.col("ink2") }); });
+  P.text("room " + v.tin + " °C", 0.002, v.tin + 1.6, { size: 10.5, align: "left", color: L.col("ink") });
+  P.text("outside " + v.tout + " °C", pr.xmax, v.tout - 1.8, { size: 10.5, align: "right", color: L.col("ink") });
+  P.dot(0.03, pr.tsi, { r: 4.5, color: L.col("s8") }); P.text("inside surface " + L.fmt(pr.tsi, 1) + " °C", 0.036, pr.tsi - 1.8, { size: 10.5, align: "left", color: L.col("s8") });
+  // U against thickness
+  const xs = L.linspace(0, 300, 61), Us = xs.map((t) => calc(v.wall, v.where, t, v.lam).U);
+  P2.clear().axes({ xlabel: "insulation thickness (mm)", ylabel: "U-value (W/m²K)" });
+  P2.hline(0.26, { color: L.col("s3"), dash: [4, 4] }); P2.text("new homes, England: 0.26", 298, 0.26, { size: 10.5, align: "right", dy: -8, color: L.col("s3") });
+  P2.hline(0.7, { color: L.col("s4"), dash: [4, 4] }); P2.text("renovation threshold: 0.70", 298, 0.7, { size: 10.5, align: "right", dy: -8, color: L.col("s4") });
+  P2.line(xs, Us, { color: L.col("s1"), width: 2.4 });
+  P2.dot(v.d, c.U, { r: 6, color: L.col("s8") });
+  const next = calc(v.wall, v.where, Math.min(300, v.d + 50), v.lam).U, kwh = yearKWh(c.U, v.tin, v.tout), kNext = yearKWh(next, v.tin, v.tout);
+  L.readout("#ro", {
+    "U-value": L.fmt(c.U, 2) + " W/m²K",
+    "total resistance": L.fmt(c.Rtot, 2) + " m²K/W (US R-" + Math.round(c.Rtot * USR) + ")",
+    "heat loss now": L.fmt(pr.q, 0) + " W/m²",
+    "inside surface": L.fmt(pr.tsi, 1) + " °C",
+    "per year": L.fmt(kwh, 0) + " kWh/m² · " + L.fmt(kwh * v.price, 2) + " per m²",
+    "next 50 mm saves": v.d >= 300 ? "–" : L.fmt(kwh - kNext, 1) + " kWh/m² a year" + (c.note ? " · " + c.note : ""),
+  });
+}
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, 300], ylim: [0, 2.2], pad: { l: 52, b: 40, r: 14, t: 12 } });
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "temperature", color: L.col("s8"), kind: "line" }, { label: "brick", color: L.col("s2"), kind: "box" }, { label: "insulation", color: L.col("s4"), kind: "box" }, { label: "air gap", color: L.col("s1"), kind: "box" }, { label: "plaster / board", color: L.col("neutral"), kind: "box" }, { label: "timber", color: L.col("s6"), kind: "box" }]);
+L.legend("#leg2", [{ label: "U-value", color: L.col("s1"), kind: "line" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+function init() {}
+
+// ---- mechanism flow: heat through a solid brick wall with 100 mm inside insulation ------------------
+(() => {
+  const tin = 20, tout = 0, bare = calc("solid", "inside", 0, 0.035), ins = calc("solid", "inside", 100, 0.035);
+  const pb = profile(ins, tin, tout), U50 = calc("solid", "inside", 50, 0.035).U, U150 = calc("solid", "inside", 150, 0.035).U;
+  const cols = { pl: "ink2", br: "s2", ins: "s4", air: "s1", tb: "s6" };
+  const wallPic = (g, o = {}) => {
+    const W = g.W, H = g.H, x0 = W * 0.16, x1 = W * 0.84, y0 = H * 0.2, y1 = H * 0.8, sc = (x1 - x0) / pb.xmax;
+    const X = (m) => x0 + m * sc, Y = (T) => y1 - (T - (-2)) / 24 * (y1 - y0);
+    pb.bands.forEach((b, k) => { g.box(X(b.x0), y0, X(b.x1) - X(b.x0), y1 - y0, { fill: g.a(cols[b.l.kind], b.l.kind === "pl" ? 0.35 : 0.25), stroke: g.a(cols[b.l.kind], 0.6), r: 0, lw: 1, glow: o.hl === k ? 1 : 0 });
+      g.text((X(b.x0) + X(b.x1)) / 2, y0 - 10, b.l.name, { size: 10.5, color: "ink" });
+      if (o.R) g.text((X(b.x0) + X(b.x1)) / 2, y1 + 14, "R " + b.l.R.toFixed(2), { size: 10.5, color: "ink2", alpha: o.R }); });
+    g.text(x0 - 6, (y0 + y1) / 2, "room", { size: 10.5, align: "right", color: "ink2" }); g.text(x1 + 6, (y0 + y1) / 2, "outside", { size: 10.5, align: "left", color: "ink2" });
+    if (o.films) { g.chip(X(0.015), y1 + 30, "Rsi 0.13", { tone: "s1", alpha: o.films }); g.chip(X(pb.xmax - 0.015), y1 + 30, "Rse 0.04", { tone: "s1", alpha: o.films }); }
+    if (o.T) { const pts = pb.pts.slice(0, Math.max(2, Math.ceil(pb.pts.length * o.T))).map(([x, T]) => [X(x), Y(T)]); g.line(pts, { color: "s8", lw: 3 }); }
+    return { X, Y };
+  };
+  const steps = [
+    { how: 0, title: "Each layer resists", dur: 4, text: `Insulation 100 mm with λ = 0.035: R = 2.86. Brick 215 mm with λ = 0.77: R = 0.28, ten times less. Plasterboard and plaster add 0.06 and 0.03.`,
+      draw(g, p) { wallPic(g, { R: g.seg(p, 0.1, 0.6), hl: 1 }); } },
+    { how: 1, title: "Air films add resistance", dur: 3.5, text: "A thin film of still air on each face adds 0.13 m²K/W inside and 0.04 outside (the ISO 6946 values).",
+      draw(g, p) { wallPic(g, { R: 1, films: g.seg(p, 0, 0.5) }); } },
+    { how: 2, title: "Add them up", dur: 4, text: `Total R = 0.13 + ${ins.Ls.map((l) => l.R.toFixed(2)).join(" + ")} + 0.04 = ${ins.Rtot.toFixed(2)} m²K/W, so U = 1/R = ${ins.U.toFixed(2)} W/m²K. The bare brick wall had U = ${bare.U.toFixed(2)}.`,
+      draw(g, p) { wallPic(g, { R: 1, films: 1 }); g.chip(g.W * 0.5, g.H * 0.08, "U = 1 / " + ins.Rtot.toFixed(2) + " = " + ins.U.toFixed(2) + " W/m²K", { tone: "s7", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 3, title: "The same heat, layer by layer", dur: 5, text: `At 20 °C inside and 0 °C outside, ${L.fmt(pb.qp, 1)} W cross each square metre. The insulation takes ${L.fmt(pb.bands[1].T0 - pb.bands[1].T1, 1)} K of the 20 K drop; the inside surface stays at ${L.fmt(pb.tsi, 1)} °C.`,
+      draw(g, p) { wallPic(g, { R: 1, films: 1, T: 0.15 + 0.85 * g.seg(p, 0, 0.8) }); } },
+    { how: 4, title: "Diminishing returns", dur: 4.5, text: `50 mm of insulation takes U from ${bare.U.toFixed(2)} to ${U50.toFixed(2)}; 100 mm to ${ins.U.toFixed(2)}; 150 mm only to ${U150.toFixed(2)}. Each extra 50 mm saves less than the one before.`,
+      draw(g, p) { const W = g.W, H = g.H, vals = [bare.U, U50, ins.U, U150], x0 = W * 0.2, bw = W * 0.6;
+        g.bars(x0, H * 0.18, bw, H * 0.58, vals.map((u, k) => (k <= Math.floor(p * 4.2) ? u : 0)), { max: bare.U, tone: "s1", labels: ["0 mm", "50 mm", "100 mm", "150 mm"] });
+        vals.forEach((u, k) => { if (k <= Math.floor(p * 4.2)) g.text(x0 + (k + 0.5) * bw / 4, H * 0.76 - u / bare.U * H * 0.58 - 10, u.toFixed(2), { size: 11, bold: true }); });
+        g.text(W * 0.5, H * 0.1, "U-value (W/m²K) for a solid brick wall", { size: 11, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch heat cross a wall", steps, height: (w) => Math.max(270, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

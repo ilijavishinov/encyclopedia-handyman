@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A toilet that keeps running</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="running-toilet">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Turn off the toilet's isolating valve before you take anything out of the cistern</b> (UK: a small valve with a screwdriver slot on the pipe to the cistern, turned a quarter so the slot lies across the pipe; US: the stop valve behind the toilet, clockwise). Then flush to empty the cistern. If there is no isolating valve, or it will not close, use the main stopcock (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>).</li>
+<li>Cistern water is clean supply water, but the bowl is not: wear gloves for anything below the seat, and wash your hands afterwards.</li>
+<li>Ceramic cracks easily. Do not overtighten nuts on the cistern or the fill valve: manufacturers warn that it can crack the valve or the cistern and cause a flood. Lift the heavy cistern lid off and lay it somewhere flat.</li>
+<li>Electric cisterns, macerators and pumped toilets have mains wiring: switch them off and isolate them before opening them (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>).</li>
+<li><b>When to call a professional:</b> water on the floor around the base of the toilet (it may be waste water), a cracked cistern or pan, an isolating valve that will not close, or a cistern that has to come off the pan and you are not confident refitting it.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A toilet cistern is a bucket with a tap that is controlled by the water level. When you flush, a valve at the bottom opens (or a siphon starts) and the water rushes into the bowl. The level falls, the float falls with it, and the float opens the fill valve. As the water rises again, the float rises and gradually closes the valve, and it should be fully shut while the water is still safely below the top of the overflow. Everything is balanced on that one idea: <i>in</i> stops when the float says so, and <i>out</i> is sealed. A toilet that keeps running has broken the balance in one of three ways. The flush seal leaks, so water seeps into the bowl and the fill valve keeps topping it up. The float is set so high that it reaches the overflow before it shuts the valve, so water pours down the overflow for ever. Or the fill valve itself no longer shuts, and the overflow takes whatever it passes. All three waste water around the clock, quietly.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pressing the lever lifts the flapper or drop valve (or starts the siphon), and the cistern empties into the bowl in a few seconds.</li>
+    <li>The valve drops back onto its seat as the cistern empties (in a siphon, air breaks the siphon), sealing the outlet.</li>
+    <li>The float drops with the water and opens the fill valve; fresh water flows in (in many toilets a small tube also refills the bowl).</li>
+    <li>As the water rises, the float rises and closes the fill valve at the set level, below the top of the overflow.</li>
+    <li>A leaking seal, a float set too high or a valve that does not shut keeps water flowing in, and it leaves through the bowl or the overflow.</li>
+  </ol>
+</div>
+<h2>Inside the cistern</h2>
+<ul>
+<li><b>Fill valve and float</b> (UK: float valve or "ballcock"). The supply pipe enters at the bottom or side. A float on an arm, or a cup sliding on the valve's own tube, closes the valve as it rises. A screw or clip sets the level at which it closes.</li>
+<li><b>Flush valve.</b> In most American toilets, and in UK cisterns made since 2001, it is a valve at the bottom of the cistern: a rubber <b>flapper</b> on a hinge, or a <b>drop valve</b> lifted by a push button, sealing on a rubber washer. Older UK cisterns use a <b>siphon</b>: pressing the lever lifts a diaphragm that throws water over the bend of an inverted-U pipe, which then sucks the cistern empty. A siphon has no seal at the bottom, so it cannot leak into the bowl; its diaphragm wears and the flush gets weak instead.</li>
+<li><b>Overflow.</b> In US toilets, an open tube inside the flush valve leads straight into the bowl. In UK cisterns, either an internal overflow into the pan or a <b>warning pipe</b> through the wall to the outside, placed where its drip "can readily be seen" (the wording of the UK water fittings regulations).</li>
+<li><b>Water line.</b> Most cisterns have a mark inside for the correct level. Fluidmaster's instructions set the water about ½ inch (13 mm) below the top of the overflow; general guides say ½ to 1 inch (13 to 25 mm).</li>
+</ul>
+<h2>Where the water goes</h2>
+<p>A worn flapper leaks like a small hole in the bottom of a tank, pushed by the depth of water above it:</p>
+$$ Q_{\mathrm{leak}} = C_{\mathrm{d}}\, A \sqrt{2\, g\, y} $$
+<span class="fx"><b>In words:</b> the leak past the seal grows with the size of the gap and with the square root of the water's depth above it. A gap the size of a small pinhead, 1 mm² under 12 cm of water, lets through about 0.06 litres a minute: invisible in the bowl, but about 80 litres a day.<span class="sym">$Q_{\mathrm{leak}}$ — flow past the seal (m³/s); $C_{\mathrm{d}}$ — discharge coefficient, about 0.6; $A$ — area of the gap (m²); $g$ — 9.81 m/s²; $y$ — depth of water above the seal (m)</span></span>
+$$ Q_{\mathrm{fill}}(y) = Q_{\mathrm{leak}}(y) + Q_{\mathrm{over}}(y) $$
+<span class="fx"><b>In words:</b> left alone, the water settles at the level where what the fill valve lets in equals what leaks out through the seal plus what spills down the overflow. With a good seal and the float set below the overflow, that level is the shut-off level and every flow is zero. With a leak, the level sits a millimetre or so below the shut-off, the valve stays just cracked open, and the "waste per day" is that trickle times 86 400 seconds. With the float set above the overflow, the level settles a few millimetres above the overflow's rim, with the valve still part open, and a stream runs into the bowl.<span class="sym">$Q_{\mathrm{fill}}$ — flow through the fill valve, which falls as the float rises (m³/s); $Q_{\mathrm{over}}$ — flow over the rim of the overflow, zero below the rim (m³/s)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Worn or warped flapper or drop-valve seal</b>, grit or limescale on the seat: a silent seep into the bowl, the fill valve hissing for a few seconds every so often ("phantom flushes") or trickling all the time.</li>
+<li><b>Chain too short</b> (flapper held slightly open) or tangled; a lever or button that sticks.</li>
+<li><b>Float set too high</b>, a float waterlogged or rubbing on the cistern wall: water runs continuously down the overflow.</li>
+<li><b>Fill valve that passes</b> when closed (a worn washer or diaphragm, grit in the valve): the level creeps to the overflow and stays there.</li>
+<li><b>Siphon diaphragm worn</b> (UK): not a running toilet but a flush that needs several pumps of the lever.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Look at the overflow.</b> Lift the lid. If water is running into the overflow tube, or dripping from a warning pipe outside, the fill valve is not shutting: either the float is set too high or the valve passes.</li>
+<li><b>If the water is below the overflow</b> but you hear the valve refilling now and then, or see ripples in the bowl, the flush seal leaks.</li>
+<li><b>Dye test.</b> The US EPA's test: put a few drops of food colouring in the cistern and do not flush; "if any color shows up in the bowl after 10 minutes, you have a leak". Flush afterwards so the cistern does not stain.</li>
+<li><b>Push the float down</b> (or lift the arm) with the water at its normal level: if the valve stops completely when you lift it a little more, the valve is fine and only needs adjusting; if it still hisses, the valve passes.</li>
+<li><b>Water on the floor</b> is a different problem: a cistern-to-pan seal, a supply connection or the pan's outlet. Dry everything and see where the first drop forms.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: a flat screwdriver, an adjustable spanner, a sponge and a bucket, gloves, and the right replacement part (take the old one to the shop; flappers come in 2-inch and 3-inch sizes, drop-valve seals and fill valves by make).</p>
+<ol>
+<li><b>Isolate and empty.</b> Close the isolating valve, flush, and sponge out the last water.</li>
+<li><b>Float set too high:</b> turn the fill valve's adjusting screw, or slide its float clip down, so it shuts with the water 13–25 mm (½–1 inch) below the top of the overflow, or at the water-line mark. On an old brass float arm, the adjuster is a screw at the valve end. Open the valve, let it fill, check, repeat.</li>
+<li><b>Leaking flapper:</b> unhook the chain, pull the flapper's ears off the pegs on the overflow tube, clean the seat with a soft scourer, and fit a flapper of the same size and type. Leave a little slack in the chain (about 1 cm) so it does not hold the flapper up.</li>
+<li><b>Leaking drop valve:</b> twist or unclip the valve (it lifts out on most designs) and replace the rubber seal at its base, cleaning the seat as you do.</li>
+<li><b>Fill valve that passes:</b> many have a replaceable washer or diaphragm in the cap; otherwise replace the whole valve. Do the connection nuts up hand-tight and then only a little more, to avoid cracking the cistern.</li>
+<li><b>Test.</b> Open the isolating valve, let it fill and shut off below the overflow, then repeat the dye test.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Water on the floor around the pan or between cistern and pan.</li>
+<li>A cracked cistern or pan, or a siphon or flush valve that can only be reached by taking the cistern off the pan, if you are not confident refitting it.</li>
+<li>An isolating valve that will not close or leaks at its spindle, or no isolating valve at all.</li>
+<li>Concealed cisterns behind a panel where the parts cannot be reached through the flush-plate opening.</li>
+<li>A toilet that blocks, or a flush that stays weak although the cistern fills to the right level.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> the Water Supply (Water Fittings) Regulations 1999 limit a single flush to 6 litres, a dual flush's smaller flush to two-thirds of the larger, and require a warning pipe or "no less effective device". Until 1 January 2001 they required valveless (siphon) cisterns with up to 7.5 litres; drop valves have been allowed since. Scotland and Northern Ireland have their own, similar rules.</li>
+<li><b>USA:</b> the Energy Policy Act of 1992 made 1.6 gallons (6 litres) per flush the federal maximum for new residential toilets from 1994; WaterSense-labelled toilets use 1.28 gallons (4.8 litres) or less. Flapper valves with an overflow tube into the bowl are standard.</li>
+<li><b>Europe:</b> concealed cisterns behind the wall, serviced through the flush-plate opening, are common; the parts are make-specific.</li>
+<li>Wherever you are, a toilet that runs all the time can cost more than its repair within weeks: water and sewerage are usually both charged on metered water.</li>
+</ul>
+<p><b>About the model.</b> The lab's cistern has a footprint of 38 × 16 cm, so 6 litres fill about 10 cm of depth. The fill valve gives up to 8 litres a minute and closes in proportion as the float rises through the last 10 mm before its shut-off level, plus whatever the "passing" slider adds when it should be closed. The flush valve is a 51 mm (2-inch) opening that closes when the water is 5 mm deep. The leak past the seal is the orifice law above with $C_{\mathrm{d}} = 0.6$, and the overflow is a 30 mm tube whose rim acts as a sharp-crested weir. Real fill valves are not all proportional: some snap open and shut, which turns a steady trickle into periodic refills, but the water wasted per day is the same. The bowl refill tube is left out.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the default cistern: shut-off at 125 mm, overflow at 150 mm, a good seal. Press "Flush and watch": the cistern empties in a few seconds and refills to 125 mm in about a minute, then everything stops. Zero waste.</li>
+<li>Drag the seal leak to 1 mm²: the level settles a fraction of a millimetre below 125 mm and the valve trickles about 0.06 litres a minute, about 80 litres a day. At 9 mm² it is over 700 litres a day, the size of the leak the dye test is meant to catch.</li>
+<li>Set the seal back to zero and move the shut-off to 160 mm, above the 150 mm overflow: the water settles about 5 mm over the rim, and about 4 litres a minute run down the overflow, over 5000 litres a day.</li>
+<li>Choose the siphon cistern and set the fill valve to pass 0.1 litres a minute: the level creeps up to the overflow although the float is set 25 mm below it, and the warning pipe drips about 140 litres a day. The seal slider does nothing: a siphon has no seal.</li>
+</ul></div>
+<div class="refs">References: US EPA WaterSense, "Fix a Leak Week" (dye test: colour in the bowl after 10 minutes) and WaterSense specification for tank-type toilets (1.28 gallons per flush); Fluidmaster 400A fill valve instructions (water level about ½ inch below the overflow; do not overtighten); The Water Supply (Water Fittings) Regulations 1999 (SI 1999/1148), Schedule 2, WCs, flushing devices and urinals (legislation.gov.uk); US Energy Policy Act of 1992 (1.6 gallons per flush for residential toilets from 1994); B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (Wiley), orifice and weir flow.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const GR = 9.81, CD = 0.6, AREA = 0.38 * 0.16, QMAX = 8 / 60000, BAND = 0.010, A_FLUSH = Math.PI * 0.0255 ** 2, Y_CLOSE = 0.005, D_OVER = 0.030;
+const ui = L.controls("#ctl", {
+  mech: { type: "select", label: "flush mechanism", options: { flap: "flapper or drop valve (a seal at the bottom)", siph: "siphon (UK, no seal at the bottom)" }, value: "flap" },
+  shut: { label: "float shut-off level (above the cistern floor)", min: 90, max: 175, step: 1, value: 125, fmt: (v) => v + " mm" },
+  over: { label: "top of the overflow", min: 120, max: 180, step: 1, value: 150, fmt: (v) => v + " mm" },
+  seal: { label: "leak past the flush seal (worn flapper)", min: 0, max: 10, step: 0.1, value: 0, fmt: (v) => v.toFixed(1) + " mm²" },
+  pass: { label: "fill valve passing when it should be shut", min: 0, max: 0.5, step: 0.01, value: 0, fmt: (v) => v.toFixed(2) + " L/min" },
+  btns: { type: "buttons", items: [{ label: "▶ Flush and watch", primary: true, id: "play" }] },
+}, () => { R = run(); tNow = R.tEnd; draw(); });
+const P_ = () => ({ shut: ui.v.shut / 1000, over: ui.v.over / 1000, seal: ui.v.mech === "siph" ? 0 : ui.v.seal * 1e-6, pass: ui.v.pass / 60000, mech: ui.v.mech });
+const qFill = (y, p) => QMAX * L.clamp((p.shut - y) / BAND, 0, 1) + p.pass;
+const qLeak = (y, p) => (y > 0 ? CD * p.seal * Math.sqrt(2 * GR * y) : 0);
+const qOver = (y, p) => (y > p.over ? (2 / 3) * 0.62 * Math.PI * D_OVER * Math.sqrt(2 * GR) * Math.pow(y - p.over, 1.5) : 0);
+function equilibrium(p) {
+  let lo = 0, hi = 0.3; const f = (y) => qFill(y, p) - qLeak(y, p) - qOver(y, p);
+  for (let k = 0; k < 80; k++) { const m = (lo + hi) / 2; if (f(m) > 0) lo = m; else hi = m; }
+  const y = (lo + hi) / 2; return { y, leak: qLeak(y, p), over: qOver(y, p), fill: qFill(y, p) };
+}
+function run() {
+  const p = P_(), eq = equilibrium(p), dt = 0.05, T = [], Y = [], QF = [], QO = [], OP = [];
+  let y = eq.y, open = false, tFull = null;
+  for (let t = 0; t <= 240; t += dt) {
+    if (Math.abs(t - 2) < dt / 2) open = true;
+    const qo = open ? CD * A_FLUSH * Math.sqrt(2 * GR * Math.max(y, 0)) : 0;
+    if (open && y <= Y_CLOSE) open = false;
+    const f = qFill(y, p), out = qo + qLeak(y, p) + qOver(y, p);
+    y = Math.max(0, y + (f - out) * dt / AREA);
+    if (tFull === null && t > 3 && !open && y >= Math.min(eq.y, p.shut) - 0.001) tFull = t;
+    if (Math.round(t / dt) % 5 === 0) { T.push(t); Y.push(y * 1000); QF.push(f * 60000); QO.push(qOver(y, p) * 60000); OP.push(open); }
+  }
+  return { p, eq, T, Y, QF, QO, OP, tEnd: 240, tFull, perDay: (eq.leak + eq.over) * 1000 * 86400 };
+}
+let R = run(), tNow = R.tEnd;
+
+// ---- drawing: a cut-away cistern ------------------------------------------------------
+const P = new L.Plot("#c", { height: 300, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function drawCistern(g, st) {
+  const W = g.W, H = g.H, x0 = W * 0.12, x1 = W * 0.64, yb = H * 0.84, yt = H * 0.1, mmPx = (yb - yt) / 210;
+  const Y = (mm) => yb - mm * mmPx, p = st.p, hl = st.hl ?? -1, lvl = st.y, siph = p.mech === "siph";
+  // water
+  g.box(x0 + 2, Y(lvl), x1 - x0 - 4, Math.max(0, yb - Y(lvl)), { fill: g.a("s1", 0.32), stroke: g.a("s1", 0), r: 0, lw: 0 });
+  g.line([[x0, yt], [x0, yb], [x1, yb], [x1, yt]], { color: "ink2", lw: 2.5 });
+  g.text((x0 + x1) / 2, yt - 10, "cistern (cut away), water " + L.fmt(lvl, 0) + " mm deep", { size: 11, color: "ink" });
+  // level marks
+  [[p.shut * 1000, "shut-off", "s3"], [p.over * 1000, "overflow", "s2"]].forEach(([mm, s, c]) => { g.line([[x1 + 4, Y(mm)], [x1 + 18, Y(mm)]], { color: c, lw: 2 }); g.text(x1 + 22, Y(mm), s + " " + Math.round(mm) + " mm", { size: 10.5, align: "left", color: c }); });
+  // fill valve + float
+  const fx = x0 + (x1 - x0) * 0.18, fy = Math.min(Y(lvl), Y(0) - 10), on = st.qf > 0.02;
+  g.line([[fx, yb + 22], [fx, Y(p.shut * 1000 + 25)]], { color: "ink2", lw: 5 });
+  g.box(fx - 13, Y(p.shut * 1000 + 25) - 8, 26, 10, { fill: on ? "s1" : "surface", stroke: "ink2", r: 3, lw: 1.5 });
+  g.box(fx - 16, fy - 8, 32, 16, { fill: hl === 3 ? "s4" : "surface", stroke: "ink", r: 5, lw: 1.5, text: "float", size: 10.5, bold: false });
+  g.text(fx, yb + 30, "supply", { size: 10.5, color: "ink2" });
+  if (on) { g.text(fx + 18, Y(p.shut * 1000 + 25) - 3, "filling " + L.fmt(st.qf, 2) + " L/min", { size: 10.5, align: "left", bold: true, color: "s1" }); for (let k = 0; k < 3; k++) g.dot(fx + 4, Y(p.shut * 1000 + 25) + 6 + ((st.t * 60 + k * 14) % Math.max(8, Y(lvl) - Y(p.shut * 1000 + 25) - 6)), 2, { tone: "s1" }); }
+  // flush valve / siphon and overflow
+  const vx = x0 + (x1 - x0) * 0.6;
+  if (!siph) {
+    g.line([[vx + 18, yb], [vx + 18, Y(p.over * 1000)]], { color: "ink", lw: 3 }); g.line([[vx + 30, yb], [vx + 30, Y(p.over * 1000)]], { color: "ink", lw: 3 });
+    const fl = st.open ? 0.5 : 0; g.ctx.save(); g.ctx.translate(vx - 26, yb - 4); g.ctx.rotate(-fl);
+    g.box(0, -6, 40, 8, { fill: hl === 0 || hl === 1 ? "s7" : "ink2", stroke: "ink", r: 3, lw: 1 }); g.ctx.restore();
+    g.text(vx - 32, yb - 12, "flapper", { size: 10.5, align: "right", color: "ink" });
+    g.line([[vx - 30, yb], [vx - 30, yb + 24]], { color: "ink2", lw: 2 }); g.line([[vx + 30, yb], [vx + 30, yb + 24]], { color: "ink2", lw: 2 });
+    g.text(vx, yb + 32, "to the bowl", { size: 10.5, color: "ink2" });
+    if (st.ql > 0.0005 && !st.open) g.arrow(vx - 8, yb - 2, vx - 8, yb + 20, { color: "s8", lw: 2.5, head: 6 });
+    if (st.qo > 0.0005) g.arrow(vx + 24, Y(p.over * 1000) - 8, vx + 24, yb + 20, { color: "s2", lw: 2.5, head: 6 });
+  } else {
+    g.line([[vx - 16, yb], [vx - 16, Y(185)], [vx + 34, Y(185)], [vx + 34, yb + 24]], { color: "ink", lw: 3 });
+    g.line([[vx - 4, yb - 2], [vx - 4, Y(172)], [vx + 22, Y(172)], [vx + 22, yb + 24]], { color: "ink", lw: 3 });
+    g.text(vx + 10, Y(192), "siphon", { size: 10.5, color: "ink" });
+    g.text(vx + 28, yb + 32, "to the bowl", { size: 10.5, color: "ink2" });
+    g.line([[x0, Y(p.over * 1000)], [x0 - 40, Y(p.over * 1000) + 12]], { color: "ink2", lw: 3 });
+    g.text(x0 - 22, Y(p.over * 1000) + 50, "warning", { size: 10.5, color: "ink2" }); g.text(x0 - 22, Y(p.over * 1000) + 62, "pipe", { size: 10.5, color: "ink2" });
+    if (st.qo > 0.0005) for (let k = 0; k < 3; k++) g.dot(x0 - 42, Y(p.over * 1000) + 16 + ((st.t * 30 + k * 9) % 26), 2.2, { tone: "s2" });
+  }
+  if (st.open) for (let k = 0; k < 5; k++) g.dot(vx + (siph ? 28 : 0) + (k - 2) * 6, yb + 6 + ((st.t * 120 + k * 7) % 18), 3, { tone: "s1" });
+}
+const P2 = new L.Plot("#c2", { height: 210, xlim: [0, 240], ylim: [0, 200], pad: { l: 50, b: 40, r: 14, t: 12 } });
+function stateAt(t) {
+  const i = Math.max(0, Math.min(R.T.length - 1, Math.round(t / 0.25))), y = R.Y[i] / 1000, p = R.p;
+  const open = R.OP[i];
+  return { p, y: R.Y[i], qf: R.QF[i], ql: qLeak(y, p) * 60000, qo: R.QO[i], open, t };
+}
+function draw() {
+  const st = stateAt(tNow);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; drawCistern(K, st);
+  P2.clear().axes({ xlabel: "time after the flush (s)", ylabel: "water depth (mm)" });
+  P2.hline(R.p.shut * 1000, { color: L.col("s3"), dash: [5, 4] }); P2.hline(R.p.over * 1000, { color: L.col("s2"), dash: [5, 4] });
+  const i = Math.max(0, Math.min(R.T.length - 1, Math.round(tNow / 0.25)));
+  P2.line(R.T.slice(0, i + 1), R.Y.slice(0, i + 1), { color: L.col("s1"), width: 2.4 });
+  const e = R.eq, perMin = (e.leak + e.over) * 60000;
+  L.readout("#ro", {
+    "level when left alone": L.fmt(e.y * 1000, 1) + " mm",
+    "running all the time": L.fmt(perMin, perMin < 0.1 ? 3 : 2) + " L/min",
+    "wasted per day": Math.round(R.perDay).toLocaleString("en-GB") + " L",
+    "where it goes": R.perDay < 0.5 ? "nowhere: it stops" : e.over > e.leak ? (R.p.mech === "siph" ? "out of the warning pipe" : "down the overflow") : "past the flush seal",
+    "dye test (10 min)": R.perDay < 0.5 ? "bowl stays clear" : "colour in the bowl" + (R.p.mech === "siph" && e.over > e.leak ? " (with an internal overflow)" : ""),
+    "refill after the flush": R.tFull ? L.fmt(R.tFull - 2, 0) + " s" : "–",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "water", color: L.col("s1"), kind: "box" }, { label: "past the seal", color: L.col("s8"), kind: "line" }, { label: "over the overflow", color: L.col("s2"), kind: "line" }]);
+L.legend("#leg2", [{ label: "water depth", color: L.col("s1"), kind: "line" }, { label: "shut-off level", color: L.col("s3"), kind: "dash" }, { label: "top of the overflow", color: L.col("s2"), kind: "dash" }]);
+const loop = L.loop((dt) => { tNow = Math.min(R.tEnd, tNow + dt * 24); draw(); if (tNow >= R.tEnd) return false; });
+ui.els.play.addEventListener("click", () => { if (tNow >= R.tEnd) tNow = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Flush and watch", "⏸ Pause"]);
+function init() { R = run(); tNow = R.tEnd; }
+
+// ---- mechanism flow: one flush and refill, then a worn flapper ------------------------
+(() => {
+  const p = { shut: 0.125, over: 0.15, seal: 0, pass: 0, mech: "flap" };
+  const pLeak = Object.assign({}, p, { seal: 2e-6 }), eqL = equilibrium(pLeak);
+  const tEmpty = R.T[R.Y.findIndex((y, i) => i > 8 && y < 6)] - 2;
+  const S = (y, o) => Object.assign({ p, y, qf: 0, ql: 0, qo: 0, open: false, t: 0 }, o);
+  const steps = [
+    { how: 0, title: "Lever pressed", dur: 3.5, text: `The flapper lifts and about 6 litres rush into the bowl; through a 2-inch opening the 125 mm of water drains in about ${Math.round(tEmpty)} seconds.`,
+      draw(g, p_) { drawCistern(g, S(125 * (1 - g.seg(p_, 0.1, 1)), { open: true, t: p_ * 4, hl: 0 })); } },
+    { how: 1, title: "The seal drops back", dur: 3, text: "At the bottom of the flush the flapper falls back onto its seat and seals the outlet.",
+      draw(g, p_) { drawCistern(g, S(5, { hl: 1, qf: 8 })); } },
+    { how: 2, title: "Float down, valve open", dur: 4, text: "With the float at the bottom, the fill valve is wide open: about 8 litres a minute flow in.",
+      draw(g, p_) { drawCistern(g, S(5 + 80 * p_, { qf: 8, t: p_ * 4, hl: 3 })); } },
+    { how: 3, title: "Float up, valve shut", dur: 4, text: "In the last 10 mm the rising float closes the valve gradually; it shuts at 125 mm, 25 mm below the overflow. Total refill: about a minute.",
+      draw(g, p_) { const y = 85 + 40 * g.seg(p_, 0, 0.9); drawCistern(g, S(y, { qf: qFill(y / 1000, p) * 60000, t: p_ * 4, hl: 3 })); } },
+    { how: 4, title: "A worn flapper", dur: 5, text: `With a 2 mm² gap in the seal, water seeps into the bowl; the level sits just below the shut-off and the valve trickles ${L.fmt((eqL.leak) * 60000, 2)} L/min to make up: about ${Math.round(eqL.leak * 1000 * 86400)} litres a day.`,
+      draw(g, p_) { drawCistern(g, Object.assign(S(eqL.y * 1000, { qf: eqL.fill * 60000, ql: eqL.leak * 60000, t: p_ * 5 }), { p: pLeak })); } },
+  ];
+  L.flow({ title: "Watch a cistern flush and refill", steps, height: (w) => Math.max(290, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

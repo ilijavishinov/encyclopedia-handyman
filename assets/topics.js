@@ -83,6 +83,21 @@ window.TOPICS = [
   { slug: "replace-light-fitting", cat: "elecfix", year: null, title: "Replacing a ceiling light fitting",
     who: "", paper: "",
     blurb: "Why a ceiling rose or junction box holds a permanent live, neutrals, a switch wire and earths, how to identify each group before you disconnect it, and how to connect, support and earth a new fitting." },
+  { slug: "leak-emergency", cat: "plumbfix", year: null, title: "Leak emergency: stopping the water",
+    who: "", paper: "",
+    blurb: "The first minutes of a burst pipe: make the electrics safe, close the stopcock, switch off the water heating, drain the pipes down the taps and contain the water." },
+  { slug: "dripping-tap", cat: "plumbfix", year: null, title: "Fixing a dripping tap or faucet",
+    who: "", paper: "",
+    blurb: "A drip is water squeezing through a gap a few micrometres high at the tap's seal; a new washer or cartridge closes it." },
+  { slug: "running-toilet", cat: "plumbfix", year: null, title: "A toilet that keeps running",
+    who: "", paper: "",
+    blurb: "A cistern fills until its float shuts the valve below the overflow; a leaking flush seal, a float set too high or a valve that passes keeps water running all day." },
+  { slug: "blocked-drain", cat: "plumbfix", year: null, title: "Clearing a blocked sink, bath or shower",
+    who: "", paper: "",
+    blurb: "A plunger turns your push into pressure in the water; seal the overflow so it reaches the blockage, clean the trap, use a snake, and keep chemicals for last." },
+  { slug: "u-values-heat-loss", cat: "heat", year: null, title: "Heat loss and U-values",
+    who: "", paper: "",
+    blurb: "Every layer of a wall resists heat; the resistances add up, the U-value is one over the total, and the first few centimetres of insulation save the most." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

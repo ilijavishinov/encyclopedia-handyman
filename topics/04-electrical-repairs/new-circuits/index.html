@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New circuits: what the electrician does</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="new-circuits">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>A faulty new circuit usually works.</b> The lights come on and the kettle boils while the earth wire is missing or the cable is too thin. Only measurements show the fault, so never judge a circuit by "it works".</li>
+<li><b>If part of a circuit looks unfinished</b> (bare ends, a hanging socket, a cable you cannot explain), do not touch it and do not switch it on. Switch the circuit off at its breaker and call an electrician.</li>
+<li>If a new circuit trips, buzzes, smells hot or gives a tingle, switch it off, leave it off and ask the installer back.</li>
+<li>Keep children and pets out of rooms where wiring is open, and never cover new cables before they have been inspected or tested.</li>
+</ul></div>
+<div class="callout pro"><b>Job for a licensed professional</b>Adding a circuit, changing a consumer unit or panel, and changing the wiring close to a bath or shower. This work is notifiable in England and Wales, needs a permit in most of the USA, and is reserved for licensed electricians in Australia. This page explains what the electrician does and why, so you can ask the right questions and read the certificate. It gives no instructions for the work or the tests.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A new circuit is like a new aircraft: before anyone flies, somebody goes through a list in a fixed order, and each check looks for one kind of fault. Most checks happen while the machine is still on the ground. The electrician works the same way. First the design: what will be plugged in, which breaker, which cable. Then the installation. Then the dead tests, with the power off, because a circuit that fails those must not be switched on. Last come the live tests, which ask the question that matters most: if something goes wrong here, will the power go off fast enough to save a life? No single instrument finds everything. An earth wire can be broken and still pass the loop test, and damp insulation can go unnoticed for months without tripping anything.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>Design.</b> The expected current sets the breaker, and the breaker and the cable's route set the cable's thickness.</li>
+    <li><b>Dead test 1, continuity.</b> Is every conductor unbroken, all the way to the last socket and, in a ring, all the way round?</li>
+    <li><b>Dead test 2, insulation resistance.</b> 500 V between the conductors and earth: does any current creep through?</li>
+    <li><b>Live test 1, earth fault loop impedance $Z_{\mathrm{s}}$.</b> Would an earth fault draw enough current to trip the breaker at once?</li>
+    <li><b>Live test 2, RCD.</b> A deliberate 30 mA leak and a stopwatch: does the RCD open in time?</li>
+    <li><b>Certificate.</b> The readings are written down and signed, and the authority is told.</li>
+  </ol>
+</div>
+<h2>Why this work is controlled</h2>
+<p>A cable buried in a wall is out of sight for decades. A loose joint or a thin cable there may start a fire years later, when somebody else owns the house. So most countries ask that a trained person does the work, or that somebody independent looks at it before the wall is closed (<a href="../../01-safety-first/permits-codes/index.html">Permits, codes and inspections</a>). In England the Building Regulations name exactly three kinds of notifiable electrical work in homes: a new circuit, a replacement consumer unit, and any addition or alteration to an existing circuit in the zone around a bath or shower (<a href="../../03-electricity-basics/special-locations/index.html">Bathrooms and other special locations</a>).</p>
+<h2>The design: load, breaker, cable</h2>
+<p>The electrician starts from what the circuit must feed. The breaker has to carry that current all day, and the cable has to carry more than the breaker lets through. Otherwise the cable overheats before anything trips.</p>
+$$ I_{\mathrm{b}} \le I_{\mathrm{n}} \le I_{\mathrm{z}} $$
+<span class="fx"><b>In words:</b> the load's current must not be more than the breaker's rating, and the breaker's rating must not be more than the current the cable can carry where it is laid. The breaker sits in the middle because it protects the cable, not the appliance.<span class="sym">$I_{\mathrm{b}}$ — design current of the load (A); $I_{\mathrm{n}}$ — rating of the breaker or fuse (A); $I_{\mathrm{z}}$ — current the cable can carry in this place (A)</span></span>
+<p>Take a 9.5 kW electric shower on 230 V. It draws 9500/230 = 41 A, so the breaker might be 45 A. A 6 mm² twin-and-earth cable clipped to a wall can carry 47 A: enough, just. The same cable under more than 100 mm of loft insulation can carry only 27 A, and then even 10 mm² (36 A) is too small: the electrician has to choose another route. This is why "the same cable as next door" is not an answer. <a href="../../03-electricity-basics/cable-heating/index.html">Why cables heat up</a> shows the physics, and on long runs the <a href="../../03-electricity-basics/voltage-drop/index.html">voltage drop</a> can ask for a thicker cable still.</p>
+<h2>The dead tests</h2>
+<p><b>Continuity.</b> A meter that measures small resistances checks that each conductor is whole. In a British <a href="../../03-electricity-basics/ring-radial-circuits/index.html">ring circuit</a> the line, neutral and earth each run out from the consumer unit and back again, so each must measure as a closed loop. In 2.5/1.5 mm² cable the earth wire is thinner and its loop reads 1.63 times as much as the line loop. A gap in any loop reads "open". This test matters because a broken ring gives no sign at the sockets.</p>
+<p><b>Insulation resistance.</b> The instrument applies 500 V DC between the live conductors and earth. Good new cable reads hundreds of megaohms. The minimum is 1 MΩ, and much less than the usual reading is already a reason to look for a nail through the cable, a trapped wire or water. At 1 MΩ only 0.23 mA would leak at 230 V. That is far too little to trip an <a href="../../03-electricity-basics/rcd-gfci/index.html">RCD</a>, which is why this test finds damp long before the RCD does.</p>
+<p><b>Polarity.</b> The switch, the breaker and the centre contact of a lamp holder must all be on the line conductor (<a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>).</p>
+<h2>The live tests</h2>
+<p>Only a circuit that passes everything so far is switched on. The first live question is how much current would flow if a live wire touched an earthed metal case. That depends on the whole loop, out through the line conductor and back through the earth (<a href="../../03-electricity-basics/earthing-grounding/index.html">Earthing</a>):</p>
+$$ Z_{\mathrm{s}} = Z_{\mathrm{e}} + (R_1 + R_2) \qquad Z_{\mathrm{s,max}} = \frac{0.95\, U_0}{5\, I_{\mathrm{n}}} $$
+<span class="fx"><b>In words:</b> the loop is made of the part outside the home plus the circuit's own line and earth wires. The largest loop allowed is the one that still lets five times the breaker's rating flow, because a type B breaker is certain to trip at once from there. The 0.95 allows for a mains voltage that is a little low. For a 32 A breaker this gives 1.37 Ω. A cold cable measures less than a hot one, so on site the reading is compared with 80 % of that: 1.10 Ω.<span class="sym">$Z_{\mathrm{s}}$ — earth fault loop impedance at the socket (Ω); $Z_{\mathrm{e}}$ — its part outside the home (Ω); $R_1, R_2$ — resistance of the circuit's line and earth conductors up to that socket (Ω); $U_0$ — voltage to earth, 230 V; $I_{\mathrm{n}}$ — breaker rating (A)</span></span>
+<p>The second live test times the RCD. The tester lets a current of exactly the rated 30 mA leak to earth and measures how long the RCD takes to open. Since 2022 the British rules ask for this one test, with a limit of 300 ms for general types. Older certificates also show tests at half and at five times the rating. The test button on the RCD proves only that the mechanism moves, not how fast it is.</p>
+<h2>Signs that a circuit was added badly</h2>
+<ul>
+<li>No certificate, or the installer says "you do not need one" for a new circuit.</li>
+<li>Two cables in one breaker, a breaker without a label, or a cable that enters the consumer unit through an open hole.</li>
+<li>A breaker that is large for its cable, for example after somebody "cured" tripping by fitting a bigger one (<a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and breakers</a>).</li>
+<li>Warm sockets, dimming lights, tripping in wet weather, or a plug-in <a href="../../04-electrical-repairs/socket-testers/index.html">socket tester</a> showing "no earth". The tester is a first hint only: it cannot tell a good earth from a poor one.</li>
+</ul>
+<h2>What to ask and what to keep</h2>
+<p>You can check the paperwork without touching a wire. Ask before the work: are you registered or licensed for this, who notifies or pulls the permit, what will the walls look like, and which circuits will be off and for how long? Ask afterwards for the certificate with the test readings. On a British Electrical Installation Certificate look for the columns for ring continuity, insulation resistance, $Z_{\mathrm{s}}$ and RCD time. Empty columns, or the same number in every row, deserve a question.</p>
+<h2>When to call a professional</h2>
+<ul>
+<li>Always, for a new circuit, a new or changed consumer unit or panel, a circuit for an electric shower, cooker, heat pump or car charger, or wiring near a bath or shower.</li>
+<li>When you find work without a certificate: ask for an inspection. In the UK this is an Electrical Installation Condition Report.</li>
+<li>At once, with the circuit off, if you notice heat, a burning smell, crackling or a tingle from metal parts.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> notifiable under Part P. A registered electrician certifies the work and notifies it for you; anyone else has to go to building control before starting. The tests follow BS 7671.</li>
+<li><b>USA:</b> a permit from the local building department is usual, and an inspector comes twice: at the "rough-in", with boxes and cables in place but the walls open, and at the end. The National Electrical Code has no routine loop or trip-time test like the British ones. It relies on fixed pairs of wire and breaker (14 AWG copper with 15 A, 12 AWG with 20 A), an equipment ground sized from a table, GFCI and AFCI protection, and the visual inspection. Some places let owners wire the home they live in, under the same permit and inspections.</li>
+<li><b>Australia:</b> fixed wiring is for licensed electricians only. In Queensland, unlicensed work can cost an individual up to 40 000 Australian dollars. In New South Wales you should receive a certificate of compliance (CCEW).</li>
+<li><b>Rest of Europe:</b> mostly radial circuits with 16 A breakers, tested along the lines of the international standard IEC 60364-6. Who may do the work, and who must be told, differs from country to country.</li>
+</ul>
+<p><b>About the model.</b> The lab is a British 32 A ring in 2.5/1.5 mm² twin-and-earth cable, with a type B breaker and a 30 mA RCD. Resistances are 7.41 and 12.10 mΩ per metre at 20 °C. The break is 40 % of the way round, and the loop is worked out for the worst socket. The loose earth sits in the main earthing conductor, outside the circuit. The healthy insulation (200 MΩ) and RCD time (28 ms) are typical values, not measurements. $Z_{\mathrm{s}}$ is judged against the breaker alone; where an RCD does the disconnecting, the rules allow a much larger loop. Real testing has more steps than these four.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave the <b>broken earth wire</b> in the 60 m ring and press ▶. Only the first test fails, with an open earth loop. The loop impedance is 0.89 Ω and passes, although it is higher than the 0.64 Ω of the healthy ring. Without the ring test this fault would go into the wall unnoticed.</li>
+<li>Choose <b>damp insulation</b> at 60 %. The insulation test reads 0.24 MΩ and fails, but at 230 V less than 1 mA leaks. A 30 mA RCD would not notice this for a long time. At 35 % the reading is 1.1 MΩ: a pass on paper, and still a sign of trouble in new cable.</li>
+<li>Choose the <b>loose main earth joint</b> at 60 %. Both dead tests pass, because the bad joint is outside the circuit. The loop test finds it: 2.48 Ω, so an earth fault would draw 93 A, too little to trip the breaker at once.</li>
+<li>Choose <b>none</b>, a 60 m ring and the <b>TN-S</b> supply: 1.09 Ω, just inside the limit. With 65 m it reads 1.12 Ω and fails. Nothing is broken here. The circuit is too long for its breaker, which is a design fault.</li>
+<li>Go back to the broken earth wire, tick <b>stop after a failed dead test</b> and run again: the live tests are never done. A circuit that failed a dead test must not be switched on.</li>
+</ul></div>
+<div class="refs">References: The Building Regulations &c. (Amendment) (No. 3) Regulations 2012, regulation 6 (the three kinds of notifiable electrical work); HM Government, "Approved Document P: Electrical safety, dwellings" (2013); M. Peace, "Changes to RCD testing in BS 7671:2018+A2:2022", IET Wiring Matters 91 (2022); IET Wiring Matters 100 (2024), "Why are the values of maximum earth fault loop impedance different?" (1.37 Ω and the factor 0.8); G. Kenyon, "Resistance readings for Step 3 of the ring final circuit test", IET Wiring Matters 89 (2022); BS 7671:2018, Table 4D5, as reproduced by Eland Cables; J. Whitfield, "The Electricians Guide" (resistance of copper conductors); Electrical Safety First, questions on inspection and testing (1 MΩ); City of Saint Paul, guidelines for owner-occupant electrical permits (rough-in and final inspection); Queensland Electrical Safety Office, "Don't do your own electrical work"; NSW Government, electrical compliance requirements.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const ML = 7.41e-3, ME = 12.10e-3, BRK = 0.4, ZLIM = 1.10, OPEN = Infinity;
+const FAULTS = { none: "none", earth: "earth wire broken in the ring", line: "live wire broken in the ring", damp: "damp insulation", loose: "loose main earth joint", rcd: "slow RCD" };
+const SEV = {                                                     // what the "how bad" slider means for each fault
+  damp: (s) => 10 * Math.pow(10, -s / 100 * 2.7),                 // MΩ: 10 → 0.02
+  loose: (s) => 0.1 + 2.9 * s / 100,                              // Ω added to the main earth
+  rcd: (s) => 60 + 540 * s / 100,                                 // ms
+};
+function measure(f, sev, len, Ze) {
+  const r1 = ML * len, r2 = ME * len, par = (r) => r * BRK * (1 - BRK);
+  let rr = (r1 + r2) / 4, worst = "the middle of the ring";
+  if (f === "earth") { rr = par(r1) + r2 * (1 - BRK); worst = "the socket next to the break"; }
+  if (f === "line") { rr = par(r2) + r1 * (1 - BRK); worst = "the socket next to the break"; }
+  const zs = Ze + rr + (f === "loose" ? SEV.loose(sev) : 0), ins = f === "damp" ? SEV.damp(sev) : 200, t = f === "rcd" ? SEV.rcd(sev) : 28;
+  return { r1: f === "line" ? OPEN : r1, r2: f === "earth" ? OPEN : r2, r2ok: r2, r1ok: r1, rr, zs, ins, t, If: 230 / zs, leak: 230 / ins / 1000, worst,
+    ok: [f !== "earth" && f !== "line", ins >= 1, zs <= ZLIM, t <= 300] };
+}
+const TESTS = [
+  { n: "1  Ring continuity", s: "dead" }, { n: "2  Insulation, 500 V", s: "dead" }, { n: "3  Earth fault loop Zs", s: "live" }, { n: "4  RCD at 30 mA", s: "live" },
+];
+const ui = L.controls("#ctl", {
+  f: { type: "select", label: "hidden fault", options: FAULTS, value: "earth" },
+  sev: { label: "how bad (damp, loose, slow)", min: 0, max: 100, step: 5, value: 60, fmt: (v) => v + " %" },
+  len: { label: "length of the ring cable", min: 20, max: 100, step: 5, value: 60, fmt: (v) => v + " m" },
+  Ze: { type: "select", label: "earth provided by the supply", options: { 0.35: "TN-C-S (PME), Ze 0.35 Ω", 0.8: "TN-S, Ze 0.80 Ω" }, value: "0.35" },
+  stop: { type: "check", label: "stop after a failed dead test, as an electrician must", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Run the tests", primary: true, id: "play" }, { label: "Next test", id: "one", onClick: () => { loop.stop && loop.stop(); if (T >= 4) T = 0; T = Math.min(4, Math.floor(T + 1e-6) + 1); draw(); } }] },
+}, () => { T = 4; draw(); });
+let T = 4;                                                       // tests done so far (fraction = the one running)
+function init() { T = 4; }
+
+const H1 = new L.Plot("#c", { height: 290, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const H2 = new L.Plot("#c2", { height: 262, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K1 = L.flow.kit(H1.ctx), K2 = L.flow.kit(H2.ctx);
+
+// a closed path of a conductor; inset k = 0 line, 1 neutral, 2 earth
+function ringPts(g, k) { const d = k * 11, x0 = g.W * 0.26 + d, x1 = g.W * 0.95 - d, y0 = g.H * 0.17 + d, y1 = g.H * 0.83 - d; return [[x0 - g.W * 0.04 - 2 * d, y1], [x1, y1], [x1, y0], [x0 - g.W * 0.04 - 2 * d, y0]]; }
+// picture of the installation. o = { f, act: 0..3 or -1, p: 0..1 progress of the active test, trip, sockets }
+function drawInst(g, o) {
+  const W = g.W, H = g.H, tone = ["s2", "s1", "s3"], act = o.act, cu = { x: W * 0.03, y: H * 0.11, w: W * 0.19, h: H * 0.78 };
+  const hi = (k) => act < 0 || (act === 0) || (act === 1) || (act === 2 && k !== 1) || (act === 3 && k !== 1);
+  for (let k = 0; k < 3; k++) g.line(ringPts(g, k), { color: g.a(tone[k], hi(k) ? 1 : 0.3), lw: k === 2 ? 2.5 : 3.5 });
+  // sockets
+  const outer = ringPts(g, 0), mid = ringPts(g, 1), xa = W * 0.36, xb = W * 0.85;
+  for (let i = 0; i < 4; i++) for (const top of [0, 1]) { const x = xa + (xb - xa) * i / 3, y = top ? mid[2][1] : mid[0][1]; g.box(x - 17, y - 17, 34, 34, { stroke: "ink2" }); g.dot(x, y - 6, 2.2, { tone: "ink2" }); g.dot(x - 6, y + 5, 2.2, { tone: "ink2" }); g.dot(x + 6, y + 5, 2.2, { tone: "ink2" }); }
+  // the consumer unit
+  g.box(cu.x, cu.y, cu.w, cu.h, { stroke: "ink2" }); g.text(cu.x + cu.w / 2, cu.y + 14, "consumer unit", { size: 10.5, bold: true, max: cu.w - 6 });
+  const live = act >= 2; g.box(cu.x + 8, cu.y + 28, cu.w - 16, 34, { tone: act === 2 ? "s2" : null, text: "B32", sub: act < 0 ? (o.held ? "stays off" : "on") : live ? "on" : "off", size: 11 });
+  g.box(cu.x + 8, cu.y + 70, cu.w - 16, 34, { tone: act === 3 ? "s7" : null, text: "RCD", sub: o.f === "rcd" && act === 3 ? "slow" : "30 mA", size: 11, glow: act === 3 ? 0.8 : 0 });
+  const ye = cu.y + cu.h - 26; g.box(cu.x + 8, ye - 10, cu.w - 16, 22, { tone: "s3", text: "earth bar", size: 10.5 });
+  g.line([[cu.x + cu.w / 2, ye + 12], [cu.x + cu.w / 2, H - 4]], { color: "s3", lw: 4 });
+  // the fault
+  const cross = (x, y) => { g.line([[x - 9, y - 9], [x + 9, y + 9]], { color: "s8", lw: 4 }); g.line([[x - 9, y + 9], [x + 9, y - 9]], { color: "s8", lw: 4 }); };
+  const cx = (outer[1][0] + outer[2][0]) / 2, cy = H * 0.5;
+  if (o.f === "earth") { const e = ringPts(g, 2); g.line([[e[1][0], cy - 14], [e[1][0], cy + 14]], { color: "surface", lw: 7 }); cross(e[1][0], cy); g.text(e[1][0] - 16, cy, "break in the earth wire", { size: 11.5, align: "right", color: "s8", bold: true }); }
+  if (o.f === "line") { g.line([[outer[1][0], cy - 14], [outer[1][0], cy + 14]], { color: "surface", lw: 7 }); cross(outer[1][0], cy); g.text(ringPts(g, 2)[1][0] - 12, cy, "break in the live wire", { size: 11.5, align: "right", color: "s8", bold: true }); }
+  if (o.f === "damp") { for (let i = 0; i < 9; i++) g.dot(outer[1][0] - 24 + (i % 3) * 13, cy - 24 + Math.floor(i / 3) * 20 + (i % 2) * 5, 5, { tone: "s1", alpha: 0.75 }); g.text(outer[1][0] - 40, cy, "water in the cable", { size: 11.5, align: "right", color: "s1", bold: true }); }
+  if (o.f === "loose") { cross(cu.x + cu.w / 2, H - 14); g.text(cu.x + cu.w / 2 + 16, H - 10, "loose earth joint", { size: 11.5, align: "left", color: "s8", bold: true }); }
+  // the running test: tokens
+  const p = o.p;
+  if (act === 0 && p < 1) for (let k = 0; k < 3; k++) { const pts = ringPts(g, k), stopAt = (o.f === "earth" && k === 2) || (o.f === "line" && k === 0) ? 0.5 : 1; const u = Math.min(p * 1.15, stopAt); const [x, y] = g.along(pts, Math.min(1, u)); g.dot(x, y, 6, { tone: tone[k], stroke: "ink" }); }
+  if (act === 1) { const c = Math.min(1, p * 2); for (let k = 0; k < 3; k++) g.line(ringPts(g, k), { color: g.a("s4", 0.30 * c), lw: 12 }); g.chip(W * 0.6, H * 0.5 + (o.f === "damp" ? 26 : 0), o.f === "damp" ? "current creeps through the water" : "500 V, almost no current", { tone: "s4", alpha: c }); }
+  if (act === 2) { const a = ringPts(g, 0), b = ringPts(g, 2), out = [a[0], [xb, a[0][1]]], back = [[xb, b[0][1]], b[0]]; for (let i = 0; i < 7; i++) { const u = (i / 7 + p * 1.5) % 1; const [x, y] = u < 0.5 ? g.along(out, u * 2) : g.along(back, u * 2 - 1); g.dot(x, y, 4.5, { tone: "s8" }); } g.chip(W * 0.6, H * 0.36, "how much fault current could flow?", { tone: "s2" }); }
+  if (act === 3) { const x = xb, y = ringPts(g, 1)[0][1]; g.arrow(x, y - 20, x, y - 66, { color: "s7", lw: 2.5, p: Math.min(1, p * 3) }); g.chip(W * 0.6, H * 0.36, "30 mA leaks to earth: start the clock", { tone: "s7" }); }
+  g.chip(W * 0.6, 12, act < 0 ? "tests finished" : act < 2 ? "power off: dead tests" : "power on: live tests", { tone: act < 0 ? "ink2" : act < 2 ? "s3" : "s8" });
+}
+// one row per instrument: a gauge with the allowed range in green. shown = number of finished tests, run = progress of the next one
+function drawGauges(g, m, done, run, stopped) {
+  const W = g.W, rowH = g.H / 4, x0 = W * 0.30, x1 = W * 0.76;
+  const rows = [
+    { u: (v) => Math.min(1.0, v / 2), lim: null, val: Math.max(m.r2, m.r1), good: [0, 0.999], txt: !m.ok[0] ? "open loop" : "earth " + L.fmt(m.r2, 2) + " Ω", sub: "live " + (m.r1 === OPEN ? "open" : L.fmt(m.r1, 2) + " Ω"), ticks: [[0, "0"], [0.5, "1"], [1, "open"]] },
+    { u: (v) => (Math.log10(v) + 2) / 5, val: m.ins, good: [0.4, 1], txt: m.ins >= 200 ? "200 MΩ" : L.fmt(m.ins, m.ins < 1 ? 2 : 1) + " MΩ", sub: "min 1 MΩ", ticks: [[0, "0.01"], [0.4, "1"], [0.8, "100"]] },
+    { u: (v) => Math.min(1, v / 3), val: m.zs, good: [0, ZLIM / 3], txt: L.fmt(m.zs, 2) + " Ω", sub: "max 1.10 Ω", ticks: [[0, "0"], [1 / 3, "1"], [2 / 3, "2"], [1, "3"]] },
+    { u: (v) => Math.min(1, v / 600), val: m.t, good: [0, 0.5], txt: L.fmt(m.t, 0) + " ms", sub: "max 300 ms", ticks: [[0, "0"], [0.5, "300"], [1, "600"]] },
+  ];
+  rows.forEach((r, i) => {
+    const y = rowH * i + rowH * 0.42, fin = i < done, on = i === done && run > 0 && !stopped, no = stopped && i >= done;
+    g.text(8, y - 6, TESTS[i].n, { size: 11.5, align: "left", bold: fin || on, max: x0 - 14 }); g.text(8, y + 9, TESTS[i].s === "dead" ? "power off" : "power on", { size: 10.5, align: "left", color: "ink2" });
+    g.box(x0, y - 7, x1 - x0, 14, { fill: g.a("s8", 0.13) }); g.box(x0 + (x1 - x0) * r.good[0], y - 7, (x1 - x0) * (r.good[1] - r.good[0]), 14, { fill: g.a("s3", 0.35) });
+    r.ticks.forEach(([u, s]) => g.text(x0 + (x1 - x0) * u, y + 17, s, { size: 10.5, color: "ink2" }));
+    if (fin || on) { const u = L.clamp(r.u(r.val), 0, 1), q = on ? g.ease ? u * L.clamp(run, 0, 1) : u : u, x = x0 + (x1 - x0) * q; g.line([[x, y - 12], [x, y + 9]], { color: "ink", lw: 3.5 }); }
+    if (fin) { g.text(x1 + 10, y - 5, r.txt, { size: 11.5, align: "left", bold: true, max: W * 0.13 }); g.text(x1 + 10, y + 9, r.sub, { size: 10.5, align: "left", color: "ink2", max: W * 0.13 }); g.chip(W - 24, y, m.ok[i] ? "pass" : "FAIL", { tone: m.ok[i] ? "s3" : "s8" }); }
+    else if (no) g.text(x1 + 10, y, "not done: unsafe", { size: 11, align: "left", color: "s8", max: W * 0.23 });
+  });
+}
+function cur() {
+  const v = ui.v, m = measure(v.f, v.sev, v.len, +v.Ze), firstBad = m.ok[0] ? (m.ok[1] ? 9 : 2) : 1, stopped = v.stop && Math.floor(T + 1e-9) >= firstBad;
+  return { m, done: stopped ? firstBad : Math.min(4, Math.floor(T + 1e-9)), run: stopped ? 0 : T - Math.floor(T + 1e-9), stopped };
+}
+const NAMES = ["ring continuity", "insulation test", "loop impedance test", "RCD test"];
+function draw() {
+  const s = cur(), v = ui.v;
+  H1.clear(); K1.colors = {}; K1.W = H1.W; K1.H = H1.H; H2.clear(); K2.colors = {}; K2.W = H2.W; K2.H = H2.H;
+  drawInst(K1, { f: v.f, act: s.done >= 4 || s.stopped ? -1 : s.done, p: s.run, held: s.stopped });
+  drawGauges(K2, s.m, s.done, s.run, s.stopped);
+  const bad = L.range(4).filter((i) => i < s.done && !s.m.ok[i]).map((i) => NAMES[i]);
+  L.readout("#ro", {
+    "caught by": bad.length ? bad.join(" and ") : s.done < 4 && !s.stopped ? "nothing yet" : v.f === "none" ? "nothing to find" : "no test: still within the limits",
+    "worst loop Zs": s.done > 2 ? L.fmt(s.m.zs, 2) + " Ω, at " + s.m.worst : "not measured",
+    "current in an earth fault": s.done > 2 ? L.fmt(s.m.If, 0) + " A (B32 needs 160 A)" : "not measured",
+    "leak at 230 V through the insulation": s.done > 1 ? L.fmt(s.m.leak, s.m.leak < 0.01 ? 4 : 2) + " mA" : "not measured",
+  });
+}
+H1.ondraw = draw; H2.ondraw = draw;
+L.legend("#leg", [{ label: "live (line)", color: L.col("s2"), kind: "line" }, { label: "neutral", color: L.col("s1"), kind: "line" }, { label: "earth", color: L.col("s3"), kind: "line" }]);
+function step(dt) { if (T >= 4) T = 0; T = Math.min(4, T + dt / 2.2); const s = cur(); if (s.stopped) { T = s.done; return false; } return T < 4; }
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run the tests", "⏸ Pause"]);
+
+// ---- mechanism flow -----------------------------------------------------------------------------
+(() => {
+  const ok = measure("none", 0, 60, 0.35), br = measure("earth", 0, 60, 0.35);
+  const steps = [
+    { how: 0, title: "Design: load, breaker, cable", dur: 4.5, text: "A 9.5 kW shower draws 41 A, so the electrician picks a 45 A breaker and 6 mm² cable, good for 47 A when clipped to a wall. Under thick loft insulation the same cable is good for only 27 A.",
+      draw(g, p) { const x0 = g.W * 0.27, x1 = g.W * 0.92, sc = (a) => x0 + (x1 - x0) * a / 60, H = g.H;
+        [["shower draws", 41.3, "s1", "41 A"], ["breaker", 45, "s4", "45 A"], ["6 mm² on a wall", 47, "s3", "47 A"], ["6 mm² under insulation", 27, "s8", "27 A"]].forEach(([n, a, c, t], i) => { const y = H * 0.16 + i * H * 0.2, q = g.seg(p, i * 0.2, i * 0.2 + 0.3); g.text(x0 - 10, y + 11, n, { size: 12, align: "right", max: x0 - 14 }); g.box(x0, y, Math.max(2, (sc(a) - x0) * q), 22, { fill: g.a(c, 0.6), stroke: c }); if (q > 0.9) g.text(x0 + 10, y + 11, t, { size: 12, bold: true, align: "left" }); });
+        g.line([[sc(45), H * 0.1], [sc(45), H * 0.92]], { color: g.a("s4", g.seg(p, 0.3, 0.5)), lw: 2, dash: [5, 4] }); } },
+    { how: 1, title: "Dead test 1: is every loop closed?", dur: 5, text: "Power off. In this 60 m ring the live loop reads " + ok.r1.toFixed(2) + " Ω and the earth loop should read " + ok.r2.toFixed(2) + " Ω. The earth wire is broken, so its loop reads \"open\". Every socket would still work.",
+      draw(g, p) { drawInst(g, { f: "earth", act: 0, p: p * 0.98 }); if (p > 0.6) g.chip(g.W * 0.6, g.H * 0.36, "earth loop: open", { tone: "s8", alpha: g.seg(p, 0.6, 0.8) }); } },
+    { how: 2, title: "Dead test 2: does the insulation hold?", dur: 4, text: "The break is repaired. Now 500 V is applied between the wires and earth. Sound cable lets almost nothing through: hundreds of megaohms, far above the 1 MΩ minimum.",
+      draw(g, p) { drawInst(g, { f: "none", act: 1, p }); } },
+    { how: 3, title: "Live test 1: the earth fault loop", dur: 4.5, text: "Power on. The loop measures " + ok.zs.toFixed(2) + " Ω at the worst socket, below 1.10 Ω. An earth fault would draw " + Math.round(ok.If) + " A, and a B32 breaker trips at once from 160 A.",
+      draw(g, p) { drawInst(g, { f: "none", act: 2, p }); if (p > 0.5) g.chip(g.W * 0.6, g.H * 0.6, "Zs = " + ok.zs.toFixed(2) + " Ω", { tone: "s3", alpha: g.seg(p, 0.5, 0.7) }); } },
+    { how: 4, title: "Live test 2: time the RCD", dur: 4, text: "The tester lets exactly 30 mA leak to earth and starts a clock. This RCD opens after 28 ms; the limit is 300 ms.",
+      draw(g, p) { drawInst(g, { f: "none", act: 3, p }); g.chip(g.W * 0.6, g.H * 0.6, Math.round(28 * Math.min(1, p * 1.4)) + " ms", { tone: "s3" }); } },
+    { how: 5, title: "The certificate", dur: 4, text: "The readings go on the certificate, somebody signs for them, and the work is notified or the permit is closed. Keep this paper with the house documents.",
+      draw(g, p) { const w = Math.min(420, g.W * 0.8), x = (g.W - w) / 2, y = g.H * 0.06, h = g.H * 0.88; g.box(x, y, w, h, { stroke: "ink2" }); g.text(g.W / 2, y + 20, "Electrical Installation Certificate", { size: 13.5, bold: true });
+        [["ring continuity", "live " + ok.r1.toFixed(2) + " Ω, earth " + ok.r2.toFixed(2) + " Ω"], ["insulation resistance", "200 MΩ"], ["earth fault loop Zs", ok.zs.toFixed(2) + " Ω"], ["RCD at 30 mA", "28 ms"]].forEach(([a, b], i) => { const q = g.seg(p, i * 0.17, i * 0.17 + 0.18), yy = y + h * (0.27 + i * 0.145); g.text(x + 18, yy, a, { size: 12, align: "left" }); g.text(x + w - 18, yy, b, { size: 12, bold: true, align: "right", alpha: q }); g.line([[x + 14, yy + 12], [x + w - 14, yy + 12]], { color: "grid", lw: 1 }); });
+        g.chip(g.W / 2, y + h - 20, "signed and notified", { tone: "s3", alpha: g.seg(p, 0.75, 0.95) }); } },
+  ];
+  L.flow({ title: "Watch the electrician's checks", steps, height: (w) => Math.max(290, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

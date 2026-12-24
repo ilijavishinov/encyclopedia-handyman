@@ -495,5 +495,27 @@
   G("lost neutral|open neutral|floating neutral|loose neutral", "A break or bad joint in a neutral shared by several circuits or homes. Voltages shift: some lights get too bright and others too dim, appliances burn out, and metal may become live.", "flicker-lost-neutral");
   G("minimum load", "The smallest number of watts a dimmer needs to work properly. A few LED lamps often draw less, and then they flicker or glow.", "flicker-lost-neutral");
 
+  G("insulation resistance|insulation resistance test", "How strongly a cable's insulation holds current back, in megaohms. It is measured with the power off by applying a test voltage (500 V DC for 230 V circuits) between the conductors and earth; at least 1 MΩ is required in the UK.", "new-circuits");
+  G("continuity test|ring continuity", "A test with the power off that checks that a conductor is unbroken from end to end, by measuring its small resistance.", "new-circuits");
+  G("type B breaker|Type B", "A circuit breaker that is sure to trip at once when the current reaches five times its rating: 160 A for a 32 A breaker.", "new-circuits");
+  G("certificate of compliance|CCEW", "A signed statement from a licensed electrician, used in Australia, that electrical work was tested and meets the rules.", "new-circuits");
+  G("design current", "The current a circuit is expected to carry in normal use. The breaker's rating must be at least this large.", "new-circuits");
+
+  G("static pressure", "The water pressure in a pipe when every tap is closed and nothing flows.", "water-pressure-flow");
+  G("working pressure|dynamic pressure|residual pressure", "The pressure left in a pipe while water is running. It is lower than the static pressure because friction uses some of it up.", "water-pressure-flow");
+  G("flow rate", "How much water passes in a given time, for example litres per minute.", "water-pressure-flow");
+  G("Darcy–Weisbach equation|Darcy–Weisbach|Darcy-Weisbach", "The standard formula for the pressure a flowing liquid loses to friction in a pipe.", "water-pressure-flow");
+  G("friction factor", "A number that says how strongly a pipe wall holds back the flow. It depends on the roughness of the wall and on how turbulent the water is.", "water-pressure-flow");
+  G("turbulent flow", "Flow full of small swirls, normal in house water pipes. It loses pressure roughly with the square of the speed.", "water-pressure-flow");
+  G("aerator|tap aerator", "The small screen at a tap's spout that mixes air into the water. When it clogs with grit or limescale, the flow gets weak.", "water-pressure-flow");
+
+  G("gate valve", "A valve that lowers a metal wedge across the pipe with several turns of a wheel. It should be fully open or fully closed, never half way.", "valves");
+  G("globe valve|screw-down valve", "A valve in which a screw presses a disc or washer onto a round seat, so that the water has to bend to get through. A British stopcock is one.", "valves");
+  G("ball valve|lever valve", "A valve with a ball that has a hole through it. A quarter turn brings the hole in line with the pipe (open) or across it (closed).", "valves");
+  G("gland nut", "The small nut around a tap's or valve's spindle. It squeezes the packing below it, so that no water creeps up along the spindle.", "valves");
+  G("loose jumper|jumper valve", "The small disc that carries a stopcock's washer. When it is loose, only the water lifts it, so the valve works in one direction only.", "valves");
+  G("loss coefficient", "A number that says how much pressure a valve or bend uses up, compared with the energy of the moving water.", "valves");
+  G("angle stop|angle stops", "The small shutoff valve on the wall under a sink or toilet in American homes.", "valves");
+
   window.GLOSSARY = out;
 })();

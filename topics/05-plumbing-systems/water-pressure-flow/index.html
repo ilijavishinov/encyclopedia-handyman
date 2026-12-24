@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water pressure and flow</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="water-pressure-flow" data-noterms="head">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>High pressure bursts things.</b> A pressure that stays above about 5.5 bar (80 psi) strains hoses, valves and joints. Do not "cure" a weak shower by raising the pressure at a reducing valve without measuring it.</li>
+<li><b>A shower that changes flow can also change temperature.</b> If the cold side loses pressure when another tap opens, the water can suddenly become hot enough to scald. Do not leave children or frail people alone under such a shower.</li>
+<li><b>Never fit a pump to the mains pipe on your own.</b> It can suck dirty water into the pipes, and in the UK it needs the water supplier's consent above 12 litres per minute.</li>
+<li>Turn old stop valves gently, and stop if one will not move (<a href="../../05-plumbing-systems/water-supply-layout/index.html">How water reaches your taps</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a crowd leaving a stadium through a corridor. Pressure is how hard people push. Flow is how many come out each minute. Pushing harder helps a little, but the corridor decides: a long, narrow one eats up the push before it reaches the door. Water does the same. With every tap closed nothing moves, nothing rubs, and the full pressure waits behind each tap. As soon as water runs it rubs along the pipe wall and spends pressure on every metre. What is left at the end pushes the water out of the shower head. Now someone opens the kitchen tap. The shared pipe has to carry more water, the rubbing grows much faster than the flow, and less is left for you.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Height or a pump gives the water its pressure. Every 10 m of height is worth about 1 bar.</li>
+    <li>With all taps closed, the pressure is the same all along a level pipe: this is the <b>static</b> pressure.</li>
+    <li>A tap opens. The water moves and friction uses up pressure on every metre of pipe.</li>
+    <li>What is left at the outlet pushes the water through it. The flow settles where the losses and the outlet together use up exactly the supply pressure.</li>
+    <li>A second tap adds its flow to the shared pipe. The loss grows steeply, and the first outlet gets less.</li>
+    <li>In a wider pipe the same flow moves more slowly and loses far less.</li>
+  </ol>
+</div>
+<h2>Pressure is height</h2>
+<p>Pressure is force on an area. For water it is handy to think of it as the height of a column that presses down:</p>
+$$ p = \rho\, g\, h $$
+<span class="fx"><b>In words:</b> the pressure at the bottom of a column of water is its density times gravity times its height. The width of the column does not matter. So 10.2 m of water gives 1 bar, and a tap 4.5 m higher up has 0.44 bar less than one on the ground floor.<span class="sym">$p$ — pressure (Pa; 100 000 Pa = 1 bar = 14.5 psi); $\rho$ — density of water, 1000 kg/m³; $g$ — gravity, 9.81 m/s²; $h$ — height of the water above the point (m), also called the head</span></span>
+<p>For a kitchen tap on the mains, 0.44 bar hardly counts. For a shower fed from a loft tank it is almost everything: if the water surface is 2.6 m above the shower head, only 0.26 bar is there to begin with.</p>
+<h2>Friction: where the pressure goes</h2>
+<p>Water touching the pipe wall stands still, and the water in the middle has to slide past it. In house pipes the flow is nearly always turbulent, full of small swirls that turn pressure into a tiny bit of heat. Engineers calculate the loss like this:</p>
+$$ \Delta p = f\, \frac{L}{D}\, \frac{\rho v^2}{2} $$
+<span class="fx"><b>In words:</b> the pressure lost to friction grows with the length of the pipe, shrinks with its bore, and grows with the square of the water's speed. Halve the bore and the speed becomes four times as high, so for the same flow the loss grows about thirty times. A few millimetres of bore matter more than many metres of length. This is the Darcy–Weisbach equation.<span class="sym">$\Delta p$ — pressure lost (Pa); $f$ — friction factor, about 0.02 to 0.04 in house pipes (no unit); $L$ — length of the pipe (m); $D$ — inside diameter (m); $v$ — average speed of the water (m/s)</span></span>
+<p>The name of a pipe is not its bore. A British 15 mm copper pipe is 15 mm on the outside and 13.6 mm inside. American ½ inch copper (type L) has a bore of 13.8 mm, ½ inch PEX only about 12 mm. An old galvanised steel pipe can be half closed by rust.</p>
+<h2>Pressure is not flow</h2>
+<p>This is the most common misunderstanding. A gauge on a closed garden tap may show a healthy 3 bar while the shower dribbles. The gauge shows the static pressure, when nothing moves and nothing is lost. A half-closed stop valve or a furred-up pipe cannot be seen that way. It shows only when water runs: the gauge then drops sharply. Plumbers call this the dynamic or working pressure.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Weak at one outlet only:</b> a clogged aerator or shower head, or a service valve that is not fully open.</li>
+<li><b>Weak everywhere, always:</b> a half-closed stopcock, a narrow or corroded supply pipe, a blocked strainer, a failed pressure-reducing valve, or low pressure in the street.</li>
+<li><b>Weak only while something else runs:</b> the shared pipe is too small for both. This is the case in the lab.</li>
+<li><b>Weak only at breakfast time:</b> everybody in the street is drawing water.</li>
+<li><b>Weak only upstairs:</b> little pressure to start with, and height takes its share.</li>
+<li><b>Only the hot water is weak:</b> look at the heater, its valves and scale in its pipes.</li>
+</ul>
+<h2>Diagnose: measure both</h2>
+<p>You need a bucket or jug with litre marks, a watch, and if possible a pressure gauge that screws onto a garden or washing-machine tap.</p>
+<ol>
+<li><b>Flow:</b> open the kitchen cold tap fully and time how long a 10-litre bucket takes. Forty seconds means 15 litres per minute.</li>
+<li><b>Repeat at the shower</b> and at a tap upstairs, first alone and then with the kitchen tap open.</li>
+<li><b>Static pressure:</b> close everything and read the gauge.</li>
+<li><b>Working pressure:</b> leave the gauge on, open another tap and read again. A small drop is normal. A fall to near zero means something narrow lies upstream.</li>
+<li><b>Ask a neighbour.</b> If they have the same trouble, call the water supplier.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Open the valves.</b> Check that the main stop valve and the service valve below the weak outlet are fully open (<a href="../../05-plumbing-systems/valves/index.html">Stopcocks and isolating valves</a>).</li>
+<li><b>Clean the outlet.</b> Unscrew the aerator or shower head, rinse out grit, soak it in vinegar or a descaler for its material, rinse and refit.</li>
+<li><b>Clean the strainer,</b> if a washing machine fills slowly: close its valve, unplug the machine, take off the hose with a towel under it, and rinse the small sieve in the inlet.</li>
+<li><b>Share the pipe in time.</b> Do not run the washing machine while someone showers.</li>
+<li><b>Use less.</b> A shower head made for low pressure or low flow needs less water from the same pipe.</li>
+<li><b>Test the result:</b> time the bucket again and compare.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The pressure is above 5.5 bar (80 psi), or it swings: you may need a pressure-reducing valve, or a new one.</li>
+<li>The stopcock is seized or does not open fully, or the supply pipe is lead, galvanised steel or too small.</li>
+<li>You want a larger pipe to the shower, a booster pump, or a change from a loft tank to mains pressure.</li>
+<li>The shower's temperature jumps when another tap opens: ask about a thermostatic or pressure-balancing valve.</li>
+<li>A sudden loss of pressure with no work in the street can mean a leak. Check the meter with everything closed, and call the supplier or a plumber (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> the supplier must keep at least 7 m of head (0.7 bar) in the pipe that leads to your boundary; most homes have much more. Many older homes also have a loft tank, with a few tenths of a bar at the shower.</li>
+<li><b>USA:</b> 40 psi (2.8 bar) is the usual minimum recommended at the house, and above 80 psi the plumbing code asks for a pressure-reducing valve. New shower heads are limited to 2.5 US gallons per minute (9.5 litres per minute).</li>
+<li><b>Copper pipes:</b> the US Copper Development Association advises at most 8 feet per second (2.4 m/s) for cold water and 5 feet per second (1.5 m/s) for hot water up to 60 °C. Faster water is noisy and wears the pipe.</li>
+</ul>
+<p><b>About the model.</b> One shared pipe of smooth copper (the scaled steel pipe is rough) carries water at 10 °C. Friction follows Darcy–Weisbach with the Swamee–Jain formula for $f$. For American ½ inch PEX it gives the pressure drops in the Plastics Pipe Institute's table to within about 1 %. The outlets sit at 25 % (garden tap), 50 % (kitchen), 60 % (washing machine) and 100 % (shower) of the pipe's length, and the shower head is 4.5 m above the ground-floor pipe. Each outlet lets through a flow that grows with the square root of its pressure: at 1 bar 7 litres per minute for the shower, 10 for the kitchen tap, 6 for the washing machine and 12 for the garden tap. These are typical values, not measurements. Bends, valves and the meter are left out, so a real house loses more.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Keep the mains at 3 bar and the 20 m of 15 mm pipe. With the <b>shower only</b> it gets 10.5 litres per minute. Add the kitchen tap: 9.3, or 88 %. With all four outlets open 7.2 are left, because friction now takes 1.50 bar before the shower instead of 0.31.</li>
+<li>Go back to the shower and the kitchen tap, and choose the <b>22 mm pipe</b>. The shower gets 10.9 litres per minute, almost as much as alone (11.1), and the water in the first part runs at 1.4 m/s instead of 2.8.</li>
+<li>Press <b>Loft tank: 0.7 bar</b> with the 15 mm pipe. The shower alone gets 3.3 litres per minute, and 2.4 when the kitchen tap opens. In 22 mm pipe it keeps 3.4. Look at the red mark: height uses up more than half of the little pressure there is.</li>
+<li>Press <b>Mains: 3 bar</b> and choose the <b>old steel pipe</b>. A gauge would still show 3 bar with everything closed, but the shower gets only 6.9 litres per minute alone and 3.1 with the kitchen tap open. This is why you measure flow as well as pressure.</li>
+<li>With 15 mm copper and two outlets, stretch the pipe from 5 to 40 m: the shower falls from 10.6 to 7.9 litres per minute.</li>
+</ul></div>
+<div class="refs">References: B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (hydrostatics, Darcy–Weisbach); Plastics Pipe Institute, "PEX Plumbing Design &amp; Installation Guide", 3rd edition (Tables 6.3 and 6.4, speed and pressure drop); NAHB Research Center, "Fixture Flow Rate Comparison: Cross-Linked Polyethylene (PEX) Piping and Copper Tubing" (June 2008; 40 psi as the minimum recommended pressure at the house); Copper Development Association, "Copper Tube Handbook" (velocity limits); The Engineering ToolBox, viscosity of water and surface roughness tables; Ofwat, "What is water pressure?" (7 m static head); Water Supply (Water Fittings) Regulations 1999, regulation 5 (pumps above 12 litres per minute); International Plumbing Code, section 604.8 (80 psi).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RHO = 1000, G0 = 9.81, NU = 1.306e-6;
+const PIPES = { c15: { n: "15 mm copper (bore 13.6 mm)", d: 13.6, e: 0.0015 }, c22: { n: "22 mm copper (bore 20.2 mm)", d: 20.2, e: 0.0015 }, c28: { n: "28 mm copper (bore 26.2 mm)", d: 26.2, e: 0.0015 }, p12: { n: "½ inch PEX (bore 12 mm)", d: 12.06, e: 0.0015 }, old: { n: "old steel, scaled to 10 mm", d: 10, e: 0.5 } };
+const OUT = [                                                              // k in L/min at 1 bar, x = place along the pipe, z = height (m)
+  { n: "shower", k: 7, x: 1, z: 4.5 }, { n: "kitchen tap", k: 10, x: 0.5, z: 1 }, { n: "washing machine", k: 6, x: 0.6, z: 1 }, { n: "garden tap", k: 12, x: 0.25, z: 0.5 },
+];
+function fric(Re, rel) {                                                    // Darcy friction factor
+  const tur = (r) => 0.25 / Math.pow(Math.log10(rel / 3.7 + 5.74 / Math.pow(r, 0.9)), 2);
+  if (Re < 2300) return Re > 0 ? 64 / Re : 0; if (Re > 4000) return tur(Re);
+  return L.lerp(64 / 2300, tur(4000), (Re - 2300) / 1700);
+}
+function loss(Q, len, pipe, nu) {                                           // Q in L/min, len in m → bar
+  if (Q <= 0) return 0; const D = pipe.d / 1000, v = Q / 60000 / (Math.PI * D * D / 4);
+  return fric(v * D / (nu || NU), pipe.e / pipe.d) * len / D * RHO * v * v / 2 / 1e5;
+}
+const speed = (Q, d) => Q / 60000 / (Math.PI * d * d / 4e6);
+const bar = (z) => RHO * G0 * z / 1e5;
+// open: array of 0..1 for OUT. Shoot backwards from the far end: guess the pressure there, march to the supply, bisect.
+function solve(p0, pipe, len, open) {
+  const ord = [0, 2, 1, 3];                                                 // from the far end to the supply
+  const march = (pe) => {
+    let p = pe, Q = 0, x = 1; const q = [0, 0, 0, 0], at = [[1, pe]], seg = [];
+    ord.forEach((i) => { const o = OUT[i], d = loss(Q, (x - o.x) * len, pipe); if (o.x < x) { p += d; seg.push([o.x, x, Q]); at.push([o.x, p]); x = o.x; } q[i] = open[i] * o.k * Math.sqrt(Math.max(0, p - bar(o.z))); Q += q[i]; });
+    p += loss(Q, x * len, pipe); seg.push([0, x, Q]); at.push([0, p]); return { p, q, Q, at: at.reverse(), seg: seg.reverse(), pe };
+  };
+  let a = 0, b = p0; for (let i = 0; i < 46; i++) { const m = (a + b) / 2; if (march(m).p > p0) b = m; else a = m; }
+  return march((a + b) / 2);
+}
+const ui = L.controls("#ctl", {
+  p: { label: "supply pressure (all taps closed)", min: 0.3, max: 6, step: 0.1, value: 3, fmt: (v) => v.toFixed(1) + " bar = " + (v / bar(1)).toFixed(0) + " m of water" },
+  pipe: { type: "select", label: "shared pipe", options: Object.fromEntries(Object.entries(PIPES).map(([k, v]) => [k, v.n])), value: "c15" },
+  len: { label: "length of the shared pipe", min: 5, max: 50, step: 1, value: 20, fmt: (v) => v + " m" },
+  n: { label: "open outlets", min: 1, max: 4, step: 1, value: 2, fmt: (v) => ["shower only", "+ kitchen tap", "+ washing machine", "+ garden tap"][v - 1] },
+  btns: { type: "buttons", items: [{ label: "▶ Open them one by one", primary: true, id: "play" }, { label: "Loft tank: 0.7 bar", onClick: () => { ui.set("p", 0.7, false); run = null; draw(); } }, { label: "Mains: 3 bar", onClick: () => { ui.set("p", 3, false); run = null; draw(); } }] },
+}, () => { run = null; draw(); });
+let run = null, clock = 0;                                                  // run: how far outlets are open during the animation (1..4)
+function init() { run = null; clock = 0; }
+const opens = (x) => L.range(4).map((i) => L.clamp(x - i, 0, 1));
+
+const HP = new L.Plot("#c", { height: 300, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(HP.ctx);
+const P = new L.Plot("#c2", { height: 240, xlim: [0, 20], ylim: [0, 3.3], pad: { l: 48, b: 38, r: 12, t: 14 } });
+
+// the house: s = solution, o = { p0, pipe, clock, quiet }
+function drawHouse(g, s, o) {
+  const W = g.W, H = g.H, x0 = W * 0.10, x1 = W * 0.88, yp = H * 0.80, X = (u) => x0 + (x1 - x0) * u, w = 4 + 10 * o.pipe.d / 26;
+  const y1 = H * 0.30;                                                      // shower head level
+  g.line([[W * 0.3, H * 0.98], [W * 0.3, H * 0.14], [W * 0.985, H * 0.14], [W * 0.985, H * 0.98]], { color: "grid", lw: 2 }); g.line([[W * 0.3, H * 0.47], [W * 0.985, H * 0.47]], { color: "grid", lw: 2 });
+  g.text(W * 0.315, H * 0.18, "upstairs", { size: 10.5, align: "left", color: "ink2" }); g.text(W * 0.315, H * 0.51, "ground floor", { size: 10.5, align: "left", color: "ink2" });
+  const pipe = (pts, ww) => { g.line(pts, { color: "ink2", lw: ww + 4 }); g.line(pts, { color: "surface", lw: ww }); g.line(pts, { color: g.a("s1", 0.45), lw: ww }); };
+  const tops = [y1, H * 0.62, H * 0.62, H * 0.70];
+  OUT.forEach((q, i) => pipe([[X(q.x), yp - w / 2], [X(q.x), tops[i]]], 5));
+  pipe([[x0 - W * 0.07, yp], [x1 + 4.5, yp]], w);
+  g.box(W * 0.015, yp - 58, W * 0.15, 36, { text: "supply", sub: o.p0.toFixed(1) + " bar", tone: "s1", size: 11 });
+  // water moving in the shared pipe: spacing follows time, speed follows the real speed
+  s.seg.forEach(([a, b, Q]) => { if (Q <= 0) return; const v = speed(Q, o.pipe.d), n = Math.max(1, Math.round((b - a) * 16)); for (let i = 0; i < n; i++) { const u = a + (b - a) * ((i / n + o.clock * v * 0.035 / (b - a)) % 1); g.dot(X(u), yp, Math.min(3.4, w / 2 - 0.5), { tone: "s1" }); } });
+  OUT.forEach((q, i) => { const Q = s.q[i], x = X(q.x), y = tops[i], on = Q > 0.05;
+    if (i === 0) { g.line([[x, y], [x - 26, y], [x - 26, y + 8]], { color: "ink2", lw: 5 }); g.line([[x - 40, y + 9], [x - 12, y + 9]], { color: "ink2", lw: 5 }); if (on) for (let j = 0; j < 6; j++) { const xx = x - 38 + j * 4.8, len = Math.min(34, 4 + Q * 3); for (let m = 0; m < 3; m++) { const u = (m / 3 + o.clock * 0.9 + j * 0.17) % 1; g.dot(xx, y + 13 + len * u, 1.7, { tone: "s1", alpha: Math.min(1, 0.3 + Q / 10) }); } } }
+    else { g.line([[x, y], [x - 14, y], [x - 14, y + 6]], { color: "ink2", lw: 4 }); if (on) g.line([[x - 14, y + 8], [x - 14, yp - w / 2 - 6]], { color: g.a("s1", 0.75), lw: Math.max(1.2, Q / 3.2) }); }
+    const lab = i === 0 ? [x - 54, y + 2, "right"] : i === 1 ? [x - 24, y - 20, "center"] : i === 2 ? [x + 12, y + 2, "left"] : [x + 6, y - 18, "center"];
+    if (!on && i > 0) { g.text(lab[0], lab[1], ["", "kitchen", "washer", "garden"][i], { size: 10.5, align: lab[2], color: "ink2" }); return; }
+    g.text(lab[0], lab[1] - 7, ["shower", "kitchen", "washer", "garden"][i], { size: 11, align: lab[2] }); g.text(lab[0], lab[1] + 8, L.fmt(Q, 1) + " L/min", { size: i ? 11.5 : 14, bold: true, align: lab[2], color: i ? "ink" : "s1" });
+  });
+  g.text((x0 + x1) / 2, H * 0.93, "shared pipe, bore " + (o.pipe.d % 1 ? o.pipe.d.toFixed(o.pipe.d === 12.06 ? 0 : 1) : o.pipe.d) + " mm, first part " + L.fmt(speed(s.Q, o.pipe.d), 1) + " m/s", { size: 11.5 });
+}
+function drawProfile(pl, s, p0, len, base) {
+  const top = Math.max(1, p0 * 1.1); pl.setLimits([0, len], [0, top]); pl.clear().axes({ xlabel: "distance along the shared pipe (m)", ylabel: "pressure (bar)" });
+  pl.hline(p0, { color: L.col("ink2"), dash: [5, 4], width: 1.5 });
+  if (base) pl.line(base.at.map((a) => a[0] * len), base.at.map((a) => a[1]), { color: L.col("s3"), width: 2, dash: [6, 4] });
+  pl.area(s.at.map((a) => a[0] * len), s.at.map((a) => a[1]), { color: L.col("s1"), alpha: 0.15 }); pl.line(s.at.map((a) => a[0] * len), s.at.map((a) => a[1]), { color: L.col("s1"), width: 2.8 });
+  OUT.forEach((o, i) => { if (s.q[i] > 0.05) { const p = s.at.find((a) => Math.abs(a[0] - o.x) < 1e-9)[1]; pl.dot(o.x * len, p, { r: 5, color: L.col("s2") }); } });
+  const z = Math.min(bar(4.5), top); pl.line([len * 0.93, len], [z, z], { color: L.col("s8"), width: 2.5 }); pl.text("used up by height, 0.44 bar", len * 0.92, z, { size: 11, align: "right", color: L.col("s8") });
+}
+function state() { const v = ui.v, x = run === null ? v.n : run, pipe = PIPES[v.pipe]; return { v, pipe, s: solve(v.p, pipe, v.len, opens(x)), alone: solve(v.p, pipe, v.len, opens(1)) }; }
+function draw() {
+  const { v, pipe, s, alone } = state();
+  HP.clear(); K.colors = {}; K.W = HP.W; K.H = HP.H; drawHouse(K, s, { p0: v.p, pipe, clock });
+  drawProfile(P, s, v.p, v.len, alone);
+  const vel = speed(s.Q, pipe.d);
+  L.readout("#ro", {
+    "shower": L.fmt(s.q[0], 1) + " L/min" + (alone.q[0] > 0 && s.q[0] < alone.q[0] - 0.05 ? ", " + Math.round(100 * s.q[0] / alone.q[0]) + " % of alone" : ""),
+    "all outlets together": L.fmt(s.Q, 1) + " L/min",
+    "lost to friction before the shower": L.fmt(v.p - s.pe, 2) + " bar",
+    "left at the shower head": L.fmt(Math.max(0, s.pe - bar(4.5)), 2) + " bar",
+    "fastest water": L.fmt(vel, 1) + " m/s" + (vel > 2.4 ? ", noisy" : ""),
+  });
+}
+HP.ondraw = draw; P.ondraw = draw;
+L.legend("#leg", [{ label: "pressure in the pipe now", color: L.col("s1"), kind: "line" }, { label: "with only the shower open", color: L.col("s3"), kind: "dash" }, { label: "all taps closed", color: L.col("ink2"), kind: "dash" }, { label: "open outlet", color: L.col("s2"), kind: "dot" }]);
+function step(dt) { if (run === null || run >= 4.6) run = 0; clock += dt; const fr = run % 1; run += dt * (run > 0 && fr < 0.02 + 1e-9 ? 0.05 : 0.7); return run < 4.6; }
+let tEnd = 0;
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) { run = null; ui.set("n", 4, false); draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Open them one by one", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------------------------------
+(() => {
+  const pp = PIPES.c15, big = PIPES.c22, p0 = 3, len = 20, none = solve(p0, pp, len, [0, 0, 0, 0]), one = solve(p0, pp, len, [1, 0, 0, 0]), two = solve(p0, pp, len, [1, 1, 0, 0]), wide = solve(p0, big, len, [1, 1, 0, 0]);
+  const graph = (g, s, ref, q, col) => {                                    // small pressure profile
+    const x0 = 58, x1 = g.W - 24, y0 = g.H * 0.88, y1 = g.H * 0.10, X = (u) => x0 + (x1 - x0) * u, Y = (p) => y0 - (y0 - y1) * p / 3.2;
+    g.line([[x0, y1 - 6], [x0, y0], [x1, y0]], { color: "axis", lw: 1.5 }); [0, 1, 2, 3].forEach((p) => { g.text(x0 - 8, Y(p), p + "", { size: 11, align: "right" }); if (p) g.line([[x0, Y(p)], [x1, Y(p)]], { color: "grid", lw: 1 }); });
+    g.text(x0 + 4, y1 - 14, "bar", { size: 11, align: "left" }); g.text((x0 + x1) / 2, y0 + 14, "20 m of pipe, from the supply to the shower", { size: 11 });
+    if (ref) g.line(ref.at.map((a) => [X(a[0]), Y(a[1])]), { color: "s3", lw: 2, dash: [6, 4] });
+    const pts = s.at.map((a) => [X(a[0]), Y(3 + (a[1] - 3) * q)]); g.line(pts, { color: col || "s1", lw: 3.5 }); return { X, Y, pts };
+  };
+  const steps = [
+    { how: 0, title: "Height is pressure", dur: 4, text: "A column of water 10.2 m high presses with 1 bar at its foot. The 3 bar of this house's supply are worth a tank more than 30 m up.",
+      draw(g, p) { const x = g.W * 0.3, yb = g.H * 0.9, yt = g.H * 0.12, h = (yb - yt) * g.seg(p, 0, 0.75); g.box(x - 22, yt, 44, yb - yt, { stroke: "ink2" }); g.box(x - 20, yb - h, 40, h, { fill: g.a("s1", 0.55) }); [1, 2, 3].forEach((b) => { const y = yb - (yb - yt) * b / 3.2; g.line([[x + 24, y], [x + 40, y]], { color: "ink2", lw: 2 }); if (h > yb - y - 2) g.text(x + 48, y, (10.2 * b).toFixed(1) + " m of water = " + b + " bar", { size: 13, bold: true, align: "left" }); }); } },
+    { how: 1, title: "All taps closed", dur: 3, text: "Nothing moves, so nothing rubs. A gauge would read 3 bar anywhere along the level pipe.",
+      draw(g, p) { drawHouse(g, none, { p0, pipe: pp, clock: 0 }); } },
+    { how: 2, title: "The shower opens", dur: 4.5, text: "Water runs at " + speed(one.Q, 13.6).toFixed(1) + " m/s and rubs along the wall. Over the 20 m the pressure falls from 3 to " + one.pe.toFixed(2) + " bar.",
+      draw(g, p) { const { X, Y, pts } = graph(g, one, null, g.seg(p, 0, 0.6)); for (let i = 0; i < 5; i++) { const [x, y] = g.along(pts, (i / 5 + p * 0.4) % 1); g.dot(x, y, 5, { tone: "s1" }); } g.text(X(0.98), Y(one.pe) + 20, one.pe.toFixed(2) + " bar", { size: 13, bold: true, align: "right", alpha: g.seg(p, 0.6, 0.8) }); } },
+    { how: 3, title: "What is left pushes the water out", dur: 4, text: "Height takes another 0.44 bar. The remaining " + (one.pe - bar(4.5)).toFixed(2) + " bar push " + one.q[0].toFixed(1) + " litres a minute through the shower head.",
+      draw(g, p) { drawHouse(g, one, { p0, pipe: pp, clock: p * 4 }); } },
+    { how: 4, title: "Someone opens the kitchen tap", dur: 5, text: "The first half of the pipe now carries " + two.Q.toFixed(1) + " instead of " + one.Q.toFixed(1) + " litres a minute. The loss before the shower grows from " + (3 - one.pe).toFixed(2) + " to " + (3 - two.pe).toFixed(2) + " bar, and the shower drops to " + two.q[0].toFixed(1) + " litres a minute.",
+      draw(g, p) { const mix = solve(p0, pp, len, [1, g.seg(p, 0.1, 0.7), 0, 0]), { X, Y } = graph(g, mix, one, 1); g.dot(X(0.5), Y(mix.at.find((a) => a[0] === 0.5)[1]), 6, { tone: "s2" }); g.text(X(0.5) + 6, Y(mix.at.find((a) => a[0] === 0.5)[1]) + 20, "kitchen tap", { size: 12 }); g.chip(X(0.77), Y(0.5), "shower " + mix.q[0].toFixed(1) + " L/min", { tone: "s1" }); g.text(X(0.98), Y(one.pe) - 14, "shower alone", { size: 11, align: "right", color: "s3" }); } },
+    { how: 5, title: "The same in a wider pipe", dur: 4.5, text: "With 22 mm pipe both outlets run almost undisturbed: only " + (3 - wide.pe).toFixed(2) + " bar are lost, and the shower keeps " + wide.q[0].toFixed(1) + " litres a minute.",
+      draw(g, p) { const { X, Y } = graph(g, wide, two, g.seg(p, 0, 0.5)); g.chip(X(0.77), Y(0.5), "shower " + wide.q[0].toFixed(1) + " L/min", { tone: "s1" }); g.text(X(0.98), Y(two.pe) + 18, "15 mm pipe", { size: 11, align: "right", color: "s3" }); g.text(X(0.98), Y(wide.pe) - 14, "22 mm pipe", { size: 11, align: "right", color: "s1" }); } },
+  ];
+  L.flow({ title: "Watch the pressure being spent", steps, height: (w) => Math.max(290, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

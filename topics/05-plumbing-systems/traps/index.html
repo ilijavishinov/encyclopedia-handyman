@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traps and trap seals</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="traps">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>A smell like rotten eggs can also be a gas leak.</b> The odorant added to natural gas smells much like drains. If you have gas in the home and are not sure, treat it as gas: no switches, no flames, open windows, leave, and call the gas emergency number from outside (<a href="../../01-safety-first/gas-leak/index.html">Smelling gas</a>).</li>
+<li><b>Sewer air</b> contains hydrogen sulphide and other gases, and drains carry bacteria. Ventilate the room, wear gloves to take a trap apart, keep a bucket underneath, and wash your hands afterwards. Never put your head into, or climb into, a manhole or inspection chamber.</li>
+<li>Never mix drain cleaners, or a drain cleaner with bleach, and never open a trap that has chemical cleaner standing in it (<a href="../../06-plumbing-repairs/blocked-drain/index.html">Clearing a blocked drain</a>).</li>
+<li><b>When to call a professional:</b> a smell that comes back after you have refilled every trap, traps that gurgle or empty by themselves when another fixture drains, sewage coming up anywhere, a smell from around the base of a toilet, or any change to the vent pipes and the soil stack.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A drain is an open pipe from your sink to the sewer, and the sewer is full of foul, damp air. What stops that air coming up through the plughole is a few centimetres of water standing in a bend of the pipe: the trap. Water runs through it freely, because water flows downhill; air cannot, because to get from the drain into the room it would have to push the water plug out of the way. The trap is like a door that liquid can open and air cannot. It has one weakness: the door is held shut only by the weight of a few centimetres of water. If the air pressure in the drain swings by more than that weight, it pushes or pulls the water out of the trap, and the door is gone. Pressure swings happen every time a lot of water runs down a nearby pipe: a falling slug of water drags air with it, like a piston, and sucks on every trap it passes. That is why drains have vent pipes: they let air in and out, so the swings stay small.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Water fills the bend up to the <b>weir</b>, where the outlet spills into the drain; between the room and the drain stands a plug of water as deep as the trap's seal (75 mm under a basin or sink in the UK rules).</li>
+    <li>Air can only get through by pushing that plug out of the way: the seal holds any pressure difference smaller than the weight of its own depth of water, about 740 Pa for 75 mm.</li>
+    <li>When another fixture empties, water falling down the pipe sucks air out of the drain: the water on the room side sinks, and water on the drain side spills over the weir.</li>
+    <li>When the suction ends, the water settles lower than before: the seal is now shallower. If the suction ever beats the seal's depth, air bubbles through, and sewer air reaches the room.</li>
+    <li>A vent pipe or an air admittance valve lets air into the drain and keeps the swings small; running water refills a trap; a trap that is never used dries out.</li>
+  </ol>
+</div>
+<h2>From the S-bend to today's traps</h2>
+<p>In 1775 the Scottish watchmaker Alexander Cumming patented a flushing water closet whose waste pipe had an S-shaped bend that always held water, to stop sewer smells coming back into the house. Earlier inventors had used similar bends, but his patent made the water seal standard, and every fixture connected to a drain has had a trap since. Today's versions are the U-bend or P-trap under a sink, the compact bottle trap under a basin, shallow traps for baths and showers, and the trap moulded into every toilet pan. In England and Wales, the guidance to the Building Regulations (Approved Document H) says every point of discharge into the drains needs a trap "to prevent foul air from the system entering the building", gives the minimum seal for each fixture, and asks that traps keep at least 25 mm of water under working and test conditions.</p>
+<h2>How much pressure a seal can hold</h2>
+<p>Water can only sit higher on one side of the bend than on the other if the air pushes harder on the low side. The largest difference a trap can hold is when one surface has been pushed all the way down to the dip, the lowest point of the wall between the two arms: the whole seal depth of water then stands against the pressure.</p>
+$$ \Delta p_{\max} = \rho\, g\, d $$
+<span class="fx"><b>In words:</b> the seal holds a pressure difference up to the weight of a water column as tall as the seal is deep. Each millimetre of water is worth 9.81 Pa, so a 75 mm seal holds about 740 Pa, a 50 mm bath or shower seal about 490 Pa, and the 25 mm that Approved Document H asks traps to keep about 245 Pa. That is why plumbers measure drain pressure in "millimetres of water" (or inches of water in the US): the number compares directly with the seal.<span class="sym">$\Delta p_{\max}$ — the largest pressure difference the trap holds (Pa); $\rho$ — density of water, 1000 kg/m³; $g$ — 9.81 m/s²; $d$ — seal depth, from the weir down to the dip (m)</span></span>
+<p>Suction smaller than that does not break the seal, but it still costs water. While the drain side sucks, the room side sinks by the suction's height in millimetres of water, and the drain side, which cannot rise above the weir, spills that much over it. When the suction stops, the two arms share what is left:</p>
+$$ d_{\mathrm{after}} = d - \frac{h}{2} $$
+<span class="fx"><b>In words:</b> a suction of $h$ millimetres of water leaves a trap with two equal arms about half of $h$ shallower. A 75 mm seal sucked at 61 mm (600 Pa) keeps about 44 mm. A second, identical suction costs nothing more, because the drain side only spills what rises above the weir; a stronger one costs more. Real traps lose a little more, because the water swings and splashes as it moves.<span class="sym">$d_{\mathrm{after}}$ — seal left afterwards (mm); $h$ — the peak suction in the drain, in mm of water (1 mm = 9.81 Pa); valid while $h$ is less than $d$</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Induced siphonage:</b> another fixture or a toilet discharging into a shared pipe or the stack sucks air from the branch, and the trap loses water or breaks. Typical sign: a basin or bath gurgles when the toilet is flushed or the bath empties.</li>
+<li><b>Self-siphonage:</b> a basin emptying through a long or steep branch pipe fills the pipe with a slug of water that sucks its own trap empty at the end of the discharge. The last gurgle as a basin drains is often this.</li>
+<li><b>Back-pressure:</b> water rushing down a stack builds positive pressure at the bottom bend; it can blow bubbles, or even foam and water, out of the traps of the lowest fixtures.</li>
+<li><b>Evaporation:</b> a shower, floor drain, utility sink or spare-room basin that is never used dries out over weeks to months, faster in a warm room. Sewer smell in a room nobody uses is very often this.</li>
+<li><b>Wind:</b> gusts across the open top of the vent stack on the roof make the pressure in the drains flutter.</li>
+<li><b>Capillary action:</b> a hair, thread or rag hanging over the weir wicks water out of the trap.</li>
+<li><b>Leaking or missing trap:</b> a cracked trap, a loose joint, a washing-machine hose pushed too far into its standpipe, or a waste connected without a trap at all (after an amateur renovation) lets air past.</li>
+<li><b>Blocked vents:</b> leaves, nests or ice in the vent stack, or an air admittance valve stuck shut, take away the drain's air supply, and every discharge sucks on the traps.</li>
+</ul>
+<h2>Diagnose: where is the smell coming from?</h2>
+<ol>
+<li><b>Which room, which fixture?</b> Sniff each plughole, the shower drain, any floor drain and the washing machine standpipe. A smell strongest at one plughole points at that trap.</li>
+<li><b>Is it a fixture nobody uses?</b> A dry trap: refill it and see if the smell goes within a day.</li>
+<li><b>Does a fixture gurgle</b> or its water level drop when the toilet is flushed or the bath empties? Siphonage: the branch or the vent is the problem, not the trap.</li>
+<li><b>Look under the sink</b> with a torch: a damp cabinet floor, drips at the slip nuts or a crack in the trap.</li>
+<li><b>Around the toilet base</b>, a smell or a damp floor means the seal between pan and soil pipe has failed.</li>
+<li><b>All over the house, or outside near a manhole:</b> a drain problem beyond the traps; see "When to call a professional".</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: rubber gloves, a bucket, old towels, a torch, and water. Water is off only if you take a trap apart; the fixture just must not be used meanwhile.</p>
+<ol>
+<li><b>Refill every trap you can find:</b> run the tap or shower for about a minute in every rarely used basin, sink, bath and shower, flush unused toilets, and pour a bucket of water into floor drains and gullies.</li>
+<li><b>Make it a habit</b> for spare rooms and holiday homes: run each fixture every week or two.</li>
+<li><b>Check the trap under the sink:</b> with the bucket underneath, tighten the plastic slip nuts by hand only. If a joint still drips, unscrew it, clean and refit the sealing washer, and screw it back hand-tight (the same steps as in <a href="../../06-plumbing-repairs/blocked-drain/index.html">Clearing a blocked drain</a>). A cracked plastic trap can be replaced with one of the same size (32 mm for a basin, 40 mm for a sink, bath or shower in UK sizes; 1¼ in or 1½ in in the US).</li>
+<li><b>Clean a slow trap:</b> hair and soap scum on the weir wick water out and hold dirt that smells; clean it out.</li>
+<li><b>Washing machine standpipe:</b> the drain hose should hang loosely in the standpipe, not be pushed down into the water, or the machine can siphon the trap and itself.</li>
+<li><b>Test the result:</b> run the fixture, then flush the toilet and empty the bath while watching and listening at the trap you fixed. The water should stay still and there should be no gurgle; the smell should be gone by the next day.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The smell comes back after you have refilled every trap, or you cannot find where it comes from.</li>
+<li>A fixture gurgles, or its trap empties, when other fixtures drain: the branch pipe needs a vent, an air admittance valve or a different layout. Approved Document H only lets an unvented basin branch run 1.7 m at 18 to 22 mm fall per metre; longer or steeper runs need ventilation.</li>
+<li>Sewage or dirty water comes up in a bath, shower or sink, or overflows outside: a blocked drain or a surcharging sewer.</li>
+<li>A smell or damp floor around a toilet pan, or an air admittance valve that has failed.</li>
+<li>Anything on the soil stack or the vent on the roof (also because of the ladder work).</li>
+<li>Tenants: tell your landlord in writing about a drain smell that does not go.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> Approved Document H, Table 1: washbasin and bidet traps 32 mm with a 75 mm seal; sinks, washing machines and dishwashers 40 mm with 75 mm; baths and showers 40 mm with 50 mm; toilet pans 50 mm. Traps should keep at least 25 mm of seal under working and test conditions. Scotland and Northern Ireland have their own, similar rules. Larger systems are designed to the European standard BS EN 12056.</li>
+<li><b>USA:</b> the plumbing codes (the IPC and UPC, and the IRC for houses) ask for a trap seal of at least 2 in (51 mm) and at most 4 in (102 mm), and forbid S-traps, bell traps, drum traps and traps with moving parts on ordinary fixtures, because they lose their seal too easily. Floor drains that may dry out need trap-seal protection, such as a trap primer.</li>
+<li><b>Air admittance valves</b> (one-way valves that let air into the drain but not out) are accepted in the UK and in many US jurisdictions, but not everywhere: ask your local plumbing inspector or building control.</li>
+<li>Elsewhere the principle is the same; seal depths and venting rules are set by national plumbing codes.</li>
+</ul>
+<p><b>About the model.</b> The lab's trap has two arms of equal size, and the water moves slowly enough to stay in balance with the pressure at every moment (no swinging or splashing). One discharge is a suction pulse of the chosen peak lasting 1.5 s, followed by a rebound of 35 % of the peak as positive pressure and a smaller second suction of 15 %. Water rising above the weir spills into the drain; if the suction beats the seal, air breaks through and the model removes extra water, twice the amount by which the suction beat the seal, standing in for the water a rush of air carries away. The vent is a toy too: it cuts every swing to a fifth. Real pressures depend on pipe sizes, lengths, heights and flows.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Keep the 75 mm seal and a 600 Pa suction, no vent, and run one discharge: the room-side water dips about 61 mm, and the trap is left with about 44 mm, as the formula says. Run a second identical discharge: the seal stays at about 44 mm.</li>
+<li>Switch to the 50 mm bath or shower seal and refill: the same 600 Pa breaks it, air bubbles through, and only about 14 mm is left, below Approved Document H's 25 mm.</li>
+<li>Tick "vent or air admittance valve" and refill: the 600 Pa swing becomes 120 Pa, and the 50 mm seal keeps about 44 mm.</li>
+<li>Back at 75 mm without a vent, set 1200 Pa: the suction is 122 mm of water, far beyond the seal, and the trap is left empty.</li>
+</ul></div>
+<div class="refs">References: HM Government, "Approved Document H: Drainage and waste disposal", 2015 edition (Section 1, Table 1 trap sizes and seal depths; traps retain 25 mm under working and test conditions; Table 2 unventilated branch pipes; air test at 38 mm water gauge; air admittance valves); BS EN 12056-2, "Gravity drainage systems inside buildings: sanitary pipework"; International Code Council, International Plumbing Code and International Residential Code (trap seal 2 to 4 inches; prohibited trap types; trap seal protection), and ICC Building Safety Journal, "An overview of plumbing trap requirements under the International Plumbing Code"; The National Archives (UK), "Toilet design" (Cumming's 1775 patent and the S-shaped trap); OSHA, "Hydrogen sulfide" hazard pages.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- trap model: two equal arms, quasi-static, levels in mm relative to the weir ------------------------
+const RG = 9.81;                 // Pa per mm of water
+const T_EV = 5;                  // seconds per discharge event
+function pulse(t) {              // drain pressure as a fraction of the peak (negative = suction)
+  if (t < 0.4) return 0;
+  if (t < 1.9) return -Math.sin(Math.PI * (t - 0.4) / 1.5);
+  if (t < 2.9) return 0.35 * Math.sin(Math.PI * (t - 1.9) / 1.0);
+  if (t < 3.7) return -0.15 * Math.sin(Math.PI * (t - 2.9) / 0.8);
+  return 0;
+}
+function newState(d) { return { d, S: 0, zin: 0, zout: 0, broke: false, blow: false, h: 0, bub: 0, t: 0, done: true, trace: [] }; }
+// apply drain pressure h (mm of water, + = drain above room) to the water content S = zin + zout
+function apply(st, h) {
+  const d = st.d; st.h = h; st.bub = 0;
+  let zout = (st.S - h) / 2, zin = (st.S + h) / 2;
+  if (zout > 0) { zout = 0; zin = h; st.S = h; }                    // spill over the weir
+  if (zin < -d) {                                                   // suction beats the seal: air breaks through
+    const extra = -d - zin; st.broke = true; st.bub = 1;
+    st.Smin = Math.min(st.Smin ?? 0, -d - 2 * extra);
+    zin = -d; zout = 0; st.S = Math.min(st.S, -d);
+  }
+  if (zout < -d) { st.blow = true; st.bub = -1; zout = -d; zin = -d + h; }   // back-pressure blows through to the room
+  st.zin = zin; st.zout = zout;
+}
+function settle(st) {             // after the event: the arms share what is left
+  if (st.Smin !== undefined) st.S = Math.min(st.S, st.Smin);
+  st.Smin = undefined; st.S = Math.max(st.S, -2 * st.d);
+  st.zin = st.zout = st.S / 2; st.h = 0; st.bub = 0;
+}
+const seal = (st) => Math.max(0, st.d + st.S / 2);
+function stepSim(st, P, vent, dt) {
+  const peak = (vent ? 0.2 : 1) * P / RG;
+  const n = Math.max(1, Math.round(dt / 0.004));
+  for (let k = 0; k < n && !st.done; k++) {
+    st.t += dt / n; apply(st, peak * pulse(st.t));
+    if (st.trace.length === 0 || st.t - st.trace[st.trace.length - 1][0] > 0.02) st.trace.push([st.t, st.h, st.d + st.S / 2]);
+    if (st.t >= T_EV) { settle(st); st.done = true; st.trace.push([T_EV, 0, seal(st)]); }
+  }
+}
+function runEvent(st, P, vent) { st.t = 0; st.done = false; st.trace = []; st.broke = false; st.blow = false; while (!st.done) stepSim(st, P, vent, 0.02); return st; }
+
+// ---- controls ---------------------------------------------------------------------------------------------
+const ui = L.controls("#ctl", {
+  d: { type: "select", label: "trap seal depth", options: { "75": "75 mm (basin, sink: UK)", "50": "50 mm (bath, shower: UK; 2 in US minimum)", "100": "100 mm (4 in, the US maximum)", "38": "38 mm (reduced seal over a gully)" }, value: "75" },
+  P: { label: "peak suction in the drain when another fixture empties", min: 0, max: 1500, step: 25, value: 600, fmt: (v) => v + " Pa (" + (v / RG).toFixed(0) + " mm of water)" },
+  vent: { type: "check", label: "vent or air admittance valve on the branch", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Another fixture empties", primary: true, id: "play" }, { label: "Refill the trap (run the tap)", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (k) => { if (k === "d") { loop.stop(); init(); } draw(); });
+let st = newState(75);
+function init() { st = newState(+ui.v.d); }
+
+// ---- canvas 1: the trap in section --------------------------------------------------------------------
+const P1 = new L.Plot("#c", { height: 290, xlim: [0, 330], ylim: [-150, 125], pad: { l: 10, b: 10, r: 10, t: 10 }, equal: true });
+const P2 = new L.Plot("#c2", { height: 210, xlim: [0, T_EV], ylim: [-130, 110], pad: { l: 52, b: 38, r: 12, t: 10 } });
+function drawTrap() {
+  const d = st.d, B = 40, x0 = 60, x1 = 100, x2 = 112, x3 = 152, yb = -d - B, c = P1.ctx, W = L.col("ink2");
+  P1.clear();
+  const wcol = L.col("s1");
+  // water: bottom channel, then the two arms
+  const lvl = st.S / 2, bottomTop = Math.min(-d, Math.max(yb, lvl));
+  const inTop = Math.max(yb, st.zin), outTop = Math.max(yb, st.zout);
+  if (Math.min(inTop, outTop) >= -d || st.bub) P1.rect(x0, yb, x3, -d, { fill: wcol, alpha: 0.55 });
+  else P1.rect(x0, yb, x3, bottomTop, { fill: wcol, alpha: 0.55 });
+  if (inTop > -d) P1.rect(x0, -d, x1, inTop, { fill: wcol, alpha: 0.55 });
+  if (outTop > -d) P1.rect(x2, -d, x3, outTop, { fill: wcol, alpha: 0.55 });
+  // walls
+  const wall = (pts) => P1.polyline(pts, { color: W, width: 3 });
+  wall([[x0, 125], [x0, yb], [x3 + 0, yb], [x3, 0], [330, 0]]);
+  wall([[x1, 125], [x1, -d], [x2, -d], [x2, B], [330, B]]);
+  P1.rect(x1, -d, x2, 125, { fill: L.col("ink2"), alpha: 0.35 });
+  // labels
+  P1.text("room side", x0 - 6, 112, { size: 11, align: "right", color: L.col("ink2") });
+  P1.text("drain side", 255, 58, { size: 11, color: L.col("ink2") });
+  P1.text("weir", x3 + 4, -9, { size: 10.5, align: "left", color: L.col("ink2") });
+  P1.text("dip", x2 + 4, -d + 4, { size: 10.5, align: "left", baseline: "top", color: L.col("ink2") });
+  // seal-depth dimension
+  P1.arrow(35, 0, 35, -d, { color: L.col("ink"), width: 1.2, head: 6 }); P1.arrow(35, -d, 35, 0, { color: L.col("ink"), width: 1.2, head: 6 });
+  P1.text(d + " mm", 31, -d / 2, { size: 11, align: "right", color: L.col("ink") });
+  P1.hline(0, { color: L.col("ink2"), dash: [3, 4], width: 0.8, alpha: 0.6 });
+  // drain pressure and flow of air
+  const h = st.h, pa = h * RG;
+  if (Math.abs(h) > 0.5) {
+    const dir = h < 0 ? 1 : -1;
+    for (let k = 0; k < 3; k++) { const xa = 200 + k * 40; P1.arrow(xa - dir * 14, 20, xa + dir * 14, 20, { color: L.col(h < 0 ? "s2" : "s7"), width: 2, head: 7 }); }
+  }
+  P1.text("drain: " + (pa >= 0 ? "+" : "−") + Math.abs(pa).toFixed(0) + " Pa", 255, 92, { size: 12, weight: "bold", color: L.col(h < -0.5 ? "s2" : h > 0.5 ? "s7" : "ink") });
+  P1.text(Math.abs(h) < 0.5 ? "at rest" : (h < 0 ? "suction: " : "pressure: ") + Math.abs(h).toFixed(0) + " mm of water", 255, 76, { size: 10.5, color: L.col("ink2") });
+  // bubbles when the seal breaks
+  if (st.bub) { const R = L.Random(Math.floor(st.t * 20)); for (let k = 0; k < 9; k++) { const u = R.u(); P1.dot(st.bub > 0 ? x1 + 2 + 40 * u : x2 + 30 * u, -d - 10 - 25 * R.u(), { r: 3 + 3 * R.u(), color: L.col("s4"), alpha: 0.85 }); } }
+  const s = seal(st), ok = !st.broke && !st.blow && s >= 25;
+  const msg = st.done ? (st.broke || st.blow ? "seal broke: sewer air got in" : s < 25 ? "seal holding, but under 25 mm" : "seal holding") : (st.bub ? "air breaking through!" : "discharge in progress");
+  P1.text(msg, 255, -60, { size: 12.5, weight: "bold", color: L.col(st.bub || st.broke || st.blow ? "s8" : s < 25 ? "s4" : "s3") });
+  P1.text("seal now: " + (st.done ? s.toFixed(0) : Math.max(0, d + Math.min(st.zin, st.zout)).toFixed(0)) + " mm", 255, -80, { size: 11, color: L.col("ink") });
+}
+function drawTrace() {
+  const d = st.d, tr = st.trace;
+  P2.clear().axes({ xlabel: "time during one discharge (s)", ylabel: "mm of water", grid: true });
+  P2.hline(-d, { color: L.col("s8"), dash: [5, 4], width: 1.3 }); P2.text("suction that breaks the seal (−" + d + " mm)", T_EV - 0.05, -d, { size: 10.5, align: "right", dy: 11, color: L.col("s8") });
+  P2.hline(25, { color: L.col("s4"), dash: [2, 3], width: 1.2 }); P2.text("25 mm to keep", T_EV - 0.05, 25, { size: 10.5, align: "right", dy: -7, color: L.col("s4") });
+  if (tr.length > 1) {
+    P2.polyline(tr.map((q) => [q[0], q[1]]), { color: L.col("s2"), width: 2.2 });
+    P2.polyline(tr.map((q) => [q[0], Math.max(0, q[2])]), { color: L.col("s1"), width: 2.6 });
+  }
+}
+function draw() {
+  drawTrap(); drawTrace();
+  const s = seal(st), peak = (ui.v.vent ? 0.2 : 1) * ui.v.P;
+  L.readout("#ro", {
+    "seal holds up to": (st.d * RG).toFixed(0) + " Pa (" + st.d + " mm)",
+    "peak suction this time": peak.toFixed(0) + " Pa (" + (peak / RG).toFixed(0) + " mm)",
+    "seal left": st.done ? s.toFixed(0) + " mm" : "…",
+    "result": st.done ? (st.broke || st.blow ? "broken: smell" : s < 25 ? "holding, too shallow" : "holding") : "running",
+  });
+}
+P1.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "water in the trap", color: L.col("s1"), kind: "box" }, { label: "air breaking through", color: L.col("s4"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "drain pressure (− = suction)", color: L.col("s2"), kind: "line" }, { label: "seal depth left", color: L.col("s1"), kind: "line" }, { label: "breaking suction", color: L.col("s8"), kind: "dash" }]);
+const loop = L.loop((dt) => {
+  if (st.done) { st.t = 0; st.done = false; st.trace = []; st.broke = false; st.blow = false; }
+  stepSim(st, ui.v.P, ui.v.vent, dt); draw(); if (st.done) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Another fixture empties", "⏸ Pause"]);
+
+// ---- mechanism flow: a 75 mm basin trap, a 600 Pa and a 1000 Pa discharge, then with a vent ----------
+(() => {
+  const D = 75, mk = (P, vent, from) => { const s = newState(D); if (from) s.S = from.S; s.t = 0; s.done = false; const frames = []; while (!s.done) { stepSim(s, P, vent, 0.02); frames.push({ zin: s.zin, zout: s.zout, h: s.h, bub: s.bub, S: s.S }); } return { s, frames }; };
+  const e1 = mk(600, false), e2 = mk(1000, false), e3 = mk(1000, true);
+  const after1 = seal(e1.s), after2 = seal(e2.s), after3 = seal(e3.s);
+  const pk = (e) => e.frames.reduce((m, f) => Math.min(m, f.h), 0);
+  // drawing of the trap in flow pixels
+  const trap = (g, w, o = {}) => {
+    const sc = Math.min(g.W * 0.55 / 330, g.H * 0.86 / 300), X = (x) => g.W * 0.03 + x * sc, Y = (y) => g.H * 0.08 + (125 - y) * sc;
+    const d = D, B = 40, x0 = 60, x1 = 100, x2 = 112, x3 = 152, yb = -d - B, ctx = g.ctx;
+    const rect = (a, b, c, e, col, al) => { ctx.fillStyle = g.a(col, al); ctx.fillRect(X(a), Y(e), (c - a) * sc, (e - b) * sc); };
+    const zin = Math.max(yb, w.zin), zout = Math.max(yb, w.zout);
+    rect(x0, yb, x3, Math.min(-d, Math.max(yb, Math.max(zin, zout))), "s1", 0.6);
+    if (zin > -d) rect(x0, -d, x1, zin, "s1", 0.6);
+    if (zout > -d) rect(x2, -d, x3, zout, "s1", 0.6);
+    rect(x1, -d, x2, 125, "ink2", 0.35);
+    g.line([[X(x0), Y(125)], [X(x0), Y(yb)], [X(x3), Y(yb)], [X(x3), Y(0)], [X(330), Y(0)]], { color: "ink2", lw: 3 });
+    g.line([[X(x1), Y(125)], [X(x1), Y(-d)], [X(x2), Y(-d)], [X(x2), Y(B)], [X(330), Y(B)]], { color: "ink2", lw: 3 });
+    g.text(X(80), Y(118), "room", { size: 11, color: "ink2" }); g.text(X(270), Y(58), "drain", { size: 11, color: "ink2" });
+    if (o.weir) g.chip(X(x3) + 26, Y(0) + 16, "weir", { tone: "s3" });
+    if (o.dim) { g.arrow(X(35), Y(0), X(35), Y(-d), { color: "ink", lw: 1.5 }); g.text(X(30), Y(-d / 2), D + " mm", { size: 11, align: "right" }); }
+    if (w.bub) for (let k = 0; k < 7; k++) g.dot(X(x1 + 4 + k * 5), Y(-d - 8 - (k % 3) * 9), 4, { tone: "s4" });
+    if (Math.abs(w.h) > 0.5) for (let k = 0; k < 3; k++) { const xa = X(205 + k * 40); g.arrow(xa - 12, Y(20), xa + 12, Y(20), { color: "s2", lw: 2 }); }
+    return { X, Y, sc };
+  };
+  const side = (g, lines) => lines.forEach((s, k) => g.chip(g.W * 0.8, g.H * (0.2 + 0.15 * k), s[0], { tone: s[1] }));
+  const play = (e, p) => { const i = Math.min(e.frames.length - 1, Math.floor(p * (e.frames.length - 1))); let m = 0; for (let k = 0; k <= i; k++) m = Math.min(m, e.frames[k].h); return Object.assign({ peak: m }, e.frames[i]); };
+  const steps = [
+    { how: 0, title: "Water stands in the bend", dur: 3.5, text: "A basin trap at rest: water fills the bend up to the weir, where it would spill into the drain. Between the room and the drain stands 75 mm of water.",
+      draw(g, p) { trap(g, { zin: 0, zout: 0, h: 0 }, { weir: true, dim: true }); side(g, [["seal 75 mm", "s1"], ["drain at room pressure", "ink2"]]); } },
+    { how: 1, title: "How much the seal holds", dur: 4, text: "To get through, air must push one surface down to the dip. That takes the weight of the whole 75 mm of water: $\\rho g d = 9.81 \\times 75 \\approx 736$ Pa.",
+      draw(g, p) { trap(g, { zin: 0, zout: 0, h: 0 }, { dim: true }); side(g, [["1 mm water = 9.81 Pa", "ink2"], ["75 mm → 736 Pa", "s1"], ["50 mm → 491 Pa", "s4"]].slice(0, 1 + Math.floor(p * 2.99))); } },
+    { how: 2, title: "Another fixture empties", dur: 5, text: `The bath empties down the shared pipe and sucks air out of the drain: ${Math.round(-pk(e1) * RG)} Pa, ${Math.round(-pk(e1))} mm of water. The room-side water sinks and the drain side spills over the weir.`,
+      draw(g, p) { const w = play(e1, p); trap(g, w); side(g, [["drain now " + Math.round(w.h * RG) + " Pa", "s2"], ["peak " + Math.round(w.peak * RG) + " Pa", "s2"], ["room side " + Math.round(w.zin) + " mm", "s1"]]); } },
+    { how: 3, title: "It settles lower", dur: 3.5, text: `The suction never beat the 75 mm, so the seal held. But the water that spilled is gone: the arms settle with ${after1.toFixed(0)} mm of seal, about half the suction shallower.`,
+      draw(g, p) { const z = -(D - after1); trap(g, { zin: g.lerp(0, z, g.ease(Math.min(1, p * 1.5))), zout: g.lerp(0, z, g.ease(Math.min(1, p * 1.5))), h: 0 }, {}); side(g, [["seal left " + after1.toFixed(0) + " mm", "s3"], ["still above 25 mm", "s3"]]); } },
+    { how: 3, title: "A stronger suction breaks it", dur: 5, text: `A bigger discharge sucks ${Math.round(-pk(e2))} mm of water (1000 Pa), more than the 75 mm seal: air bubbles through from the room side, sewer air can get in, and only ${after2.toFixed(0)} mm is left afterwards.`,
+      draw(g, p) { const w = play(e2, p); trap(g, w); side(g, [["peak " + Math.round(w.peak * RG) + " Pa", "s2"], [w.bub ? "air breaks through" : p > 0.8 ? "left: " + after2.toFixed(0) + " mm" : "suction", w.bub ? "s8" : "s2"]]); } },
+    { how: 4, title: "A vent keeps the swing small", dur: 4.5, text: `With a vent (in the model: every swing cut to a fifth), the same discharge sucks only ${Math.round(-pk(e3))} mm: the seal holds and keeps ${after3.toFixed(0)} mm. Running the tap refills any trap to the weir.`,
+      draw(g, p) { const w = play(e3, p); trap(g, w); side(g, [["vent lets air in", "s3"], ["peak " + Math.round(w.peak * RG) + " Pa", "s2"], [p > 0.8 ? "left: " + after3.toFixed(0) + " mm" : "holding", "s3"]]); } },
+  ];
+  L.flow({ title: "Watch a trap seal under suction", steps, height: (w) => Math.max(280, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+L.preview(ui.els.play, () => { runEvent(st, ui.v.P, ui.v.vent); draw(); }, () => { init(); });
+</script>
+</body></html>

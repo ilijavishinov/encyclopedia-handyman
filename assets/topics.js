@@ -128,6 +128,21 @@ window.TOPICS = [
   { slug: "gutters", cat: "roof", year: null, title: "Gutters and downpipes",
     who: "", paper: "",
     blurb: "How big a gutter must be for its roof and a heavy downpour, why a level gutter still flows, why outlets in the middle double its reach, and why it overflows first at the far end when leaves block the outlet." },
+  { slug: "traps", cat: "plumb", year: null, title: "Traps and trap seals",
+    who: "", paper: "",
+    blurb: "Why every sink, bath, shower and toilet has a water-filled bend, how its seal keeps sewer air out, and how suction, evaporation and wind can break it." },
+  { slug: "mould-remediation", cat: "damp", year: null, title: "Large mould problems",
+    who: "", paper: "",
+    blurb: "When mould covers about 1 m² (10 sq ft) or more, hides in walls or ducts, or follows sewage or flood water, it is a professional job: how they contain it under negative pressure, and what to ask." },
+  { slug: "thermal-bridges", cat: "energy", year: null, title: "Thermal bridges and cold spots",
+    who: "", paper: "",
+    blurb: "How a concrete beam, a steel lintel or a gap in the insulation makes a cold stripe on the inside wall where heat leaks faster and mould grows, and how the temperature factor fRsi tests a junction." },
+  { slug: "fridge-not-cooling", cat: "appl", year: null, title: "A fridge that doesn't cool",
+    who: "", paper: "",
+    blurb: "A step-by-step diagnosis of a warm fridge: power and settings, the compressor's sound, the two fans, the frost on the evaporator, and when it is a sealed-system job for a certified technician." },
+  { slug: "home-energy-use", cat: "energy", year: null, title: "Where your home's energy goes",
+    who: "", paper: "",
+    blurb: "The big slices of household energy (space heating, hot water, appliances, cooking, lighting, cooling), how they change with climate, insulation and heating system, and how to read a bill in kilowatt-hours." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

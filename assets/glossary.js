@@ -131,7 +131,7 @@
   G("overflow tube|overflow pipe", "The pipe that carries water away if a cistern fills above its proper level, into the bowl or outside.", "running-toilet");
   G("warning pipe", "An overflow pipe from a cistern whose outlet is placed where a drip is easy to see, often through an outside wall.", "running-toilet");
   G("dye test", "Checking for a leaking flush seal by putting food colouring in the cistern and, without flushing, watching for colour in the bowl after about 10 minutes.", "running-toilet");
-  G("P-trap|U-bend|bottle trap|sink trap", "The water-filled bend under a sink, bath or shower that stops drain smells coming back; a common place for blockages, made to be unscrewed by hand.", "blocked-drain");
+  G("P-trap|U-bend|bottle trap|sink trap", "The water-filled bend under a sink, bath or shower that stops drain smells coming back; a common place for blockages, made to be unscrewed by hand.", "traps");
   G("cup plunger|flange plunger|sink plunger", "A rubber cup on a handle; pushed over a plughole it turns your push into pressure in the water of the drain.", "blocked-drain");
   G("drain snake|drain auger|hand auger", "A long flexible steel cable turned by a handle and fed into a waste pipe to bore into or hook out a blockage.", "blocked-drain");
   G("soil stack|soil and vent pipe", "The vertical pipe that collects waste from toilets, sinks and baths and carries it down to the drain; its top is open to the air as a vent.", "blocked-drain");
@@ -142,7 +142,7 @@
   G("thermal resistance|R-value", "How strongly a layer holds back heat: its thickness divided by its conductivity, in m²K/W (US R-values use ft²·°F·h/Btu, 5.678 times larger).", "u-values-heat-loss");
   G("thermal conductivity|lambda value", "How easily a material conducts heat, in W/(m·K): brick about 0.8, insulation about 0.02–0.04.", "u-values-heat-loss");
   G("surface resistance", "The extra resistance to heat from the thin film of still air on a surface: 0.13 m²K/W inside and 0.04 outside for walls (ISO 6946).", "u-values-heat-loss");
-  G("thermal bridge|cold bridge", "A part of a wall or roof, such as a lintel, stud or floor edge, that carries heat around the insulation and makes a cold patch inside.", "u-values-heat-loss");
+  G("thermal bridge|cold bridge", "A part of a wall or roof, such as a lintel, stud or floor edge, that carries heat around the insulation and makes a cold patch inside.", "thermal-bridges");
   G("vapour control layer|vapour barrier|vapor retarder", "A membrane on the warm side of insulation that stops moist room air reaching cold layers inside the wall, where it would condense.", "u-values-heat-loss");
   G("drylining|insulated plasterboard", "Plasterboard fixed over the inside of a wall, often with insulation bonded to its back.", "u-values-heat-loss");
   G("Approved Document L", "The official guidance on how to meet the energy-efficiency part of the Building Regulations in England, including limiting U-values.", "u-values-heat-loss");
@@ -180,7 +180,7 @@
   G("FFP2|FFP2 mask|FFP3", "European classes of disposable respirator mask (EN 149): FFP2 filters at least 94 % of test particles, FFP3 at least 99 %.", "mould-cleanup");
   G("HEPA|HEPA filter", "High-efficiency particulate air filter, which captures very fine particles such as mould spores and asbestos fibres; used in professional clean-up vacuums and air scrubbers.", "mould-cleanup");
   G("biocide", "A chemical that kills living organisms, such as bleach against mould. Killing mould does not remove it, and dead mould can still cause allergies.", "mould-cleanup");
-  G("mould remediation|mold remediation", "Professional removal of mould: containing the area, removing contaminated material, cleaning with HEPA filtration and checking the result.", "mould-cleanup");
+  G("mould remediation|mold remediation", "Professional removal of mould: containing the area, removing contaminated material, cleaning with HEPA filtration and checking the result.", "mould-remediation");
   G("wall plug|Rawlplug|masonry plug|rawl plug", "A plug, today usually nylon, that is pushed into a hole drilled in masonry and spread by a screw so that it grips the hole's walls.", "wall-anchors");
   G("cavity fixing|cavity anchor|hollow-wall anchor|molly bolt", "A fixing for hollow walls such as plasterboard that opens up or folds behind the board to clamp it and spread the load.", "wall-anchors");
   G("spring toggle|toggle bolt", "A cavity fixing with spring-loaded wings that fold to pass through a hole and flip open behind the board.", "wall-anchors");
@@ -250,6 +250,72 @@
   G("leaf guard|gutter guard", "A mesh, brush or cage fitted over a gutter or its outlet to keep leaves out; it reduces blockages but also needs cleaning.", "gutters");
   G("fascia|fascia board", "The board fixed along the ends of the rafters at the eaves; the gutter brackets are usually screwed to it.", "gutters");
   G("K-style", "The common US gutter profile, flat-backed with a decorative front that looks like crown moulding, usually 5 or 6 inches wide.", "gutters");
+
+  G("trap seal|water seal|seal depth", "The water standing in a trap between the room and the drain, measured as its depth from the weir down to the dip; it holds back a pressure difference up to the weight of that depth of water.", "traps");
+  G("crown weir|trap weir", "The lip on the outlet side of a trap where the water spills over into the drain; it sets the trap's water level.", "traps");
+  G("induced siphonage", "Loss of water from a trap caused by suction in the drain when another fixture or a toilet discharges into a shared pipe.", "traps");
+  G("self-siphonage", "A trap sucked empty by its own discharge, when the water leaving a basin fills a long or steep branch pipe like a piston.", "traps");
+  G("air admittance valve|AAV", "A one-way valve on a drain that opens to let air in when the pipe is under suction and closes so that sewer air cannot get out; used instead of a vent pipe to the open air where rules allow.", "traps");
+  G("vent stack|stack vent|vent pipe", "A pipe that connects a drainage system to the open air (usually above the roof), so that air can flow in and out and the pressure swings in the drains stay small.", "traps");
+  G("sewer gas|sewer air", "The air in drains and sewers: damp, smelly and containing hydrogen sulphide, methane and other gases; traps keep it out of the home.", "traps");
+  G("hydrogen sulphide|hydrogen sulfide", "A poisonous gas with a smell of rotten eggs, formed when sewage decays; at high concentrations it dulls the sense of smell, so a fading smell is no sign of safety.", "traps");
+  G("trap primer", "A device that adds a little water to a trap that is rarely used, such as a floor drain, so that its seal does not dry out.", "traps");
+  G("S-trap", "A trap whose outlet turns straight down, forming an S; it siphons itself easily, and US plumbing codes do not allow it on fixtures.", "traps");
+  G("water gauge|mm of water|inches of water|water column", "A way of stating a small pressure as the height of water it would hold up: 1 mm of water is 9.81 Pa, 1 inch of water about 249 Pa.", "traps");
+  G("branch discharge pipe|branch pipe", "The pipe that carries waste water from one fixture's trap to the stack or the drain.", "traps");
+
+  G("negative pressure|negative air pressure", "Air pressure inside an enclosure kept slightly below the pressure around it, so that air leaks in through every gap and dust cannot drift out.", "mould-remediation");
+  G("limited containment", "The EPA's enclosure for mould jobs of about 10 to 100 sq ft: one layer of fire-retardant plastic sheeting, a slit entry with a flap, sealed vents, and negative pressure from a HEPA-filtered fan.", "mould-remediation");
+  G("full containment", "The EPA's enclosure for mould jobs over 100 sq ft: two layers of plastic sheeting and an airlock or decontamination chamber for going in and out, under negative pressure.", "mould-remediation");
+  G("decontamination chamber", "A small sealed room between a contaminated work area and the clean part of a building, where workers remove protective clothing so that dust is not carried out.", "mould-remediation");
+  G("negative air machine|air scrubber", "A portable fan unit with a HEPA filter; exhausted outdoors it keeps an enclosure under negative pressure, while returning its air inside it only filters the air.", "mould-remediation");
+  G("manometer", "A gauge that measures a pressure difference, such as the few pascals between a containment enclosure and the rest of a building.", "mould-remediation");
+  G("P100|P100 filter", "A US class of respirator filter that stops at least 99.97 % of test particles and resists oil; used for mould remediation and asbestos work.", "mould-remediation");
+  G("powered air-purifying respirator|PAPR", "A respirator with a battery-powered fan that blows filtered air into a hood or full-face mask; used where exposure is high.", "mould-remediation");
+  G("mould assessor|mold assessor", "An independent specialist who inspects a mould problem, writes the scope of the clean-up and checks the result, without doing the remediation work.", "mould-remediation");
+
+  G("psi-value|linear thermal transmittance", "The extra heat lost through a thermal bridge per metre of its length and per degree of indoor–outdoor difference, in W/(m·K), added on top of the U-values of the walls it joins.", "thermal-bridges");
+  G("lintel", "The beam (steel, concrete, stone or timber) that carries the wall over a window or door opening; steel and concrete lintels are common thermal bridges.", "thermal-bridges");
+  G("window reveal|door reveal", "The side and top faces of a wall's opening between the frame and the wall surface; often colder than the wall when the frame and the insulation do not line up.", "thermal-bridges");
+  G("infrared thermometer|IR thermometer", "A thermometer that reads a surface's temperature from the infrared it gives off, without touching it; shiny or metal surfaces read wrong.", "thermal-bridges");
+  G("thermal camera|thermal imaging camera", "A camera that shows surface temperatures as colours, used to find thermal bridges, missing insulation and air leaks on a cold day.", "thermal-bridges");
+  G("pattern staining", "Dark lines of dust on a ceiling or wall that trace the colder studs, joists or fixings behind it.", "thermal-bridges");
+  G("internal wall insulation|internal insulation", "Insulation fixed to the inside face of an outside wall; it warms the room surface but makes the wall behind it colder, so it needs care with vapour control and with junctions.", "thermal-bridges");
+  G("cavity wall insulation", "Insulation blown or built into the gap between the two leaves of a cavity wall.", "thermal-bridges");
+  G("ISO 10211", "The international standard for detailed calculation of heat flows and surface temperatures at thermal bridges.", "thermal-bridges");
+
+  G("refrigerant", "The working fluid in a fridge, freezer, air conditioner or heat pump: it boils in the evaporator, taking in heat, and condenses in the condenser, giving it out. Handling it needs certification.", "fridge-not-cooling");
+  G("compressor", "The motor-driven pump in a fridge, air conditioner or heat pump that sucks refrigerant vapour from the evaporator and pushes it, hot and at high pressure, to the condenser.", "fridge-not-cooling");
+  G("evaporator|evaporator coil", "The cold coil inside a fridge or freezer (or an air conditioner) where the refrigerant boils and takes heat from the air blown across it.", "fridge-not-cooling");
+  G("condenser coil", "The coil at the back or underneath a fridge where the refrigerant gives off the heat taken from inside; dust on it reduces cooling.", "fridge-not-cooling");
+  G("evaporator fan", "The small fan in a frost-free freezer that blows air across the evaporator and on into the fridge compartment.", "fridge-not-cooling");
+  G("condenser fan", "The fan near the compressor of many fridges that blows kitchen air over the condenser coil to carry the heat away.", "fridge-not-cooling");
+  G("frost-free|no-frost", "A fridge or freezer that melts the frost off its hidden evaporator automatically every so often with a defrost heater.", "fridge-not-cooling");
+  G("defrost heater|defrost system", "The heater, thermostat or sensor and timer or control board that melt the frost off a frost-free evaporator; when it fails, the coil ices up.", "fridge-not-cooling");
+  G("start relay|PTC relay", "The part on a fridge compressor that gives the motor's start winding power for its first moments; when it fails, the compressor hums or clicks but does not start.", "fridge-not-cooling");
+  G("overload protector|overload relay", "A heat-sensitive switch on a fridge compressor that cuts it off if it draws too much current or overheats, and resets after a few minutes.", "fridge-not-cooling");
+  G("isobutane|R600a", "A hydrocarbon refrigerant used in many modern fridges and freezers: good for the climate, but flammable.", "fridge-not-cooling");
+  G("climate class", "The range of room temperatures a fridge or freezer is designed for: SN 10–32 °C, N 16–32 °C, ST 16–38 °C, T 16–43 °C.", "fridge-not-cooling");
+  G("duty cycle", "The fraction of the time a compressor (or any cycling machine) is running.", "fridge-not-cooling");
+  G("Section 608|EPA Section 608", "The part of the US Clean Air Act under which technicians who service or dispose of refrigerant-containing equipment must be certified (Type I for small appliances such as household fridges).", "fridge-not-cooling");
+  G("F-gas|F-gases|fluorinated gas", "Fluorinated greenhouse gases such as the HFC refrigerant R134a; in the UK and EU, work on equipment containing them needs a certified technician.", "fridge-not-cooling");
+
+  G("sealed refrigerant circuit|sealed refrigerant system", "The closed refrigerant circuit of a fridge, freezer, air conditioner or heat pump (compressor, condenser, evaporator and pipes); only certified technicians may open it.", "fridge-not-cooling");
+
+  G("kilowatt-hour|kWh", "The unit of energy on bills: one kilowatt used for one hour (3.6 MJ), such as a 2 kW heater running for half an hour.", "home-energy-use");
+  G("heating degree-day|heating degree-days|HDD", "A measure of how cold a climate is for heating: each day adds how far its mean temperature is below a base temperature (Eurostat uses 18 °C); a house's heating need grows in proportion.", "home-energy-use");
+  G("cooling degree-day|cooling degree-days|CDD", "A measure of how hot a climate is for air-conditioning: each hot day adds how far its mean temperature is above a base (Eurostat counts days above 24 °C, measured from 21 °C).", "home-energy-use");
+  G("heat-loss coefficient|heat transfer coefficient", "How many watts a whole house loses for each kelvin of difference between inside and outside (W/K), through its fabric and by ventilation and draughts.", "home-energy-use");
+  G("calorific value", "The energy in a cubic metre of gas (MJ/m³), printed on gas bills and used to turn the meter's volume into kWh; in Great Britain it is kept between 38 and 41 MJ/m³.", "home-energy-use");
+  G("volume correction factor", "The factor (1.02264 in Great Britain) that corrects a gas meter's volume to standard temperature and pressure before it is turned into kWh.", "home-energy-use");
+  G("standing charge", "A fixed daily amount on an energy bill, paid however little energy is used.", "home-energy-use");
+  G("unit rate", "The price of each kWh on an energy bill.", "home-energy-use");
+  G("energy price cap|price cap", "The limit Ofgem sets each quarter on the unit rates and standing charges of default energy tariffs in Great Britain.", "home-energy-use");
+  G("therm", "A US unit of gas energy: 100,000 Btu, about 29.3 kWh.", "home-energy-use");
+  G("heat pump|air-source heat pump|ground-source heat pump", "A heating system that moves heat from the outside air or ground into the home with a refrigerant circuit, delivering about three units of heat for every unit of electricity.", "home-energy-use");
+  G("coefficient of performance|COP|SCOP|seasonal performance factor|SPF", "Heat delivered divided by electricity used, for a heat pump; \"seasonal\" figures average it over a whole heating season.", "home-energy-use");
+  G("condensing boiler", "A gas or oil boiler that also recovers heat from the water vapour in its flue gases, which makes it more efficient than older boilers; it drains condensate and works best at low flow temperatures.", "home-energy-use");
+  G("Energy Performance Certificate|EPC", "A rating of a home's energy efficiency (A to G in the UK and EU) with recommendations, required when a home is sold or let.", "home-energy-use");
 
   window.GLOSSARY = out;
 })();

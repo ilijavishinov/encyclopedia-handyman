@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A fridge that doesn't cool</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="fridge-not-cooling" data-noterms="sealed system">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Unplug the fridge</b> (or switch it off at its own switch and take the plug out) before you clean the coils, touch a fan, take off the back cover or defrost it. The compressor, the condenser and the pipes at the back can be hot.</li>
+<li><b>Never open, cut, bend or pierce the refrigerant pipes,</b> and do not chip ice off the evaporator with a knife or screwdriver: a hole in the coil lets the refrigerant out. Many newer fridges use isobutane (R600a), which is flammable: if you hear hissing from inside or the back, unplug the fridge, keep flames and sparks away, ventilate the room, and call a technician. The rating plate tells you which refrigerant it has.</li>
+<li>Parts behind the compressor's terminal cover (start relay, overload, capacitor) and the control board carry mains voltage when plugged in, and some capacitors can keep a charge: a job for an appliance technician.</li>
+<li>A fridge is heavy and tips forward: two people to pull it out, doors taped shut, and do not lay it on its side.</li>
+<li><b>Food safety:</b> keep the fridge at 5 °C or below (UK Food Standards Agency; 40 °F, about 4 °C, in the US) and the freezer at −18 °C (0 °F). The US FDA advises discarding perishable food that has been above 40 °F for 4 hours or more.</li>
+<li><b>When to call a professional:</b> a fan, start relay, defrost part or control board to replace, and always the sealed system: refrigerant leaks, recharging and compressor work need a certified refrigeration technician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A fridge does not make cold, it moves heat. Inside the freezer, a coil called the evaporator is filled with refrigerant boiling at about −25 °C; it soaks up heat from the air blown across it by a small fan, and that cold air is ducted into the fridge compartment as well. The compressor at the back pumps the warm refrigerant vapour out to the condenser, a coil at the back or underneath, where it gives the heat to the kitchen (often helped by a second fan), condenses and flows back. Heat leaks in through the walls and the door all the time, so the compressor runs in bursts, as much as needed to pump it back out. That gives the logic of the diagnosis: follow the heat. Is there power? Is the compressor pumping? Are both fans moving air, one to take heat out of the cabinet, the other to dump it in the room? Can the air reach the coil, or has it iced up? And if everything runs but nothing gets cold, the refrigerant itself is missing.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>Power and settings:</b> is the light on, is the dial or display where it should be, and what does a thermometer on the middle shelf say?</li>
+    <li><b>Listen to the compressor:</b> running and stopping normally, running all the time, silent, or silent with a click every few minutes (it tries to start and gives up).</li>
+    <li><b>Check the fans:</b> the condenser fan at the back should turn when the compressor runs, and cold air should come out of the fridge's vents (the evaporator fan).</li>
+    <li><b>Look at the frost</b> on the freezer's back panel or coil: thick ice over all of it is a defrost fault; frost on only part of the coil points to a refrigerant leak.</li>
+    <li><b>Decide who fixes it:</b> settings, seals, coils and a manual defrost are owner jobs; fans, relays and defrost parts are for an appliance technician; anything in the sealed refrigerant circuit is for a certified refrigeration technician.</li>
+  </ol>
+</div>
+<h2>Why "it runs all the time" is a clue</h2>
+<p>In a steady state the compressor has to pump out exactly the heat that leaks in. The heat leaking in grows with the difference between the kitchen and the inside; the heat pumped out while the compressor runs is its cooling capacity. So the fraction of the time it runs is:</p>
+$$ \text{duty} = \frac{U\!A\,(T_{\mathrm{room}} - T_{\mathrm{inside}})}{Q_{\mathrm{c}}} $$
+<span class="fx"><b>In words:</b> a healthy fridge-freezer in a 20 °C kitchen runs perhaps a third of the time. Anything that cuts the cooling capacity (dusty condenser coils, a dead condenser fan, a slow refrigerant leak, an iced-up evaporator) or raises the heat leaking in (a hot kitchen, a torn door seal, a door left ajar) pushes the duty up. Once it would need more than 100 %, the compressor runs without stopping and the inside warms up until the leak and the capacity balance at a higher temperature. That is why "it never stops running" usually comes before "it is warm".<span class="sym">$U\!A$ — how easily heat leaks into the cabinet through walls and seals (W/K); $T_{\mathrm{room}}, T_{\mathrm{inside}}$ — kitchen and cabinet temperatures (°C); $Q_{\mathrm{c}}$ — cooling capacity while the compressor runs (W)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>No power or wrong settings:</b> a tripped breaker or RCD (<a href="../../04-electrical-repairs/tripping-breaker/index.html">A breaker that keeps tripping</a>), a dead socket, a dial knocked to a warmer setting, a holiday or "demo" mode on electronic models.</li>
+<li><b>Heat getting in:</b> a torn or dirty door seal, a door that does not close because of a shelf or a tilted cabinet, the fridge packed so tight that the vents are blocked, hot food put in.</li>
+<li><b>Dirty condenser coils</b> or no space around the fridge for air: the heat cannot get out, capacity falls and running time and electricity use go up; in a hot kitchen it can no longer keep up.</li>
+<li><b>Failed condenser fan</b> (on fridges with the coil underneath): the condenser overheats and the compressor cannot cool.</li>
+<li><b>Failed evaporator fan:</b> the freezer still gets fairly cold around its coil, but no cold air reaches the fridge.</li>
+<li><b>Defrost failure</b> in a frost-free fridge (heater, defrost thermostat or sensor, timer or board): the evaporator ices up over days, airflow through it falls, the fridge warms first and the freezer later.</li>
+<li><b>Start relay or overload</b> failure: the compressor tries to start, the overload clicks it off, and it tries again every few minutes; nothing cools.</li>
+<li><b>Refrigerant leak</b> or compressor failure in the sealed system: the compressor runs on and on but cools less and less.</li>
+<li><b>Wrong place:</b> each fridge has a climate class for the room it stands in (SN 10–32 °C, N 16–32 °C, ST 16–38 °C, T 16–43 °C). In a cold garage, many fridge-freezers with one thermostat stop running long enough to keep the freezer frozen; in a hot one, they cannot keep up.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Measure, do not guess:</b> put a fridge thermometer in a glass of water on the middle shelf and one in the freezer, and read them after a few hours. The dial's numbers are not degrees.</li>
+<li><b>Power and settings:</b> does the light come on? Is the dial or display at the normal setting? If the light is off too, check the plug, the socket (plug in a lamp), and the fuse in the plug (UK) or the breaker and RCD or GFCI.</li>
+<li><b>Door and load:</b> close the door on a strip of paper at several points around the seal; if it pulls out with no drag, the seal is not sealing there. Check that nothing stops the door closing and that the vents inside are not blocked by food.</li>
+<li><b>Listen:</b> after the door has been shut for a while, is the compressor running? Normal: it runs, stops, runs again. All the time: low capacity (coils, condenser fan, leak, ice). Silent with a click and perhaps a short hum every few minutes: start relay, overload or compressor.</li>
+<li><b>Fans:</b> with the compressor running, is the condenser fan at the back near the compressor turning (if your model has one)? Does air come out of the vents in the fridge compartment, and is it cold?</li>
+<li><b>Coils:</b> are the condenser coils at the back or behind the kick plate thick with dust?</li>
+<li><b>Frost:</b> a back panel in the freezer covered in thick frost or ice, or water and ice under the freezer drawers, points to the defrost system; frost on only part of the coil, with the rest warm, is a classic sign technicians look for with a refrigerant leak.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: two fridge thermometers, a torch, a soft brush or a condenser coil brush and a vacuum cleaner, towels, and a cool box or a neighbour's freezer for the food.</p>
+<ol>
+<li><b>Settings:</b> put the dial or display back to the normal setting (often the middle, or 4 °C and −18 °C on a display), wait 24 hours and check the thermometers again.</li>
+<li><b>Door seal:</b> clean the seal and the cabinet face with warm soapy water; if it is torn or will not seal, a replacement seal is usually a push-in or screw-on part for the model.</li>
+<li><b>Clean the condenser coils:</b> unplug the fridge. Pull it out (two people) or take off the kick plate at the bottom front, then brush and vacuum the dust from the coils and the fan blades without bending the fins. Leave the gaps around the fridge that the manual asks for. Push it back, level it, plug it in.</li>
+<li><b>Manual defrost</b> (for an iced-up evaporator, as a test and a stopgap): unplug it, move the food to a cool box, leave the doors open with towels on the floor and in the bottom, and let the ice melt on its own, which can take a day. Never use a knife or a screwdriver on the ice, and do not use a heat gun. If the fridge works for a few days or weeks and then ices up again, the defrost system has failed: a technician.</li>
+<li><b>Test the result:</b> after 24 hours, the fridge thermometer should read 5 °C or below (UK; 40 °F in the US) and the freezer −18 °C (0 °F) or below, with the compressor stopping between runs.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A fan that does not turn, a compressor that clicks but does not start, an icing-up defrost system, or a control board fault: an appliance technician (or the manufacturer's service, especially under warranty; an amateur repair can void it).</li>
+<li>The compressor runs constantly with clean coils and both fans working, frost only on part of the coil, oily marks or hissing at the back: a sealed-system problem. Only a certified refrigeration technician may open the refrigerant circuit, recover and recharge refrigerant, or change a compressor.</li>
+<li>A burning smell, scorch marks or a breaker or RCD that trips when the fridge starts: unplug it and leave it unplugged until it has been checked.</li>
+<li>An old fridge with a sealed-system fault: a repair can cost more than a new fridge. Old appliances must be disposed of through the proper channels, so that their refrigerant and insulation gases are recovered.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>USA:</b> EPA Section 608 of the Clean Air Act requires technicians who service or dispose of equipment containing refrigerant to be certified; Type I certification covers small appliances such as household fridges. FDA: fridge at or below 40 °F, freezer at 0 °F.</li>
+<li><b>UK and EU:</b> the F-gas rules require certified technicians for work on fluorinated refrigerants such as R134a; hydrocarbon refrigerants such as R600a are not F-gases, but their flammability means only trained technicians should work on them. Food Standards Agency: fridge at 5 °C or below.</li>
+<li><b>Mains:</b> 230 V 50 Hz in Europe and the UK, 120 V 60 Hz in North America: a fridge, a compressor or a start relay built for one cannot be used on the other. UK plugs have their own fuse (usually 13 A for a fridge-freezer, check the manual).</li>
+</ul>
+<p><b>About the model.</b> The lab's fridge-freezer is a toy: a frost-free design with one evaporator in the freezer, a fan that blows its cold air to the fridge through a damper, and a control that runs the compressor when either the freezer (above −17.5 °C, until −18.5 °C) or the fridge (above 4.5 °C, until 3 °C) asks for cold; the damper opens only for the fridge. The freezer leaks 0.6 W per kelvin of difference to the room and holds 250 kJ/K (a full freezer, with the latent heat of its frozen food lumped in); the fridge leaks 1.0 W/K and holds 60 kJ/K. The compressor removes 120 W while it runs at 20 °C, 1.2 % less for every degree warmer, and the freezer cannot get colder than its coil (about −26 °C). Each fault changes those numbers: dirty coils 70 % of the capacity, a dead condenser fan 20 %, a leak falling from 45 % to 15 % over the two days, a dead evaporator fan or a growing ice block cutting the airflow. Lumping the air and the food together makes the compressor cycles slower than real ones (hours, not minutes). Real fridges differ a lot: static coils with no fan, two evaporators, electronic controls with fault codes.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Choose "healthy" at 20 °C: the fridge holds 3 to 4.5 °C and the freezer about −18 °C; the compressor runs about 33 % of the time and uses about 0.6 kWh a day.</li>
+<li>Take the mystery fridge and tick the checks one by one, top to bottom: after the compressor check, five suspects are left; after the airflow check, only one. Tick "frost" to confirm it, then press "Reveal".</li>
+<li>Choose "failed evaporator fan": within two days the fridge climbs to about 19 °C while the freezer gets even colder (about −22 °C) and the compressor never stops: the classic "freezer cold, fridge warm".</li>
+<li>Choose "dirty condenser coils": at 20 °C the temperatures hold, but the compressor runs about 47 % of the time instead of 33 %. At 32 °C it runs 81 % instead of 58 %; at 38 °C it never stops and the fridge creeps up to 5 °C.</li>
+</ul></div>
+<div class="refs">References: US FDA, "Refrigerator thermometers: cold facts about food safety" and "Food and water safety during power outages and floods" (40 °F and 0 °F; fridge cold for about 4 hours unopened; full freezer about 48 hours; discard perishables above 40 °F for 4 hours or more); UK Food Standards Agency, food safety advice for consumers (fridge 5 °C or below, check with a fridge thermometer); US EPA, "Section 608 technician certification" (types of certification, Type I for small appliances); UK Government and EU, F-gas Regulation guidance on certification for refrigeration work; manufacturers' user manuals (climate classes SN, N, ST, T; R600a flammable refrigerant warnings; clearances and cleaning); iFixit, "Refrigerator not cooling" troubleshooting guide (fans, defrost sensor, overload and start relay, refrigerant leak symptoms); W. F. Stoecker and J. W. Jones, "Refrigeration and Air Conditioning" (McGraw-Hill), vapour-compression cycle.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- faults, symptoms and the thermal toy model ------------------------------------------------------------
+const FAULTS = {
+  none: { name: "healthy (no fault)", who: "nothing to fix" },
+  power: { name: "no power at the socket", who: "owner: plug, socket, fuse, breaker or RCD" },
+  coils: { name: "dirty condenser coils", who: "owner: unplug and clean the coils" },
+  condfan: { name: "failed condenser fan", who: "appliance technician" },
+  evapfan: { name: "failed evaporator fan", who: "appliance technician" },
+  defrost: { name: "defrost failure (iced-up evaporator)", who: "manual defrost as a stopgap; technician to repair the defrost system" },
+  relay: { name: "faulty start relay or overload", who: "appliance technician" },
+  leak: { name: "refrigerant leak (sealed system)", who: "certified refrigeration technician" },
+};
+const CHECKS = {
+  light: { label: "Does the light come on?", obs: { none: "on", power: "off", coils: "on", condfan: "on", evapfan: "on", defrost: "on", relay: "on", leak: "on" } },
+  comp: { label: "Compressor sound", obs: { none: "runs and stops", power: "silent", coils: "runs most of the time", condfan: "runs most of the time", evapfan: "runs most of the time", defrost: "runs most of the time", relay: "silent, clicks every few minutes", leak: "runs most of the time" } },
+  cfan: { label: "Condenser fan at the back", obs: { none: "turns with the compressor", power: "not turning", coils: "turns with the compressor", condfan: "not turning", evapfan: "turns with the compressor", defrost: "turns with the compressor", relay: "turns, compressor silent", leak: "turns with the compressor" } },
+  coil: { label: "Condenser coils", obs: { none: "clean", power: "clean", coils: "thick with dust", condfan: "clean", evapfan: "clean", defrost: "clean", relay: "clean", leak: "clean" } },
+  air: { label: "Air from the fridge vents", obs: { none: "cold air", power: "no airflow", coils: "cold air", condfan: "air, not cold", evapfan: "no airflow", defrost: "weak airflow", relay: "air, not cold", leak: "air, not cold" } },
+  frost: { label: "Frost on the freezer's coil", obs: { none: "light, even", power: "none, melting", coils: "light, even", condfan: "light, even", evapfan: "light, even", defrost: "thick ice all over", relay: "none, melting", leak: "only on part of the coil" } },
+};
+const HOURS = 48, DT = 20, UAZ = 0.6, UAF = 1.0, CZ = 250e3, CF = 60e3, QC = 120, WCOMP = 80;
+function simulate(fault, Ta) {
+  let Tz = -18, Tf = 4, zd = false, damper = true, onT = 0, kwh = 0; const tr = [];
+  for (let s = 0; s <= HOURS * 3600 / DT; s++) {
+    const h = s * DT / 3600, x = h / HOURS;
+    let cap = 1, air = 1, conv = 0.45, run = true;
+    if (fault === "power" || fault === "relay") run = false;
+    if (fault === "coils") cap = 0.7;
+    if (fault === "condfan") cap = 0.2;
+    if (fault === "leak") cap = 0.45 - 0.3 * x;
+    if (fault === "evapfan") air = 0;
+    if (fault === "defrost") { air = Math.max(0.05, 0.75 - 0.7 * x); conv = 0.1; }
+    if (Tz > -17.5) zd = true; else if (Tz < -18.5) zd = false;
+    if (Tf > 4.5) damper = true; else if (Tf < 3) damper = false;
+    const comp = zd || damper;
+    const on = comp && run, Qc = on ? QC * Math.max(0, 1 - 0.012 * (Ta - 20)) * cap * (conv + (1 - conv) * air) : 0;
+    const sf = damper ? 0.5 * air : 0, Qf = Qc * sf, Qz = (Qc - Qf) * L.clamp((Tz + 26) / 8, 0, 1);   // the coil is at about −26 °C
+    Tz += DT * (UAZ * (Ta - Tz) - Qz) / CZ; Tf += DT * (UAF * (Ta - Tf) - Qf) / CF;
+    if (on) { onT += DT; kwh += WCOMP * DT / 3.6e6; }
+    if (s % 9 === 0) tr.push([h, Tf, Tz, on ? 1 : 0]);
+  }
+  return { tr, duty: onT / (HOURS * 3600), kwhDay: kwh / (HOURS / 24), Tf, Tz };
+}
+// ---- controls -------------------------------------------------------------------------------------------
+let mystery = "defrost", seed = 5;
+const opts = Object.assign({ mystery: "mystery fridge (hidden fault)" }, Object.fromEntries(Object.entries(FAULTS).map(([k, f]) => [k, f.name])));
+const cdef = { fault: { type: "select", label: "the fridge you are looking at", options: opts, value: "mystery" }, Ta: { label: "kitchen temperature", min: 10, max: 38, step: 1, value: 20, fmt: (v) => v + " °C" } };
+Object.entries(CHECKS).forEach(([k, c]) => (cdef["ck_" + k] = { type: "check", label: "check: " + c.label.toLowerCase().replace(/\?$/, ""), value: false }));
+cdef.btns = { type: "buttons", items: [{ label: "New mystery fridge", primary: true, onClick: () => { const keys = Object.keys(FAULTS).filter((k) => k !== mystery); mystery = keys[L.Random(seed++).int(keys.length)]; revealed = false; Object.keys(CHECKS).forEach((k) => ui.set("ck_" + k, false, false)); ui.set("fault", "mystery", false); draw(); } }, { label: "Reveal", onClick: () => { revealed = true; draw(); } }] };
+let revealed = false;
+const ui = L.controls("#ctl", cdef, (k) => { if (k === "fault") revealed = false; draw(); });
+const actual = () => (ui.v.fault === "mystery" ? mystery : ui.v.fault);
+function suspects() {
+  const f = actual(); let left = Object.keys(FAULTS);
+  Object.keys(CHECKS).forEach((k) => { if (ui.v["ck_" + k]) { const o = CHECKS[k].obs[f]; left = left.filter((s) => CHECKS[k].obs[s] === o); } });
+  return left;
+}
+// ---- canvas 1: the fridge and its clues; the suspect list -------------------------------------------
+const P1 = new L.Plot("#c", { height: 330, xlim: [0, 100], ylim: [0, 66], pad: { l: 6, b: 6, r: 6, t: 6 } });
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, HOURS], ylim: [-25, 25], pad: { l: 50, b: 40, r: 12, t: 10 } });
+let simCache = {};
+function sim() { const key = actual() + ":" + ui.v.Ta; return simCache[key] || (simCache[key] = simulate(actual(), ui.v.Ta)); }
+function draw() {
+  const f = actual(), S = sim(), left = suspects(), hidden = ui.v.fault === "mystery" && !revealed;
+  P1.clear();
+  // cabinet: freezer on top (y 44..62), fridge below (y 6..44); compressor and condenser at the back (drawn to the right)
+  P1.rect(2, 6, 26, 62, { fill: L.col("ink2"), alpha: 0.05, stroke: L.col("ink2"), width: 2 });
+  P1.rect(2, 44, 26, 62, { fill: L.col("s1"), alpha: 0.12, stroke: L.col("ink2"), width: 1.5 });
+  P1.text("freezer " + S.Tz.toFixed(0) + " °C", 11.5, 57.5, { size: 11, weight: "bold", color: L.col(S.Tz > -15 ? "s8" : "ink") });
+  P1.text("fridge " + S.Tf.toFixed(0) + " °C", 14, 37, { size: 11, weight: "bold", color: L.col(S.Tf > 5 ? "s8" : "ink") });
+  P1.text("after 48 h", 14, 33, { size: 10.5, color: L.col("ink2") });
+  P1.rect(21, 46, 25, 60, { fill: L.col("s7"), alpha: 0.25, stroke: L.col("s7"), width: 1 }); P1.text("evaporator", 23, 61.5, { size: 10.5, color: L.col("s7"), baseline: "bottom" });
+  P1.rect(28, 6, 35, 13, { fill: L.col("ink2"), alpha: 0.25, stroke: L.col("ink2"), width: 1 }); P1.text("compressor", 31.5, 14.5, { size: 10.5, color: L.col("ink2"), baseline: "bottom" });
+  P1.polyline([[28, 18], [35, 18], [28, 21], [35, 21], [28, 24], [35, 24], [28, 27], [35, 27]], { color: L.col("s2"), width: 1.5 }); P1.text("condenser", 31.5, 29, { size: 10.5, color: L.col("s2"), baseline: "bottom" });
+  P1.text("back of the fridge", 31.5, 33, { size: 10.5, color: L.col("ink2"), baseline: "bottom" });
+  // clues next to the parts
+  const clue = (k, x, y) => { if (!ui.v["ck_" + k]) return; const o = CHECKS[k].obs[f], bad = o !== CHECKS[k].obs.none; P1.text({ light: "light: ", air: "vents: ", frost: "frost: ", comp: "compressor: ", cfan: "fan: ", coil: "coils: " }[k] + o, x, y, { size: 10.5, align: "left", weight: "bold", color: L.col(bad ? "s8" : "s3") }); };
+  clue("light", 4, 41); clue("air", 4, 25); clue("frost", 3.5, 50); clue("comp", 22, 2.5); clue("cfan", 37, 10); clue("coil", 37, 23);
+  // suspects
+  P1.text(hidden ? "suspects (" + left.length + " left)" : "fault: " + FAULTS[f].name, 63, 62, { size: 11.5, weight: "bold", align: "left", color: L.col("ink") });
+  Object.keys(FAULTS).forEach((k, i) => {
+    const y = 56 - i * 5.4, alive = left.includes(k), c = L.col(alive ? (left.length === 1 ? "s3" : "ink") : "ink2");
+    P1.text((alive ? "● " : "✕ ") + FAULTS[k].name, 63, y, { size: 10.5, align: "left", color: c });
+    if (!alive) P1.line([65, 99], [y, y], { color: L.col("ink2"), width: 1, alpha: 0.6 });
+  });
+  if (left.length === 1) { const words = ("→ " + FAULTS[left[0]].who).split(" "), lines = [""]; words.forEach((w) => { if ((lines[lines.length - 1] + " " + w).length > 38) lines.push(w); else lines[lines.length - 1] = (lines[lines.length - 1] + " " + w).trim(); });
+    lines.forEach((ln, i) => P1.text(ln, 63, 13 - i * 3.6, { size: 10.5, align: "left", weight: "bold", color: L.col("s3") })); }
+  // ---- canvas 2: temperatures over 48 h
+  P2.clear().axes({ xlabel: "hours after the fault appears", ylabel: "°C", grid: true });
+  P2.hline(5, { color: L.col("s1"), dash: [5, 4], alpha: 0.7 }); P2.text("fridge limit 5 °C", HOURS - 0.5, 5, { size: 10.5, align: "right", dy: -7, color: L.col("s1") });
+  P2.hline(-18, { color: L.col("s7"), dash: [5, 4], alpha: 0.7 }); P2.text("freezer −18 °C", HOURS - 0.5, -18, { size: 10.5, align: "right", dy: 12, color: L.col("s7") });
+  const tr = S.tr; let on0 = -1;
+  tr.forEach((q, i) => { if (q[3] && on0 < 0) on0 = q[0]; if ((!q[3] || i === tr.length - 1) && on0 >= 0) { P2.rect(on0, -25, q[0], -23, { fill: L.col("s2"), alpha: 0.7 }); on0 = -1; } });
+  P2.line(tr.map((q) => q[0]), tr.map((q) => q[1]), { color: L.col("s1"), width: 2.4 });
+  P2.line(tr.map((q) => q[0]), tr.map((q) => q[2]), { color: L.col("s7"), width: 2.4 });
+  L.readout("#ro", {
+    "fridge after 48 h": S.Tf.toFixed(1) + " °C",
+    "freezer after 48 h": S.Tz.toFixed(1) + " °C",
+    "compressor running": L.pct(S.duty, 0) + " of the time",
+    "electricity": S.kwhDay.toFixed(2) + " kWh a day",
+    "suspects left": hidden ? left.length + " of 8" : left.length,
+  });
+}
+P1.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "clue as expected", color: L.col("s3"), kind: "box" }, { label: "clue that points to a fault", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg2", [{ label: "fridge", color: L.col("s1"), kind: "line" }, { label: "freezer", color: L.col("s7"), kind: "line" }, { label: "compressor running", color: L.col("s2"), kind: "box" }]);
+function init() { simCache = {}; }
+
+// ---- mechanism flow: diagnosing the iced-up evaporator --------------------------------------------------
+(() => {
+  const D = simulate("defrost", 20), at24 = D.tr.find((q) => q[0] >= 36);
+  const order = ["light", "comp", "cfan", "air", "frost"], left = [];
+  let cand = Object.keys(FAULTS); order.forEach((k) => { cand = cand.filter((s) => CHECKS[k].obs[s] === CHECKS[k].obs.defrost); left.push(cand.length); });
+  const box = (g, o = {}) => {
+    const x = g.W * 0.06, y = g.H * 0.08, w = g.W * 0.26, h = g.H * 0.82, fz = h * 0.33;
+    g.box(x, y, w, h, { stroke: g.c("ink2"), fill: g.a("ink2", 0.04) }); g.box(x, y, w, fz, { stroke: g.c("ink2"), fill: g.a("s1", 0.12) });
+    g.box(x + w * 0.72, y + 6, w * 0.22, fz - 12, { tone: o.ice ? "s1" : "s7", alpha: o.ice ? 0.9 : 0.35, text: o.ice ? "ice" : "", size: 10.5 });
+    g.box(x + w + 8, y + h - 34, 46, 30, { tone: o.comp ? "s2" : null, text: "comp.", size: 10.5, glow: o.comp ? 1 : 0 });
+    if (o.thermo) g.chip(x + w / 2, y + fz + 30, "fridge " + at24[1].toFixed(1) + " °C", { tone: "s8" });
+    if (o.light) g.dot(x + 12, y + fz + 12, 6, { tone: "s4" });
+    if (o.air !== undefined) for (let k = 0; k < 3; k++) g.arrow(x + w * 0.7, y + fz + 14 + k * 16, x + w * (0.7 - 0.25 * o.air), y + fz + 14 + k * 16, { color: "s1", lw: 1.5 + 2 * o.air });
+    if (o.fan) { g.ring(x + w + 31, y + h - 52, 9, { tone: "s3", lw: 2 }); g.text(x + w + 31, y + h - 68, "fan", { size: 10.5, color: "s3" }); }
+    g.text(x + w * 0.35, y + 14, "freezer", { size: 10.5, color: "ink2" }); g.text(x + w * 0.5, y + h - 12, "fridge", { size: 10.5, color: "ink2" });
+    return { x, y, w, h };
+  };
+  const list = (g, n, hl) => { const keys = Object.keys(FAULTS); let c2 = keys; for (let i = 0; i < n; i++) c2 = c2.filter((s) => CHECKS[order[i]].obs[s] === CHECKS[order[i]].obs.defrost);
+    keys.forEach((k, i) => { const al = c2.includes(k); g.text(g.W * 0.5, g.H * (0.14 + i * 0.095), (al ? "● " : "✕ ") + FAULTS[k].name, { size: 10.5, align: "left", color: al ? (c2.length === 1 ? "s3" : "ink") : "ink2", alpha: al ? 1 : 0.55 }); }); };
+  const steps = [
+    { how: 0, title: "Power, settings, thermometer", dur: 4, text: `The light comes on and the dial is at its usual setting, but a thermometer on the middle shelf reads ${at24[1].toFixed(1)} °C a day and a half after the trouble started. Power and settings are fine: ${left[0]} suspects left.`,
+      draw(g, p) { box(g, { light: true, thermo: p > 0.4 }); list(g, p > 0.6 ? 1 : 0); } },
+    { how: 1, title: "Listen to the compressor", dur: 4, text: `It runs most of the time instead of running and stopping: the fridge is trying, but cannot get the heat out. That rules out the relay and a healthy fridge: ${left[1]} suspects left.`,
+      draw(g, p) { box(g, { light: true, comp: p > 0.9 || Math.sin(p * 30) > -0.5 }); list(g, p > 0.5 ? 2 : 1); } },
+    { how: 2, title: "Check both fans", dur: 4.5, text: `The condenser fan at the back turns, but only a weak draught comes out of the fridge's vents: something blocks the air through the evaporator. ${left[3]} suspect left.`,
+      draw(g, p) { box(g, { light: true, comp: true, fan: true, air: 0.25 }); list(g, p > 0.6 ? 4 : 2); } },
+    { how: 3, title: "Look at the frost", dur: 4, text: "Behind the freezer's back panel the evaporator is a block of ice. The defrost heater, its thermostat or sensor, or the timer or board has failed, and the ice has grown for days.",
+      draw(g, p) { box(g, { light: true, comp: true, fan: true, air: 0.25, ice: p > 0.3 }); list(g, 5); } },
+    { how: 4, title: "Who fixes it", dur: 4.5, text: "Unplug and defrost it by hand (doors open, towels, a day, no knives): it will work again for a while. The failed defrost part is for an appliance technician; the sealed refrigerant circuit is not involved.",
+      draw(g, p) { box(g, { light: true, air: 1 }); list(g, 5); g.chip(g.W * 0.72, g.H * 0.92, "owner: manual defrost; technician: defrost part", { tone: "s3" }); } },
+  ];
+  L.flow({ title: "Watch a warm fridge being diagnosed", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where your home's energy goes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="home-energy-use">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Meters belong to the supplier:</b> read them, never open, unseal or tamper with a meter, its cables or the gas pipe before it. If you smell gas at the meter, treat it as a gas leak: no switches, no flames, leave, and call the gas emergency number from outside (<a href="../../01-safety-first/gas-leak/index.html">Smelling gas</a>).</li>
+<li><b>Saving energy must not cost air:</b> never block air bricks, flues or the ventilation that a boiler, fire or stove needs, and keep a working carbon-monoxide alarm near fuel-burning appliances (<a href="../../01-safety-first/carbon-monoxide/index.html">Carbon monoxide</a>). Do not use barbecues, patio heaters or generators indoors.</li>
+<li>Electric heaters: plug them straight into a wall socket, not into an extension lead or adaptor, keep them clear of curtains and furniture, and do not leave them on unattended overnight unless they are made for it.</li>
+<li><b>When to call a professional:</b> any work on gas appliances and pipes (a registered gas engineer: Gas Safe in the UK), new circuits for heat pumps, electric showers or car chargers (an electrician), installing a heat pump or solar panels, and insulation of walls and floors.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Think of the home as a leaky bucket of heat. In cold weather the heating pours heat in, and the walls, roof, windows, floor and draughts let it out again; the colder the climate and the leakier the house, the more has to be poured in, all winter long. That is why, in most of Europe, keeping the home warm uses more energy than everything else together: about three fifths of household energy in both the EU and the UK. Next comes hot water, which depends mostly on how many people shower and bathe; then the electricity for appliances and lighting, then cooking. Cooling is small in most of Europe and large in hot places. The bill turns all this into money, but the slices of the bill are not the same as the slices of energy, because a kilowatt-hour of electricity costs about three times as much as a kilowatt-hour of gas. Knowing the slices tells you where saving is worth the trouble: a few percent off the heating usually beats a lot of effort on the lights.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The house loses heat in proportion to the indoor–outdoor difference: its heat-loss coefficient (W/K) times the climate's heating degree-days gives the heat it needs in a year.</li>
+    <li>The heating system turns fuel or electricity into that heat: a gas boiler at roughly 85 %, an electric heater at 100 %, a heat pump at about 300 %, because it moves heat in from outside.</li>
+    <li>Hot water grows with the number of people (showers, baths, washing up) and is heated by the same system.</li>
+    <li>Appliances, lighting and cooking (and air-conditioning in hot climates) use electricity directly.</li>
+    <li>The bill adds up the kilowatt-hours of each fuel times its price; the biggest slice usually points to the biggest saving.</li>
+  </ol>
+</div>
+<h2>The big slices</h2>
+<p>Official statistics agree on the order. In the EU in 2024, households used 61.5 % of their final energy for space heating, 15.6 % for water heating, 14.8 % for lighting and electrical appliances, 6.4 % for cooking, 0.8 % for space cooling and 0.9 % for other uses (Eurostat). In the UK in 2024, government estimates give about 61 % for space heating, 17 % for water heating, 17 % for appliances, 4 % for cooking and 1 % for lighting (DESNZ, "Energy Consumption in the UK", table U3). In the US, where the climate ranges from Maine to Florida, heating homes accounted for 42 % of residential energy in 2020, and air-conditioning for 9 % on average: 28 % in Florida but only 2 % in Maine (EIA, Residential Energy Consumption Survey).</p>
+<p>What makes the heating slice so large is the climate and the house. Climate is measured in heating degree-days: every day the outdoor average is below a base temperature adds the difference. Eurostat's figures (base 18 °C) average 3,199 a year for the EU over 1979–2022, from 534 in Malta to 5,656 in Finland: ten times the heating need for the same building. Cooling degree-days (base 21 °C) average 75 in the EU, and about 580 in Malta and Cyprus.</p>
+$$ Q_{\mathrm{heat}} = \frac{H \times \mathrm{HDD} \times 24}{1000} $$
+<span class="fx"><b>In words:</b> the heat a house needs in a year, in kWh, is how many watts it loses for each degree of difference, times the degree-days of the climate, times 24 hours a day. A 90 m² home losing 108 W per kelvin in an EU-average climate needs about 108 × 3,199 × 24 ÷ 1000 ≈ 8,300 kWh of heat a year. Halve the losses with insulation and draught-proofing, and the heat halves; move the same house to Finland and it nearly doubles. A boiler that is 85 % efficient burns about 9,800 kWh of gas to deliver it; a heat pump with a seasonal performance of 3 uses about 2,800 kWh of electricity.<span class="sym">$Q_{\mathrm{heat}}$ — heat needed for the year (kWh); $H$ — heat-loss coefficient of the house, fabric plus ventilation (W/K); $\mathrm{HDD}$ — heating degree-days (K·day)</span></span>
+<h2>Reading the bill</h2>
+<p>Every bill counts energy in kilowatt-hours (kWh): one kilowatt for one hour, a 2 kW heater running for 30 minutes, or ten 10 W LED bulbs for ten hours. Electricity meters show kWh directly. Most gas meters measure volume, so the supplier converts it, using the calorific value printed on the bill:</p>
+$$ E_{\mathrm{kWh}} = \frac{V \times \mathrm{CV} \times 1.02264}{3.6} $$
+<span class="fx"><b>In words:</b> the volume of gas used, times the energy in each cubic metre, corrected to standard temperature and pressure, and converted from megajoules to kilowatt-hours (1 kWh = 3.6 MJ). In Great Britain the correction factor 1.02264 and the divisor 3.6 are set by regulation, and the gas transporters keep the calorific value between 38 and 41 MJ/m³. A meter that moved 100 m³ at 39.5 MJ/m³ means about 1,122 kWh. Old imperial meters count hundreds of cubic feet: multiply by 2.83 to get cubic metres first.<span class="sym">$E_{\mathrm{kWh}}$ — energy billed (kWh); $V$ — volume from the meter readings (m³); $\mathrm{CV}$ — calorific value on the bill (MJ/m³)</span></span>
+<p>The bill then multiplies the kWh of each fuel by its unit rate and adds a daily standing charge that you pay however little you use. In Great Britain the price cap for January to March 2027 sets average unit rates of 32.69 p/kWh for electricity and 10.96 p/kWh for gas (paying by Direct Debit), with standing charges of 54.77 p and 29.65 p a day. Ofgem's "typical" household uses 2,500 kWh of electricity and 9,500 kWh of gas a year (its typical consumption values from 1 July 2026, down from 2,700 and 11,500). Compare your own annual kWh, which is on the bill or the supplier's app, with those figures.</p>
+<h2>What goes wrong (where the energy leaks)</h2>
+<ul>
+<li><b>Heat lost through the building:</b> uninsulated lofts, walls and floors, single glazing, draughts around doors, windows, floorboards and loft hatches (<a href="../../07-heating-cooling/u-values-heat-loss/index.html">U-values and heat loss</a>, <a href="../../15-energy-efficiency/thermal-bridges/index.html">Thermal bridges</a>).</li>
+<li><b>Heating that works harder than it needs:</b> an old non-condensing boiler, a boiler set to a high flow temperature, radiators full of air or sludge (<a href="../../07-heating-cooling/bleeding-radiators/index.html">Bleeding radiators</a>), heating empty rooms, no thermostat or timer, or thermostats set high.</li>
+<li><b>Hot water waste:</b> long showers, a dripping hot tap (<a href="../../06-plumbing-repairs/dripping-tap/index.html">Dripping tap</a>), an uninsulated hot water cylinder or pipes, a cylinder heated all day.</li>
+<li><b>Electricity:</b> old fridges and freezers, tumble dryers, electric heaters used as main heating, appliances left on standby, halogen and incandescent bulbs.</li>
+<li><b>Cooling:</b> air-conditioning set very cold, with sun on unshaded windows and gaps that let hot air in.</li>
+</ul>
+<h2>Diagnose: find your own slices</h2>
+<ol>
+<li><b>Get a year of kWh</b> for each fuel from your bills or your supplier's app (a year, because heating makes winter months several times larger than summer ones).</li>
+<li><b>Look at a summer month:</b> with the heating off, gas use is mostly hot water and cooking, and electricity is appliances and lighting. Multiply by 12 and subtract from the annual total: the rest is roughly your heating.</li>
+<li><b>Read the meter</b> late at night and early in the morning with nothing obvious running: the difference shows the base load of fridges, routers and standby.</li>
+<li><b>Check big electrical users</b> with a plug-in energy monitor: an old fridge-freezer, a dehumidifier, a tumble dryer, an aquarium.</li>
+<li><b>Compare</b> with the typical figures above, keeping in mind the size of the home and how many people live there.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Turn the heating down by 1 °C</b> and program it to heat only when you are in; use radiator thermostats to keep unused rooms cooler (but not cold enough for condensation and mould: see <a href="../../08-damp-mould/dew-point-condensation/index.html">Dew point and condensation</a>).</li>
+<li><b>Draught-proof</b> doors, windows, letterboxes, loft hatches and unused chimneys (with a vent or a professional cap, never sealed tight if the flue serves an appliance).</li>
+<li><b>Top up loft insulation</b> where it is easy to reach (boards, gloves, mask; keep eaves vents open and keep insulation off recessed lights and away from cables that could overheat).</li>
+<li><b>Hot water:</b> shorter showers, a cylinder jacket, insulate the pipes you can reach, and fix dripping hot taps.</li>
+<li><b>Electricity:</b> LED bulbs, switch off at the wall what sits on standby, run full loads, dry washing outdoors, and replace a very old fridge-freezer.</li>
+<li><b>Test the result:</b> compare the same months of this year and last, adjusted for a colder or milder winter.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Boiler servicing, adjusting a boiler's flow temperature if you are not sure how, or any gas work: a registered gas engineer (Gas Safe in the UK).</li>
+<li>Installing a heat pump, solar panels or a battery, and the electrical circuits they need: an accredited installer (in the UK, MCS certification is needed for most grants) and an electrician.</li>
+<li>Wall, floor and roof insulation and new windows: building work, often needing building regulations approval; a survey first.</li>
+<li>An energy assessment or Energy Performance Certificate (EPC) to find the biggest losses in your home.</li>
+<li>If bills jump with no change in use: ask the supplier to check the meter readings and the meter, and check for a hidden leak of hot water or a faulty appliance.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> bills in kWh, gas converted from m³ as above; Ofgem's price cap and typical consumption values; ECUK statistics for end uses.</li>
+<li><b>EU:</b> Eurostat end-use statistics and degree-days; bills in kWh; energy labels on appliances.</li>
+<li><b>USA:</b> electricity in kWh; gas billed in therms (1 therm = 100,000 Btu, about 29.3 kWh) or in hundreds of cubic feet with a heat-content factor on the bill; heating oil and propane by the gallon. EIA's RECS gives end uses by region.</li>
+<li>Climate decides the shares: heating dominates in cold countries, cooling grows in hot ones.</li>
+</ul>
+<p><b>About the model.</b> The lab is a toy calibrated to land near the EU's shares for an average house. Heat loss: 2.0, 1.2, 0.7 or 0.35 W/K per m² of floor for poor, average, good and very good insulation. Heating need: heat-loss coefficient × degree-days (Eurostat averages: Malta 534, EU 3,199, Finland 5,656; cooling degree-days 580, 75 and 2) × 24 h. Hot water: the UK SAP formula of (25 × people + 36) litres a day, heated by 37 K, plus 30 % for pipe and cylinder losses. Gas boiler 85 % efficient; electric heaters 100 %; heat pump 3.0 for heating and 2.5 for hot water; air-conditioning 3.0. Electricity: appliances 1,100 kWh plus 450 per person, lighting 100 kWh plus 0.5 per m², cooking 300 plus 150 per person. Costs use the GB price cap unit rates for January–March 2027 (32.69 p/kWh electricity, 10.96 p/kWh gas) and leave out standing charges. Real homes vary a lot around these numbers.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>At the start (EU-average climate, 90 m², average insulation, gas boiler, 2 people): space heating is about 67 % of the energy, hot water about 14 %, and the biggest saving is better insulation.</li>
+<li>Switch the heating to a heat pump: the year's kWh falls by more than half, but the bill by much less, because each kWh of electricity costs about three times as much as a kWh of gas.</li>
+<li>Move the same house to Malta: space heating shrinks to under a quarter of the energy and cooling appears; in Finland heating rises to about four fifths.</li>
+<li>Set very good insulation and a heat pump in the EU climate: appliances and lighting become the largest slice, about half of the energy, heating falls below a fifth, and the biggest saving is now on appliance electricity.</li>
+</ul></div>
+<div class="refs">References: Eurostat, "Energy consumption in households" (Statistics Explained; EU end-use shares for 2024; households 26.0 % of final energy); Eurostat, "Heating and cooling degree days – statistics" (definitions, base 18 °C and 21 °C, averages 1979–2022 by country); UK DESNZ, "Energy Consumption in the UK 2025", end-use table U3 (domestic consumption by end use, 2024); US EIA, "Residential Energy Consumption Survey 2020" press release and "Use of energy in homes" (42 % heating, 9 % air-conditioning, Florida and Maine); GOV.UK, "Gas meter readings and bill calculation" (2.83, 1.02264, 3.6, 38–41 MJ/m³); Ofgem, "Changes to energy price cap between 1 January and 31 March 2027" and "Review of typical domestic consumption values: decision" (May 2026); BRE, "SAP: The Government's Standard Assessment Procedure for Energy Rating of Dwellings" (hot water volume (25 × N) + 36 litres a day); US EIA, energy units and calculators (1 therm = 100,000 Btu).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- household energy toy model ----------------------------------------------------------------------------
+const CLIM = { malta: { name: "warm: Malta (534 heating, 580 cooling degree-days)", hdd: 534, cdd: 580 }, eu: { name: "EU average (3,199 heating, 75 cooling degree-days)", hdd: 3199, cdd: 75 }, finland: { name: "cold: Finland (5,656 heating degree-days)", hdd: 5656, cdd: 2 } };
+const INS = { poor: { name: "poor (uninsulated, draughty)", h: 2.0 }, avg: { name: "average", h: 1.2 }, good: { name: "good (modern)", h: 0.7 }, vgood: { name: "very good (low-energy house)", h: 0.35 } };
+const SYS = { gas: { name: "gas boiler (85 %)", fuel: "gas", eh: 0.85, ew: 0.85 }, elec: { name: "electric heaters and immersion (100 %)", fuel: "elec", eh: 1, ew: 1 }, hp: { name: "air-source heat pump (300 %, hot water 250 %)", fuel: "elec", eh: 3.0, ew: 2.5 } };
+const PRICE = { elec: 32.69, gas: 10.96 };   // p/kWh, GB price cap Jan–Mar 2027
+const USES = [["heat", "space heating", "s2"], ["water", "hot water", "s1"], ["appl", "appliances and lighting", "s7"], ["cook", "cooking", "s3"], ["cool", "cooling", "s5"]];
+function model(v) {
+  const c = CLIM[v.clim], s = SYS[v.sys], H = v.area * INS[v.ins].h, N = v.people;
+  const heatU = H * c.hdd * 24 / 1000, waterU = 1.3 * 365 * (25 * N + 36) * 4.18 * 37 / 3600;
+  const use = { heat: heatU / s.eh, water: waterU / s.ew, appl: 1100 + 450 * N + 100 + 0.5 * v.area, cook: 300 + 150 * N, cool: H * c.cdd * 24 / 1000 / 3.0 };
+  const fuel = { heat: s.fuel, water: s.fuel, appl: "elec", cook: "elec", cool: "elec" };
+  const tot = { gas: 0, elec: 0 }; Object.keys(use).forEach((k) => (tot[fuel[k]] += use[k]));
+  const cost = Object.fromEntries(Object.keys(use).map((k) => [k, use[k] * PRICE[fuel[k]] / 100]));
+  const kwh = tot.gas + tot.elec, bill = Object.values(cost).reduce((a, b) => a + b, 0);
+  return { use, fuel, tot, cost, kwh, bill, H, heatU };
+}
+function savings(v) {
+  const base = model(v), out = [];
+  const nextIns = { poor: "avg", avg: "good", good: "vgood" }[v.ins];
+  if (nextIns) out.push(["insulation one step better", model(Object.assign({}, v, { ins: nextIns }))]);
+  if (v.sys !== "hp") out.push(["switch to a heat pump", model(Object.assign({}, v, { sys: "hp" }))]);
+  out.push(["heating 1 °C lower (about 10 % less heat)", (() => { const m = model(v); const d = 0.1 * m.use.heat; const f = m.fuel.heat; m.kwh -= d; m.bill -= d * PRICE[f] / 100; return m; })()]);
+  out.push(["20 % less hot water", (() => { const m = model(v); const d = 0.2 * m.use.water; const f = m.fuel.water; m.kwh -= d; m.bill -= d * PRICE[f] / 100; return m; })()]);
+  out.push(["20 % less appliance electricity", (() => { const m = model(v); const d = 0.2 * m.use.appl; m.kwh -= d; m.bill -= d * PRICE.elec / 100; return m; })()]);
+  return out.map(([name, m]) => ({ name, dk: base.kwh - m.kwh, dc: base.bill - m.bill }));
+}
+const ui = L.controls("#ctl", {
+  clim: { type: "select", label: "climate", options: Object.fromEntries(Object.entries(CLIM).map(([k, c]) => [k, c.name])), value: "eu" },
+  area: { label: "floor area", min: 40, max: 250, step: 5, value: 90, fmt: (v) => v + " m² (" + Math.round(v * 10.764) + " sq ft)" },
+  ins: { type: "select", label: "insulation and draught-proofing", options: Object.fromEntries(Object.entries(INS).map(([k, c]) => [k, c.name])), value: "avg" },
+  sys: { type: "select", label: "heating and hot water", options: Object.fromEntries(Object.entries(SYS).map(([k, c]) => [k, c.name])), value: "gas" },
+  people: { label: "people living there", min: 1, max: 6, step: 1, value: 2 },
+}, () => draw());
+// ---- canvas 1: flow diagram (fuel → use), widths in kWh -------------------------------------------------
+const P1 = new L.Plot("#c", { height: 300, xlim: [0, 100], ylim: [0, 100], pad: { l: 4, b: 4, r: 4, t: 4 } });
+const P2 = new L.Plot("#c2", { height: 200, xlim: [0, 1], ylim: [0, 5], pad: { l: 230, b: 34, r: 16, t: 8 } });
+function draw() {
+  const v = ui.v, M = model(v), c = P1.ctx, X = (x) => P1.X(x), Y = (y) => P1.Y(y);
+  P1.clear();
+  const total = M.kwh, span = 84, gap = 2.5, sc = (span - gap * 4) / total;
+  // left nodes: gas, electricity
+  const fuels = [["gas", "gas"], ["elec", "electricity"]].filter(([k]) => M.tot[k] > 0.5);
+  let yl = 93; const lpos = {};
+  fuels.forEach(([k, nm]) => { const h = M.tot[k] * sc; lpos[k] = { top: yl, cur: yl }; P1.rect(15, yl - h, 20, yl, { fill: L.col(k === "gas" ? "s4" : "s6"), alpha: 0.9 });
+    P1.text(nm, 14, yl - h / 2 + 2.5, { size: 11.5, weight: "bold", align: "right", color: L.col("ink") });
+    P1.text(Math.round(M.tot[k]).toLocaleString("en-GB") + " kWh", 14, yl - h / 2 - 3, { size: 10.5, align: "right", color: L.col("ink2") }); yl -= h + gap * 2; });
+  // right nodes: uses, in a fixed order
+  let yr = 93, lastY = 200; const sav = savings(v), best = sav.reduce((a, b) => (b.dc > a.dc ? b : a));
+  USES.forEach(([k, nm, col]) => {
+    const e = M.use[k]; if (e < 1) return; const h = e * sc, f = M.fuel[k], src = lpos[f];
+    // band from the fuel node to the use node
+    const y0a = src.cur, y0b = src.cur - h, y1a = yr, y1b = yr - h; src.cur -= h;
+    c.save(); c.beginPath(); c.moveTo(X(20), Y(y0a)); c.bezierCurveTo(X(44), Y(y0a), X(44), Y(y1a), X(66), Y(y1a)); c.lineTo(X(66), Y(y1b)); c.bezierCurveTo(X(44), Y(y1b), X(44), Y(y0b), X(20), Y(y0b)); c.closePath();
+    c.fillStyle = L.rgba(L.col(col), 0.45); c.fill(); c.restore();
+    P1.rect(66, yr - h, 70, yr, { fill: L.col(col), alpha: 0.95 });
+    const pct = 100 * e / total, cp = 100 * M.cost[k] / M.bill, ym = Math.min(yr - h / 2, lastY - 4.6); lastY = ym - (h > 7 ? 5.4 : 0);
+    P1.text(nm + "  " + pct.toFixed(0) + " %", 71.5, ym + (h > 7 ? 2.2 : 0), { size: 11, weight: "bold", align: "left", color: L.col("ink") });
+    if (h > 7) P1.text(Math.round(e).toLocaleString("en-GB") + " kWh · " + cp.toFixed(0) + " % of the bill", 71.5, ym - 3.2, { size: 10.5, align: "left", color: L.col("ink2") });
+    yr -= h + gap;
+  });
+  P1.text("a year: " + Math.round(total).toLocaleString("en-GB") + " kWh, about £" + Math.round(M.bill).toLocaleString("en-GB") + " (unit rates only)", 50, 2, { size: 11, align: "center", baseline: "bottom", color: L.col("ink2") });
+  // ---- canvas 2: savings
+  const mx = Math.max(...sav.map((s) => s.dc), 1);
+  P2.setLimits([0, mx * 1.5], [0, sav.length]);
+  P2.clear().axes({ xlabel: "saving per year (£, at GB unit rates)", grid: true, yticks: [] });
+  sav.forEach((s, i) => { const y = sav.length - i - 0.5, isB = s === best;
+    P2.rect(0, y - 0.32, Math.max(0, s.dc), y + 0.32, { fill: L.col(isB ? "s3" : "ink2"), alpha: isB ? 0.85 : 0.35 });
+    P2.text(s.name, -mx * 0.02, y, { size: 10.5, align: "right", baseline: "middle", color: L.col(isB ? "s3" : "ink"), weight: isB ? "bold" : "normal" });
+    P2.text("£" + Math.round(s.dc) + ", " + Math.round(s.dk).toLocaleString("en-GB") + " kWh", Math.max(0, s.dc) + mx * 0.02, y, { size: 10.5, align: "left", baseline: "middle", color: L.col("ink") }); });
+  L.readout("#ro", {
+    "energy a year": Math.round(total).toLocaleString("en-GB") + " kWh",
+    "gas / electricity": Math.round(M.tot.gas).toLocaleString("en-GB") + " / " + Math.round(M.tot.elec).toLocaleString("en-GB") + " kWh",
+    "cost (unit rates)": "£" + Math.round(M.bill).toLocaleString("en-GB"),
+    "heat-loss coefficient": Math.round(M.H) + " W/K",
+    "biggest saving": best.name,
+  });
+}
+P1.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", USES.map(([k, nm, col]) => ({ label: nm, color: L.col(col), kind: "box" })).concat([{ label: "gas", color: L.col("s4"), kind: "box" }, { label: "electricity", color: L.col("s6"), kind: "box" }]));
+L.legend("#leg2", [{ label: "biggest saving", color: L.col("s3"), kind: "box" }, { label: "other measures", color: L.col("ink2"), kind: "box" }]);
+function init() {}
+
+// ---- mechanism flow: the EU-average house, gas boiler, 2 people ------------------------------------------
+(() => {
+  const v = { clim: "eu", area: 90, ins: "avg", sys: "gas", people: 2 }, M = model(v), sav = savings(v), best = sav.reduce((a, b) => (b.dc > a.dc ? b : a));
+  const f0 = (x) => Math.round(x).toLocaleString("en-GB"), pc = (k) => (100 * M.use[k] / M.kwh).toFixed(0);
+  const house = (g, o = {}) => {
+    const x = g.W * 0.08, y = g.H * 0.3, w = g.W * 0.3, h = g.H * 0.5;
+    g.line([[x - 8, y], [x + w / 2, y - h * 0.45], [x + w + 8, y]], { color: "ink2", lw: 2.5 }); g.box(x, y, w, h, { stroke: g.c("ink2"), fill: g.a("s2", 0.08 + 0.25 * (o.warm || 0)) });
+    if (o.leak) for (let k = 0; k < 6; k++) { const a = -0.6 + k * 0.4, cx = x + w / 2, cy = y + h / 2; g.arrow(cx + Math.cos(a) * w * 0.3, cy + Math.sin(a) * h * 0.3, cx + Math.cos(a) * w * 0.75, cy + Math.sin(a) * h * 0.75, { color: "s2", lw: 2, p: o.leak }); }
+    if (o.boiler) g.box(x + w * 0.1, y + h * 0.55, w * 0.32, h * 0.35, { tone: "s4", text: "boiler", size: 10.5, glow: 1 });
+    if (o.tap) g.box(x + w * 0.55, y + h * 0.55, w * 0.32, h * 0.35, { tone: "s1", text: "hot water", size: 10.5 });
+    if (o.plug) g.box(x + w * 0.55, y + h * 0.1, w * 0.32, h * 0.32, { tone: "s7", text: "appliances", size: 10.5 });
+    return { x, y, w, h };
+  };
+  const bars = (g, n, hl) => { const keys = ["heat", "water", "appl", "cook"]; const x0 = g.W * 0.46, w = g.W * 0.46, y0 = g.H * 0.1, mx = M.use.heat;
+    keys.slice(0, n).forEach((k, i) => { const u = USES.find((q) => q[0] === k); const bw = Math.max(4, w * M.use[k] / mx), yy = y0 + i * 44;
+      g.text(x0, yy + 8, u[1] + ": " + f0(M.use[k]) + " kWh (" + pc(k) + " %)", { size: 10.5, align: "left", base: "middle", bold: hl === k });
+      g.box(x0, yy + 16, bw, 16, { fill: g.a(u[2], hl === k ? 0.95 : 0.7), stroke: g.c(u[2]) }); }); };
+  const steps = [
+    { how: 0, title: "The house leaks heat", dur: 4.5, text: `A 90 m² home with average insulation loses about ${Math.round(M.H)} W for every degree between inside and outside. Over an EU-average year (3,199 degree-days) it needs ${f0(M.heatU)} kWh of heat.`,
+      draw(g, p) { house(g, { leak: g.seg(p, 0, 0.7), warm: 0.6 }); g.chip(g.W * 0.7, g.H * 0.3, Math.round(M.H) + " W/K × 3,199 K·day × 24 h", { tone: "s2", alpha: g.seg(p, 0.3, 0.6) }); g.chip(g.W * 0.7, g.H * 0.5, "= " + f0(M.heatU) + " kWh of heat", { tone: "s2", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 1, title: "The boiler burns gas for it", dur: 4, text: `At 85 % efficiency the boiler burns ${f0(M.use.heat)} kWh of gas to deliver that heat: ${pc("heat")} % of all the home's energy.`,
+      draw(g, p) { house(g, { boiler: true, warm: 0.6 }); bars(g, 1, "heat"); } },
+    { how: 2, title: "Hot water for two people", dur: 4, text: `Two people use about 86 litres of hot water a day; with pipe and cylinder losses that is ${f0(M.use.water)} kWh of gas a year, ${pc("water")} %.`,
+      draw(g, p) { house(g, { boiler: true, tap: true, warm: 0.6 }); bars(g, 2, "water"); } },
+    { how: 3, title: "Electricity for the rest", dur: 4, text: `Appliances and lighting take ${f0(M.use.appl)} kWh of electricity and cooking ${f0(M.use.cook)} kWh: together ${(+pc("appl") + +pc("cook")).toFixed(0)} % of the energy.`,
+      draw(g, p) { house(g, { boiler: true, tap: true, plug: true, warm: 0.6 }); bars(g, 4, p > 0.5 ? "cook" : "appl"); } },
+    { how: 4, title: "The bill, and the best saving", dur: 5, text: `In a year: ${f0(M.tot.gas)} kWh of gas and ${f0(M.tot.elec)} kWh of electricity, about £${f0(M.bill)} at GB unit rates. Electricity is ${(100 * M.tot.elec / M.kwh).toFixed(0)} % of the kWh but ${(100 * M.tot.elec * PRICE.elec / 100 / M.bill).toFixed(0)} % of the bill. Biggest saving here: ${best.name}, about £${f0(best.dc)} a year.`,
+      draw(g, p) { house(g, { boiler: true, tap: true, plug: true, warm: 0.6 }); bars(g, 4); g.chip(g.W * 0.72, g.H * 0.85, "best: " + best.name, { tone: "s3", alpha: g.seg(p, 0.4, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch a year of energy add up", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

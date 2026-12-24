@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermal bridges and cold spots</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="thermal-bridges">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Before you drill or cut into a wall</b> to look at its insulation, check for cables and pipes and <a href="../../01-safety-first/isolating-power/index.html">switch off the circuits</a> that run in that wall; keep out of the zones in line with sockets and switches.</li>
+<li><b>Mould on a cold spot:</b> small patches can be cleaned with a mask, goggles and gloves once the damp is dealt with (<a href="../../08-damp-mould/mould-cleanup/index.html">Cleaning small mould patches</a>); about 1 m² (10 sq ft) or more is a job for a professional (<a href="../../08-damp-mould/mould-remediation/index.html">Large mould problems</a>).</li>
+<li>Old textured ceilings, boards and lagging may contain asbestos: do not drill, sand or break them to get at a cold spot (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>). Lofts and eaves: watch where you step, and use a stable ladder.</li>
+<li><b>When to call a professional:</b> before changing lintels, cutting into walls or floors around structural elements, injecting cavity insulation, or insulating walls from the inside (which can move the condensation into the wall); and for mould that keeps returning on the same cold stripe.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Insulation works like a thick blanket: heat from the room has to push its way through it, so the inner face of the wall stays nearly as warm as the room. A thermal bridge is a hole in the blanket filled with something that conducts heat well: a concrete floor slab running out to the facade, a steel lintel over a window, a concrete column, mortar or a timber stud bridging the insulation, or simply a strip where the insulation was left out. Heat is lazy, it takes the easiest path, and it crowds into the bridge. The patch of wall in front of the bridge then loses heat faster than the room air can bring it back, and it is colder than the rest of the wall: a cold stripe along a lintel, a cold line where the ceiling meets the outside wall, a cold corner. Cold surfaces are where the room's moisture ends up. The air touching them cools, its relative humidity climbs, and above about 80 % for days mould begins to grow, often in a neat line that traces the hidden bridge exactly.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Heat flows from the warm room through the wall to the cold outside; every layer resists it, the insulation most (100 mm of insulation resists about 20 times as much as 100 mm of brick).</li>
+    <li>Where a material that conducts better crosses the insulation (concrete, steel, mortar, timber, or air where insulation is missing), heat takes the shortcut and crowds through it.</li>
+    <li>The room-side surface in front of the bridge loses heat faster than the air can bring it: it is colder than the wall around it, a cold stripe.</li>
+    <li>On the cold stripe the air's relative humidity is higher: above 80 % for days, mould grows; below the dew point, water condenses on it.</li>
+    <li>The temperature factor $f_{R\mathrm{si}}$ compares the coldest surface with the indoor and outdoor air: 0.75 or more is the UK benchmark for dwellings, whatever the weather.</li>
+  </ol>
+</div>
+<h2>Where thermal bridges are</h2>
+<p>Every building has them where the insulation layer is interrupted or turns a corner. The classic ones: lintels over windows and doors (especially steel lintels that run straight through the cavity, or concrete lintels in solid walls), window and door reveals where the frame does not line up with the insulation, the edge of a concrete floor slab or balcony that passes through the outside wall, the junction of a wall and the ground floor, wall-to-roof junctions at the eaves where the loft insulation stops short, concrete columns and beams in framed buildings, and the timber studs in a timber-frame wall. Corners are bridges by geometry alone: a corner has more cold outside surface than warm inside surface, so even a uniform wall is colder there. In energy terms, the extra heat loss is counted per metre of junction as a linear thermal transmittance, the psi-value ($\psi$, in W/(m·K)); new-build calculations in the UK and the EU add it on top of the U-values (<a href="../../07-heating-cooling/u-values-heat-loss/index.html">U-values and heat loss</a>).</p>
+<h2>The temperature factor</h2>
+<p>A surface temperature on its own says little, because it depends on the weather. Building scientists divide it by the temperature difference across the wall:</p>
+$$ f_{R\mathrm{si}} = \frac{\theta_{\mathrm{si}} - \theta_{\mathrm{e}}}{\theta_{\mathrm{i}} - \theta_{\mathrm{e}}} $$
+<span class="fx"><b>In words:</b> the fraction of the indoor–outdoor difference that the inside surface manages to keep. A perfect wall keeps all of it ($f$ = 1: the surface is at room temperature); a sheet of metal keeps almost none ($f$ near 0). For a steady junction the factor does not change with the weather: at 20 °C inside and 0 °C outside a junction with $f_{R\mathrm{si}}$ = 0.75 has a coldest surface of 15 °C; at −5 °C outside, 13.75 °C. In the UK, BRE's guidance for dwellings (IP1/06, cited in the Approved Documents) asks for at least 0.75 at junctions; Germany's DIN 4108-2 uses 0.70. The calculation uses an inside surface resistance of 0.25 m²K/W, the value ISO 13788 uses for mould checks, to stand for corners and places where the air moves little.<span class="sym">$\theta_{\mathrm{si}}$ — coldest inside surface temperature (°C); $\theta_{\mathrm{i}}$ — indoor air temperature (°C); $\theta_{\mathrm{e}}$ — outdoor air temperature (°C)</span></span>
+<p>Whether the cold spot grows mould depends on the room's moisture too. The water vapour in the room air is the same near the cold stripe as anywhere else, but colder air can hold less, so the relative humidity right at the surface is higher than in the room:</p>
+$$ \phi_{\mathrm{s}} = \phi_{\mathrm{i}}\,\frac{e_{\mathrm{s}}(\theta_{\mathrm{i}})}{e_{\mathrm{s}}(\theta_{\mathrm{si}})} $$
+<span class="fx"><b>In words:</b> the room's humidity scaled up by how much less vapour the cold surface's air can hold. The saturation vapour pressure roughly doubles every 10 to 11 °C at room temperatures (the Magnus formula on <a href="../../08-damp-mould/dew-point-condensation/index.html">Dew point and condensation</a>), so a surface 5 °C colder than the room has about 1.4 times the room's relative humidity: 60 % in the room becomes about 83 % on the cold stripe. ISO 13788 takes 80 % at the surface as the mould limit; 100 % is the dew point, where water condenses.<span class="sym">$\phi_{\mathrm{s}}$ — relative humidity at the surface; $\phi_{\mathrm{i}}$ — relative humidity of the room air; $e_{\mathrm{s}}(\theta)$ — saturation vapour pressure at temperature $\theta$ (hPa)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Mould in a line</b> along the top of a window, along the wall–ceiling junction of an outside wall, in the corners of a room, or behind a wardrobe on an outside wall.</li>
+<li><b>Condensation and stained plaster</b> on window reveals and lintels on cold mornings; pattern staining (dark lines of dust on the cold studs or joists of a ceiling).</li>
+<li><b>Insulation that stops short:</b> loft insulation not pushed to the eaves, a strip of missing cavity-wall insulation, or internal insulation that ends at a floor or a partition wall.</li>
+<li><b>New insulation that makes it worse:</b> insulating a wall from the inside but not its window reveals moves the cold spot to the reveals; blocking trickle vents and sealing up a home without better ventilation raises the indoor humidity.</li>
+<li><b>Cold floors and skirting</b> where a concrete floor meets the outside wall.</li>
+</ul>
+<h2>Diagnose (owner level)</h2>
+<ol>
+<li><b>Find the cold spot:</b> on a cold morning, run your hand over the wall, or better, use an infrared thermometer or a thermal camera from the room side. Shiny surfaces such as foil and bare metal read wrong; matt paint and plaster read well.</li>
+<li><b>Measure three temperatures at about the same time:</b> the room air (away from the wall), the outdoor air (a shaded thermometer outside, or a local weather report), and the coldest point of the surface.</li>
+<li><b>Work out the temperature factor:</b> $f$ = (surface − outdoor) ÷ (room − outdoor). With 20 °C inside, 2 °C outside and 14 °C on the reveal: (14 − 2) ÷ (20 − 2) = 0.67, below the 0.75 benchmark. Repeat on a few days; the factor should come out similar.</li>
+<li><b>Measure the room humidity</b> with a hygrometer for a few days. Long spells above about 60 % make even a decent junction grow mould.</li>
+<li><b>Is it a bridge or something else?</b> A cold spot that is also damp to the touch after dry weather, or patchy and changing with rain, may be penetrating damp or a leak rather than a thermal bridge (see <a href="../../08-damp-mould/dew-point-condensation/index.html">Dew point and condensation</a>).</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>Most real fixes to a thermal bridge are building work. What you can do yourself is make the cold spot less likely to grow mould:</p>
+<ol>
+<li><b>Lower the indoor humidity:</b> use the kitchen and bathroom extractor fans, keep trickle vents open, dry laundry outdoors or in a vented dryer, and keep lids on pans.</li>
+<li><b>Heat more evenly:</b> a cold spot gets colder when a room is left unheated; low background heating in cold rooms helps more than short bursts.</li>
+<li><b>Let the air reach the cold surfaces:</b> move wardrobes and beds a few centimetres away from outside walls, and do not hang heavy curtains tight over cold reveals.</li>
+<li><b>Fill easy gaps in the loft:</b> push loft insulation right to the eaves, but keep the ventilation gap above it open (eaves vents); work from boards, not between the joists.</li>
+<li><b>Clean small mould patches</b> on the stripe after fixing the humidity, and watch whether they return.</li>
+<li><b>Test the result:</b> measure the surface and room temperatures again on a cold day, and keep the hygrometer in the room for a week.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Mould keeps coming back on the same line after you have brought the humidity down: an energy assessor or building surveyor with a thermal camera can find the bridge, and an installer can fix it.</li>
+<li>Insulating walls from the inside, reveals and floors, or filling cavities: done badly, these move the condensation into the wall, where it rots timber and corrodes steel. They need the right materials, vapour control and often building regulations approval.</li>
+<li>Replacing or altering lintels, floor slabs or balconies: structural work.</li>
+<li>Cavity wall insulation that has become wet, slumped or was never completed.</li>
+<li>Buildings that are listed or in a conservation area, and traditional solid walls that need to stay breathable.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> BRE IP1/06 (temperature factor at least 0.75 for dwellings) and BR 497 on psi-values; Approved Document L counts thermal bridges in new-dwelling energy calculations, and Approved Document C covers condensation and mould.</li>
+<li><b>Germany:</b> DIN 4108-2 sets a minimum temperature factor of 0.70 against mould.</li>
+<li><b>Europe and international:</b> ISO 13788 (surface humidity and condensation; 80 % mould criterion) and ISO 10211 (detailed thermal bridge calculations).</li>
+<li><b>USA:</b> energy codes (the IECC) handle bridging mainly through continuous insulation requirements and assembly U-factors; the US uses R-values in ft²·°F·h/Btu (multiply SI m²K/W by 5.678).</li>
+</ul>
+<p><b>About the model.</b> The lab solves steady two-dimensional heat conduction through a 0.6 m high slice of a filled cavity wall: 100 mm of masonry inside ($\lambda$ = 0.77 W/(m·K), the value used for brick), 100 mm of insulation (0.035) and 100 mm of brick outside (0.77), in 5 mm cells, with surface resistances of 0.25 m²K/W inside (ISO 13788, for mould checks) and 0.04 outside. A strip of the chosen height in the middle of the insulation is replaced by the bridge: softwood (0.13), missing insulation (an unventilated air gap, taken as 0.56, which gives the 0.18 m²K/W of a 100 mm unfilled cavity), brick or mortar (0.77), reinforced concrete (2.3), or a 5 mm steel plate (50) across the cavity whatever the strip height. The top and bottom of the slice are treated as insulated. Real lintels, slabs and corners are three-dimensional and need software such as ISO 10211 calculations; the lab shows the mechanism and the right order of magnitude.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Set the material to "no bridge": the inside surface is 18.5 °C at 20 °C inside and 0 °C outside, a temperature factor of 0.93.</li>
+<li>Choose reinforced concrete 100 mm high (the start): the coldest surface falls to about 14.4 °C, $f_{R\mathrm{si}}$ about 0.72, below 0.75, and at 60 % room humidity the stripe reaches about 85 %: mould risk. Lower the room humidity to 50 %: the stripe is at about 71 %.</li>
+<li>Change the outdoor temperature from 0 °C to −10 °C: the coldest surface drops to about 11.6 °C, but the temperature factor stays at 0.72.</li>
+<li>Choose the 5 mm steel plate: even that thin plate pulls the surface down to about 16.2 °C (f about 0.81); a timber strip 100 mm high costs less than a degree (17.8 °C).</li>
+</ul></div>
+<div class="refs">References: BRE Information Paper IP1/06, "Assessing the effects of thermal bridging at junctions and around openings" (temperature factor 0.75 for dwellings); BRE BR 497, "Conventions for calculating linear thermal transmittance and temperature factors"; ISO 13788, "Hygrothermal performance of building components and building elements: internal surface temperature to avoid critical surface humidity and interstitial condensation" (80 % surface humidity; inside surface resistance 0.25 m²K/W); ISO 10211, "Thermal bridges in building construction: heat flows and surface temperatures, detailed calculations"; ISO 6946 (outside surface resistance 0.04 m²K/W); ISO 10456 and CIBSE Guide A (design thermal conductivities: reinforced concrete 2.3, steel 50, softwood 0.13 W/(m·K)); B. Anderson, BR 443, "Conventions for U-value calculations" (BRE; brick 0.77, unfilled cavity 0.18 m²K/W); DIN 4108-2, "Thermal protection and energy economy in buildings: minimum requirements to thermal insulation" (0.70); O. A. Alduchov and R. E. Eskridge, "Improved Magnus form approximation of saturation vapor pressure", Journal of Applied Meteorology 35 (1996); HM Government, Approved Documents C and L.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- 2-D steady conduction through a wall slice (half height, symmetric about the bridge) -----------------
+const H = 0.005, NX = 60, NY = 60, RSI = 0.25, RSE = 0.04, LEAF = 0.77, INS = 0.035;
+const MAT = {
+  none: { name: "no bridge (insulation all the way)", k: INS },
+  timber: { name: "softwood timber (0.13)", k: 0.13 },
+  air: { name: "missing insulation: air gap (0.56)", k: 0.56 },
+  brick: { name: "brick or mortar (0.77)", k: 0.77 },
+  concrete: { name: "reinforced concrete (2.3)", k: 2.3 },
+  steel: { name: "steel plate, 5 mm (50)", k: 50 },
+};
+const cache = {};
+function kField(mat, wmm) {
+  const k = []; const m = MAT[mat];
+  for (let j = 0; j < NY; j++) { const row = []; const yc = (j + 0.5) * H;
+    for (let i = 0; i < NX; i++) { const xc = (i + 0.5) * H; let kk = xc < 0.1 || xc > 0.2 ? LEAF : INS;
+      if (xc > 0.1 && xc < 0.2) { if (mat === "steel") { if (j === 0) kk = 50 * 0.5; } else if (mat !== "none" && yc < wmm / 2000) kk = m.k; }
+      row.push(kk); }
+    k.push(row); }
+  return k;
+}
+function solveField(mat, wmm) {      // normalised temperatures: 1 = indoor air, 0 = outdoor air
+  const key = mat + ":" + (mat === "steel" || mat === "none" ? 0 : wmm); if (cache[key]) return cache[key];
+  const k = kField(mat, wmm), hf = (a, b) => 2 * a * b / (a + b);
+  const gin = k.map((r) => 1 * H / (RSI + H / 2 / r[0])), gout = k.map((r) => H / (RSE + H / 2 / r[NX - 1]));
+  let T = (cache.last && cache.last.T) ? cache.last.T.map((r) => r.slice()) : L.range(NY).map(() => L.range(NX).map((i) => 1 - (i + 0.5) / NX));
+  const om = 1.9; let it = 0;
+  for (; it < 6000; it++) { let md = 0;
+    for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) {
+      let num = 0, den = 0, g;
+      if (i === 0) { g = gin[j]; num += g * 1; den += g; } else { g = hf(k[j][i], k[j][i - 1]); num += g * T[j][i - 1]; den += g; }
+      if (i === NX - 1) { g = gout[j]; den += g; } else { g = hf(k[j][i], k[j][i + 1]); num += g * T[j][i + 1]; den += g; }
+      if (j > 0) { g = hf(k[j][i], k[j - 1][i]); num += g * T[j - 1][i]; den += g; }
+      if (j < NY - 1) { g = hf(k[j][i], k[j + 1][i]); num += g * T[j + 1][i]; den += g; }
+      const d = num / den - T[j][i]; T[j][i] += om * d; if (Math.abs(d) > md) md = Math.abs(d);
+    }
+    if (md < 2e-7) break; }
+  // inside surface factor per row, heat flow
+  const fs = [], qin = []; let Q = 0;
+  for (let j = 0; j < NY; j++) { const q = (1 - T[j][0]) / (RSI + H / 2 / k[j][0]); qin.push(q); fs.push(1 - q * RSI); Q += q * H; }
+  const U1 = 1 / (RSI + 0.1 / LEAF + 0.1 / INS + 0.1 / LEAF + RSE);
+  const res = { T, fs, fmin: Math.min(...fs), psi: 2 * (Q - U1 * NY * H), it };
+  cache[key] = res; cache.last = res; return res;
+}
+const es = (t) => 6.1094 * Math.exp(17.625 * t / (t + 243.04));
+const tAt = (e) => { const g = Math.log(e / 6.1094); return 243.04 * g / (17.625 - g); };
+// ---- controls -------------------------------------------------------------------------------------------
+const ui = L.controls("#ctl", {
+  mat: { type: "select", label: "what bridges the insulation", options: Object.fromEntries(Object.entries(MAT).map(([k, m]) => [k, m.name])), value: "concrete" },
+  w: { label: "height of the bridge (strip across the insulation)", min: 10, max: 200, step: 10, value: 100, fmt: (v) => v + " mm" },
+  ti: { label: "indoor air", min: 16, max: 24, step: 0.5, value: 20, fmt: (v) => v.toFixed(1) + " °C" },
+  te: { label: "outdoor air", min: -15, max: 10, step: 1, value: 0, fmt: (v) => v + " °C" },
+  rh: { label: "indoor relative humidity", min: 30, max: 80, step: 1, value: 60, fmt: (v) => v + " %" },
+}, () => draw());
+// ---- drawing ----------------------------------------------------------------------------------------------
+const P1 = new L.Plot("#c", { height: 290, xlim: [-70, 370], ylim: [-300, 300], pad: { l: 8, b: 30, r: 8, t: 8 } });
+const P2 = new L.Plot("#c2", { height: 220, xlim: [-300, 300], ylim: [8, 22], pad: { l: 50, b: 40, r: 12, t: 10 } });
+function draw() {
+  const v = ui.v, S = solveField(v.mat, v.w), ti = v.ti, te = v.te, dT = ti - te, temp = (f) => te + f * dT;
+  const e = v.rh / 100 * es(ti), td = tAt(e), t80 = tAt(e / 0.8), tmin = temp(S.fmin), rhs = Math.min(100, 100 * e / es(tmin));
+  // full-height matrix, row 0 at the top (y = +300 mm)
+  const M = []; for (let r = 0; r < 2 * NY; r++) { const j = r < NY ? NY - 1 - r : r - NY; M.push(S.T[j]); }
+  P1.clear();
+  P1.matrix(M, (f) => L.div(2 * f - 1), [0, -300, 300, 300]);
+  const ink2 = L.col("ink2");
+  [0, 100, 200, 300].forEach((x) => P1.vline(x, { color: ink2, width: x === 0 || x === 300 ? 2 : 1, alpha: 0.8 }));
+  if (v.mat !== "none") { const hh = v.mat === "steel" ? 2.5 : v.w / 2; P1.rect(100, -hh, 200, hh, { fill: L.col("ink"), alpha: 0.08, stroke: L.col("ink"), width: 1.5 }); }
+  P1.contour((x, y) => { const i = Math.floor(x / 5), j = Math.floor(Math.abs(y) / 5); if (i < 0 || i >= NX || j >= NY) return NaN; return temp(S.T[j][i]); }, L.range(-14, 24).filter((t) => t % 2 === 0), { step: 5, color: L.col("ink"), width: 0.7 });
+  P1.text("room", -35, 40, { size: 12, weight: "bold", color: L.col("ink") }); P1.text(ti.toFixed(1) + " °C", -35, 10, { size: 11, color: L.col("ink") }); P1.text(v.rh + " % RH", -35, -18, { size: 10.5, color: L.col("ink2") });
+  P1.text("outside", 335, 40, { size: 12, weight: "bold", color: L.col("ink") }); P1.text(te + " °C", 335, 10, { size: 11, color: L.col("ink") });
+  P1.text("masonry", 50, 285, { size: 10.5, color: L.col("ink"), baseline: "top" }); P1.text("insulation", 150, 285, { size: 10.5, color: L.col("ink"), baseline: "top" }); P1.text("brick", 250, 285, { size: 10.5, color: L.col("ink"), baseline: "top" });
+  const jmin = S.fs.indexOf(S.fmin), ymin = (jmin + 0.5) * 5;
+  P1.dot(0, ymin, { r: 5, color: L.col(rhs >= 80 ? "s8" : "s3") }); P1.text(tmin.toFixed(1) + " °C", 6, ymin + 14, { size: 11, weight: "bold", align: "left", color: L.col(rhs >= 80 ? "s8" : "ink") });
+  P1.text("thin lines: every 2 °C", 150, -290, { size: 10.5, color: L.col("ink2"), baseline: "bottom" });
+  // surface temperature along the height
+  P2.setLimits([-300, 300], [Math.min(8, Math.floor(td) - 1, Math.floor(tmin) - 1), Math.max(22, Math.ceil(ti) + 1)]);
+  P2.clear().axes({ xlabel: "height on the inside surface, centre of the bridge at 0 (mm)", ylabel: "°C", grid: true });
+  const ys = [], ts = []; for (let r = 0; r < 2 * NY; r++) { const j = r < NY ? NY - 1 - r : r - NY; ys.push(r < NY ? (j + 0.5) * 5 : -(j + 0.5) * 5); ts.push(temp(S.fs[j])); }
+  P2.hline(temp(0.75), { color: L.col("ink2"), dash: [5, 4] }); P2.text("f = 0.75", 295, temp(0.75), { size: 10.5, align: "right", dy: -7, color: L.col("ink2") });
+  P2.hline(t80, { color: L.col("s4"), dash: [4, 3], width: 1.5 }); P2.text("80 % at the surface: mould", -295, t80, { size: 10.5, align: "left", dy: 12, color: L.col("s4") });
+  P2.hline(td, { color: L.col("s8"), dash: [2, 3], width: 1.5 }); P2.text("dew point", -295, td, { size: 10.5, align: "left", dy: -7, color: L.col("s8") });
+  P2.line(ys, ts, { color: L.col("s1"), width: 2.6 });
+  L.readout("#ro", {
+    "coldest surface": tmin.toFixed(1) + " °C",
+    "temperature factor": "f = " + S.fmin.toFixed(2) + (S.fmin >= 0.75 ? " (passes 0.75)" : " (below 0.75)"),
+    "surface humidity there": rhs.toFixed(0) + " %" + (rhs >= 100 ? ": condensation" : rhs >= 80 ? ": mould risk" : ""),
+    "dew point of the room air": td.toFixed(1) + " °C",
+    "extra heat loss ψ": S.psi.toFixed(3) + " W/(m·K)",
+  });
+}
+P1.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "cold", color: L.rgbStr(L.div(-1)), kind: "box" }, { label: "warm", color: L.rgbStr(L.div(1)), kind: "box" }, { label: "the bridge", color: L.col("ink"), kind: "line" }, { label: "coldest inside point", color: L.col("s3"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "inside surface temperature", color: L.col("s1"), kind: "line" }, { label: "80 % surface humidity", color: L.col("s4"), kind: "dash" }, { label: "dew point", color: L.col("s8"), kind: "dash" }, { label: "f = 0.75", color: L.col("ink2"), kind: "dash" }]);
+function init() {}
+
+// ---- mechanism flow: a 100 mm concrete strip through the insulation, 20 °C in, 0 °C out, 60 % RH ----------
+(() => {
+  const none = solveField("none", 0), conc = solveField("concrete", 100), ti = 20, te = 0, e = 0.6 * es(20), t80 = tAt(e / 0.8), td = tAt(e);
+  const tMin = te + conc.fmin * 20, rhs = 100 * e / es(tMin);
+  const sec = (g, S, o = {}) => {
+    const x0 = g.W * 0.2, w = g.W * 0.4, y0 = g.H * 0.08, h = g.H * 0.78, ctx = g.ctx, cw = w / NX, ch = h / (2 * NY);
+    for (let r = 0; r < 2 * NY; r++) { const j = r < NY ? NY - 1 - r : r - NY; for (let i = 0; i < NX; i++) { const f = o.flat ? 1 - (i + 0.5) / NX : S.T[j][i]; ctx.fillStyle = L.rgbStr(L.div(2 * f - 1)); ctx.fillRect(x0 + i * cw, y0 + r * ch, cw + 0.6, ch + 0.6); } }
+    [0, 1, 2, 3].forEach((k) => g.line([[x0 + k * w / 3, y0], [x0 + k * w / 3, y0 + h]], { color: "ink2", lw: k % 3 ? 1 : 2 }));
+    if (o.bridge) { const bh = h * 100 / 600; g.box(x0 + w / 3, y0 + h / 2 - bh / 2, w / 3, bh, { stroke: g.c("ink"), fill: g.a("ink", 0.06) }); g.text(x0 + w / 2, y0 + h / 2 + bh / 2 + 12, "concrete", { size: 11, bold: true }); }
+    g.text(x0 + w / 6, y0 + 12, "masonry", { size: 10.5 }); g.text(x0 + w / 2, y0 + 12, "insulation", { size: 10.5 }); g.text(x0 + 5 * w / 6, y0 + 12, "brick", { size: 10.5 });
+    g.text(x0, y0 + h + 14, "room 20 °C", { size: 11, align: "left", bold: true }); g.text(x0 + w + 6, y0 + h + 14, "outside 0 °C", { size: 11, align: "right" });
+    return { x0, w, y0, h };
+  };
+  const side = (g, items) => items.forEach((s, k) => g.chip(g.W * 0.8, g.H * (0.2 + 0.15 * k), s[0], { tone: s[1] }));
+  const steps = [
+    { how: 0, title: "Heat crosses the wall", dur: 4, text: "With insulation all the way, the temperature drops mostly across the 100 mm of insulation; the inside surface stays at 18.5 °C, a temperature factor of 0.93.",
+      draw(g, p) { const b = sec(g, none); for (let k = 0; k < 4; k++) { const y = b.y0 + b.h * (0.2 + 0.2 * k); g.arrow(b.x0 + 4, y, b.x0 + b.w - 4, y, { p: g.seg(p, 0.1 * k, 0.5 + 0.1 * k), color: "s2", lw: 2 }); } side(g, [["surface 18.5 °C", "s3"], ["f = 0.93", "s3"]]); } },
+    { how: 1, title: "A concrete strip bridges it", dur: 4.5, text: "A 100 mm high strip of reinforced concrete (conductivity 2.3 against 0.035 for the insulation, about 65 times more) crosses the insulation. Heat crowds into it.",
+      draw(g, p) { const b = sec(g, conc, { bridge: true }); const yc = b.y0 + b.h / 2; for (let k = 0; k < 5; k++) { const y0 = b.y0 + b.h * (0.12 + 0.19 * k); g.arrow(b.x0 + 4, y0, b.x0 + b.w * 0.33, g.lerp(y0, yc, 0.6), { p: g.seg(p, 0, 0.6), color: "s2", lw: 2 }); } g.arrow(b.x0 + b.w * 0.33, yc, b.x0 + b.w * 0.66, yc, { p: g.seg(p, 0.4, 0.9), color: "s8", lw: 4 }); side(g, [["concrete 2.3", "s8"], ["insulation 0.035", "s1"]]); } },
+    { how: 2, title: "A cold stripe inside", dur: 4.5, text: `The inside surface in front of the strip falls to ${tMin.toFixed(1)} °C while the wall a little further away stays near 18.5 °C: the stripe follows the hidden concrete.`,
+      draw(g, p) { const b = sec(g, conc, { bridge: true }); const n = 2 * NY; const pts = []; for (let r = 0; r < n; r++) { const j = r < NY ? NY - 1 - r : r - NY; pts.push([b.x0 - 8 - (1 - conc.fs[j]) * g.W * 0.4 * g.seg(p, 0, 0.7), b.y0 + (r + 0.5) * b.h / n]); } g.line(pts, { color: "s1", lw: 2.5 }); g.chip(b.x0 - 50, b.y0 + b.h / 2 + 34, tMin.toFixed(1) + " °C", { tone: "s1", alpha: g.seg(p, 0.5, 0.9) }); side(g, [["coldest " + tMin.toFixed(1) + " °C", "s1"], ["rest about 18.5 °C", "s3"]]); } },
+    { how: 3, title: "Humidity climbs on the stripe", dur: 4.5, text: `At 60 % in the room the dew point is ${td.toFixed(1)} °C and the surface reaches 80 % humidity at ${t80.toFixed(1)} °C. The stripe at ${tMin.toFixed(1)} °C sits at about ${rhs.toFixed(0)} %: no water drops, but mould can grow.`,
+      draw(g, p) { const x0 = g.W * 0.1, x1 = g.W * 0.62, y0 = g.H * 0.12, y1 = g.H * 0.85, Y = (t) => y1 - (y1 - y0) * (t - 8) / 13;
+        [[20, "room 20 °C", "ink2"], [t80, "80 %: " + t80.toFixed(1) + " °C", "s4"], [td, "dew point " + td.toFixed(1) + " °C", "s8"]].forEach(([t, s, c]) => { g.line([[x0, Y(t)], [x1, Y(t)]], { color: c, lw: 1.2, dash: [4, 4] }); g.text(x1 + 4, Y(t), s, { size: 10.5, align: "left", color: c }); });
+        const n = 2 * NY, pts = []; for (let r = 0; r < n; r++) { const j = r < NY ? NY - 1 - r : r - NY; pts.push([x0 + (x1 - x0) * r / (n - 1), Y(g.lerp(18.5, te + conc.fs[j] * 20, g.seg(p, 0, 0.6)))]); } g.line(pts, { color: "s1", lw: 2.5 });
+        side(g, [["surface " + rhs.toFixed(0) + " % RH", rhs >= 80 ? "s8" : "s3"], ["mould risk", "s8"]].slice(0, p > 0.6 ? 2 : 1)); } },
+    { how: 4, title: "The temperature factor test", dur: 4.5, text: `$f_{R\\mathrm{si}} = (${tMin.toFixed(1)} - 0)/(20 - 0) = ${conc.fmin.toFixed(2)}$: below the 0.75 benchmark. At −10 °C outside the surface would be ${(-10 + conc.fmin * 30).toFixed(1)} °C, the same factor.`,
+      draw(g, p) { const b = sec(g, conc, { bridge: true }); side(g, [["f = " + conc.fmin.toFixed(2), "s8"], ["needs 0.75", "ink2"], ["fails", "s8"]].slice(0, 1 + Math.floor(p * 2.99))); } },
+  ];
+  L.flow({ title: "Watch heat take the shortcut", steps, height: (w) => Math.max(280, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

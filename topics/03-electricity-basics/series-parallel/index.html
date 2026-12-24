@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Series and parallel circuits</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="series-parallel" data-noterms="joint">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Experiment with a battery and small 1.5 V bulbs, never with the mains.</b> Two lampholders wired up on a kitchen table have bare live ends.</li>
+<li><b>An empty lampholder in a string of lights is live.</b> Unplug the string before you change a bulb, also when all of it is dark: in a series string the full mains voltage waits at the gap.</li>
+<li>Unplug fairy lights before you look for the fault. Throw away strings with cracked holders or worn wire. Never bridge a missing bulb with foil or wire.</li>
+<li>Every appliance you add on a circuit adds its current to the same cable. Do not hang heaters on one extension lead (<a href="../../03-electricity-basics/power-energy/index.html">Power and energy</a>).</li>
+<li>New sockets, new circuits and work on fixed wiring: call an electrician. For the small jobs that are allowed where you live, first <a href="../../01-safety-first/isolating-power/index.html">isolate</a> and <a href="../../01-safety-first/proving-dead/index.html">prove dead</a>.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a mountain stream with water wheels. You can put the wheels one below the other, so that all of the water drives the first, then the second, then the third. They have to <b>share the height</b> of the hill, and if one channel is blocked, nothing moves. That is <b>series</b>. Or you can lead the water to the edge of a cliff and let every wheel have its own fall over the full height. Each wheel gets the <b>whole height</b>, whatever the others do, and the stream above must carry the water for all of them together. That is <b>parallel</b>, and that is your house.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>Series:</b> there is only one path, so the same current goes through every lamp. The supply voltage is divided between them.</li>
+    <li>Take out one lamp in the string and the path is broken. All go dark, and the full voltage stands across the gap.</li>
+    <li><b>Parallel:</b> each lamp sits directly between line and neutral. Each gets the full voltage and works as if it were alone.</li>
+    <li>Take out one lamp and the others do not notice.</li>
+    <li>The price: the branch currents <b>add up</b> in the cable that feeds them all. The breaker watches this sum.</li>
+  </ol>
+</div>
+<h2>The two rules</h2>
+$$ \text{series:}\quad I = \frac{V}{R_1 + R_2 + \dots} \qquad\qquad \text{parallel:}\quad I = I_1 + I_2 + \dots = \frac{P_1 + P_2 + \dots}{V} $$
+<span class="fx"><b>In words:</b> in series the <a href="../../03-electricity-basics/ohms-law/index.html">resistances</a> stand in each other's way, so each lamp you add makes the current smaller. In parallel every appliance opens one more way for the current, so each one makes the total bigger. For a home the second form is the useful one: add up the watts, divide by the volts, and you have the amps in the cable.<span class="sym">$I$ — current from the supply (A); $V$ — supply voltage (V); $R_1, R_2$ — resistance of each lamp (Ω); $I_1, I_2$ — current in each branch (A); $P_1, P_2$ — power of each appliance (W)</span></span>
+<p>Kettle 2,800 W, toaster 900 W and dishwasher 2,000 W on one 230 V circuit: 5,700 W, so 24.8 A. Each of them is harmless alone. A 32 A circuit carries the three together, a 16 A one does not.</p>
+<h2>Why homes are wired in parallel</h2>
+<ul>
+<li><b>Every appliance gets the voltage on its label</b>, whatever else is running.</li>
+<li><b>Each can be switched on its own.</b> In series, switching off the radio would switch off the fridge.</li>
+<li><b>One failure stays one failure.</b></li>
+</ul>
+<p>Arc lamps in the streets of the 1880s did run in series, dozens in a row on thousands of volts, and needed a clever bypass in every lamp. For homes Edison chose parallel, and so has everyone since.</p>
+<p>Still, there is some series in every house. The <b>switch</b> sits in series with its lamp and the <b>breaker</b> in series with everything on its circuit. That is the point of them: open one gap, and the current stops for all that comes after. The cable itself is in series too, which is why lamps dim when a heater starts (<a href="../../03-electricity-basics/voltage-drop/index.html">Voltage drop</a>).</p>
+<h2>Fairy lights: both at once</h2>
+<p>Old mini lights are the best known series circuit. In the US, 50 bulbs of about 2.5 V share 120 V. If one filament burns out, the whole string should go dark. To avoid that, each bulb hides a <b>shunt</b>, a thin insulated wire below the filament. When the filament breaks, the full voltage appears at that one bulb, punches through the insulation of the shunt, and the string lights again. The other bulbs now share the voltage of the lost one and burn a little brighter and hotter. Replace dead bulbs soon: each one makes it harder for the rest. Longer strings join several such groups in parallel, which is why sometimes only one section is dark.</p>
+<div class="callout"><b>A surprise in series</b>Put a 25 W and a 100 W bulb in series, and the <b>25 W</b> bulb shines while the 100 W bulb stays almost dark. "100 W" is only true at the full voltage. In series both carry the same current, and the small bulb, with its higher resistance, takes most of the voltage.</div>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A loose terminal</b> is an unwanted resistance in series. It takes its share of the voltage and turns it into heat at one tiny spot (<a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket</a>).</li>
+<li><b>Everything after one point is dead.</b> Sockets hang in parallel on the same cable, passed on from one to the next. If the wire breaks at the third, all those behind it lose their supply.</li>
+<li><b>Too many branches.</b> No single appliance is at fault, but the sum is. The breaker trips, or an unfused extension lead gets hot.</li>
+<li><b>A broken neutral</b> can put two groups of appliances in series across a higher voltage: <a href="../../03-electricity-basics/ac-mains/index.html">AC mains around the world</a>.</li>
+</ul>
+<h2>Diagnose from the pattern</h2>
+<ol>
+<li><b>One lamp dark, the others fine:</b> the lamp, its switch or its own wire. Try another lamp first.</li>
+<li><b>One section of a light string dark:</b> a bulb or a contact inside that section. Unplug, press each bulb home, then swap them one by one with a good one.</li>
+<li><b>Several sockets in a row dead, breaker on:</b> a break in the common cable, often at the last socket that works. That one is for the electrician.</li>
+<li><b>The breaker trips when the third appliance starts:</b> add up the watts. See <a href="../../04-electrical-repairs/tripping-breaker/index.html">Diagnosing a tripping breaker</a>.</li>
+</ol>
+<h2>Fix it: a circuit with too much on it (owner level)</h2>
+<ol>
+<li>Write down the watts of everything that runs at the same time, from the rating plates.</li>
+<li>Add them up and divide by your voltage. Compare with the number on the breaker. In North America, count only 80 % of it for loads that run for three hours or more.</li>
+<li>Move one heavy appliance to a socket on another circuit. To find out which sockets belong together, switch one breaker off and see what goes dead.</li>
+<li><b>Test:</b> run everything for half an hour. The breaker holds, and plugs and sockets stay cool.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Part of a circuit is dead although the breaker is on.</li>
+<li>A socket, plug or switch is warm, brown or crackling: switch that circuit off first.</li>
+<li>Lights in different rooms change brightness together with large appliances, or in opposite directions.</li>
+<li>You simply need more power in one place. The answer is a new circuit, not a bigger breaker (<a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>North America, 120 V:</b> the same watts need twice the amps, so branches add up faster. A 15 A circuit is full with one 1,500 W heater and little else.</li>
+<li><b>UK:</b> a <a href="../../03-electricity-basics/ring-radial-circuits/index.html">ring</a> feeds its sockets in parallel too, only from both ends, and allows 32 A.</li>
+<li><b>Continental Europe, Australia:</b> usually 16 or 20 A at 230 V for a socket circuit.</li>
+</ul>
+<p><b>About the model.</b> Heaters keep a fixed resistance. Filament lamps do not: a filament that glows less is cooler and has less resistance. The lab uses the lamp makers' rule that the current follows the voltage to the power 0.55 and the light to the power 3.4. It is only a rough guide far below the rated voltage. The supply is ideal and the cable has no resistance. LED lamps have electronics inside and must not be put in series at all, so they are left out.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Four 60 W lamps in parallel on 230 V: each has 230 V and 0.26 A, the cable carries 1.04 A. Switch to series: each gets 57.5 V, the current falls to 0.12 A, and each gives less than 1 % of its light.</li>
+<li>Click on a lamp to unscrew it. In parallel three stay lit and the cable carries 0.78 A. In series all go dark, and 230 V stand across the empty holder.</li>
+<li>Choose "one 25 W, the rest 100 W" with two lamps in series: the 25 W lamp takes 213 V and gives 77 % of its light. The 100 W lamp gets 17 V and stays dark.</li>
+<li>Choose 2 kW heaters in parallel. One draws 8.7 A, two 17.4 A, four 34.8 A. A 16 A breaker is already overloaded by the second.</li>
+</ul></div>
+<div class="refs">References: D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter on circuits (series and parallel resistances); Wikipedia, "Lamp rerating" (current, light and voltage of filament lamps); Wikipedia, "Holiday lighting technology" (miniature lights, shunts); US Consumer Product Safety Commission, guidance on seasonal and decorative lighting (UL 588); OSHA 3075, "Controlling Electrical Hazards"; NFPA 70, National Electrical Code, Article 210 (continuous loads, 80 %).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+  <p id="why" style="margin:.6em 0 0"></p>
+</aside>
+</div>
+<script>
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "wiring", options: { par: "parallel (like a house)", ser: "series (one after the other)" }, value: "par" },
+  kind: { type: "select", label: "what is connected", options: { l60: "60 W filament lamps", mix: "one 25 W lamp, the rest 100 W", h2: "2 kW heaters" }, value: "l60" },
+  n: { label: "how many", min: 1, max: 6, step: 1, value: 4 },
+  home: { type: "select", label: "made for", options: { 230: "230 V", 120: "120 V" }, value: "230" },
+  V: { label: "supply voltage", min: 0, max: 260, step: 5, value: 230, fmt: (v) => v + " V" },
+  btns: { type: "buttons", items: [{ label: "Take one out", id: "out", primary: true, onClick: () => { toggle(Math.min(1, ui.v.n - 1)); } }, { label: "All back in", onClick: () => { init(); draw(); } }] },
+}, (k) => { if (k === "home") ui.set("V", +ui.v.home, false); if (k !== "V") out = {}; draw(); });
+let out = {};                                                          // index -> true: removed
+function init() { out = {}; }
+function toggle(i) { if (out[i]) delete out[i]; else out[i] = true; draw(); }
+const loads = () => L.range(ui.v.n).map((i) => { const P = ui.v.kind === "l60" ? 60 : ui.v.kind === "h2" ? 2000 : i === 0 ? 25 : 100; return { P, lamp: ui.v.kind !== "h2", I0: P / +ui.v.home, V0: +ui.v.home }; });
+const iOf = (d, v) => (d.lamp ? d.I0 * Math.pow(v / d.V0, 0.55) : d.I0 * v / d.V0);          // current at a voltage
+const vOf = (d, i) => (d.lamp ? d.V0 * Math.pow(i / d.I0, 1 / 0.55) : d.V0 * i / d.I0);       // voltage at a current
+function solve() {
+  const ds = loads(), V = ui.v.V, off = ds.map((_, i) => !!out[i]);
+  if (ui.v.mode === "par") { ds.forEach((d, i) => { d.v = off[i] ? 0 : V; d.i = off[i] ? 0 : iOf(d, V); d.gap = off[i] ? V : 0; }); }
+  else if (off.some(Boolean)) { const gaps = off.filter(Boolean).length; ds.forEach((d, i) => { d.v = 0; d.i = 0; d.gap = off[i] && gaps === 1 ? V : off[i] ? NaN : 0; }); }
+  else { let lo = 0, hi = 60; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (ds.reduce((s, d) => s + vOf(d, m), 0) > V) hi = m; else lo = m; } ds.forEach((d) => { d.i = lo; d.v = vOf(d, lo); d.gap = 0; }); }
+  ds.forEach((d) => { d.p = d.v * d.i; d.light = d.lamp ? Math.pow(d.v / d.V0, 3.4) : d.p / d.P; });
+  return { ds, V, I: ui.v.mode === "par" ? ds.reduce((s, d) => s + d.i, 0) : Math.max(...ds.map((d) => d.i)), off };
+}
+// ---- one lamp or heater, glowing by b (0..1+) ----
+function lampAt(g, x, y, r, b, isLamp, gone) {
+  const c = g.ctx, q = Math.pow(L.clamp(b, 0, 1.3), 0.45);
+  if (gone) { g.ring(x, y, r, { tone: "ink2", lw: 1.8, dash: [4, 4] }); return; }
+  if (isLamp) {
+    if (q > 0.05) { const gr = c.createRadialGradient(x, y, r * 0.4, x, y, r * 2.1); gr.addColorStop(0, L.rgba(L.col("s4"), 0.55 * Math.min(1, q))); gr.addColorStop(1, L.rgba(L.col("s4"), 0)); c.fillStyle = gr; c.beginPath(); c.arc(x, y, r * 2.1, 0, 7); c.fill(); }
+    g.dot(x, y, r, { fill: "surface" }); g.dot(x, y, r, { tone: "s4", alpha: Math.min(1, q) }); g.ring(x, y, r, { tone: "ink", lw: 1.8 });
+    const k = r * 0.7; g.line([[x - k, y - k], [x + k, y + k]], { color: "ink", lw: 1.6 }); g.line([[x - k, y + k], [x + k, y - k]], { color: "ink", lw: 1.6 });
+  } else { g.box(x - r, y - r * 0.7, 2 * r, 1.4 * r, { fill: "surface", stroke: "ink", r: 3 }); c.save(); c.globalAlpha = 0.85 * Math.min(1, q); c.fillStyle = L.col("s8"); c.fillRect(x - r + 2, y - r * 0.7 + 2, 2 * r - 4, 1.4 * r - 4); c.restore(); }
+}
+const wire = (g, pts, i, max) => { const on = i > 1e-4; g.line(pts, { color: on ? "s2" : "axis", lw: on ? 1.8 + 8 * Math.min(1, i / max) : 1.8 }); };
+let pos = [];
+function circuit(g, W, H, S, t, opt = {}) {                            // draws the whole circuit; returns lamp positions
+  const n = S.ds.length, top = opt.top || 52, bot = H - 46, sx = 44, mid = (top + bot) / 2, r = Math.min(19, (W - 120) / n / 3.2), max = opt.max || Math.max(S.I, 1e-6), P0 = [], fmt = (a) => (a < 0.1 && a > 0 ? a.toFixed(3) : a < 10 ? a.toFixed(2) : a.toFixed(1));
+  const move = (pts, i) => { if (i <= 1e-4 || t == null) return; const len = pts.reduce((s, p, k) => (k ? s + Math.hypot(p[0] - pts[k - 1][0], p[1] - pts[k - 1][1]) : 0), 0), m = Math.max(1, Math.round(len / 46)); for (let k = 0; k < m; k++) { const [x, y] = g.along(pts, (k / m + t * 34 * (0.35 + Math.min(1, i / max)) / len) % 1); g.dot(x, y, 3, { fill: "surface", stroke: "s2" }); } };
+  if (ui0(opt) === "ser") {
+    const xs = L.range(n).map((k) => 96 + (W - 130) * (k + 0.5) / n), loop = [[sx, mid], [sx, top], [W - 20, top], [W - 20, bot], [sx, bot], [sx, mid]];
+    wire(g, loop, S.I, max * 1.6); move(loop, S.I);
+    xs.forEach((x, k) => { const d = S.ds[k]; if (S.off[k]) { g.box(x - r - 3, top - 7, 2 * r + 6, 14, { fill: "surface", stroke: "surface", r: 0 }); } lampAt(g, x, top, r, d.light, d.lamp, S.off[k]); P0.push([x, top, r]); });
+    xs.forEach((x, k) => { const d = S.ds[k]; const s = S.off[k] ? (isNaN(d.gap) ? "gap" : "gap " + d.gap.toFixed(0) + " V") : d.v.toFixed(d.v < 10 && d.v > 0 ? 1 : 0) + " V"; g.text(x, top + r + 14, s, { size: 12, bold: true, color: S.off[k] ? "s8" : "s1" }); g.text(x, top + r + 30, d.P >= 1000 ? d.P / 1000 + " kW" : d.P + " W", { size: 11, color: "ink2" }); });
+    g.text(W / 2 + 20, bot + 18, S.I > 0 ? "the same current everywhere: " + fmt(S.I) + " A" : "no current anywhere", { size: 12.5, bold: true, color: "s2" });
+  } else {
+    const xs = L.range(n).map((k) => 110 + (W - 140) * (k + 0.5) / n), cum = []; let q = 0; for (let k = n - 1; k >= 0; k--) { q += S.ds[k].i; cum[k] = q; }
+    [top, bot].forEach((y) => { wire(g, [[sx, mid], [sx, y], [xs[0], y]], S.I, max * 1.2); for (let k = 1; k < n; k++) wire(g, [[xs[k - 1], y], [xs[k], y]], cum[k], max * 1.2); });
+    xs.forEach((x, k) => { const d = S.ds[k]; wire(g, [[x, top], [x, S.off[k] ? mid - r : bot]], d.i, max * 1.2); if (S.off[k]) wire(g, [[x, mid + r], [x, bot]], 0, 1); });
+    move([[sx, mid], [sx, top], [xs[0], top]], S.I); move([[xs[0], bot], [sx, bot], [sx, mid]], S.I);
+    xs.forEach((x, k) => { const d = S.ds[k]; if (k) move([[xs[k - 1], top], [x, top]], cum[k]); move([[x, top], [x, mid - r]], d.i); move([[x, mid + r], [x, bot]], d.i); lampAt(g, x, mid, r, d.light, d.lamp, S.off[k]); P0.push([x, mid, r]);
+      g.text(x + r + 4, mid - 7, S.off[k] ? "out" : fmt(d.i) + " A", { size: 11.5, bold: true, align: "left", color: S.off[k] ? "ink2" : "s2", max: 52 }); g.text(x + r + 4, mid + 8, d.P >= 1000 ? d.P / 1000 + " kW" : d.P + " W", { size: 11, align: "left", color: "ink2" }); });
+    g.text(sx + 12, top - 16, "cable: " + fmt(S.I) + " A", { size: 12.5, bold: true, align: "left", color: "s2" }); g.text(W / 2 + 40, bot + 18, "each one has the full " + S.V.toFixed(0) + " V", { size: 12.5, bold: true, color: "s1" });
+  }
+  g.dot(sx, mid, 24, { fill: "surface", stroke: "ink" }); g.text(sx, mid - 5, S.V.toFixed(0), { size: 13, bold: true }); g.text(sx, mid + 9, "volts", { size: 10.5, color: "ink2" });
+  return P0;
+}
+const ui0 = (opt) => opt.mode || ui.v.mode;
+
+const P = new L.Plot("#c", { height: 270, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } }), K = L.flow.kit(P.ctx);
+const Q = new L.Plot("#c2", { height: 210, xlim: [0.4, 6.6], ylim: [0, 1], pad: { l: 52, b: 40, r: 12, t: 14 } });
+let clock = 0;
+function sumFor(mode, n) { const k = ui.v.n, m = ui.v.mode, o = out; ui.v.n = n; ui.v.mode = mode; out = {}; const I = solve().I; ui.v.n = k; ui.v.mode = m; out = o; return I; }
+function drawTop(S) { P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; pos = circuit(K, P.W, P.H, S, clock); }
+function draw() {
+  const S = solve(); drawTop(S);
+  const ns = [1, 2, 3, 4, 5, 6], par = ns.map((k) => sumFor("par", k)), ser = ns.map((k) => sumFor("ser", k)), top = Math.max(...par, 0.01) * 1.15, heavy = ui.v.kind === "h2", br = ui.v.home === "230" ? 16 : 15;
+  Q.setLimits([0.4, 6.6], [0, top]);
+  Q.clear().axes({ xlabel: "how many are connected", ylabel: "current in the cable (A)", xticks: ns });
+  Q.line(ns, par, { color: L.col("s2"), width: 2.5 }); Q.points(ns.map((k, i) => [k, par[i]]), { r: 5, color: L.col("s2") });
+  Q.line(ns, ser, { color: L.col("s1"), width: 2.5 }); Q.points(ns.map((k, i) => [k, ser[i]]), { r: 5, color: L.col("s1") });
+  if (heavy) { Q.hline(br, { color: L.col("s8"), dash: [6, 4], width: 2 }); Q.text(br + " A breaker", 0.5, br, { size: 12, dy: -9, color: L.col("s8"), weight: 700 }); }
+  Q.text("parallel", 6.5, par[5], { size: 12, align: "right", dy: -13, color: L.col("s2"), weight: 700 }); Q.text("series", 6.5, ser[5], { size: 12, align: "right", dy: -13, color: L.col("s1"), weight: 700 });
+  Q.marker(ui.v.n, S.I, { r: 9 });
+  const inn = S.ds.filter((_, i) => !S.off[i]), p = S.ds.reduce((s, d) => s + d.p, 0), light = S.ds[0].lamp;
+  L.readout("#ro", {
+    "current in the cable": L.fmt(S.I, 2) + " A",
+    "voltage on each": S.I === 0 ? "0 V" : ui.v.mode === "par" ? S.V + " V" : [...new Set(S.ds.map((d) => L.fmt(d.v, d.v < 100 ? 1 : 0)))].join(" / ") + " V",
+    "power, all together": L.fmt(p, 0) + " W",
+    [light ? "light of each, against normal" : "heat of each, against normal"]: S.I === 0 ? "0 %" : [...new Set(inn.map((d) => L.pct(d.light, d.light < 0.1 ? 1 : 0)))].join(" / "),
+  });
+  const goneN = S.off.filter(Boolean).length;
+  document.getElementById("why").textContent = S.V === 0 ? "No voltage, no current." : ui.v.mode === "ser" ? (goneN ? "The only path is broken: everything is off. The gap is live, although nothing works." : ui.v.n === 1 ? "With a single one there is no difference between series and parallel." : "One path: the same current for all, and they share the voltage.") : (S.I > br && heavy ? "Each heater alone is fine. Together they draw more than a " + br + " A breaker should carry." : goneN ? "The others do not notice. Only the current in the cable has dropped." : "Every one has its own path across the supply. The currents add up in the cable.");
+  ui.els.out.textContent = out[Math.min(1, ui.v.n - 1)] ? "Put it back" : "Take one out";
+}
+P.ondraw = draw; Q.ondraw = draw;
+P.canvas && P.canvas.addEventListener("click", (e) => { const b = P.canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top, i = pos.findIndex((q) => Math.hypot(q[0] - x, q[1] - y) < q[2] + 12); if (i >= 0) toggle(i); });
+L.legend("#leg", [{ label: "wire with current (thicker = more)", color: L.col("s2"), kind: "line" }, { label: "wire without current", color: L.col("axis"), kind: "line" }]);
+const loop = L.loop((dt) => { clock += Math.min(dt, 0.05); drawTop(solve()); });
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) loop.start();
+
+// ---- mechanism flow: three 60 W lamps on 230 V ----
+(() => {
+  const mk = (mode, off) => { const V = 230, n = 3, I0 = 60 / 230, ds = L.range(n).map((k) => ({ P: 60, lamp: true, v: 0, i: 0, light: 0, gap: 0 })), offs = L.range(n).map((k) => k === off), cut = mode === "ser" && off >= 0;
+    ds.forEach((d, k) => { if (cut) { d.gap = offs[k] ? V : 0; return; } if (offs[k]) return; d.v = mode === "ser" ? V / n : V; d.i = I0 * Math.pow(d.v / V, 0.55); d.light = Math.pow(d.v / V, 3.4); });
+    return { ds, V, off: offs, I: mode === "ser" ? Math.max(...ds.map((d) => d.i)) : ds.reduce((s, d) => s + d.i, 0) }; };
+  const A = mk("ser", -1), B = mk("ser", 1), C = mk("par", -1), D = mk("par", 1), M = C.I;
+  const steps = [
+    { how: 0, title: "Series: one path", dur: 4.5, text: "Three 60 W lamps, one after the other on 230 V. Each gets a third, 77 V. The same " + A.I.toFixed(2) + " A goes through all of them, and they glow with about " + (A.ds[0].light * 100).toFixed(0) + "% of their light.",
+      draw(g, p) { circuit(g, g.W, g.H, A, p * 5, { mode: "ser", max: M }); } },
+    { how: 1, title: "One out, all out", dur: 4, text: "Unscrew the middle lamp. The path is broken and no current flows anywhere. The lamps need no voltage now, so all 230 V stand across the empty holder.",
+      draw(g, p) { circuit(g, g.W, g.H, p < 0.25 ? A : B, p * 5, { mode: "ser", max: M }); } },
+    { how: 2, title: "Parallel: a path each", dur: 4.5, text: "The same lamps, each directly between line and neutral. Every lamp has 230 V, draws 0.26 A and shines as it should.",
+      draw(g, p) { circuit(g, g.W, g.H, C, p * 5, { mode: "par", max: M }); } },
+    { how: 3, title: "One out, two stay on", dur: 4, text: "Unscrew the middle lamp again. The other two still have their own path and their 230 V. Nothing changes for them.",
+      draw(g, p) { circuit(g, g.W, g.H, p < 0.25 ? C : D, p * 5, { mode: "par", max: M }); } },
+    { how: 4, title: "The cable adds up", dur: 5, text: "Every branch puts its current into the shared cable: 0.26, then 0.52, then 0.78 A. With heaters instead of lamps, 8.7 A each, two are already too much for a 16 A breaker.",
+      draw(g, p) { const k = p < 0.3 ? 1 : p < 0.6 ? 2 : 3, W = g.W, H = g.H, S = { ds: C.ds.map((d, i) => (i < k ? d : { ...d, i: 0, v: 0, light: 0 })), V: 230, off: [false, false, false], I: C.ds[0].i * k }; S.off = S.ds.map((_, i) => i >= k); circuit(g, W, H, S, p * 5, { mode: "par", max: M }); g.chip(W * 0.72, 18, L.range(k).map(() => "0.26").join(" + ") + " = " + (0.2609 * k).toFixed(2) + " A", { tone: "s2", size: 12.5 }); } },
+  ];
+  L.flow({ title: "Watch three lamps in series and in parallel", steps, height: (w) => Math.max(240, Math.min(300, w * 0.44)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cables, current and heat</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="cable-heating">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never fit a bigger fuse or breaker</b> because the old one trips. It is chosen for the cable in the wall, and that cable cannot call for help (<a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>).</li>
+<li><b>Unwind an extension reel completely</b> before you run a heater from it. On the reel the turns warm one another.</li>
+<li><b>Do not lay a lead under a carpet, a mattress or cushions</b>, and do not cover cables with loft insulation without asking an electrician.</li>
+<li>A warm wall, a hot plug, a smell of fish or hot plastic: switch off that circuit and leave it off until it has been checked.</li>
+<li>Choosing the size of a fixed cable, a new circuit and every change at the panel are jobs for a licensed electrician. Before anyone opens a fitting: <a href="../../01-safety-first/isolating-power/index.html">isolate</a> and <a href="../../01-safety-first/proving-dead/index.html">prove dead</a>.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A cable under load is a very weak, very long electric heater. A coat does not hurt a person who sits still, but run a race in it and you overheat. With cables it is the same: <b>the current is the running, the insulation is the coat</b>. A wire that hangs free in the air gets rid of its heat easily. The same wire, with the same current, under thirty centimetres of loft insulation slowly cooks in its own warmth. Nobody notices, because the lamp or the shower at the end works perfectly well.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Current squeezing through copper makes heat in every metre. <b>Twice the current makes four times the heat.</b></li>
+    <li>The cable warms up. The warmer it is, the faster heat flows out, until as much leaves as is made. Then the temperature stands still. This takes minutes, not seconds.</li>
+    <li>A <b>thicker</b> conductor has less resistance, so it makes less heat from the same current.</li>
+    <li>A <b>wrapped</b> cable makes the same heat but cannot get rid of it. It settles much hotter.</li>
+    <li>Ordinary PVC insulation is made for 70 °C. The breaker has to switch off before the cable stays above that, so <b>its rating must not be larger than what the cable can carry where it lies</b>.</li>
+  </ol>
+</div>
+<h2>How much heat?</h2>
+$$ P = 2 \, I^{2} R $$
+<span class="fx"><b>In words:</b> the current squared times the <a href="../../03-electricity-basics/ohms-law/index.html">resistance</a> of one metre of wire, and all of it twice, because the current goes out on the line and comes back on the neutral. One metre of 2.5 mm² copper has only 0.0074 Ω. At 20 A that gives about 6 watts per metre, as much as an LED lamp. At 40 A it is not 12 but 24. The square is what makes overload dangerous.<span class="sym">$P$ — heat made in each metre of cable (W/m); $I$ — current (A); $R$ — resistance of one metre of one conductor (Ω/m), smaller for thicker wire and about 20 % larger at 70 °C than at 20 °C</span></span>
+<h2>How hot does it get?</h2>
+$$ \theta \approx \theta_{\text{a}} + (70 - 30)\left(\frac{I}{I_{\text{z}}}\right)^{2} $$
+<span class="fx"><b>In words:</b> the tables of the wiring rules say which current brings a cable to exactly 70 °C when the air around it has 30 °C, a rise of 40 degrees. At half that current the rise is a quarter, 10 degrees. At one and a half times it is more than double, 90 degrees. The place where the cable lies is hidden in $I_{\text{z}}$: the more it is wrapped up, the smaller that number.<span class="sym">$\theta$ — temperature the conductor settles at (°C); $\theta_{\text{a}}$ — temperature around the cable (°C); $I$ — load current (A); $I_{\text{z}}$ — current-carrying capacity of this cable in this place (A)</span></span>
+<h2>One cable, five ratings</h2>
+<p>British flat twin-and-earth cable, in amps (BS 7671, table 4D5, 30 °C around it):</p>
+<table>
+<tr><th>size</th><th>clipped to a wall</th><th>in conduit on a wall</th><th>insulated stud wall, touching the board</th><th>ceiling, over 100 mm of insulation</th><th>insulated stud wall, not touching</th></tr>
+<tr><td>1.5 mm²</td><td>20</td><td>16.5</td><td>16</td><td>13</td><td>10</td></tr>
+<tr><td>2.5 mm²</td><td>27</td><td>23</td><td>21</td><td>17</td><td>13.5</td></tr>
+<tr><td>4 mm²</td><td>37</td><td>30</td><td>27</td><td>22</td><td>18.5</td></tr>
+<tr><td>6 mm²</td><td>47</td><td>38</td><td>35</td><td>27</td><td>23.5</td></tr>
+<tr><td>10 mm²</td><td>64</td><td>52</td><td>47</td><td>36</td><td>32</td></tr>
+</table>
+<p>From the first column to the last, a cable loses <b>half</b> of its capacity. The insulation did not damage it. It only took away its way of cooling. Even half a metre is enough: in tests for the IET a cable was at its full temperature about half a metre inside the insulation.</p>
+<p>Heat has another enemy, time. In the same tests a 2.5 mm² cable under 270 mm of loft insulation needed a good ten minutes for two thirds of its warming, a 6 mm² cable about twenty. So a kettle does little harm. A heater that runs all evening, a car that charges all night: these find the weak spot.</p>
+<h2>Why the breaker must match the cable</h2>
+<p>The breaker does not measure the temperature of the cable. It measures the current and trusts that somebody has done the sum. The rule: the load must not exceed the breaker's number, and the breaker's number must not exceed the cable's capacity in its worst place. A 32 A breaker on a 2.5 mm² cable in an insulated wall sees 28 A and finds nothing wrong, while the cable passes 100 °C.</p>
+<div class="callout"><b>But a British ring has 2.5 mm² on 32 A?</b>Yes, because the current reaches every socket from two sides and splits between two cables. If the ring is broken somewhere, that protection is gone, and nobody notices from the sockets. See <a href="../../03-electricity-basics/ring-radial-circuits/index.html">Ring and radial circuits</a>.</div>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>New loft insulation over old cables.</b> The cable to the electric shower was fine for twenty years. Now it lies under 270 mm of wool.</li>
+<li><b>Coiled extension reel.</b> Look at the two numbers printed on it: the one for "wound up" is often only a quarter of the other.</li>
+<li><b>Bunches.</b> Several loaded cables pulled through one hole heat each other.</li>
+<li><b>A bigger breaker</b> fitted by a previous owner.</li>
+<li><b>One bad joint.</b> A loose terminal can be far hotter than the whole cable (<a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket</a>).</li>
+</ul>
+<p>PVC does not fail at 71 °C. It ages. The softener goes out of it, it turns hard and brittle, and one day it cracks when someone moves the socket. Only far higher, near 160 °C, does it go soft at once. That second limit belongs to short circuits (<a href="../../04-electrical-repairs/plug-fuse/index.html">Wiring a plug and choosing its fuse</a>).</p>
+<h2>Diagnose: signs you can see</h2>
+<ol>
+<li>Write down what runs for hours: heaters, tumble dryer, car charger, shower. Divide <a href="../../03-electricity-basics/power-energy/index.html">watts by volts</a>.</li>
+<li>After an hour under load, feel the plug and the lead from the outside. Hand-warm at a heater is normal. Too hot to hold is not.</li>
+<li>In the loft, look but do not touch: are cables buried under insulation? Is the outer sheath brown, shiny or brittle?</li>
+<li>Compare the number on the breaker with the label at the board. If the cable size is unknown, ask an electrician to check it.</li>
+</ol>
+<h2>What you can do (owner level)</h2>
+<ol>
+<li><b>Unwind</b> every reel to the last turn. Use one short lead for one heavy appliance, never a chain of leads.</li>
+<li><b>Give leads air:</b> no rugs, no bundles tied up with a cable tie under load.</li>
+<li><b>Before you add loft insulation</b>, have the cables for shower, cooker and heaters looked at. Often they can be moved onto the wool, or fixed down on the ceiling boards. In the tests the lowest place, in touch with the ceiling, was the coolest.</li>
+<li><b>Test it:</b> run the heaviest load for an hour. No smell, no hot plug, no tripped breaker.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A cable, socket or wall that is warm without a visible reason, or insulation that is brittle or discoloured.</li>
+<li>A breaker that trips after long running. The cable may be at its limit.</li>
+<li>Any new load of more than about 3 kW: shower, cooker, heat pump, car charger.</li>
+<li>A breaker that looks too large for its circuit, or fuse wire of unknown thickness.</li>
+</ul>
+<div class="callout pro"><b>Job for a licensed electrician</b>Sizing and running fixed cables, moving them in the loft, and changing a breaker. The electrician checks four things together: load, breaker, cable in its worst place, and <a href="../../03-electricity-basics/voltage-drop/index.html">voltage drop</a> and fault current at the far end. The lab shows only the heat.</div>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> metric sizes, PVC at 70 °C, the table above. A cable completely surrounded by insulation for more than half a metre counts for only half of its clipped rating.</li>
+<li><b>USA and Canada:</b> sizes in AWG, where a <b>smaller number is a thicker wire</b>. For house wiring in copper the limits are simple: 14 AWG (2.1 mm²) on 15 A, 12 AWG (3.3 mm²) on 20 A, 10 AWG (5.3 mm²) on 30 A. Modern house cable has insulation for 90 °C, but is used only up to its 60 °C rating. That is a reserve for warm lofts.</li>
+<li><b>Continental Europe:</b> commonly 1.5 mm² on 16 A or less, 2.5 mm² on 16 or 20 A, depending on how it is laid. Australia and New Zealand: AS/NZS 3008 has its own tables, and the work is licensed.</li>
+</ul>
+<p><b>About the model.</b> The lab treats one metre of cable as one warm lump. How fast it loses heat is worked back from the table: at its rated current it must settle at exactly 70 °C. The resistance grows with temperature, which the simple formula above leaves out: far beyond 70 °C the lab therefore shows more than the formula. The heat it can store is copper plus PVC, with rounded sizes. That gives time constants of 13 minutes for 2.5 mm² and 22 for 6 mm² under thick loft insulation, close to the 13 and 20 or so that we read from the IET's curves. The breaker is the same toy type B as on the page about fuses: it trips above 1.3 times its rating. Real ones may trip anywhere between 1.13 and 1.45 times.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with 2.5 mm² under thick loft insulation, 25 A and a 32 A breaker. The breaker never trips. The cable passes 70 °C after about 9 minutes and heads for 135 °C.</li>
+<li>Change only the place, to "clipped to a wall": the same current settles at 64 °C.</li>
+<li>Back under the insulation, fit a 16 A breaker: at 25 A it trips after 141 s, with the cable at 43 °C.</li>
+<li>Keep the insulation and 25 A, with the 32 A breaker, and take thicker cable: 4 mm² settles at 84 °C, still too hot, 6 mm² at 64 °C.</li>
+</ul></div>
+<div class="refs">References: IET, BS 7671:2018 Requirements for Electrical Installations, table 4D5 (as reproduced by Eland Cables) and regulation 523.9 (cables in thermal insulation); J. Ware, "Establishing current ratings for cables in thermal insulation", IEE Wiring Matters, summer 2005 (tests by ERA Technology); BS EN 60228, "Conductors of insulated cables" (resistance per metre); IEC 60853, "Calculation of the cyclic and emergency current rating of cables" (heat capacity of copper and PVC); IEC 60364-4-43 (limits of 70 °C and 160 °C for PVC); NFPA 70, National Electrical Code, table 310.16, 240.4(D) and 334.80; IEC/BS EN 60898-1 (trip limits of household breakers).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+  <p id="why" style="margin:.6em 0 0"></p>
+</aside>
+</div>
+<script>
+// BS 7671 table 4D5 ratings (A); r: ohm per metre of one conductor at 20 °C (BS EN 60228); cpc: earth wire (mm²); pvc: rounded area of the plastic (mm²)
+const SIZE = {
+  "1.5": { S: 1.5, r: 0.0121, cpc: 1, pvc: 32, Iz: { C: 20, B: 16.5, m102: 16, m101: 13, m103: 10 } },
+  "2.5": { S: 2.5, r: 0.00741, cpc: 1.5, pvc: 45, Iz: { C: 27, B: 23, m102: 21, m101: 17, m103: 13.5 } },
+  "4": { S: 4, r: 0.00461, cpc: 1.5, pvc: 55, Iz: { C: 37, B: 30, m102: 27, m101: 22, m103: 18.5 } },
+  "6": { S: 6, r: 0.00308, cpc: 2.5, pvc: 75, Iz: { C: 47, B: 38, m102: 35, m101: 27, m103: 23.5 } },
+  "10": { S: 10, r: 0.00183, cpc: 4, pvc: 125, Iz: { C: 64, B: 52, m102: 47, m101: 36, m103: 32 } },
+};
+const AL = 0.00393, LIMIT = 70, BRK = [6, 10, 16, 20, 32, 40, 50];
+const ui = L.controls("#ctl", {
+  size: { type: "select", label: "cable size", options: { "1.5": "1.5 mm² (thinner than 14 AWG)", "2.5": "2.5 mm² (between 14 and 12 AWG)", "4": "4 mm² (between 12 and 10 AWG)", "6": "6 mm² (a little over 10 AWG)", "10": "10 mm² (between 8 and 6 AWG)" }, value: "2.5" },
+  inst: { type: "select", label: "where it lies", options: { C: "clipped to a wall, in the open", B: "in conduit on a wall", m102: "insulated stud wall, touching the board", m101: "ceiling, over 100 mm of insulation", m103: "insulated stud wall, not touching" }, value: "m101" },
+  I: { label: "load current", min: 1, max: 60, step: 0.5, value: 25, fmt: (v) => v + " A" },
+  brk: { type: "select", label: "breaker (type B)", options: Object.fromEntries(BRK.map((b) => [b, b + " A"])), value: "32" },
+  Ta: { label: "temperature around it", min: 0, max: 50, step: 5, value: 30, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Switch on", primary: true, id: "play" }, { label: "Cool down", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { init(); draw(); });
+const rAt = (z, T) => 2 * z.r * (1 + AL * (T - 20));                    // both conductors, ohm per metre at temperature T
+function cable(size, inst) { const z = SIZE[size], Iz = z.Iz[inst], Rth = 40 / (Iz * Iz * rAt(z, LIMIT)), C = (2 * z.S + z.cpc) * 3.45 + z.pvc * 1.7; return { z, Iz, Rth, C, tau: Rth * C }; }
+function steady(c, I, Ta) { const x = c.Rth * I * I * 2 * c.z.r; return x * AL >= 1 ? Infinity : Ta + x * (1 + AL * (Ta - 20)) / (1 - x * AL); }
+function tripT(I, In) { const x = I / In; return x >= 4 ? 0.01 : x <= 1.3 ? Infinity : 120 * Math.log((x * x) / (x * x - 1.69)); }    // toy type B breaker, as on the fuses page
+function run(c, I, Ta, trip, tEnd, dt = 5) {                             // temperature against time; current stops at the trip
+  let T = Ta; const out = [[0, T]]; for (let t = 0; t < tEnd; t += dt) { const on = Math.max(0, Math.min(1, (trip - t) / dt)); T += dt * ((on * I * I * rAt(c.z, T)) - (T - Ta) / c.Rth) / c.C; T = Math.min(T, 400); out.push([t + dt, T]); } return out; }
+const now = () => { const c = cable(ui.v.size, ui.v.inst), In = +ui.v.brk, trip = tripT(ui.v.I, In), k = Math.sqrt(Math.max(0, LIMIT - ui.v.Ta) / 40), IzT = c.Iz * k; return { c, In, trip, IzT, Tss: steady(c, ui.v.I, ui.v.Ta), fit: BRK.filter((b) => b <= IzT).pop() || 0, curve: run(c, ui.v.I, ui.v.Ta, trip, 7200), free: run(c, ui.v.I, ui.v.Ta, Infinity, 7200) }; };
+let S = null, clock = 7200;                                             // seconds shown; the page opens with the finished run
+function init() { S = now(); clock = 7200; }
+const tAt = (t) => { const a = S.curve, k = Math.min(a.length - 1, t / 5), i = Math.floor(k), j = Math.min(a.length - 1, i + 1); return a[i][1] + (a[j][1] - a[i][1]) * (k - i); };
+const cross = (a) => { const k = a.findIndex((q) => q[1] > LIMIT); return k < 0 ? Infinity : a[k][0]; };
+const heatCol = (T, a = 1) => { const m = L.mix(L.hex2rgb(L.col("s4")), L.hex2rgb(L.col("s8")), L.clamp((T - 55) / 45, 0, 1)); return `rgba(${m.map(Math.round).join(",")},${a})`; };
+
+// ---- flat cable in cross-section where it lies (used by the lab and the flow); T: conductor temperature ----
+function lies(g, x, y, w, h, inst, S0, T, Ta, watts, t, label = true) {
+  const c = g.ctx, cx = x + w / 2, s = 1 + Math.sqrt(S0) * 0.34, cw = 30 * s, ch = 15 * s, wool = (X, Y, W, H) => { c.save(); c.beginPath(); c.rect(X, Y, W, H); c.clip(); c.fillStyle = g.a("s5", 0.16); c.fillRect(X, Y, W, H); for (let k = 0; k < (W * H) / 420; k++) { const a = (k * 0.618 % 1) * W + X, b = (k * 0.377 % 1) * H + Y; g.line([[a, b], [a + 7, b - 4], [a + 13, b + 2]], { color: "s5", lw: 1, alpha: 0.55 }); } c.restore(); };
+  const board = (X, Y, W, H, n) => { g.box(X, Y, W, H, { fill: "grid", stroke: "ink2", r: 0, lw: 1 }); if (label && n) g.text(X + W / 2, Y + H / 2, n, { size: 11, color: "ink" }); };
+  let cy = y + h / 2, warm = 1;
+  if (inst === "C") { board(x, y + h - 26, w, 26, "wall"); cy = y + h - 26 - ch / 2; }
+  else if (inst === "B") { board(x, y + h - 26, w, 26, "wall"); g.ring(cx, y + h - 26 - cw * 0.62, cw * 0.6, { tone: "ink2", lw: 4 }); cy = y + h - 26 - cw * 0.55; }
+  else if (inst === "m101") { wool(x, y + 14, w, h - 40); board(x, y + h - 26, w, 26, "ceiling board"); cy = y + h - 26 - ch * 1.15 - 16; }
+  else { wool(x, y + 20, w, h - 40); board(x, y, w, 20, "plasterboard"); board(x, y + h - 20, w, 20, inst === "m102" ? "plasterboard, touched by the cable" : "plasterboard"); cy = inst === "m102" ? y + h - 20 - ch / 2 : y + h / 2; }
+  const R = cw * (0.8 + 1.1 * L.clamp((T - Ta) / 60, 0, 1.4)), gr = c.createRadialGradient(cx, cy, 4, cx, cy, R); c.save(); c.globalAlpha = 0.55 * L.clamp((T - Ta) / 30, 0, 1); gr.addColorStop(0, heatCol(T)); gr.addColorStop(1, heatCol(T, 0)); c.fillStyle = gr; c.beginPath(); c.rect(x, y, w, h); c.clip(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fill(); c.restore();
+  g.box(cx - cw / 2, cy - ch / 2, cw, ch, { fill: "surface", stroke: "ink", r: ch / 2, lw: 1.6 });
+  const rr = Math.max(4, Math.sqrt(S0) * 2.5) * s * 0.62; [[-0.3, "s2"], [0.3, "s1"]].forEach(([k, col]) => { g.ring(cx + k * cw, cy, rr + 3, { tone: col, lw: 3 }); c.beginPath(); c.arc(cx + k * cw, cy, rr, 0, 7); c.fillStyle = watts > 0 || T > Ta + 3 ? heatCol(T) : L.col("ink2"); c.fill(); }); g.dot(cx, cy, rr * 0.66, { tone: "s3" });
+  const n = 8, len = inst === "C" || inst === "B" ? 30 : 13; if (watts > 0) for (let k = 0; k < n; k++) { const a = Math.PI * (1 + (k + 0.5) / n), x0 = cx + Math.cos(a) * (cw * 0.6), y0 = cy + Math.sin(a) * (ch * 0.75); const q = inst === "C" || inst === "B" ? 1 : 0.6; g.arrow(x0, y0, x0 + Math.cos(a) * len, y0 + Math.sin(a) * len, { color: "s8", lw: 1 + q * Math.min(3, watts / 5), head: 7 }); }
+  return { cx, cy };
+}
+const P = new L.Plot("#c", { height: 290, xlim: [0, 120], ylim: [0, 160], pad: { l: 50, b: 40, r: 12, t: 12 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } }), K = L.flow.kit(Q.ctx);
+const mins = (s) => s < 120 ? L.fmt(s, 0) + " s" : L.fmt(s / 60, 0) + " min";
+function draw() {
+  const Tn = tAt(clock), tripped = clock >= S.trip, upto = S.curve.filter((q) => q[0] <= clock);
+  P.clear().axes({ xlabel: "time since switching on (min)", ylabel: "conductor temperature (°C)", xticks: [0, 20, 40, 60, 80, 100, 120], yticks: [0, 40, 70, 100, 130, 160] });
+  P.rect(0, LIMIT, 120, 160, { fill: L.col("s8"), alpha: 0.1 }); P.hline(LIMIT, { color: L.col("s8"), width: 2 }); P.text("70 °C: limit of PVC insulation", 119, LIMIT, { size: 12, align: "right", dy: 11, color: L.col("s8"), weight: 700 });
+  P.clip(true);
+  if (isFinite(S.trip)) P.line(S.free.map((q) => q[0] / 60), S.free.map((q) => q[1]), { color: L.col("ink2"), dash: [5, 4], width: 1.6 });
+  P.line(upto.map((q) => q[0] / 60), upto.map((q) => q[1]), { color: L.col("s1"), width: 3 });
+  P.clip(false);
+  P.dot(clock / 60, Math.min(158, Tn), { r: 6, color: L.col(Tn > LIMIT ? "s8" : "s1") });
+  if (isFinite(S.trip) && clock >= S.trip) { P.vline(S.trip / 60, { color: L.col("s3"), width: 2, dash: [4, 3] }); P.text("breaker trips", S.trip / 60, 148, { size: 12, align: "left", dx: 6, color: L.col("s3"), weight: 700 }); }
+  Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H; const watts = tripped ? 0 : ui.v.I ** 2 * rAt(S.c.z, Tn);
+  lies(K, 8, 8, Q.W * 0.58, Q.H - 16, ui.v.inst, S.c.z.S, Tn, ui.v.Ta, watts);
+  const x = Q.W * 0.63; K.text(x, 28, "now: " + (Tn > 390 ? "over 390" : Tn.toFixed(0)) + " °C", { size: 18, bold: true, align: "left", color: Tn > LIMIT ? "s8" : "ink" });
+  K.text(x, 56, "heat made: " + watts.toFixed(1) + " W per metre", { size: 12, align: "left", max: Q.W * 0.36 }); K.text(x, 76, "carries " + S.IzT.toFixed(S.IzT % 1 ? 1 : 0) + " A here", { size: 12, align: "left", max: Q.W * 0.36 });
+  K.chip(x, 104, tripped ? "breaker: off" : "breaker " + S.In + " A: on", { tone: tripped ? "s3" : S.In > S.IzT ? "s8" : "s3", align: "left", size: 12 });
+  if (S.In > S.IzT) K.wrap(x, 134, "This breaker is too big for the cable in this place.", Q.W * 0.35, { size: 12, color: "ink" });
+  const hot = cross(S.curve);
+  L.readout("#ro", {
+    "settles at (without a trip)": S.Tss > 200 ? "far over 200 °C" : S.Tss.toFixed(0) + " °C",
+    "passes 70 °C": isFinite(hot) ? "after " + mins(hot) : "never",
+    "breaker trips": isFinite(S.trip) ? "after " + (S.trip < 1 ? "0.01 s" : mins(S.trip)) : "never",
+    "largest breaker for this cable here": S.fit ? S.fit + " A" : "none of these",
+  });
+  document.getElementById("why").textContent = isFinite(hot) ? (isFinite(S.trip) ? "The breaker trips, but only after the cable has passed 70 °C. Choose a smaller breaker or a thicker cable." : "The load works, the breaker is content, and the cable is too hot. Nobody will notice until the insulation has gone brittle.") : isFinite(S.trip) ? "The load is too big for the circuit. The breaker switches off while the cable is still cool enough." : S.In > S.IzT ? "Fine at this load. But the breaker would also allow more than the cable can carry." : "Load, breaker and cable fit together.";
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "this cable", color: L.col("s1"), kind: "line" }, { label: "without a trip", color: L.col("ink2"), kind: "dash" }, { label: "too hot for PVC", color: L.col("s8"), kind: "box" }]);
+const loop = L.loop((dt) => { clock = Math.min(7200, clock + Math.min(dt, 0.05) * 720); draw(); if (clock >= 7200) return false; });
+ui.els.play.addEventListener("click", () => { if (clock >= 7200) clock = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Switch on", "⏸ Pause"]);
+
+// ---- mechanism flow: 25 A through different cables ----
+(() => {
+  const A = cable("2.5", "C"), B = cable("6", "C"), D = cable("2.5", "m101"), I = 25, W1 = (I0) => I0 * I0 * 2 * SIZE["2.5"].r, sA = run(A, I, 30, Infinity, 5400), sD = run(D, I, 30, Infinity, 5400), sB = run(B, I, 30, Infinity, 5400), last = (a) => a[a.length - 1][1];
+  const pick = (a, p) => a[Math.round(p * (a.length - 1))][1];
+  const thermo = (g, x, y, h, T, name) => { const lo = 20, hi = 140, Y = (t) => y + h - h * L.clamp((t - lo) / (hi - lo), 0, 1); g.box(x - 9, y, 18, h, { fill: "surface", stroke: "ink2", r: 9 }); g.box(x - 6, Y(T), 12, y + h - Y(T) - 2, { fill: T > 70 ? "s8" : "s4", stroke: T > 70 ? "s8" : "s4", r: 5 }); g.line([[x - 15, Y(70)], [x + 15, Y(70)]], { color: "s8", lw: 2 }); g.text(x + 19, Y(70), "70", { size: 11.5, align: "left", color: "s8", bold: true }); g.text(x, y + h + 14, T.toFixed(0) + " °C", { size: 13.5, bold: true, color: T > 70 ? "s8" : "ink" }); if (name) g.text(x, y - 12, name, { size: 11.5, color: "ink2" }); };
+  const steps = [
+    { how: 0, title: "Every metre is a small heater", dur: 4.5, text: "One metre of 2.5 mm² cable, both wires counted. At 12.5 A it makes " + W1(12.5).toFixed(1) + " W of heat, at 25 A " + W1(25).toFixed(1) + " W: twice the current, four times the heat.",
+      draw(g, p) { const W = g.W, H = g.H, two = p > 0.5, y = H * 0.42, i = two ? 25 : 12.5, w = W1(i); g.line([[W * 0.06, y - 12], [W * 0.66, y - 12]], { color: "s2", lw: 9 }); g.line([[W * 0.06, y + 12], [W * 0.66, y + 12]], { color: "s1", lw: 9 });
+        for (let k = 0; k < 7; k++) { const u = (p * (two ? 6 : 3) + k / 7) % 1; g.dot(W * (0.06 + 0.6 * u), y - 12, 3, { fill: "surface" }); g.dot(W * (0.66 - 0.6 * u), y + 12, 3, { fill: "surface" }); }
+        for (let k = 0; k < 6; k++) { const x = W * (0.11 + 0.1 * k), l = two ? 40 : 14; g.arrow(x, y - 22, x, y - 22 - l, { color: "s8", lw: two ? 3 : 1.6 }); g.arrow(x, y + 22, x, y + 22 + l, { color: "s8", lw: two ? 3 : 1.6 }); }
+        g.text(W * 0.36, H - 22, "1 metre", { size: 12, color: "ink2" }); g.text(W * 0.84, y - 34, i + " A", { size: 20, bold: true }); g.chip(W * 0.84, y, w.toFixed(1) + " W per metre", { tone: "s8", size: 13 }); g.text(W * 0.84, y + 32, two ? "4 × the heat" : "", { size: 13, bold: true }); } },
+    { how: 1, title: "It warms until heat out equals heat in", dur: 5, text: "Clipped to a wall, 25 A. The temperature climbs quickly, then more and more slowly, and stops at " + last(sA).toFixed(0) + " °C: now the air carries away as much as the current makes.",
+      draw(g, p) { const T = pick(sA, p * p * 0.75); lies(g, 10, 14, g.W * 0.62, g.H - 28, "C", 2.5, T, 30, 12, 0); thermo(g, g.W * 0.82, 40, g.H - 84, T); } },
+    { how: 2, title: "Thicker wire, less heat", dur: 4, text: "The same 25 A in 6 mm². Its resistance is less than half, so it makes less than half the heat and settles at " + last(sB).toFixed(0) + " °C.",
+      draw(g, p) { const q = p * p, T1 = pick(sA, q), T2 = pick(sB, q); lies(g, 10, 14, g.W * 0.3, g.H - 28, "C", 2.5, T1, 30, 12, 0, false); lies(g, g.W * 0.34, 14, g.W * 0.3, g.H - 28, "C", 6, T2, 30, 5, 0, false); g.text(10 + g.W * 0.15, g.H - 27, "2.5 mm²", { size: 12, bold: true }); g.text(g.W * 0.49, g.H - 27, "6 mm²", { size: 12, bold: true }); thermo(g, g.W * 0.75, 40, g.H - 84, T1, "2.5 mm²"); thermo(g, g.W * 0.91, 40, g.H - 84, T2, "6 mm²"); } },
+    { how: 3, title: "The same cable in a coat", dur: 5, text: "2.5 mm² again and 25 A again, but under thick loft insulation. The heat cannot get out. After about 9 minutes it passes 70 °C, and it heads for " + steady(D, I, 30).toFixed(0) + " °C.",
+      draw(g, p) { const T = pick(sD, p); lies(g, 10, 14, g.W * 0.62, g.H - 28, "m101", 2.5, T, 30, 12, 0); thermo(g, g.W * 0.82, 40, g.H - 84, T); g.text(g.W * 0.82, 14, Math.round(p * 90) + " min", { size: 12, color: "ink2" }); } },
+    { how: 4, title: "The breaker sees only amps", dur: 5, text: "A 32 A breaker finds 25 A quite normal and stays on for ever. In this place the cable carries only 17 A, so it needs a 16 A breaker: that one trips at 25 A within " + tripT(25, 16).toFixed(0) + " s, before the cable gets hot.",
+      draw(g, p) { const W = g.W, H = g.H, tr = tripT(25, 16), t = p * 1200, T1 = sD[Math.round(t / 5)][1], c16 = run(D, 25, 30, tr, 1300)[Math.round(t / 5)][1]; [[H * 0.28, "32 A", T1, false], [H * 0.72, "16 A", c16, t > tr]].forEach(([y, n, T, off]) => { g.box(W * 0.04, y - 24, W * 0.17, 48, { fill: "surface", stroke: off ? "s3" : "ink2", lw: 2, text: n, sub: off ? "tripped" : "on" }); g.line([[W * 0.21, y], [W * 0.62, y]], { color: "ink2", lw: 14 }); const c = g.ctx; c.strokeStyle = heatCol(T); c.lineWidth = 9; c.beginPath(); c.moveTo(W * 0.21, y); c.lineTo(W * 0.62, y); c.stroke(); g.text(W * 0.415, y - 20, off ? "0 A" : "25 A", { size: 12.5, bold: true }); g.chip(W * 0.79, y, T.toFixed(0) + " °C" + (T > 70 ? ", too hot" : ""), { tone: T > 70 ? "s8" : "s3", size: 13.5 }); }); g.text(W * 0.415, H * 0.5, (t / 60).toFixed(0) + " min after switching on", { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch a cable warm up", steps, height: (w) => Math.max(240, Math.min(290, w * 0.44)) });
+})();
+init(); draw();
+</script>
+</body></html>

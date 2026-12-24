@@ -64,7 +64,7 @@
   G("clamp meter", "A meter that measures the current in a conductor from the magnetic field around it, by clamping jaws around the cable, without becoming part of the circuit.", "multimeter");
   G("HRC fuse|high breaking capacity fuse", "A sand-filled fuse able to interrupt a very large fault current safely. The fuse inside a meter's current input must be of this type and the specified rating, or the meter loses its protection.", "multimeter");
   G("ghost voltage|phantom voltage", "A voltage a high-impedance meter shows on a disconnected conductor, picked up by capacitance from a live cable running alongside. It is real but carries almost no current, and it disappears on a two-pole tester.", "multimeter");
-  G("root mean square|RMS|true-RMS", "The steady (DC) value that would produce the same heating as an alternating waveform. Mains \"230 V\" is an RMS value; the peaks reach about 325 V.", "multimeter");
+  G("root mean square|RMS|true-RMS", "The steady (DC) value that would produce the same heating as an alternating waveform. Mains \"230 V\" is an RMS value; the peaks reach about 325 V.", "ac-mains");
 
   G("voltage drop", "The voltage lost along a cable or through a joint because of its own resistance, so that less than the supply voltage arrives at the appliance. It grows with the current and with the length and thinness of the cable.", "voltage-drop");
   G("short circuit", "A fault where live and neutral (or live and earth) touch directly, with almost no resistance in between, so a very large current flows until the fuse or breaker opens the circuit.", "ohms-law");
@@ -319,7 +319,7 @@
 
   G("dedicated circuit|dedicated circuits", "A circuit that feeds one appliance only, such as a cooker, an electric shower, an immersion heater or a car charger, because its load is too big or too long-running to share a socket circuit.", "ring-radial-circuits");
   G("ring continuity test|end-to-end test", "The electrician's test that a ring final circuit is a complete loop: with the circuit isolated, the resistance of each conductor's loop is measured end to end, then the ends are cross-connected and every socket is checked for the same reading.", "ring-radial-circuits");
-  G("current-carrying capacity|current rating|Iz", "The largest current a cable can carry continuously without its insulation getting hotter than allowed (70 °C for ordinary PVC). It depends on the conductor size and on how the cable is installed: buried in insulation it is much lower.", "ring-radial-circuits");
+  G("current-carrying capacity|current rating|Iz", "The largest current a cable can carry continuously without its insulation getting hotter than allowed (70 °C for ordinary PVC). It depends on the conductor size and on how the cable is installed: buried in insulation it is much lower.", "cable-heating");
   G("Electrical Installation Condition Report|EICR", "A UK report on the state of an existing electrical installation, made by an electrician after inspecting and testing it; faults are coded by urgency. Required at least every five years for private rented homes in England.", "ring-radial-circuits");
   G("unfused spur|non-fused spur|fused spur", "A branch cable taken off a ring final circuit to feed an extra socket or a fixed appliance; a fused spur passes through a fused connection unit that protects the thinner branch.", "ring-radial-circuits");
 
@@ -449,6 +449,35 @@
   G("relative permittivity|dielectric constant", "How strongly a material is polarised by an electric field compared with empty space: about 1 for air, a few for dry wood and gypsum, about 80 for water. Stud finders sense changes in it.", "stud-finders");
   G("plasterboard dab|dot and dab|adhesive dab", "A blob of adhesive that fixes plasterboard directly to blockwork, without studs, leaving a narrow gap behind the board.", "stud-finders");
   G("foil-backed board|foil-backed plasterboard", "Plasterboard with a metal foil on the back as a vapour barrier. The foil screens stud finders and live-cable detectors from everything behind it.", "stud-finders");
+
+  G("high-speed steel|HSS", "The hard steel of ordinary metal drill bits. It cuts wood, steel and aluminium, but brick, tile and glass blunt it at once.", "drilling");
+  G("cutting speed|edge speed", "How far the outer edge of a turning bit or blade travels in a minute: π times the diameter times the turns per minute. It decides how hot the edge gets.", "drilling");
+  G("pilot hole|lead hole", "A thin hole drilled first. In wood it makes room for the core of a screw, so that the wood does not split; in metal it guides a thicker bit.", "drilling");
+  G("hammer action|hammer drill", "A drill setting that knocks the turning bit forward many times in each turn. It crushes brick and concrete and cracks tile and glass.", "drilling");
+  G("rotary hammer|SDS drill|SDS shank|SDS-plus", "A drill for concrete with a piston that strikes the bit much harder than a hammer drill. Its bits have a slotted SDS shank that slides in the chuck.", "drilling");
+  G("masonry bit", "A drill bit with a carbide plate in the tip for brick, block and concrete, used with or without hammer action.", "drilling");
+  G("tungsten carbide|carbide tip", "A very hard, brittle material used for the tips of masonry and tile bits.", "drilling");
+  G("spear-point bit|spear point|tile bit", "A drill bit with a flat, pointed carbide tip that scrapes a hole in glazed tile and glass. Used slowly, wet and without hammer.", "drilling");
+  G("diamond bit|diamond core bit", "A hollow bit whose rim is coated with diamond grains. It grinds a ring out of porcelain, stone or glass.", "drilling");
+  G("alternating current|AC mains", "Current that reverses direction all the time, 50 or 60 times a second in the mains, as opposed to the direct current of a battery.", "ac-mains");
+  G("hertz|mains frequency", "Hertz is the unit of frequency: cycles per second. The mains runs at 50 Hz in most of the world and at 60 Hz in North America.", "ac-mains");
+  G("peak voltage", "The highest value an alternating voltage reaches in each cycle: 1.41 times the RMS value, so 325 V for 230 V mains.", "ac-mains");
+  G("split phase|split-phase|split-phase supply", "The usual North American home supply: two hot legs that swing in opposite directions, each 120 V from neutral and 240 V from each other.", "ac-mains");
+  G("three-phase|three phase|three phases", "A supply with three lines, each a third of a cycle behind the last. In Europe each is 230 V from neutral and 400 V from the others.", "ac-mains");
+  G("nominal voltage", "The round figure by which a supply is named, such as 230 V. The real voltage may differ from it by several per cent.", "ac-mains");
+  G("rating plate", "The label on an appliance that gives its voltage, frequency and power or current.", "power-energy");
+  G("series circuit|in series", "Parts connected one after the other, so that the same current passes through all of them and they share the voltage.", "series-parallel");
+  G("parallel circuit|in parallel", "Parts connected side by side between the same two wires. Each gets the full voltage, and their currents add up in the supply cable.", "series-parallel");
+  G("branch current", "The current through one of several parallel paths.", "series-parallel");
+  G("twin-and-earth cable|twin and earth|twin-and-earth", "The flat grey or white cable of British house wiring: line and neutral in PVC and a bare earth wire between them, all in one sheath.", "cable-heating");
+  G("PVC insulation", "The soft plastic around most house wires. Ordinary PVC is made for 70 °C in long use; it goes soft at about 160 °C.", "cable-heating");
+  G("time constant", "How sluggish something is in warming or cooling: the time it takes for about two thirds (63 %) of the whole change.", "cable-heating");
+  G("flex|flexible cord", "The bendable cable between an appliance and its plug, with wires made of many thin strands.", "plug-fuse");
+  G("cord grip|cord anchorage|strain relief", "The clamp in a plug or appliance that holds the outer sheath of the flex, so that a pull does not reach the terminals.", "plug-fuse");
+  G("BS 1363", "The British standard for the 13 A plug with three rectangular pins and a fuse, and for its shuttered socket.", "plug-fuse");
+  G("BS 1362|plug fuse", "The standard for the small cartridge fuse in a British plug: 25 mm long, red for 3 A, brown for 13 A, other ratings black.", "plug-fuse");
+  G("adiabatic rule|adiabatic equation", "The check that a short fault cannot overheat a cable: current squared times time must stay below k² times the cross-section squared. \"Adiabatic\" means that no heat escapes meanwhile.", "plug-fuse");
+  G("let-through energy", "Current squared times time, in A²s: a measure of how much a fuse or breaker lets pass before a fault is cut off.", "plug-fuse");
 
   window.GLOSSARY = out;
 })();

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC mains around the world</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ac-mains">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Every mains voltage on this page can kill</b>, 100 V and 120 V as well as 230 V and 400 V. The page explains the supply. It is not a guide to measuring it.</li>
+<li>Before any work on wiring: switch off, lock off and <a href="../../01-safety-first/proving-dead/index.html">prove dead</a> (<a href="../../01-safety-first/isolating-power/index.html">Isolating power</a>). On a split-phase or three-phase circuit, prove <b>every</b> pair of conductors dead. One breaker that is still on keeps one leg live.</li>
+<li>Read the rating plate before you plug in an appliance from another country. A travel adaptor changes the shape of the plug, never the voltage.</li>
+<li><b>Some lights suddenly brighter, others dimmer?</b> The neutral may be broken. Switch off the main switch if you can do so safely, and call the network operator or an electrician at once.</li>
+<li>The supply cable, the meter and everything inside the panel are for licensed professionals.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Mains current does not flow round like water in a central heating pipe. It is more like a saw: back and forth, 50 or 60 times a second, and still the work gets done. What drives it is a <a href="../../03-electricity-basics/ohms-law/index.html">voltage</a> that swings up and down. The number on the socket, 230 or 120, is neither the top of the swing nor its middle. It is the steady voltage that would heat your kettle just as well. And because voltage is always a difference <b>between two wires</b>, a home with several swinging wires can offer more than one voltage, depending on how much one wire is behind the other.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>In the power station a magnet turns past loops of wire. Each turn pushes the voltage up, through zero, down and back: one <b>cycle</b>. 50 cycles a second is 50 hertz.</li>
+    <li>In the home the <b>neutral</b> stays close to earth, near 0 V. The <b>line</b> swings: in a 230 V supply from +325 V to −325 V.</li>
+    <li>A heater gets warm in both halves of the swing, for the heat follows the voltage <b>squared</b>. Average that, and 325 V of swing heats like 230 V of steady voltage. This is the <b>RMS</b> value.</li>
+    <li>North America: a transformer winding is tapped in the middle. The two ends swing in opposite directions. Each is 120 V from the middle, so they are <b>240 V</b> apart.</li>
+    <li>Much of Europe: three coils sit a third of a turn apart. Each line is 230 V from neutral, but two lines are never exactly opposite, so between them there are <b>400 V</b>, not 460.</li>
+  </ol>
+</div>
+<h2>Peak and RMS</h2>
+$$ V_{\text{rms}} = \frac{V_{\text{peak}}}{\sqrt{2}} \approx 0.707 \, V_{\text{peak}} $$
+<span class="fx"><b>In words:</b> square the swinging voltage and you get a hump that runs between zero and the peak squared, spending as much time above the middle as below. Its average is therefore half the peak squared. Take the root to get back to volts, and the half becomes $1/\sqrt{2}$. RMS stands for exactly these steps read backwards: the <b>r</b>oot of the <b>m</b>ean of the <b>s</b>quare.<span class="sym">$V_{\text{rms}}$ — the value printed on sockets and appliances (V); $V_{\text{peak}}$ — highest value reached in each cycle (V)</span></span>
+<p>So "230 V" reaches 325 V a hundred times a second, and "120 V" reaches 170 V. Insulation and electronic parts must stand the peak. Heaters only care about the RMS value. That is also why <a href="../../03-electricity-basics/power-energy/index.html">watts = volts × amps</a> works for mains when you use RMS values for both.</p>
+<h2>Two lines, one difference</h2>
+$$ V_{12} = 2 \, V \, \sin\!\left(\frac{\varphi}{2}\right) $$
+<span class="fx"><b>In words:</b> think of two people on swings. If they swing together, the distance between them never changes: no voltage. If one is always at the front when the other is at the back, the distance is twice as big as one swing: $2 \times 120 = 240$ V. A third of a turn apart lies between the two: $2 \times 230 \times \sin 60° = 398$ V, which everybody rounds to 400.<span class="sym">$V_{12}$ — voltage between the two lines (V, RMS); $V$ — voltage of each line to neutral (V, RMS); $\varphi$ — how far one line is behind the other (360° is a full cycle)</span></span>
+<h2>Who has what</h2>
+<ul>
+<li><b>UK, Ireland:</b> one line and neutral, 230 V, 50 Hz. The street cable carries three phases, but each house normally gets one, the neighbours the next.</li>
+<li><b>Northern and central Europe:</b> many homes get all three phases, 230/400 V, 50 Hz. Sockets and lights use one line and neutral, 230 V. The cooker, a heat pump or a car charger may use two or three lines.</li>
+<li><b>USA and Canada:</b> split phase, 120/240 V, 60 Hz. Sockets and lights: one leg and neutral. Range, dryer, water heater: both legs, 240 V. In blocks of flats fed from three phases, two lines are only 208 V apart, and an oven made for 240 V heats a quarter less there.</li>
+<li><b>Japan:</b> 100 V, 50 Hz in the east (Tokyo), 60 Hz in the west (Osaka). The border goes back to the first generators, bought from Germany for one region and from the USA for the other.</li>
+</ul>
+<p>Why 50 here and 60 there? Mostly chance. Westinghouse engineers settled on 60 around 1890 because arc lamps ran a little better on it. AEG in Berlin went to 50 after lamps on the 40 Hz line from Lauffen to Frankfurt (1891) flickered. Both work. By the time anyone wished for a common standard, there were too many motors in the world.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Wrong voltage.</b> A 120 V appliance on 230 V tries to take almost four times its power. The other way round, a 230 V kettle on 120 V is not dangerous, only hopeless: about a quarter of the power.</li>
+<li><b>A lost neutral</b> in a split-phase or three-phase home. The two legs are now in <a href="../../03-electricity-basics/series-parallel/index.html">series</a> across 240 V and share it by resistance, not equally. With 1,200 W of heater on one leg and 120 W of lamps on the other, the lamps would get about 218 V instead of 120.</li>
+<li><b>One lost leg.</b> Half of a North American house goes dark, and 240 V appliances stop or run weakly.</li>
+<li><b>One breaker off, still live.</b> A two-wire 240 V circuit has two hot conductors. Two separate single breakers instead of a <a href="../../03-electricity-basics/consumer-unit-panel/index.html">two-pole breaker</a> are a trap for whoever works on it next.</li>
+<li><b>Wrong frequency.</b> Heaters do not notice. Old synchronous clocks count the cycles: one made for 50 Hz runs a fifth too fast on 60 Hz, one made for 60 Hz runs a sixth too slow on 50 Hz. Some motors run hot.</li>
+</ul>
+<h2>Diagnose: read the label, not the wires</h2>
+<ol>
+<li>Find the rating plate on the appliance or its power supply. The sign ~ means alternating current.</li>
+<li><b>"100–240 V ~ 50/60 Hz"</b>: it adapts itself. Chargers and laptops are nearly all like this. A plug adaptor is enough.</li>
+<li><b>"220–240 V ~ 50 Hz"</b> or <b>"120 V 60 Hz"</b>: only for that kind of supply. Hair dryers and kettles are the usual victims.</li>
+<li>Do lights brighten and dim together with other appliances? A plug-in energy monitor shows the voltage at a socket without opening anything. In Great Britain it should be between 216 and 253 V; on a US 120 V supply roughly 114 to 126 V.</li>
+</ol>
+<h2>What you can do (owner level)</h2>
+<ul>
+<li>Leave single-voltage heaters at home when you travel, and buy or borrow one there.</li>
+<li>Learn what supply you have. Two hot legs or three phases show at the panel's main switch: two or three linked poles, seen from outside, with the cover on.</li>
+<li>If the voltage at a socket is outside the range, or lamps change brightness in opposite directions, unplug electronics, switch off the main switch and call.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Lights that go brighter in one room and dimmer in another: the network operator or an electrician, straight away. It is a fire risk, not a nuisance.</li>
+<li>Half the house is dead, or the voltage is outside its range with little switched on.</li>
+<li>You want a 240 V outlet, a three-phase cooker or a car charger: a new circuit, often with a permit or a notice.</li>
+<li>Anything that needs measuring inside the panel or at bare terminals.</li>
+</ul>
+<h2>Country differences</h2>
+<p>Names differ as much as volts. The swinging wire is the <i>line</i> or <i>live</i> in Britain, the <i>phase</i> in much of Europe and the <i>hot</i> wire in America (<a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>). Europe agreed in 1988 on 230 V as the common name for the old 220 and 240 V systems. In Britain the declared voltage became 230 V in 1995, with a tolerance of +10 % and −6 % that the old 240 V fitted into. Little changed at the socket.</p>
+<p><b>About the model.</b> The lab draws perfect sine waves with exactly the nominal voltage and a neutral at exactly 0 V. Real mains is slightly flattened at the top by electronic power supplies, moves by several per cent during the day, and a real neutral is a few volts away from earth when current flows. The slider for the shift exists only in the lab; in a real supply the transformer or the generator fixes it.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with the American supply, measured between the two hot legs: 240 V RMS, 339 V peak. Change the pair to L1 and neutral: 120 V and 170 V.</li>
+<li>Go back to L1–L2 and pull the shift from 180° down to 0°. The voltage between the legs shrinks to 0 V, although each leg still has its full 120 V to neutral. Only the shift makes the 240.</li>
+<li>Choose 230/400 V three phase and L1–L2: 398 V, not 460. Look at the arrows: the line between two tips is shorter than two arrows laid end to end.</li>
+<li>Choose the UK home and switch the second picture to "heat". The squared voltage swings 100 times a second between 0 and 105,800, and its average, 52,900, is 230².</li>
+</ul></div>
+<div class="refs">References: IEC 60038, "IEC standard voltages"; CENELEC HD 472 S1:1988, "Nominal voltages for low voltage public electricity supply systems", as listed by Wikipedia, "Mains electricity", and ENEC document CCA 236 (UK: 230 V +10 % −6 % from 1 January 1995); The Electricity Safety, Quality and Continuity Regulations 2002 (Great Britain); ANSI C84.1, "Electric power systems and equipment: voltage ratings (60 Hz)"; Wikipedia, "Split-phase electric power" and "Utility frequency"; G. Neidhöfer, "50-Hz frequency: how the standard emerged from a European jumble", IEEE Power and Energy Magazine (2011); C. Novak, "Open neutrals: the signs and symptoms" (fire investigation poster); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter on alternating current.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+  <p id="why" style="margin:.6em 0 0"></p>
+</aside>
+</div>
+<script>
+const SYS = {
+  us: { name: "120/240 V split phase", V: 120, f: 60, ph: [0, 180] },
+  uk: { name: "230 V single phase", V: 230, f: 50, ph: [0] },
+  eu: { name: "230/400 V three phase", V: 230, f: 50, ph: [0, 120, 240] },
+  flat: { name: "120/208 V from three phases", V: 120, f: 60, ph: [0, 120, 240] },
+  jp: { name: "100/200 V split phase", V: 100, f: 50, ph: [0, 180] },
+};
+const PAIRS = { L1N: ["L1", "N"], L2N: ["L2", "N"], L3N: ["L3", "N"], L1L2: ["L1", "L2"], L2L3: ["L2", "L3"], NE: ["N", "E"] };
+const ui = L.controls("#ctl", {
+  sys: { type: "select", label: "supply", options: { us: "USA, Canada: 120/240 V split phase, 60 Hz", uk: "UK home: 230 V single phase, 50 Hz", eu: "many EU homes: 230/400 V three phase, 50 Hz", flat: "US flat: 120/208 V from three phases, 60 Hz", jp: "Japan (east): 100/200 V split phase, 50 Hz" }, value: "us" },
+  pair: { type: "select", label: "measure between", options: { L1N: "L1 and neutral", L2N: "L2 and neutral", L3N: "L3 and neutral", L1L2: "L1 and L2", L2L3: "L2 and L3", NE: "neutral and earth" }, value: "L1L2" },
+  phi: { label: "L2 is behind L1 by", min: 0, max: 180, step: 5, value: 180, fmt: (v) => v + "°" },
+  view: { type: "select", label: "second picture", options: { arrows: "turning arrows", heat: "heat in a heater" }, value: "arrows" },
+  btns: { type: "buttons", items: [{ label: "▶ Run slowly", primary: true, id: "play" }, { label: "Real shift", onClick: () => { ui.set("phi", SYS[ui.v.sys].ph[1] || 0, false); draw(); } }] },
+}, (key) => { if (key === "sys") fixSystem(); draw(); });
+const need = (pair) => Math.max(...PAIRS[pair].map((q) => (q[0] === "L" ? +q[1] : 0)));
+function fixSystem() {                                                  // offer only the conductors that this supply has
+  const s = SYS[ui.v.sys], n = s.ph.length;
+  for (const o of ui.els.pair.options) o.disabled = need(o.value) > n;
+  if (need(ui.v.pair) > n) ui.set("pair", "L1N", false);
+  ui.set("phi", s.ph[1] || 0, false); ui.els.phi.disabled = n < 2;
+}
+const W2 = Math.SQRT2;
+function phase(c) { const s = SYS[ui.v.sys]; return c === "L1" ? 0 : c === "L2" ? ui.v.phi : c === "L3" ? s.ph[2] : null; }
+function volt(c, t) { const s = SYS[ui.v.sys], p = phase(c); return p === null ? 0 : W2 * s.V * Math.sin(2 * Math.PI * s.f * t - p * Math.PI / 180); }
+const diff = (t) => { const [a, b] = PAIRS[ui.v.pair]; return volt(a, t) - volt(b, t); };
+function rms() { const s = SYS[ui.v.sys], n = 720; let q = 0; for (let k = 0; k < n; k++) q += diff(k / n / s.f) ** 2; return Math.sqrt(q / n); }
+
+let T = 0.0042;                                                         // the moment shown (s)
+const P = new L.Plot("#c", { height: 300, xlim: [0, 40], ylim: [-600, 600], pad: { l: 56, b: 40, r: 12, t: 12 } });
+const Q = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const K = L.flow.kit(Q.ctx);
+const COL = { L1: "s1", L2: "s2", L3: "s3", N: "ink2", E: "ink2" };
+const label = { L1: "L1", L2: "L2", L3: "L3", N: "neutral", E: "earth" };
+
+function arrows(g, cx, cy, R, t, s, list, pair, phi) {                  // turning arrows; their height is the voltage right now
+  g.ring(cx, cy, R, { tone: "axis", lw: 1.2 });
+  g.line([[cx - R - 8, cy], [cx + R + 8, cy]], { color: "axis", lw: 1.2 });
+  const tip = (c) => { const i = +c[1] - 1; if (!(i >= 0)) return [cx, cy]; const a = 2 * Math.PI * s.f * t - (i === 1 ? phi : s.ph[i]) * Math.PI / 180; return [cx + R * Math.cos(a), cy - R * Math.sin(a)]; };
+  list.forEach((c) => { const [x, y] = tip(c); g.arrow(cx, cy, x, y, { color: COL[c], lw: 3, head: 10 }); const dx = (x - cx) / R, dy = (y - cy) / R; g.text(cx + dx * (R + 14), cy + dy * (R + 14), c, { size: 12, bold: true, color: COL[c] }); });
+  g.dot(cx, cy, 5, { tone: "ink2" });
+  const A = tip(pair[0]), B = tip(pair[1]); if (pair[1] !== "E") g.line([A, B], { color: "s7", lw: 4 });
+  return { A, B };
+}
+function draw() {
+  const s = SYS[ui.v.sys], [a, b] = PAIRS[ui.v.pair], v = rms(), pk = v * W2, lim = s.V > 200 ? 620 : 370;
+  P.setLimits([0, 40], [-lim, lim]);
+  P.clear().axes({ xlabel: "time (ms)", ylabel: "voltage (V)", yticks: s.V > 200 ? [-600, -400, -200, 0, 200, 400, 600] : [-300, -200, -100, 0, 100, 200, 300], yfmt: (q) => q });
+  const xs = L.linspace(0, 40, 400);
+  P.hline(0, { color: L.col("ink2"), width: 1 });
+  for (const c of [a, b]) if (c !== "E") P.line(xs, xs.map((x) => volt(c, x / 1000)), { color: L.col(COL[c]), width: 1.8, dash: c === "N" ? [6, 4] : null });
+  P.line(xs, xs.map((x) => diff(x / 1000)), { color: L.col("s7"), width: 3.5 });
+  if (v > 1) {
+    P.hline(v, { color: L.col("s4"), dash: [7, 5], width: 2 }); P.text("RMS " + v.toFixed(0) + " V", 39.6, v, { size: 12, align: "right", weight: 700, color: L.col("ink"), dy: -9 });
+    P.hline(pk, { color: L.col("ink2"), dash: [2, 4], width: 1.5 }); P.text("peak " + pk.toFixed(0) + " V", 39.6, pk, { size: 12, align: "right", weight: 700, color: L.col("ink"), dy: -9 });
+  }
+  const tm = (T * 1000) % 40; P.vline(tm, { color: L.col("ink"), width: 1, dash: [3, 3] }); P.dot(tm, diff(tm / 1000), { r: 6, color: L.col("s7") });
+  // second picture
+  Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H;
+  if (ui.v.view === "arrows") {
+    const list = s.ph.map((_, i) => "L" + (i + 1)), R = Math.min(92, Q.H * 0.36), cx = Q.W * 0.3, cy = Q.H / 2;
+    arrows(K, cx, cy, R, tm / 1000, s, list, [a, b], ui.v.phi);
+    const x = Q.W * 0.58; let y = 34;
+    K.text(x, y, "Seen from the generator", { size: 13, bold: true, align: "left" }); y += 12;
+    y += K.wrap(x, y + 8, "Every arrow turns " + s.f + " times a second. Its height above the line is that wire's voltage to neutral, right now.", Q.W * 0.39, { size: 12 }) + 16;
+    K.line([[x, y + 8], [x + 24, y + 8]], { color: "s7", lw: 4 });
+    K.wrap(x + 32, y + 8, "distance between the two points you measure: " + v.toFixed(0) + " V", Q.W * 0.39 - 32, { size: 12, bold: true });
+    K.text(x, Q.H - 22, "now: " + diff(tm / 1000).toFixed(0) + " V", { size: 13, bold: true, align: "left", color: "s7" });
+  } else {
+    const x0 = 56, x1 = Q.W - 14, y0 = Q.H - 34, y1 = 30, top = Math.max(1, pk * pk) * 1.08, X = (u) => x0 + (x1 - x0) * u / 40, Y = (q) => y0 - (y0 - y1) * q / top;
+    const pts = xs.map((x) => [X(x), Y(diff(x / 1000) ** 2)]);
+    K.line([[x0, y0], ...pts, [x1, y0]], { color: "s2", lw: 0.1, fill: "surface" });
+    const c = Q.ctx; c.save(); c.globalAlpha = 0.28; c.fillStyle = L.col("s2"); c.beginPath(); c.moveTo(x0, y0); pts.forEach((p) => c.lineTo(p[0], p[1])); c.lineTo(x1, y0); c.fill(); c.restore();
+    K.line(pts, { color: "s2", lw: 2.2 }); K.line([[x0, y0], [x1, y0]], { color: "ink2", lw: 1 });
+    K.line([[x0, Y(v * v)], [x1, Y(v * v)]], { color: "s4", lw: 2.5, dash: [7, 5] });
+    K.text(x0, 14, "voltage squared: the heat follows this curve", { size: 12, bold: true, align: "left" });
+    if (v > 1) K.chip(X(30), Y(v * v) - 0, "average " + Math.round(v * v).toLocaleString("en-US") + " = " + v.toFixed(0) + "²", { tone: "s4", size: 12 });
+    K.text(x0 - 6, y0, "0", { size: 11, align: "right", color: "ink2" }); K.text(x0 - 6, Y(pk * pk), Math.round(pk * pk / 1000) + "k", { size: 11, align: "right", color: "ink2" });
+    K.text((x0 + x1) / 2, Q.H - 12, "time (0 to 40 ms)", { size: 11, color: "ink2" }); K.dot(X(tm), Y(diff(tm / 1000) ** 2), 5, { tone: "s2" });
+  }
+  L.legend("#leg", [...[a, b].filter((c) => c !== "E").map((c) => ({ label: label[c] + " against earth", color: L.col(COL[c]), kind: c === "N" ? "dash" : "line" })), { label: "between the two (what a meter shows)", color: L.col("s7"), kind: "line" }]);
+  L.readout("#ro", { "a meter shows (RMS)": v.toFixed(0) + " V", "peak": pk.toFixed(0) + " V", "one cycle takes": L.fmt(1000 / s.f, 1) + " ms (" + s.f + " Hz)", "right now": diff(tm / 1000).toFixed(0) + " V" });
+  const real = s.ph.length < 2 || ui.v.phi === s.ph[1];
+  document.getElementById("why").textContent = ui.v.pair === "NE" ? "In this ideal supply neutral and earth are joined: 0 V. In a real home the neutral carries the return current and may be live in a fault, so never treat it as safe." : ui.v.pair === "L1L2" ? (real ? `L1 and L2 are ${s.ph[1]}° apart: ${v.toFixed(0)} V between them, although each has only ${s.V} V to neutral.` : `An imaginary supply: with a shift of ${ui.v.phi}° the two legs are ${v.toFixed(0)} V apart.`) : ui.v.pair === "L2L3" && !real ? `An imaginary supply: L2 has been moved, L3 has not. Between them: ${v.toFixed(0)} V.` : ui.v.pair === "L2L3" ? `Any two of the three lines are 120° apart: ${v.toFixed(0)} V.` : `Between one line and neutral: ${s.V} V, the voltage for lights and ordinary sockets.`;
+}
+P.ondraw = draw; Q.ondraw = draw;
+const loop = L.loop((dt) => { T = (T + Math.min(dt, 0.05) * 0.005) % 0.04; draw(); });
+L.playButton(ui.els.play, loop, ["▶ Run slowly", "⏸ Pause"]);
+
+// ---- mechanism flow ----
+(() => {
+  const wave = (g, x, y, w, h, fs, upto, span = 2) => {                 // traces of functions of u (cycles 0..span) with amplitude 1 = h/2
+    g.line([[x, y + h / 2], [x + w, y + h / 2]], { color: "axis", lw: 1.2 });
+    fs.forEach(([f, col, lw]) => { const pts = []; for (let k = 0; k <= 160 * upto; k++) { const u = k / 160 * span; pts.push([x + w * u / span, y + h / 2 - f(u) * h / 2]); } g.line(pts, { color: col, lw: lw || 2.5 }); const e = pts[pts.length - 1]; if (e && upto < 1) g.dot(e[0], e[1], 4, { tone: col }); });
+  };
+  const sin = (u, d = 0) => Math.sin(2 * Math.PI * u - d * Math.PI / 180);
+  function gen(g, cx, cy, R, u, coils) {                                 // a turning magnet past one or three wires (coil sides)
+    g.ring(cx, cy, R, { tone: "ink2", lw: 2 });
+    coils.forEach(([d, col, name]) => { const a = -Math.PI / 2 + d * Math.PI / 180, x = cx + R * Math.cos(a), y = cy + R * Math.sin(a); const bw = name.length > 2 ? 44 : 30; g.box(x - bw / 2, y - 11, bw, 22, { fill: "surface", stroke: col, lw: 2.5, r: 5, text: name, size: 11.5 }); });
+    const a = -Math.PI + 2 * Math.PI * u, r = R * 0.62, dx = Math.cos(a), dy = Math.sin(a), nx = -dy * 9, ny = dx * 9;
+    g.line([[cx + nx, cy + ny], [cx + dx * r + nx, cy + dy * r + ny], [cx + dx * r - nx, cy + dy * r - ny], [cx - nx, cy - ny]], { color: "s8", lw: 1, fill: "s8", close: true });
+    g.line([[cx + nx, cy + ny], [cx - dx * r + nx, cy - dy * r + ny], [cx - dx * r - nx, cy - dy * r - ny], [cx - nx, cy - ny]], { color: "ink2", lw: 1, fill: "ink2", close: true });
+    g.text(cx + dx * r * 0.75, cy + dy * r * 0.75, "N", { size: 11.5, bold: true, color: g.on(L.col("s8")) }); g.text(cx - dx * r * 0.75, cy - dy * r * 0.75, "S", { size: 11.5, bold: true, color: g.on(L.col("ink2")) });
+  }
+  const steps = [
+    { how: 0, title: "One turn, one swing", dur: 5,
+      text: "A magnet turns past a wire. The voltage is highest while a pole sweeps past: north pole, top of the curve; south pole, bottom. 50 turns a second give 50 cycles a second. (Many real machines have more poles and turn more slowly.)",
+      draw(g, p) { const R = Math.min(g.H * 0.34, g.W * 0.15), cx = g.W * 0.2, cy = g.H * 0.54; gen(g, cx, cy, R, 2 * p, [[0, "s1", "wire"]]); wave(g, g.W * 0.42, 34, g.W * 0.54, g.H - 80, [[(u) => sin(u), "s1"]], p);
+        g.text(g.W * 0.69, g.H - 20, "two turns, two cycles", { size: 12, color: "ink2" }); } },
+    { how: 1, title: "Neutral stands still, line swings", dur: 4.5,
+      text: "In a 230 V home the neutral stays near 0 V. The line goes up to 325 V, back through zero and down to −325 V, every 20 milliseconds.",
+      draw(g, p) { const x = 64, w = g.W * 0.66, y = 30, h = g.H - 66; wave(g, x, y, w, h, [[() => 0, "ink2", 3], [(u) => sin(u), "s1", 3]], p, 1.25);
+        g.text(x - 8, y, "+325 V", { size: 11.5, align: "right", bold: true, color: "s1" }); g.text(x - 8, y + h, "−325 V", { size: 11.5, align: "right", bold: true, color: "s1" }); g.text(x - 8, y + h / 2, "0 V", { size: 11.5, align: "right", color: "ink2" });
+        g.chip(g.W * 0.88, y + h * 0.3, "line " + (325 * sin(1.25 * p)).toFixed(0).replace(/^-0$/, "0") + " V", { tone: "s1", size: 12 }); g.chip(g.W * 0.88, y + h * 0.6, "neutral 0 V", { tone: "ink2", size: 12 }); g.text(x + w / 2, g.H - 12, "25 ms", { size: 11, color: "ink2" }); } },
+    { how: 2, title: "Square it, average it", dur: 5,
+      text: "A heater does not care about the direction. Its heat follows the square, which is never negative. The average of the hump is half its top: 105,800 / 2 = 52,900. The root of that is 230.",
+      draw(g, p) { const x = 70, w = g.W * 0.62, y0 = g.H - 40, h = g.H - 84, q = g.seg(p, 0, 0.55), a = g.seg(p, 0.6, 0.85), pts = []; for (let k = 0; k <= 160 * q; k++) { const u = k / 80; pts.push([x + w * u / 2, y0 - h * sin(u) ** 2]); }
+        const c = g.ctx; if (pts.length > 1) { c.save(); c.globalAlpha = 0.25; c.fillStyle = L.col("s2"); c.beginPath(); c.moveTo(x, y0); pts.forEach((t) => c.lineTo(t[0], t[1])); c.lineTo(pts[pts.length - 1][0], y0); c.fill(); c.restore(); g.line(pts, { color: "s2", lw: 2.5 }); }
+        g.line([[x, y0], [x + w, y0]], { color: "axis" }); g.text(x - 8, y0 - h, "325²", { size: 12, align: "right", bold: true, color: "s2" }); g.text(x - 8, y0, "0", { size: 11.5, align: "right", color: "ink2" });
+        if (a > 0) { g.line([[x, y0 - h / 2], [x + w * a, y0 - h / 2]], { color: "s4", lw: 3, dash: [8, 5] }); g.text(x - 8, y0 - h / 2, "230²", { size: 12, align: "right", bold: true, alpha: a }); g.chip(g.W * 0.87, y0 - h / 2, "RMS: 230 V", { tone: "s4", size: 12.5, alpha: a }); } } },
+    { how: 3, title: "Split phase: two opposite ends", dur: 5,
+      text: "The transformer in the street has one winding with a tap in the middle. The tap is the neutral. When one end is at +170 V, the other is at −170 V: 339 V between the peaks, or 240 V RMS.",
+      draw(g, p) { const x = g.W * 0.07, yT = 34, yB = g.H - 34, ym = (yT + yB) / 2, u = 1.25 * p, c = g.ctx;
+        for (let k = 0; k < 8; k++) { const y = yT + (yB - yT) * (k + 0.5) / 8; c.save(); c.beginPath(); c.arc(x + 8, y, (yB - yT) / 17, -Math.PI / 2, Math.PI / 2); c.lineWidth = 3; c.strokeStyle = L.col(k < 4 ? "s1" : "s2"); c.stroke(); c.restore(); }
+        [["L1", yT, "s1", sin(u)], ["neutral", ym, "ink2", 0], ["L2", yB, "s2", -sin(u)]].forEach(([n, y, col, v]) => { g.line([[x + 8, y], [x + g.W * 0.2, y]], { color: col, lw: 2.5 }); g.text(x + g.W * 0.21, y - 8, n, { size: 12, align: "left", bold: true, color: col }); g.text(x + g.W * 0.21, y + 8, (170 * v).toFixed(0).replace(/^-0$/, "0") + " V", { size: 12, align: "left" }); });
+        wave(g, g.W * 0.44, 34, g.W * 0.4, g.H - 68, [[(q) => sin(q) / 2, "s1"], [(q) => -sin(q) / 2, "s2"], [(q) => sin(q), "s7", 3.5]], p, 1.25);
+        g.chip(g.W * 0.92, 40, "240 V", { tone: "s7", size: 12.5 }); g.text(g.W * 0.92, 60, "L1 to L2", { size: 11, color: "ink2" }); g.chip(g.W * 0.92, g.H * 0.5, "120 V", { tone: "s1", size: 12.5 }); g.text(g.W * 0.92, g.H * 0.5 + 20, "to neutral", { size: 11, color: "ink2" }); } },
+    { how: 4, title: "Three phases: a third of a turn", dur: 5.5,
+      text: "Three coils stand 120° apart, so their voltages peak one after another. Each is 230 V to neutral. L1 and L2 are never quite opposite, so between them there are 398 V, called 400.",
+      draw(g, p) { const R = Math.min(g.H * 0.32, g.W * 0.14), cx = g.W * 0.18, cy = g.H * 0.53; gen(g, cx, cy, R, 2 * p, [[0, "s1", "L1"], [120, "s2", "L2"], [240, "s3", "L3"]]);
+        const k = 230 / 398.4; wave(g, g.W * 0.38, 30, g.W * 0.46, g.H - 60, [[(u) => k * sin(u), "s1"], [(u) => k * sin(u, 120), "s2"], [(u) => k * sin(u, 240), "s3"], [(u) => k * (sin(u) - sin(u, 120)), "s7", 3.5]], p);
+        g.chip(g.W * 0.92, 40, "400 V", { tone: "s7", size: 12.5 }); g.text(g.W * 0.92, 60, "L1 to L2", { size: 11, color: "ink2" }); g.chip(g.W * 0.92, g.H * 0.5, "230 V", { tone: "s1", size: 12.5 }); g.text(g.W * 0.92, g.H * 0.5 + 20, "to neutral", { size: 11, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch the mains voltage being made", steps, height: (w) => Math.max(250, Math.min(320, w * 0.48)) });
+})();
+function init() { T = 0.0042; fixSystem(); }
+init(); draw();
+</script>
+</body></html>

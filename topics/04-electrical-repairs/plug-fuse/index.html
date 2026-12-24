@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiring a plug and choosing its fuse</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="plug-fuse">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Unplug first.</b> Never open a plug that is in a socket. After you pull it out, do not touch the pins for a few seconds: appliances with motors or electronics can hold a charge.</li>
+<li><b>Throw a plug away</b> if its case is cracked, its pins are scorched or loose, or the cord grip no longer holds. Never tape it.</li>
+<li><b>Never put in a bigger fuse than the maker states</b>, and never foil, wire or a nail. The fuse protects the flex, and the flex lies on your carpet.</li>
+<li>A cut-off moulded plug is dangerous if a child pushes it into a socket: its bare wire ends are live. Bend the pins or break it, take the fuse out and bin it.</li>
+<li>A fuse that blows again at once means that the appliance or its flex is faulty. Stop using it. Repair of the appliance, and everything behind the socket (which first has to be <a href="../../01-safety-first/isolating-power/index.html">isolated</a> and <a href="../../01-safety-first/proving-dead/index.html">proved dead</a>), is for a qualified person: call an electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A thin lead to a table lamp hangs on a wall socket that could drive a cooker. If something goes wrong in the lamp, the breaker in the hall sees nothing unusual: 25 amps are an ordinary evening for a 32 A circuit. For the thin lead they are the end. So the British plug carries a small guard of its own. The fuse is a short thin wire in a tube of sand, and it is chosen so that <b>it melts before the lead does</b>. It does not protect the lamp, and it does not protect you from a shock. It looks after two metres of flex.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The current comes in at the live pin and passes through the <b>fuse first</b>. Only then does it reach the brown wire, the appliance, and through the blue wire the neutral pin.</li>
+    <li>In normal use the fuse stays cool enough for years. A 3 A fuse carries 3 A for ever.</li>
+    <li>In a <b>short circuit</b> there is almost no <a href="../../03-electricity-basics/ohms-law/index.html">resistance</a> left, and hundreds of amps flow. The fuse melts within a few thousandths of a second; the flex hardly has time to get warm.</li>
+    <li>The nasty case is the <b>middle</b>: a fault of 20 or 25 A. A 13 A fuse stands that for half an hour or more. A thin flex does not.</li>
+    <li>If someone pulls the lead, the <b>cord grip</b> must take the force, and the earth wire, left longest, comes off last.</li>
+  </ol>
+</div>
+<h2>Which fuse?</h2>
+$$ I = \frac{P}{V} $$
+<span class="fx"><b>In words:</b> the watts on the rating plate <a href="../../03-electricity-basics/power-energy/index.html">divided by the volts</a> give the current. A 60 W lamp takes 0.26 A, a 700 W appliance about 3 A, a 3,000 W kettle 13 A. The fuse must be larger than this current, and not larger than the flex can stand. Between these two limits lies the right one.<span class="sym">$I$ — current in normal use (A); $P$ — power on the rating plate (W); $V$ — supply voltage, 230 V</span></span>
+<ul>
+<li><b>Look at the appliance's label or instructions first.</b> The maker's figure wins.</li>
+<li>No figure? As a rule: <b>up to about 700 W a 3 A fuse (red), above that 13 A (brown)</b>. Old equipment sometimes asks for 5 A (black).</li>
+<li>The other way round, the fuse limits the flex. The makers' association BEAMA gives: <b>3 A protects 0.5 mm², 5 A protects 0.75 mm², 13 A protects 1.25 mm²</b>.</li>
+</ul>
+<p>You will find bought appliances with a 0.75 mm² flex and a 13 A fuse. There the maker vouches that the appliance itself cannot take too much, and the fuse only has to deal with short circuits. That is not a licence to do the same with an extension lead, where anybody can plug in anything.</p>
+<h2>Will the flex survive the fault?</h2>
+$$ I^{2} t \le k^{2} S^{2} $$
+<span class="fx"><b>In words:</b> when a fault lasts only seconds, the heat has no time to leave the copper. Then only two things count: how much energy the fault puts in (current squared times time) and how much copper there is to soak it up (cross-section squared). As long as the left side is smaller, the copper stays below 160 °C and the plastic keeps its shape. The left side belongs to the fuse, the right side to the flex.<span class="sym">$I$ — fault current (A); $t$ — time until the fuse has cut it off (s); $S$ — cross-section of one wire in the flex (mm²); $k$ — 115 for copper with PVC insulation, starting at 70 °C and ending at 160 °C</span></span>
+<p>Numbers: a 0.5 mm² wire can soak up 3,300 A²s, a 1.25 mm² wire 20,700. The slowest 13 A fuse that the British tables reckon with lets through about 3,600 at 95 A. So 0.5 mm² is just about too thin for it, and 1.25 mm² has plenty in reserve. The slowest 3 A fuse lets through only 80. This is the <b>adiabatic</b> rule; the word means "no heat gets out".</p>
+<h2>A plug from 1947</h2>
+<p>Before the war Britain had round-pin plugs in three sizes, each on its own circuit. In 1944 a committee planning the post-war homes proposed one plug for everything, with a fuse inside, on ring circuits of 30 A that save copper. The standard BS 1363 followed in 1947. Its details still please engineers: shutters in the socket that only the long earth pin opens, the flex leaving at the bottom so that nobody pulls the plug out by it, and, required since 1984, plastic sleeves on the two power pins.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>13 A in everything.</b> For decades appliances were sold without a plug, and plugs were sold with a 13 A fuse. Many table lamps still have one.</li>
+<li><b>Cord grip on the wires instead of on the sheath.</b> One pull and the wires hang on their screws.</li>
+<li><b>A loose screw or loose fuse clips.</b> The contact heats up, the case turns brown at one pin. The fuse does not react, for the current is quite normal.</li>
+<li><b>Brown and blue swapped.</b> The appliance works, but the fuse and the switch now sit in the neutral, and the appliance stays live after the fuse has blown (<a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>).</li>
+<li><b>Fuse bridged with foil.</b> Now only the 32 A breaker is left.</li>
+</ul>
+<h2>Diagnose: is it the fuse?</h2>
+<ol>
+<li>Try another appliance in the same socket. Dead too? Then it is the socket or its circuit.</li>
+<li>Unplug. Look at the case, the pins and the flex along its whole length, also where it enters the appliance.</li>
+<li>Test the fuse with a <a href="../../02-tools-measuring/multimeter/index.html">multimeter</a> on resistance: close to 0 Ω is good, "OL" is blown. Or put in a new one of the same rating.</li>
+<li>Does the new one blow as well? Then the fault is in the appliance or the flex. Do not try a third.</li>
+</ol>
+<h2>Fix it: wiring a BS 1363 plug (owner level)</h2>
+<p>You need: a plug marked BS 1363, the right fuse marked BS 1362, a screwdriver that fits (<a href="../../02-tools-measuring/screw-drives/index.html">Screw heads and drivers</a>), a wire stripper, a sharp knife.</p>
+<ol>
+<li><b>Unplug the appliance</b>, or check that the flex is connected to nothing. Open the plug and take out the fuse.</li>
+<li><b>Look at the flex.</b> If it is brittle, cut or scorched, it must be replaced as well. Cut off a scorched end until the copper is bright.</li>
+<li><b>Slide the plug's cover over the flex</b> first, if it is that kind.</li>
+<li><b>Remove about 4 to 5 cm of the outer sheath</b>, or what the card on the plug shows. Do not nick the coloured wires. If you do, start again.</li>
+<li><b>Lay the sheath under the cord grip and cut the wires to length.</b> Leave the green-and-yellow one a little longer than the rest.</li>
+<li><b>Strip about 6 mm</b> from each wire (the card shows the exact length) and twist the strands. No loose hairs, no solder: solder creeps under the screw, and the joint comes loose.</li>
+<li><b>Connect:</b> <b>brown to L</b>, the terminal beside the fuse. <b>Blue to N.</b> <b>Green-and-yellow to E</b>, the top one. With the plug open in front of you and the flex at the bottom: b<b>L</b>ue <b>l</b>eft, b<b>R</b>own <b>r</b>ight. A flex with only two wires (double-insulated appliance) leaves E empty.</li>
+<li><b>Tighten</b> the screws. Plastic under the screw or bare copper outside it: do it again. Pull gently at each wire.</li>
+<li><b>Tighten the cord grip on the outer sheath</b>, never on the coloured wires.</li>
+<li><b>Fit the fuse</b>, close the plug, and pull firmly at the flex. Nothing may move.</li>
+<li><b>Test the result:</b> plug in and use the appliance for half an hour. The plug must not get hot. Warm at a 3 kW heater is normal.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The new fuse blows too, or a breaker or RCD trips when you plug the appliance in.</li>
+<li>You felt a tingle from the appliance: unplug it and do not use it again.</li>
+<li>The <b>socket</b> is brown, loose or warm, not only the plug (<a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket</a>).</li>
+<li>The flex of an appliance must be replaced inside the appliance, or it needs a special flex from the maker.</li>
+<li>Cookers, showers and anything over 3 kW: these have no plug and belong on their own circuit.</li>
+</ul>
+<h2>Country differences: why no fuse elsewhere?</h2>
+<p>The fuse in the plug belongs to the British <a href="../../03-electricity-basics/ring-radial-circuits/index.html">ring circuit</a>. With 32 A behind the socket, each lead needs its own guard. Elsewhere circuits are smaller, and one breaker does both jobs.</p>
+<ul>
+<li><b>Continental Europe:</b> usually 16 A at the board. In a short circuit the breaker's magnet cuts off within about a hundredth of a second, which even a thin flex survives. A slow overload of a thin flex it does not notice, so the appliance has to be built so that this cannot happen. Schuko plugs can be turned round: brown and blue have no fixed side, the earth has.</li>
+<li><b>USA and Canada:</b> 15 or 20 A at 120 V, no fuse in the plug. The electrical code accepts the cord that a listed appliance was approved with. An exception that proves the rule: strings of holiday lights with their hair-thin wires often do have a small fuse in the plug. For replacement plugs: black to the brass screw, white to the silver one, green to the green one.</li>
+<li><b>Also with British plugs:</b> Ireland, Malta, Cyprus, Hong Kong, Singapore, Malaysia and others.</li>
+<li>In Great Britain a law of 1994 requires new appliances to be sold with a fitted plug and the right fuse. You need to wire one only after damage.</li>
+</ul>
+<p><b>About the model.</b> The lab takes a <b>slow</b> fuse on purpose. It still holds just below 1.9 times its rating, where the standard gives it up to 30 minutes, and it needs 5 s and 0.4 s at the currents behind the British tables for loop impedance (60 and 95 A for the 13 A fuse, 9.9 and 14 A for the 3 A fuse). Most real fuses are faster. Up to the 5 s point the lab follows a simple heating curve, and above the 0.4 s point it keeps the let-through energy constant. The flex has two warm parts, copper and plastic, in air of 30 °C, with rounded diameters. "Under a rug" simply lets the heat out four times more slowly, which is a guess. A dead short is 230 V over 0.5 Ω of house wiring plus 2 m of flex. The breakers are the toy ones from the page about <a href="../../03-electricity-basics/fuses-breakers/index.html">fuses and breakers</a>. Which fuse belongs in your plug is decided by the maker's label, not by this lab.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>A 60 W lamp on 0.5 mm² flex with a 13 A fuse, and a fault of 22 A: the fuse holds. The wire passes 160 °C after less than two minutes and would end far above 500 °C.</li>
+<li>Change only the fuse to 3 A. The same fault is cut off after 0.16 s, and the wire stays at 32 °C. The whole curve now lies below the red line.</li>
+<li>Go back to 13 A and press "Dead short": 351 A, cut off after 29 ms, and the wire stops at about 130 °C. A short is easy; the middle is hard.</li>
+<li>A 3,000 W heater on 1.25 mm² flex with 13 A: normal, 13 A in the wire. Now choose "foil instead of a fuse" and look at the curve: with only the 32 A breaker, every fault between about 28 and 125 A melts the flex.</li>
+</ul></div>
+<div class="refs">References: Electrical Safety First, "Plugs and fuses" (3 A and 13 A, wire colours, cord anchorage); BEAMA, "Guide to low voltage switch and fusegear devices", section on the BS 1362 fuse (fuse and flex sizes); The Plugs and Sockets etc. (Safety) Regulations 1994; Bussmann, TDC180 data sheet (BS 1362: 1.6 times the rating at least 30 minutes, 1.9 times at most 30 minutes); BS 7671, maximum earth fault loop impedance for BS 1362 fuses at 0.4 s and 5 s (as tabulated in a training provider's test sheet), and table 43.1 (k = 115); IEC 60364-4-43; BS EN 60228 (resistance of flexible conductors); BS 1363 and Post-War Building Studies No. 11 (1944), as described by Wikipedia, "BS 1363"; OSHA 29 CFR 1910.305(g) (strain relief of flexible cords); NFPA 70, National Electrical Code, 240.5 (protection of flexible cords); US CPSC, seasonal and decorative lighting (overcurrent protection).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+  <p id="why" style="margin:.6em 0 0"></p>
+</aside>
+</div>
+<script>
+// flex: r = ohm per metre at 20 °C (BS EN 60228, flexible), d = outside diameter (mm, rounded), rate = usual rating (A)
+const FLEX = { "0.5": { S: 0.5, r: 0.039, d: 6, rate: 3 }, "0.75": { S: 0.75, r: 0.026, d: 6.6, rate: 6 }, "1": { S: 1, r: 0.0195, d: 6.9, rate: 10 }, "1.25": { S: 1.25, r: 0.0156, d: 7.6, rate: 13 }, "1.5": { S: 1.5, r: 0.0133, d: 8.2, rate: 16 } };
+// slow fuse: it still holds at 1.9 times its rating; [current, seconds] are the points behind the UK loop-impedance tables
+const FUSE = { 3: [[9.9, 5], [14, 0.4]], 5: [[14, 5], [22.1, 0.4]], 13: [[60, 5], [95, 0.4]] };
+const PROT = { 3: "3 A fuse", 5: "5 A fuse", 13: "13 A fuse", foil: "foil, then a 32 A breaker", eu: "no fuse, 16 A breaker" };
+const V = 230, TA = 30, AL = 0.00393;
+const breaker = (I, In) => { const x = I / In; return x >= 4 ? 0.01 : x <= 1.3 ? Infinity : 120 * Math.log((x * x) / (x * x - 1.69)); };
+function cutoff(I, p) {                                                  // seconds until the fuse or breaker opens
+  if (p === "foil") return breaker(I, 32); if (p === "eu") return breaker(I, 16);
+  const [a, b] = FUSE[p], x0 = 1.9 * p, warm = (i) => Math.log((i * i) / (i * i - x0 * x0));
+  if (I <= x0) return Infinity; if (I >= b[0]) return b[1] * (b[0] / I) ** 2;
+  if (I < a[0]) return Math.min(1800, a[1] * warm(I) / warm(a[0]));          // simple heating curve through the 5 s point
+  return a[1] * Math.pow(b[1] / a[1], Math.log(I / a[0]) / Math.log(b[0] / a[0]));
+}
+const thermal = (f, rug) => ({ C1: 2 * f.S * 3.45, C2: (Math.PI * f.d * f.d / 4 - 3 * f.S) * 1.7, R1: 1, R2: (rug ? 4 : 1) / (15 * Math.PI * f.d / 1000), r: f.r });
+function heat(f, rug, I, T0, tEnd) {                                     // copper (T1) and plastic (T2); implicit steps, growing with time
+  const q = thermal(f, rug), N = 260, out = [[0, T0[0], T0[1]]]; let T1 = T0[0], T2 = T0[1], t = 0; const a = Math.min(tEnd / N, 2e-4), g = tEnd > a * N * 1.01 ? Math.pow(tEnd / a, 1 / N) : 0;
+  for (let k = 1; k <= N; k++) { const tn = g ? a * Math.pow(g, k) : tEnd * k / N, dt = tn - t; t = tn; const P = I * I * 2 * q.r * (1 + AL * (T1 - 20)), a11 = q.C1 / dt + 1 / q.R1, a12 = -1 / q.R1, a22 = q.C2 / dt + 1 / q.R1 + 1 / q.R2, b1 = q.C1 / dt * T1 + P, b2 = q.C2 / dt * T2 + TA / q.R2, D = a11 * a22 - a12 * a12; T1 = Math.min(1500, (b1 * a22 - a12 * b2) / D); T2 = Math.min(1500, (a11 * b2 - a12 * b1) / D); out.push([t, T1, T2]); }
+  return out;
+}
+const HOLD = 7200;                                                       // "for ever" = two hours
+const FMIN = Math.log10(3), FMAX = Math.log10(500);
+const ui = L.controls("#ctl", {
+  P: { label: "appliance", min: 20, max: 3000, step: 20, value: 60, fmt: (v) => v + " W" },
+  flex: { type: "select", label: "flex", options: { "0.5": "0.5 mm² (rated 3 A)", "0.75": "0.75 mm² (rated 6 A)", "1": "1.0 mm² (rated 10 A)", "1.25": "1.25 mm² (rated 13 A)", "1.5": "1.5 mm² (rated 16 A)" }, value: "0.5" },
+  fuse: { type: "select", label: "in the plug", options: { 3: "3 A fuse (red)", 5: "5 A fuse (black)", 13: "13 A fuse (brown)", foil: "foil instead of a fuse", eu: "no fuse: EU plug, 16 A breaker" }, value: "13" },
+  lf: { label: "fault current", min: FMIN, max: FMAX, step: 0.005, value: Math.log10(22), fmt: (v) => { const a = Math.pow(10, v); return (a < 100 ? a.toFixed(a < 10 ? 1 : 0) : a.toFixed(0)) + " A"; } },
+  rug: { type: "check", label: "flex under a rug", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Let the fault happen", primary: true, id: "play" }, { label: "Dead short", onClick: () => { ui.set("lf", Math.log10(shortI()), false); init(); draw(); } }] },
+}, () => { init(); draw(); });
+const shortI = () => V / (0.5 + 2 * 2 * FLEX[ui.v.flex].r);
+let M = null, u = 1;                                                     // M: everything computed for the current setting; u: progress of the fault, 0..1
+function model() {
+  const f = FLEX[ui.v.flex], Il = ui.v.P / V, start = heat(f, ui.v.rug, Il, [TA, TA], HOLD).pop().slice(1), at = (I) => { const t = cutoff(I, ui.v.fuse), a = heat(f, ui.v.rug, I, start, Math.min(t, HOLD)); return { t, a, T: a[a.length - 1][1] }; };
+  const xs = L.linspace(FMIN, FMAX, 130), ys = xs.map((x) => at(Math.pow(10, x)).T), If = Math.pow(10, ui.v.lf), F = at(If), k = L.argmax(ys);
+  const loadCut = cutoff(Il, ui.v.fuse), In = { 3: 3, 5: 5, 13: 13 }[ui.v.fuse] || (ui.v.fuse === "eu" ? 16 : 32);
+  return { f, Il, start, xs, ys, If, F, worstT: ys[k], worstI: Math.pow(10, xs[k]), In, loadCut, bad: xs.filter((_, i) => ys[i] > 160).map((x) => Math.pow(10, x)) };
+}
+function init() { M = model(); u = 1; }
+const state = () => { const a = M.F.a, end = a[a.length - 1][0], t = end * u * u, i = Math.max(0, a.findIndex((q) => q[0] >= t)), T = u >= 1 ? M.F.T : a[i][1]; return { t, T, blown: u >= 1 && isFinite(M.F.t) }; };
+const col = (T) => { const m = T < 70 ? L.mix(L.hex2rgb(L.col("axis")), L.hex2rgb(L.col("s4")), L.clamp((T - 35) / 35, 0, 1)) : L.mix(L.hex2rgb(L.col("s4")), L.hex2rgb(L.col("s8")), L.clamp((T - 70) / 90, 0, 1)); return `rgb(${m.map(Math.round).join(",")})`; };
+const secs = (t) => !isFinite(t) ? "never" : t < 0.0095 ? (t * 1000).toFixed(1) + " ms" : t < 1 ? (t * 1000).toFixed(0) + " ms" : t < 120 ? t.toFixed(t < 10 ? 1 : 0) + " s" : (t / 60).toFixed(0) + " min";
+
+// ---- open plug, flex and appliance (used by the lab and the flow) ----
+function plug(g, x, y, w, h, s) { // s: fuse (label, tone) | "foil" | null, blown, T, flow (0..1 phase or null), name, pull, wires
+  const pw = Math.min(w * 0.4, h * 0.95), ph = Math.min(h, pw * 1.12), px = x, py = y + (h - ph) / 2, X = (a) => px + a * pw, Y = (b) => py + b * ph, dy = s.pull || 0;
+  g.line([[X(0.22), Y(0)], [X(0.78), Y(0)], [X(1), Y(0.34)], [X(1), Y(0.8)], [X(0.72), Y(1)], [X(0.28), Y(1)], [X(0), Y(0.8)], [X(0), Y(0.34)]], { color: "ink", lw: 2, close: true, fill: "surface" });
+  g.box(X(0.4), Y(0.05), pw * 0.2, ph * 0.13, { fill: "surface", stroke: "s3", lw: 2.5, r: 3, text: "E", size: 12 });
+  g.box(X(0.06), Y(0.4), pw * 0.2, ph * 0.13, { fill: "surface", stroke: "s1", lw: 2.5, r: 3, text: "N", size: 12 });
+  g.box(X(0.72), Y(0.3), pw * 0.22, ph * 0.1, { fill: "surface", stroke: "s2", lw: 2.5, r: 3, text: "pin", size: 11 });
+  g.box(X(0.72), Y(0.7), pw * 0.22, ph * 0.1, { fill: "surface", stroke: "s2", lw: 2.5, r: 3, text: "L", size: 12 });
+  if (s.fuse) { g.box(X(0.755), Y(0.4), pw * 0.15, ph * 0.3, { tone: s.blown ? "ink2" : s.tone || "s4", r: 3, lw: 2 }); const fx = X(0.83); if (s.blown) { g.line([[fx, Y(0.42)], [fx, Y(0.5)]], { color: "ink", lw: 2 }); g.line([[fx, Y(0.6)], [fx, Y(0.68)]], { color: "ink", lw: 2 }); g.text(X(1) + 7, Y(0.55), "blown", { size: 12, align: "left", bold: true, color: "s8" }); } else { g.line([[fx, Y(0.42)], [fx, Y(0.68)]], { color: "ink", lw: 2 }); g.text(X(1) + 7, Y(0.55), s.fuse, { size: 12, align: "left", bold: true }); } }
+  const gx = X(0.5), gy = Y(0.92) + dy, ex = x + w, ay = y + h * 0.3, fy = y + h - 12, wire = (pts, c, lw = 3.5) => g.line(pts, { color: c, lw });
+  if (s.wires !== false) { wire([[gx, gy], [X(0.5), Y(0.5)], [X(0.5), Y(0.18)]], "s3"); wire([[gx - 5, gy], [X(0.3), Y(0.68)], [X(0.16), Y(0.53)]], "s1"); wire([[gx + 5, gy], [X(0.62), Y(0.84)], [X(0.72), Y(0.75)]], "s2"); }
+  const path = [[gx, gy], [gx, fy], [ex - 46, fy], [ex - 46, ay + 40]];
+  g.line(path, { color: "ink2", lw: 15 }); const c = g.ctx; c.save(); c.lineJoin = "round"; c.strokeStyle = col(s.T); c.lineWidth = 8; c.beginPath(); path.forEach((p, k) => (k ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1]))); c.stroke(); c.restore();
+  g.box(X(0.36), Y(0.88), pw * 0.28, ph * 0.075, { fill: "grid", stroke: "ink", r: 2, lw: 1.6 });
+  g.box(ex - 92, ay - 24, 92, 64, { fill: "surface", stroke: "ink", text: s.name, sub: s.sub, size: 13 });
+  if (s.flow != null && !s.blown) for (let k = 0; k < 8; k++) { const [a, b] = g.along(path, (s.flow + k / 8) % 1); g.dot(a, b, 2.8, { fill: "surface" }); }
+  if (s.T > 160) for (let k = 0; k < 5; k++) { const v = ((s.flow || 0.3) * 0.6 + k * 0.23) % 1, [a, b] = g.along(path, 0.25 + k * 0.13); g.ring(a + 5 * Math.sin(k + v * 6), b - 10 - v * 34, 3 + v * 7, { tone: "ink2", lw: 1.5, alpha: 0.8 * (1 - v) }); }
+  return { X, Y, gx, gy, mid: [(gx + ex - 46) / 2, fy], ex, ay };
+}
+const Q = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } }), K = L.flow.kit(Q.ctx);
+const P = new L.Plot("#c", { height: 270, xlim: [FMIN, FMAX], ylim: [0, 400], pad: { l: 52, b: 40, r: 12, t: 12 } });
+let phase = 0;
+const TONE = { 3: "s8", 5: "ink2", 13: "s2" };
+function draw() {
+  const s = state(), p = ui.v.fuse, isF = !!FUSE[p]; Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H;
+  const o = plug(K, 12, 10, Q.W - 24, Q.H - 20, { fuse: isF ? p + " A" : p === "foil" ? "foil" : null, tone: TONE[p] || "ink2", blown: isF && s.blown, T: s.T, flow: s.blown ? null : phase, name: "fault: " + M.If.toFixed(M.If < 10 ? 1 : 0) + " A", sub: ui.v.P + " W appliance" });
+  if (!isF) K.chip(o.mid[0], 20, s.blown ? "breaker off" : (p === "eu" ? "16 A" : "32 A") + " breaker: on", { tone: s.blown ? "s3" : "ink2" });
+  K.text(o.mid[0] + 8, Q.H - 66, "copper in the flex: " + (s.T >= 990 ? "over 1000" : s.T.toFixed(0)) + " °C", { size: 15, bold: true, color: s.T > 160 ? "s8" : "ink" });
+  K.text(o.mid[0] + 8, Q.H - 88, s.blown ? "cut off after " + secs(M.F.t) : "after " + secs(Math.max(s.t, 1e-4)) + ", still on", { size: 12, color: "ink2" });
+  P.clear().axes({ xlabel: "fault current (A)", ylabel: "flex gets this hot (°C)", xticks: [3, 5, 10, 20, 50, 100, 200, 500].map(Math.log10), xfmt: (v) => Math.round(Math.pow(10, v)), yticks: [0, 70, 160, 300, 400] });
+  P.rect(FMIN, 160, FMAX, 400, { fill: L.col("s8"), alpha: 0.1 }); P.hline(160, { color: L.col("s8"), width: 2 }); P.hline(70, { color: L.col("s4"), width: 1.5, dash: [5, 4] });
+  P.text("160 °C: plastic goes soft", FMAX - 0.02, 160, { size: 12, align: "right", dy: -10, color: L.col("s8"), weight: 700 }); P.text("70 °C: limit in long use", FMAX - 0.02, 70, { size: 12, align: "right", dy: -9, color: L.col("ink2") });
+  P.clip(true); P.line(M.xs, M.ys, { color: L.col("s1"), width: 3 }); P.vline(ui.v.lf, { color: L.col("ink2"), dash: [3, 3], width: 1.2 }); P.clip(false);
+  P.dot(ui.v.lf, Math.min(394, M.F.T), { r: 7, color: L.col(M.F.T > 160 ? "s8" : "s3") });
+  const bad = M.bad, prot = !bad.length, r = (a) => a < 10 ? a.toFixed(1) : a.toFixed(0);
+  L.readout("#ro", {
+    "in normal use": L.fmt(M.Il, M.Il < 1 ? 2 : 1) + " A, flex " + M.start[0].toFixed(0) + " °C",
+    "this fault is cut off after": secs(M.F.t),
+    "flex reaches": (M.F.T >= 1490 ? "far over 1000" : M.F.T.toFixed(0)) + " °C",
+    "flex melts at faults of": prot ? "none" : bad[bad.length - 1] > 480 ? "over " + r(bad[0]) + " A" : r(bad[0]) + " to " + r(bad[bad.length - 1]) + " A",
+  });
+  document.getElementById("why").textContent = isF && M.Il > M.In * 1.05 ? `Too small: the appliance takes ${M.Il.toFixed(1)} A, more than the ${p} A fuse is made for. Do not fit a bigger fuse unless the flex allows it.` : M.Il > M.f.rate * 1.05 ? `The flex is too thin for this appliance: ${M.Il.toFixed(1)} A in normal use, but it is rated for ${M.f.rate} A.`     : p === "eu" && !prot ? "Short circuits are cut off in time. A slow overload in the red range is not, so in Europe the appliance itself must be built so that it cannot overload its flex."
+    : prot ? "This protection fits the flex: whatever the fault current, the copper stays below 160 °C." : "A gap in the protection: in the red range the fault goes on long enough to melt the flex.";
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "temperature when the fuse (or breaker) opens, or after 2 hours", color: L.col("s1"), kind: "line" }]);
+P.interact({ down: () => true, drag: (x) => { ui.set("lf", L.clamp(x, FMIN, FMAX), false); init(); draw(); } });
+const loop = L.loop((dt) => { phase = (phase + dt * 0.35) % 1; u = Math.min(1, u + dt / 3.5); draw(); if (u >= 1) return false; });
+ui.els.play.addEventListener("click", () => { if (u >= 1) u = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Let the fault happen", "⏸ Pause"]);
+
+// ---- mechanism flow: a 60 W lamp on 0.5 mm² flex ----
+(() => {
+  const f = FLEX["0.5"], Il = 60 / V, T0 = heat(f, false, Il, [TA, TA], HOLD).pop().slice(1), Is = V / (0.5 + 4 * f.r), sh = heat(f, false, Is, T0, cutoff(Is, "3")).pop()[1], mid = heat(f, false, 22, T0, 300), t160 = mid.find((q) => q[1] > 160), at = (t) => (mid.find((q) => q[0] >= t) || mid[mid.length - 1])[1];
+  const box = (g) => [12, 14, g.W * 0.68, g.H - 26], side = (g, lines, tone) => { let y = 34; const x = g.W * 0.73; lines.forEach((l, k) => { y += g.wrap(x, y, l, g.W * 0.26, { size: k ? 12 : 13.5, bold: !k, color: k ? "ink" : tone || "ink" }) + (k ? 7 : 9); }); };
+  const steps = [
+    { how: 0, title: "The fuse comes first", dur: 4, text: "An open British plug, seen from the wire side. Live comes in at the pin on the right, goes down through the fuse, and only then into the brown wire. Blue goes to N on the left, green-and-yellow to E at the top.",
+      draw(g, p) { const o = plug(g, ...box(g), { fuse: "3 A", tone: "s8", T: 30, flow: null, name: "lamp", sub: "60 W" }), v = g.seg(p, 0, 0.8), q = g.along([[o.X(0.83), o.Y(0.35)], [o.X(0.83), o.Y(0.75)], [o.X(0.62), o.Y(0.84)], [o.gx + 5, o.gy]], v); g.dot(q[0], q[1], 6, { tone: "s2", stroke: "ink" }); side(g, ["live pin", "→ fuse", "→ brown wire", "→ lamp"], "s2"); } },
+    { how: 1, title: "Normal use", dur: 3.5, text: "The 60 W lamp takes 0.26 A. The 3 A fuse does not feel it, and the flex stays at room temperature.",
+      draw(g, p) { plug(g, ...box(g), { fuse: "3 A", tone: "s8", T: T0[0], flow: p, name: "lamp", sub: "0.26 A" }); side(g, ["0.26 A", "fuse: 3 A", "flex 0.5 mm²: " + T0[0].toFixed(0) + " °C"], "s3"); } },
+    { how: 2, title: "Short circuit", dur: 4, text: "The flex is crushed at the lamp, and brown touches blue. About " + Is.toFixed(0) + " A flow. Even the slowest 3 A fuse is gone after " + secs(cutoff(Is, "3")) + ", and the copper has warmed by only a few degrees, to " + sh.toFixed(0) + " °C.",
+      draw(g, p) { const b = p > 0.35; plug(g, ...box(g), { fuse: "3 A", tone: "s8", blown: b, T: b ? sh : T0[0], flow: p * 3, name: "short", sub: b ? "0 A" : Is.toFixed(0) + " A" }); side(g, b ? ["blown", "after " + secs(cutoff(Is, "3")), "flex: " + sh.toFixed(0) + " °C"] : ["short", Is.toFixed(0) + " A"], b ? "s3" : "s8"); } },
+    { how: 3, title: "Wrong fuse, middle-sized fault", dur: 5.5, text: "Now a 13 A fuse, and a fault that draws 22 A. That is only 1.7 times its rating: the fuse may hold it for half an hour or longer. The copper of the thin flex passes 160 °C after about " + t160[0].toFixed(0) + " s.",
+      draw(g, p) { const t = 300 * p, T = at(t); plug(g, ...box(g), { fuse: "13 A", tone: "s2", T, flow: p * 3, name: "fault", sub: "22 A" }); side(g, [t.toFixed(0) + " s", "fuse: holds", "flex: " + T.toFixed(0) + " °C", T > 160 ? "the plastic melts" : "getting hotter"], T > 160 ? "s8" : "s2"); } },
+    { how: 4, title: "A pull on the lead", dur: 4, text: "The cord grip holds the outer sheath, so a pull never reaches the screws. If the grip ever fails, brown and blue come off first. The earth wire has some slack and stays on longest.",
+      draw(g, p) { const j = Math.sin(p * Math.PI * 5) * 1.2 * (1 - p), o = plug(g, ...box(g), { fuse: "3 A", tone: "s8", T: 30, flow: null, name: "lamp", sub: "60 W", pull: j }); g.arrow(o.gx + 60, o.Y(0.92) + 4, o.gx + 60, o.Y(0.92) + 40, { color: "s8", lw: 4, head: 11, p: g.seg(p, 0, 0.3) }); g.text(o.gx + 70, o.Y(0.92) + 18, "pull", { size: 12.5, bold: true, align: "left", color: "s8" }); g.box(o.X(0.34), o.Y(0.865), o.X(0.66) - o.X(0.34), (o.Y(1) - o.Y(0)) * 0.105, { stroke: "s3", lw: 3, r: 4, fill: "grid", text: "grip", size: 11 }); side(g, ["cord grip", "holds the sheath", "not the coloured wires"], "s3"); } },
+  ];
+  L.flow({ title: "Watch the fuse guard the flex", steps, height: (w) => Math.max(270, Math.min(310, w * 0.48)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -75,14 +75,14 @@
   G("line conductor|live conductor|hot conductor", "The conductor held at mains voltage above earth: brown in the UK and Europe, black (or red or blue) in North America. Switches, fuses and single-pole breakers belong in this one.", "live-neutral-earth");
   G("protective conductor|earth conductor|equipment grounding conductor|CPC", "The wire that bonds exposed metalwork to the supply's earth. It carries no current in normal use; its job is to turn a fault to metal into a large current that trips the protection.", "live-neutral-earth");
   G("reversed polarity", "A wiring fault where line and neutral have been swapped. Everything still works, but switches and fuses now sit in the neutral, so appliances stay live when switched off.", "live-neutral-earth");
-  G("earth fault loop impedance|Zs", "The total resistance of the path a line-to-earth fault current takes: out along the line, through the fault and back through the protective conductor and the supply. It must be low enough for the breaker or fuse to operate quickly.", "live-neutral-earth");
+  G("earth fault loop impedance|Zs", "The total resistance of the path a line-to-earth fault current takes: out along the line, through the fault and back through the protective conductor and the supply. It must be low enough for the breaker or fuse to operate quickly.", "earthing-grounding");
   G("switch wire|switch line", "In a lighting circuit, the conductor that runs from the switch back up to the lamp. It is a line conductor and should be sleeved brown, even though the cable core is often blue or black.", "live-neutral-earth");
   G("double insulated|class II", "An appliance or fitting built with two layers of insulation instead of an earth connection, marked with a square-inside-a-square symbol. It needs no protective conductor.", "live-neutral-earth");
 
   G("notifiable work", "Building work you must tell building control about before you start, or have certified by an installer registered with a competent person scheme. In England that includes new electrical circuits and a replacement consumer unit.", "permits-codes");
   G("competent person scheme", "A registration scheme whose members may certify their own work as meeting the building regulations instead of notifying building control for each job.", "permits-codes");
   G("permit", "Permission from the local building or permit office to start controlled work, usually followed by an inspection before the work is covered up. The rules are set town by town in the USA and Canada.", "permits-codes");
-  G("special location", "In the UK wiring rules, a place where the shock risk is higher and extra rules apply: the zones around a bath or shower, and rooms containing a swimming pool or sauna. Electrical work there is notifiable.", "when-to-call-a-pro");
+  G("special location", "In the UK wiring rules, a place where the shock risk is higher and extra rules apply: the zones around a bath or shower, and rooms containing a swimming pool or sauna. Electrical work there is notifiable.", "special-locations");
 
   G("bimetal strip|bimetallic strip", "Two metals bonded together that expand by different amounts when heated, so the strip bends as it warms. In a circuit breaker it bends with the current's heat and trips it on a sustained overload.", "fuses-breakers");
   G("time–current curve|time-current curve|trip curve|tripping curve", "A chart of how long a fuse or breaker takes to open at each current: slow for small overloads, almost instant for short circuits.", "fuses-breakers");
@@ -93,8 +93,8 @@
   G("RCBO", "A residual current device and a circuit breaker in one unit: it trips on earth leakage and on overload or short circuit, for a single circuit.", "rcd-gfci");
   G("rated residual operating current|IΔn", "The leakage current an RCD is designed to trip at, such as 30 mA. It must trip at that value and must not trip at half of it.", "rcd-gfci");
   G("earth leakage|leakage current", "Current that returns to the supply through earth instead of the neutral: from a fault, from moisture, or in small amounts from appliance filters. Residual current devices trip on it.", "rcd-gfci");
-  G("ventricular fibrillation", "A chaotic quivering of the heart's main chambers that stops it pumping. Electric current through the chest can cause it; it is the usual cause of death from mains shocks.", "rcd-gfci");
-  G("let-go current|let-go", "The largest current at which a person can still release a gripped live object; above it the muscles clamp on. Roughly 6 to 30 mA at 50 or 60 Hz.", "rcd-gfci");
+  G("ventricular fibrillation", "A chaotic quivering of the heart's main chambers that stops it pumping. Electric current through the chest can cause it; it is the usual cause of death from mains shocks.", "electric-shock");
+  G("let-go current|let-go", "The largest current at which a person can still release a gripped live object; above it the muscles clamp on. Roughly 6 to 30 mA at 50 or 60 Hz.", "electric-shock");
   G("nuisance tripping|nuisance trip", "A protective device operating when nothing is dangerously wrong, for example an RCD tripped by the normal leakage of many appliances added together.", "tripping-breaker");
   G("ring final circuit|ring main|ring circuit", "The usual UK socket circuit: a cable that leaves the consumer unit, visits each socket and returns to the same breaker, so each socket is fed from both directions.", "ring-radial-circuits");
   G("radial circuit", "A circuit that runs from the board out to its outlets and ends at the last one, without returning; the usual socket circuit outside the UK.", "ring-radial-circuits");
@@ -107,13 +107,13 @@
   G("luminaire", "The standards' word for a complete light fitting: lamp holder, body, any driver or ballast, and its connections.", "replace-light-fitting");
   G("junction box", "A box where cables are joined to each other. It must stay accessible and closed, and it can hold permanently live conductors.", "replace-light-fitting");
 
-  G("stopcock|stop tap|main shutoff valve|main shut-off valve", "The main valve where the water supply enters a home. Closing it (clockwise) stops the mains from feeding every pipe in the house.", "leak-emergency");
-  G("cold-water storage cistern|loft tank|cold water tank|storage cistern", "A tank, usually in the loft of older UK homes, that stores mains water and feeds taps, toilets and the hot-water cylinder by gravity.", "leak-emergency");
-  G("tank-fed system|indirect system|tank-fed", "A plumbing layout in which the bathroom taps, toilets and hot-water cylinder are fed by gravity from a storage cistern, and only the kitchen cold tap comes straight from the mains.", "leak-emergency");
-  G("mains-fed system|mains-fed", "A plumbing layout in which every tap, toilet and the water heater is fed directly from the mains at mains pressure.", "leak-emergency");
+  G("stopcock|stop tap|main shutoff valve|main shut-off valve", "The main valve where the water supply enters a home. Closing it (clockwise) stops the mains from feeding every pipe in the house.", "water-supply-layout");
+  G("cold-water storage cistern|loft tank|cold water tank|storage cistern", "A tank, usually in the loft of older UK homes, that stores mains water and feeds taps, toilets and the hot-water cylinder by gravity.", "water-supply-layout");
+  G("tank-fed system|indirect system|tank-fed", "A plumbing layout in which the bathroom taps, toilets and hot-water cylinder are fed by gravity from a storage cistern, and only the kitchen cold tap comes straight from the mains.", "water-supply-layout");
+  G("mains-fed system|mains-fed", "A plumbing layout in which every tap, toilet and the water heater is fed directly from the mains at mains pressure.", "water-supply-layout");
   G("isolating valve|service valve", "A small valve on the pipe to one tap, toilet or appliance, so that it can be shut off without turning off the whole house.", "leak-emergency");
   G("immersion heater", "An electric heating element fitted inside a hot-water cylinder or tank.", "leak-emergency");
-  G("outside stop tap|curb stop", "The water supplier's valve on the service pipe outside a property, usually under a small cover near the boundary; it needs a special key.", "leak-emergency");
+  G("outside stop tap|curb stop", "The water supplier's valve on the service pipe outside a property, usually under a small cover near the boundary; it needs a special key.", "water-supply-layout");
   G("self-amalgamating tape", "A rubber tape that fuses to itself when stretched and wrapped, used for temporary repairs of small pipe leaks.", "leak-emergency");
   G("discharge coefficient", "The fraction of the ideal flow that actually gets through a hole; about 0.6 for a sharp-edged opening.", "leak-emergency");
   G("WaterSafe", "The UK's national register of approved plumbing businesses, whose plumbers are trained in the water fittings rules.", "leak-emergency");
@@ -361,6 +361,35 @@
   G("rough-in inspection|rough-in", "The US inspection of wiring, plumbing or ducts after they are installed but before walls and ceilings are closed, so hidden work can still be seen.", "permits-codes");
   G("AS/NZS 3000|Wiring Rules", "The Australian and New Zealand standard for electrical installations; fixed wiring to it must be done by a licensed electrician.", "permits-codes");
   G("IEC 60364", "The international series of standards for electrical installations of buildings on which BS 7671 and most European national wiring rules are based.", "permits-codes");
+
+  G("body impedance|total body impedance", "The resistance the human body offers to current between two contact points, mostly in the skin. IEC 60479-1 gives about 1225 Ω hand to hand at 230 V for the middle of the population, falling as the voltage rises.", "electric-shock");
+  G("heart-current factor", "A number from IEC 60479-1 that says how dangerous a current path is for the heart compared with left hand to feet (factor 1): hand to hand is 0.4, chest to left hand 1.5.", "electric-shock");
+  G("IEC 60479", "The international standard on the effects of electric current on people and livestock: body impedance, perception, let-go and fibrillation thresholds, and the time–current zones behind RCD ratings.", "electric-shock");
+  G("time/current zones|AC-4 zone", "The four zones of IEC 60479-1 for 50/60 Hz shocks, from AC-1 (perception possible) to AC-4 (risk of ventricular fibrillation), drawn against current and duration.", "electric-shock");
+  G("touch voltage", "The voltage between two things a person can touch at once, such as a faulty appliance's case and a water pipe, while a fault current flows.", "earthing-grounding");
+  G("main earthing terminal|MET", "The terminal or bar, at or near the consumer unit, where the earthing conductor, the circuits' protective conductors and the main bonding conductors all meet.", "earthing-grounding");
+  G("TN-C-S|PME|protective multiple earthing", "An earthing system in which the supply's neutral also serves as the earth (a PEN conductor), earthed at the source and at many points along the network; the most common UK supply.", "earthing-grounding");
+  G("TN-S", "An earthing system in which the supply cable carries a separate earth, usually its metal sheath, from the transformer to the home.", "earthing-grounding");
+  G("TT system|TT earthing|TT supply", "An earthing system in which the supplier provides no earth and the home has its own earth electrode, usually a rod; the fault current is small, so an RCD provides the protection.", "earthing-grounding");
+  G("PEN conductor|PEN", "A combined protective and neutral conductor: one wire that is both the neutral and the earth, as in a PME (TN-C-S) supply. If it breaks, earthed metalwork can become live.", "earthing-grounding");
+  G("earth electrode|earth rod|ground rod|grounding electrode", "A metal rod, plate or other conductor buried in the ground to connect an installation to the earth. In a TT home it is the installation's only earth.", "earthing-grounding");
+  G("main protective bonding|main bonding|protective bonding", "Green-and-yellow conductors that connect incoming metal water and gas pipes to the main earthing terminal, so that during a fault the metal you can touch rises together.", "earthing-grounding");
+  G("supplementary bonding", "Local bonding conductors joining exposed and extraneous metal parts in one room, such as a bathroom's pipes; in UK bathrooms it may be left out when every circuit has 30 mA RCD protection and main bonding is in place.", "special-locations");
+  G("disconnection time", "How quickly a protective device must cut the supply after an earth fault: under BS 7671, 0.4 s for TN and 0.2 s for TT systems on 230 V final circuits.", "earthing-grounding");
+  G("series arc|series arc fault", "An arc in the path of the load current, at a loose terminal or broken conductor. Its current is the load current or less, so fuses and breakers cannot see it.", "afci-afdd");
+  G("parallel arc|parallel arc fault", "An arc across damaged insulation between line and neutral or line and earth, in parallel with the load; short, high current peaks.", "afci-afdd");
+  G("arc fault|arcing fault", "An unintended electric arc in wiring or connections, hot enough to char insulation and start a fire.", "afci-afdd");
+  G("BS EN 62606|IEC 62606", "The product standard for arc fault detection devices (AFDDs), including the maximum break times for series arcs from 2.5 A upwards.", "afci-afdd");
+  G("UL 1699", "The North American product standard for arc-fault circuit interrupters (AFCIs).", "afci-afdd");
+  G("IP rating|IP code|ingress protection", "A code from IEC 60529 for how well an enclosure keeps out solids (first digit) and water (second digit); IPX4 resists splashing, IPX7 temporary immersion, X means not stated.", "special-locations");
+  G("bathroom zones|bathroom zone", "The regions around a bath or shower in BS 7671 Section 701: zone 0 inside the bath, zone 1 above it to 2.25 m, zone 2 for 0.6 m beyond, each with its own rules.", "special-locations");
+  G("SELV|separated extra-low voltage", "An extra-low-voltage supply (for example 12 V AC) from a safety isolating transformer, kept apart from earth and from mains circuits; the only kind allowed for equipment inside a bath.", "special-locations");
+  G("shaver supply unit|shaver socket", "A socket for electric shavers with a built-in isolating transformer (BS EN 61558-2-5), the only mains socket allowed in UK bathroom zone 2, away from direct spray.", "special-locations");
+  G("communication pipe", "In the UK, the water company's pipe from its main to the property boundary and the outside stop tap; beyond it the supply pipe belongs to the property owner.", "water-supply-layout");
+  G("rising main", "The pipe that carries mains water up through the house after the main stopcock, to the kitchen tap and, in tank-fed homes, to the loft cistern.", "water-supply-layout");
+  G("static head|head of water|metres of head", "Water pressure expressed as the height of a water column that would produce it: 10 m of head is about 1 bar.", "water-supply-layout");
+  G("pressure-reducing valve|pressure reducing valve|PRV", "A valve on the incoming water supply that lowers and steadies a high street pressure; the International Plumbing Code asks for one above 80 psi.", "water-supply-layout");
+  G("unvented cylinder|unvented hot water cylinder", "A hot-water storage cylinder fed directly from the mains at mains pressure, with an expansion vessel and safety valves; in the UK it is installed and serviced only by G3-qualified installers.", "water-supply-layout");
 
   window.GLOSSARY = out;
 })();

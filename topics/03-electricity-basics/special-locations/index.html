@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Special locations: bathrooms and outdoors</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="special-locations">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Water lowers the body's resistance and puts you in contact with earthed metal (taps, pipes, the bath) while you are wet and barefoot: the conditions in which a shock is most likely to kill (<a href="../../03-electricity-basics/electric-shock/index.html">Electric shock and the body</a>).</li>
+<li>Never bring mains appliances into the bath or shower area: no extension leads into a bathroom, no heaters or hair dryers plugged in outside and used near the bath, no phone chargers by the tub.</li>
+<li>Fitting, moving or adding anything wired in a bathroom (lights, fans, towel rails, electric showers, sockets) is a job for an electrician in most cases. In England, any addition or alteration to a circuit in the space around a bath or shower is notifiable under Part P; in the US, bathroom work usually needs a permit; in Australia it needs a licensed electrician.</li>
+<li>Before any electrical work, even changing a bathroom light, isolate the circuit and prove it dead (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li>Outdoors: use only sockets and leads made for outdoor use, protected by a 30 mA RCD (a GFCI in North America); keep cable reels and plugs out of puddles and rain; never use mains tools in wet grass in the rain.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Ordinary electrical rules assume dry skin, shoes and a dry floor. A bathroom removes all three, and adds a bath full of water connected to earth through the drain and the pipes. So the rules there are built around distance from the water: the closer a fitting is to where water splashes, the tighter its sealing has to be, the lower the voltage it may use, and some things, ordinary sockets above all, are banned from the area altogether. On top of that every circuit gets residual-current protection, so that if water does reach something live the supply is cut within milliseconds. Outdoors the same logic applies to rain, wet grass and garden water.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Water makes a shock far more dangerous: wet skin, bare feet, and earthed metal within reach.</li>
+    <li>The space around a bath or shower is divided by distance from the water: in the UK, zone 0 inside the bath, zone 1 above it, zone 2 for 0.6 m around it; in the US, the tub and shower space.</li>
+    <li>Each zone sets what may go there and how well sealed it must be: IPX7 inside the bath, IPX4 above and beside it, only extra-low voltage in zone 0.</li>
+    <li>Sockets, the thing people plug portable appliances into, are kept furthest away: in the UK at least 2.5 m horizontally from zone 1; in the US outside the 0.9 m tub zone.</li>
+    <li>Every circuit of the room is protected by a 30 mA RCD (in the US, GFCI protection), which cuts a shock short if everything else fails.</li>
+  </ol>
+</div>
+<h2>The UK bathroom zones</h2>
+<p>Section 701 of BS 7671 covers locations containing a bath or shower. SELECT's pocket guide to it (for BS 7671:2018+A2:2022) gives the zones:</p>
+<ul>
+<li><b>Zone 0:</b> the interior of the bath tub or shower basin. Only fixed, permanently connected equipment rated at least <b>IPX7</b> (temporary immersion), suitable for zone 0, and supplied by SELV at no more than 12 V AC or 30 V DC, with the safety source outside zones 0, 1 and 2.</li>
+<li><b>Zone 1:</b> above the bath or shower basin up to 2.25 m from the floor, or up to the highest fixed shower head if that is higher (and the space under the bath if it can be reached without a tool). Only fixed equipment rated at least <b>IPX4</b> (splashing from any direction): electric showers and shower pumps, whirlpool units, ventilation, towel rails, water heaters and luminaires, and SELV or PELV equipment up to 25 V AC or 60 V DC.</li>
+<li><b>Zone 2:</b> 0.6 m horizontally beyond zone 1, to the same height. Equipment rated at least IPX4, shaver supply units to BS EN 61558-2-5 where direct spray is unlikely, and switches and sockets of SELV circuits only. Where water jets are used for cleaning, IPX5 is asked for.</li>
+<li><b>Showers without a basin</b> (walk-in or wet rooms): zone 1 extends 1.2 m horizontally from the centre of the fixed water outlet, and there is no zone 2.</li>
+<li><b>Outside the zones</b>, but in the room: other equipment is allowed under the general rules, provided its circuits have 30 mA RCD protection. <b>Socket-outlets</b> other than SELV and shaver units are prohibited within <b>2.5 m horizontally</b> of the boundary of zone 1 (it was 3 m in older editions). In a small bathroom that usually means no ordinary socket at all.</li>
+</ul>
+<p>The IP code (IEC 60529) has two digits: the first for solid objects and dust, the second for water. "X" means "not stated". The second digit rises with the challenge: 4 is splashing from any direction, 5 is water jets, 7 is temporary immersion.</p>
+<h2>RCDs and bonding</h2>
+<p>All low-voltage circuits that serve the bathroom, and any that pass through zones 1 and 2, need additional protection by a 30 mA RCD (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>). Supplementary bonding (green-and-yellow cables between the pipes, the bath and the earth of the circuits) may be left out when all three conditions hold: every circuit of the room meets the disconnection rules, every circuit has 30 mA RCD protection, and all the incoming metal pipework is connected to the main protective bonding (<a href="../../03-electricity-basics/earthing-grounding/index.html">Earthing and grounding</a>). Otherwise it is required.</p>
+<h2>The US tub and shower space</h2>
+<ul>
+<li><b>Receptacles:</b> since the 2020 NEC, not within a zone 0.9 m (3 ft) horizontally and 2.5 m (8 ft) vertically from the top of the bathtub rim or the shower stall threshold, nor inside the tub or shower (with an exception for bathrooms too small to fit the zone). All bathroom receptacles need GFCI protection.</li>
+<li><b>Luminaires:</b> within the tub and shower zone (0.9 m horizontally, 2.5 m vertically from the rim), no cord-, chain- or cable-hung luminaires, track lights, pendants or ceiling fans. Fixtures there must be listed for damp locations, or for wet locations where the shower spray can reach them.</li>
+<li><b>Fans and heaters</b> over a tub or shower must be listed for the location; follow the maker's listing, which often asks for GFCI protection.</li>
+</ul>
+<h2>Outdoors</h2>
+<ul>
+<li><b>UK and Europe:</b> BS 7671 asks for 30 mA RCD protection on mobile equipment used outdoors and on general-purpose sockets, so modern outdoor sockets are on RCDs. Outdoor sockets and fittings need weatherproof enclosures with a suitable IP rating; a socket cover that only seals when closed is no protection while a plug is in it in the rain.</li>
+<li><b>USA:</b> the NEC has asked for GFCI protection on outdoor receptacles since 1973; receptacles in wet locations get weatherproof "in-use" covers that stay closed with a plug in.</li>
+<li><b>Garden equipment:</b> a plug-in RCD or portable GFCI adds protection where the socket has none. Pools, hot tubs, saunas, garden buildings and EV chargers are special locations of their own, with their own earthing and RCD rules: that is the electrician's design (<a href="../../03-electricity-basics/earthing-grounding/index.html">Earthing and grounding</a>).</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li>An ordinary ceiling light or a pendant over the bath, a non-IP-rated downlight above a shower, steam entering a fitting that was never sealed.</li>
+<li>Sockets fitted too close to the bath; extension leads run in from the landing.</li>
+<li>Old bathrooms with no RCD on the lighting or shower circuit, or with missing or broken supplementary bonding.</li>
+<li>Extractor fans that hum, run hot or let water in; corroded terminals in fittings after years of condensation (<a href="../../08-damp-mould/dew-point-condensation/index.html">Dew point and condensation</a>).</li>
+<li>Outdoors: water in sockets and junction boxes, cables chewed or cut by garden tools, extension reels used uncoiled in the rain, covers left open.</li>
+</ul>
+<h2>Diagnose (owner level)</h2>
+<ol>
+<li>Look, without opening anything: which fittings are in the zones around the bath and shower, and do they carry an IP rating (IPX4 or better above and beside the bath, IPX7 if inside it)?</li>
+<li>Check that the bathroom circuits are on an RCD (or RCBOs) at the consumer unit, or on GFCI protection in the US, and press the test button (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>).</li>
+<li>Note any socket within about 2.5 m of the bath or shower (UK) or within 0.9 m of the tub (US), any pendant over the bath, any water marks or rust on fittings, and any fan that trips the RCD.</li>
+<li>Outdoors: check covers close, there is no water inside, and the circuit trips when you press the RCD's test button.</li>
+</ol>
+<h2>Fix it (what an owner can do)</h2>
+<ul>
+<li>Remove the hazards you can without touching the wiring: take portable appliances and extension leads out of the bathroom; use battery or USB-charged items there, charged elsewhere.</li>
+<li>Clean and dry fittings with the power isolated at the consumer unit; ventilate so condensation does not collect in them.</li>
+<li>Swapping a faulty IP-rated bathroom light or fan for an identical one can be within a careful owner's reach where local rules allow it, with the circuit isolated and proved dead. In England, check first whether the job is notifiable: additions and alterations to circuits in the space around a bath or shower are. When in doubt, it is the electrician's job.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any new or moved fitting in a bathroom zone, an electric shower, a heated towel rail, an extractor fan, a shaver socket, or a socket in the room.</li>
+<li>No RCD or GFCI protection on bathroom or outdoor circuits; missing or damaged bonding; any shock or tingle from a tap, shower or bath.</li>
+<li>Outdoor sockets, garden lighting, garden buildings, ponds, pools and hot tubs.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V; BS 7671 Section 701 zones 0, 1 and 2, sockets at least 2.5 m from zone 1, 30 mA RCD on every bathroom circuit; switches are often pull-cords or outside the room. Part P notification in England.</li>
+<li><b>Europe:</b> 230 V; IEC 60364-7-701 uses the same zone idea, with national variations in what may go where; check the local code.</li>
+<li><b>USA and Canada:</b> 120 V; tub and shower space of 0.9 m and 2.5 m, GFCI on all bathroom receptacles, at least one receptacle near each basin; Canada's code has its own distances.</li>
+<li><b>Australia and New Zealand:</b> AS/NZS 3000 uses zones with its own dimensions; all of this work is for a licensed electrician.</li>
+</ul>
+<p><b>About the model.</b> The lab is an elevation (side view) of a bathroom: a 1.7 m bath with its rim at 0.55 m, a 2.6 m ceiling and 4.6 m of floor. Distances are measured horizontally from the end of the bath only; a real bathroom is three-dimensional, has walls, windows and doors, and the zones bend around partitions (BS 7671 shows the cases). The zone boundaries follow BS 7671 Section 701 and the NEC tub-zone rules as summarised above. The verdicts are simplified: real installations also depend on the fitting's instructions, the exact edition of the rules adopted locally, and the electrician's judgement.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>With the UK rules, choose the socket-outlet and press ▶ to walk it along the wall at 1 m height: it is forbidden in zones 1 and 2 and stays forbidden until it is 2.5 m from the end of the bath, at 4.2 m. In this room that leaves only the last 0.4 m.</li>
+<li>Choose the ceiling light and drag it along the ceiling at 2.4 m: it is above zone 1's 2.25 m, so even over the bath it is outside the zones. Drop the height to 2.0 m over the bath: zone 1, IPX4 needed.</li>
+<li>Choose the 12 V SELV light and drag it into the bath: zone 0 allows it, but only rated IPX7 and supplied at 12 V from a transformer outside the zones. Choose the mains ceiling light at the same spot: not allowed.</li>
+<li>Switch to US rules with the socket: forbidden up to 0.9 m beyond the tub (2.6 m from the wall), allowed beyond that with GFCI protection.</li>
+</ul></div>
+<div class="refs">References: SELECT, "Electrical installations in locations containing a bath or shower" pocket guide (overview of Section 701 of BS 7671:2018+A2:2022: zone dimensions, permitted equipment, IP ratings, 2.5 m socket distance, RCDs, supplementary bonding); IET Wiring Matters, "Section 701: locations containing a bath or shower" (IPX5 where water jets are used); IEC 60529, Degrees of protection provided by enclosures (IP code); EC&amp;M and Mike Holt, NEC 406.9(C) and 410.10(D) (receptacles and luminaires in tub and shower spaces); U.S. Consumer Product Safety Commission, GFCI fact sheet (outdoor receptacles 1973, bathrooms 1975); HM Government, Approved Document P (notifiable work in special locations).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const BATH = 1.7, RIM = 0.55, CEIL = 2.6, ROOM = 4.6;
+const FIT = {
+  light: { name: "ceiling light (mains)", short: "light" },
+  selv: { name: "12 V SELV downlight", short: "12 V" },
+  shaver: { name: "shaver supply unit", short: "shaver" },
+  fan: { name: "extractor fan", short: "fan" },
+  rail: { name: "heated towel rail", short: "rail" },
+  socket: { name: "socket-outlet / receptacle", short: "socket" },
+};
+const ui = L.controls("#ctl", {
+  rules: { type: "select", label: "rules", options: { uk: "UK (BS 7671 Section 701)", us: "US (NEC)" }, value: "uk" },
+  fit: { type: "select", label: "fitting", options: Object.fromEntries(Object.entries(FIT).map(([k, f]) => [k, f.name])), value: "socket" },
+  x: { label: "distance from the wall at the bath's head", min: 0.1, max: 4.5, step: 0.05, value: 2.0, fmt: (v) => v.toFixed(2) + " m" },
+  y: { label: "height above the floor", min: 0.2, max: 2.55, step: 0.05, value: 1.0, fmt: (v) => v.toFixed(2) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Walk it along the room", primary: true, id: "play" }] },
+}, () => draw());
+
+function zoneUK(x, y) {
+  if (x <= BATH && y < RIM) return 0;
+  if (x <= BATH && y <= 2.25) return 1;
+  if (x <= BATH + 0.6 && y <= 2.25) return 2;
+  return 3;                                       // outside the zones
+}
+function judgeUK(f, x, y) {
+  const z = zoneUK(x, y), zn = ["zone 0", "zone 1", "zone 2", "outside the zones"][z];
+  const rcd = "on a 30 mA RCD";
+  const no = (why) => ({ zn, ok: false, need: why });
+  const yes = (need) => ({ zn, ok: true, need: need + "; " + (f === "selv" ? "its transformer's mains supply " : "") + rcd });
+  if (f === "socket") {
+    if (z < 3) return no("no mains sockets in the zones");
+    const d = x - BATH;
+    return d < 2.5 ? no("within 2.5 m of zone 1 (" + d.toFixed(2) + " m): not allowed") : yes("allowed, " + d.toFixed(2) + " m from zone 1");
+  }
+  if (f === "shaver") return z <= 1 ? no("shaver units only from zone 2 outwards") : z === 2 ? yes("BS EN 61558-2-5 unit, out of direct spray") : yes("BS EN 61558-2-5 unit");
+  if (f === "selv") return z === 0 ? yes("IPX7, SELV ≤ 12 V AC, transformer outside the zones") : z < 3 ? yes("IPX4 (IPX5 if hosed), transformer outside the zones") : yes("general rules");
+  if (z === 0) return no("only SELV ≤ 12 V, IPX7 equipment in zone 0");
+  return z < 3 ? yes("fixed, at least IPX4 (IPX5 if hosed)") : yes("general rules");
+}
+function judgeUS(f, x, y) {
+  const inTub = x <= BATH && y < RIM, inZone = x <= BATH + 0.9 && y >= RIM && y <= RIM + 2.5;
+  const zn = inTub ? "inside the tub" : inZone ? "tub zone (0.9 m, 2.5 m)" : "rest of the bathroom";
+  const no = (why) => ({ zn, ok: false, need: why }), yes = (need) => ({ zn, ok: true, need });
+  if (f === "socket" || f === "shaver") return inTub || inZone ? no("no receptacles inside the tub or within 0.9 m / 2.5 m of its rim") : yes("allowed; GFCI protection" + (f === "shaver" ? " (US bathrooms use ordinary GFCI receptacles)" : ""));
+  if (inTub) return no("nothing inside the tub");
+  if (f === "light" || f === "selv") return inZone ? yes("listed for damp locations (wet if in the spray); no pendants, track or fans") : yes("general rules");
+  if (f === "fan") return inZone ? yes("listed for the location; follow the maker (often GFCI)") : yes("general rules");
+  return inZone ? { zn, ok: null, need: "check its listing for a tub space; GFCI as the maker asks" } : yes("general rules; follow the maker");
+}
+const judge = () => (ui.v.rules === "uk" ? judgeUK : judgeUS)(ui.v.fit, ui.v.x, ui.v.y);
+
+const P = new L.Plot("#c", { height: 320, xlim: [0, ROOM], ylim: [0, 2.8], pad: { l: 44, b: 36, r: 10, t: 8 } });
+P.interact({ down: (x, y) => { set(x, y); return true; }, drag: (x, y) => set(x, y) });
+function set(x, y) { ui.set("x", L.clamp(Math.round(x * 20) / 20, 0.1, 4.5), false); ui.set("y", L.clamp(Math.round(y * 20) / 20, 0.2, 2.55), false); draw(); }
+function draw() {
+  const o = ui.v, j = judge();
+  P.clear().axes({ xlabel: "distance from the wall at the bath's head (m)", ylabel: "height (m)" });
+  if (o.rules === "uk") {
+    P.rect(0, RIM, BATH, 2.25, { fill: L.col("s1"), alpha: 0.28 });
+    P.rect(BATH, 0, BATH + 0.6, 2.25, { fill: L.col("s1"), alpha: 0.13 });
+    P.rect(BATH + 0.6, 0, BATH + 2.5, 2.25, { fill: L.col("s8"), alpha: 0.07 });
+    P.text("zone 1", BATH / 2, 1.9, { size: 12, weight: 700, color: L.col("ink") });
+    P.text("zone 2", BATH + 0.3, 1.9, { size: 11, weight: 700, color: L.col("ink") });
+    P.text("no sockets within", BATH + 1.55, 1.62, { size: 11, color: L.col("s8") }); P.text("2.5 m of zone 1", BATH + 1.55, 1.48, { size: 11, color: L.col("s8") });
+    P.vline(BATH + 2.5, { color: L.col("s8"), dash: [5, 4] });
+    P.text("outside the zones (above 2.25 m)", BATH / 2 + 0.5, 2.45, { size: 10.5, color: L.col("ink2") });
+    P.hline(2.25, { color: L.col("ink2"), dash: [3, 3] });
+  } else {
+    P.rect(0, RIM, BATH + 0.9, CEIL, { fill: L.col("s1"), alpha: 0.2 });
+    P.text("tub zone: 0.9 m out, 2.5 m up from the rim", (BATH + 0.9) / 2, 2.3, { size: 11, weight: 700, color: L.col("ink") });
+    P.vline(BATH + 0.9, { color: L.col("s8"), dash: [5, 4] });
+  }
+  // the bath, the ceiling, the floor
+  P.rect(0, 0, BATH, RIM, { fill: L.col("s1"), alpha: o.rules === "uk" ? 0.5 : 0.35, stroke: L.col("ink2"), width: 1.5 });
+  P.text(o.rules === "uk" ? "zone 0 (inside the bath)" : "inside the tub", BATH / 2, RIM / 2, { size: 11, weight: 700, color: L.col("ink") });
+  P.hline(CEIL, { color: L.col("ink"), width: 2.5 }); P.text("ceiling 2.6 m", ROOM - 0.05, CEIL, { size: 10.5, align: "right", dy: -9, color: L.col("ink2") });
+  P.line([0.25, 0.25, 0.45], [RIM, 2.0, 2.0], { color: L.col("ink2"), width: 2.5 }); P.dot(0.45, 1.97, { r: 4, color: L.col("ink2") });
+  P.text("shower head", 0.5, 2.06, { size: 10.5, align: "left", color: L.col("ink2") });
+  // the fitting
+  const col = j.ok === true ? L.col("s3") : j.ok === false ? L.col("s8") : L.col("s4");
+  P.dot(o.x, o.y, { r: 9, color: col });
+  P.marker(o.x, o.y, { r: 14, color: col });
+  P.text(FIT[o.fit].short, o.x, o.y, { size: 11, weight: 700, dy: -22, color: col });
+  L.readout("#ro", { "where": j.zn, "verdict": j.ok === true ? "allowed" : j.ok === false ? "not allowed" : "check the listing", "what it needs": j.need });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "zones near the water", color: L.col("s1"), kind: "box" }, { label: "socket exclusion", color: L.col("s8"), kind: "box" }, { label: "allowed here", color: L.col("s3"), kind: "dot" }, { label: "not allowed", color: L.col("s8"), kind: "dot" }]);
+let walk = null;
+function init() { walk = null; }
+const loop = L.loop((dt) => {
+  if (walk === null || ui.v.x >= 4.5) walk = 0.1;
+  walk = Math.min(4.5, walk + dt * 0.9);
+  ui.set("x", Math.round(walk * 20) / 20, false); draw();
+  if (walk >= 4.5) { walk = null; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Walk it along the room", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------------
+(() => {
+  const room = (g, o) => {
+    const W = g.W, H = g.H, x0 = W * 0.06, y0 = H * 0.9, sx = (W * 0.88) / ROOM, sy = (H * 0.78) / CEIL;
+    const X = (x) => x0 + x * sx, Y = (y) => y0 - y * sy;
+    g.line([[X(0), Y(0)], [X(ROOM), Y(0)]], { color: "ink2", lw: 2 }); g.line([[X(0), Y(CEIL)], [X(ROOM), Y(CEIL)]], { color: "ink", lw: 2 });
+    const rect = (a, b, c, d, tone, al) => { g.ctx.save(); g.ctx.fillStyle = g.a(tone, al); g.ctx.fillRect(X(a), Y(d), (c - a) * sx, (d - b) * sy); g.ctx.restore(); };
+    if (o.z1) rect(0, RIM, BATH, 2.25, "s1", 0.28 * o.z1);
+    if (o.z2) rect(BATH, 0, BATH + 0.6, 2.25, "s1", 0.14 * o.z2);
+    if (o.sock) rect(BATH + 0.6, 0, BATH + 2.5, 2.25, "s8", 0.1 * o.sock);
+    if (o.rcd) { g.box(X(2.4), Y(2.5), W * 0.36, 34, { tone: "s3", text: "every circuit: 30 mA RCD", size: 11, alpha: o.rcd }); }
+    rect(0, 0, BATH, RIM, "s1", o.z0 ? 0.5 : 0.25);
+    g.text(X(BATH / 2), Y(RIM / 2), o.z0 ? "zone 0: IPX7, 12 V SELV only" : "bath", { size: 11, bold: !!o.z0 });
+    if (o.z1) g.text(X(BATH / 2), Y(1.5), "zone 1 · IPX4", { size: 11.5, bold: true, alpha: o.z1 });
+    if (o.z2) g.text(X(BATH + 0.3), Y(1.1), "zone 2", { size: 11, bold: true, alpha: o.z2 });
+    if (o.sock) { g.line([[X(BATH + 2.5), Y(0)], [X(BATH + 2.5), Y(2.25)]], { color: "s8", lw: 2, dash: [5, 4] }); g.text(X(BATH + 1.55), Y(1.6), "no sockets: 2.5 m", { size: 11, color: "s8", alpha: o.sock }); }
+    return { X, Y };
+  };
+  const person = (g, R, x, wet) => { const X = R.X(x), yb = R.Y(0); const tone = wet ? "s1" : "ink2"; g.dot(X, R.Y(1.6), 9, { tone }); g.line([[X, R.Y(1.5)], [X, R.Y(0.9)]], { color: tone, lw: 3 }); g.line([[X, R.Y(0.9)], [X - 8, yb]], { color: tone, lw: 3 }); g.line([[X, R.Y(0.9)], [X + 8, yb]], { color: tone, lw: 3 }); g.line([[X, R.Y(1.35)], [X + 20, R.Y(1.0)]], { color: tone, lw: 3 }); };
+  const steps = [
+    { how: 0, title: "Wet, barefoot, next to earthed metal", dur: 3.5, text: "Out of the bath, a person is wet, barefoot and within reach of taps and pipes connected to earth: everything that makes a shock dangerous at once.",
+      draw(g, p) { const R = room(g, {}); person(g, R, 2.0, true); g.chip(R.X(2.6), R.Y(1.7), "wet skin, bare feet", { tone: "s1", alpha: g.seg(p, 0.2, 0.6), align: "left" }); g.chip(R.X(0.25), R.Y(0.75), "earthed taps and waste", { tone: "ink2", alpha: g.seg(p, 0.4, 0.8), align: "left" }); } },
+    { how: 1, title: "Zones by distance from the water", dur: 4, text: "BS 7671 divides the space: zone 0 is inside the bath, zone 1 is above it up to 2.25 m, zone 2 reaches 0.6 m beyond it. The rest of the room is outside the zones.",
+      draw(g, p) { room(g, { z0: g.seg(p, 0, 0.3), z1: g.seg(p, 0.25, 0.55), z2: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "Tighter sealing nearer the water", dur: 4, text: "Inside the bath only IPX7 equipment at 12 V SELV; in zones 1 and 2 at least IPX4 (splashing from any direction). A light at 2.4 m over the bath is above zone 1 and outside the zones.",
+      draw(g, p) { const R = room(g, { z0: 1, z1: 1, z2: 1 }); g.dot(R.X(1.0), R.Y(2.4), 7, { tone: "s3", alpha: g.seg(p, 0.4, 0.8) }); g.chip(R.X(1.0), R.Y(2.4) - 18, "light at 2.4 m: outside the zones", { tone: "s3", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 3, title: "Sockets: at least 2.5 m away", dur: 4, text: "Ordinary sockets are banned within 2.5 m horizontally of zone 1. In this 4.6 m room the first legal spot is 4.2 m from the wall; most UK bathrooms have none.",
+      draw(g, p) { const R = room(g, { z0: 1, z1: 1, z2: 1, sock: 1 }); const x = g.lerp(BATH + 0.3, 4.35, g.seg(p, 0.1, 0.8)), ok = x >= BATH + 2.5; g.dot(R.X(x), R.Y(1.0), 8, { tone: ok ? "s3" : "s8" }); g.chip(R.X(x), R.Y(1.0) - 20, ok ? "allowed" : "not allowed", { tone: ok ? "s3" : "s8" }); } },
+    { how: 4, title: "And a 30 mA RCD on everything", dur: 3.5, text: "Every circuit serving the room, and any passing through zones 1 and 2, has a 30 mA RCD. If water or a fault reaches something live, it disconnects within 40 ms at the currents of a real shock.",
+      draw(g, p) { room(g, { z0: 1, z1: 1, z2: 1, sock: 1, rcd: g.seg(p, 0.1, 0.5) }); } },
+  ];
+  L.flow({ title: "Watch the bathroom rules build up", steps, height: (w) => Math.max(260, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

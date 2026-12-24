@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earthing and grounding</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="earthing-grounding">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>Never disconnect, loosen or remove an earthing or bonding conductor: the green-and-yellow wire to the main earthing terminal, the clamps on gas and water pipes (labelled "Safety electrical connection &ndash; do not remove"), or the wire to an earth rod. With the earth gone, a fault can leave metal you touch at full mains voltage.</li>
+<li>Faults in earthing and bonding are put right by an electrician. So is anything at the supply cable, the main earthing terminal, the meter tails or inside the consumer unit or panel: parts of it stay live even with the main switch off.</li>
+<li>A tingle from a tap, a radiator, a metal sink or an appliance case is an emergency warning: stop using it, switch off the circuit if you can do it without touching the metal, and call an electrician.</li>
+<li>Before any owner-level electrical job (a socket, a light fitting), isolate and prove dead (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>), and reconnect every earth conductor exactly as it was.</li>
+</ul></div>
+<div class="callout pro"><b>Job for a licensed professional</b>Finding and fixing a missing or high-resistance earth, a loose main earth, a failed or corroded earth rod, missing or undersized bonding, and changing the earthing arrangement (for example from PME to TT). This page explains how earthing works and how to recognise a problem; it is not a guide to doing that work. In England it is done to BS 7671, in the US to the NEC and local rules, and in Australia only by a licensed electrician.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A fault inside a metal appliance, a live wire chafed through onto the case, is invisible: the appliance may keep working. Without an earth the case simply sits at mains voltage, waiting for a hand. Earthing gives that fault current a deliberate, low-resistance way home to the supply, through the green-and-yellow wire. Because the way home is easy, the current is huge, hundreds of amperes, and a huge current is exactly what makes a breaker's magnet snap open in a few thousandths of a second. The earth wire does not make the fault safe by itself; it makes it loud and short, so that the protective device notices and cuts the power before anyone touches the case for long.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Every exposed metal part of an appliance or fitting is connected by the circuit's protective conductor (the earth wire) back to the main earthing terminal at the consumer unit or panel.</li>
+    <li>The main earthing terminal is connected to the supply's earth: through the supply cable's sheath (TN-S), through the supply neutral (TN-C-S or PME, and the US main bonding jumper), or through a rod in the ground (TT).</li>
+    <li>A fault from line to the case drives a current round the loop: out along the line, through the fault, back along the earth wire and the supply's earth to the transformer.</li>
+    <li>With a low loop impedance the current is large enough to trip the breaker magnetically in a fraction of a second; where it is not (TT), an RCD has to do it.</li>
+    <li>Main bonding ties metal water and gas pipes to the main earthing terminal, so everything you can touch rises together during the fault and the voltage between them stays small.</li>
+  </ol>
+</div>
+<h2>The fault loop</h2>
+<p>An electrician thinks of an earth fault as one loop and measures its impedance, the earth fault loop impedance $Z_{\mathrm{s}}$. Ohm's law (<a href="../../03-electricity-basics/ohms-law/index.html">Voltage, current and resistance</a>) then gives the fault current:</p>
+$$ I_{\mathrm{f}} = \frac{U_0}{Z_{\mathrm{s}}}, \qquad Z_{\mathrm{s}} = Z_{\mathrm{e}} + R_1 + R_2 $$
+<span class="fx"><b>In words:</b> the fault current is the supply voltage divided by the impedance of the whole loop. That is the part outside the home (the transformer, the supply cable and its earth or neutral) plus the circuit's own line conductor and earth wire. In the UK, distributors quote maximum outside values of 0.35 Ω for TN-C-S and 0.8 Ω for TN-S supplies; a 20 m socket circuit in 2.5/1.5 mm² cable adds about 0.39 Ω. That gives roughly 230/0.74 ≈ 310 A, ten times the rating of a 32 A breaker.<span class="sym">$I_{\mathrm{f}}$ — fault current (A); $U_0$ — nominal voltage to earth (230 V in the UK and Europe, 120 V in the US); $Z_{\mathrm{s}}$ — earth fault loop impedance (Ω); $Z_{\mathrm{e}}$ — the part outside the installation (Ω); $R_1$ — resistance of the circuit's line conductor (Ω); $R_2$ — resistance of its protective conductor (Ω)</span></span>
+<p>BS 7671 sets maximum disconnection times for 230 V final circuits up to 63 A with socket-outlets (and up to 32 A for fixed equipment): 0.4 s in TN systems and 0.2 s in TT systems. A type B breaker is only sure to trip magnetically at five times its rating, so the electrician checks that the measured $Z_{\mathrm{s}}$ is low enough to deliver that current. The breaker's tables and the earth loop test are covered on <a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>.</p>
+<h2>The voltage on the case</h2>
+<p>While the fault current flows, the case is not at zero volts: the current through the earth wire's resistance lifts it.</p>
+$$ U_{\mathrm{t}} \approx I_{\mathrm{f}} \, R_2 $$
+<span class="fx"><b>In words:</b> the touch voltage is the fault current times the resistance of the earth wire between the case and the main earthing terminal (and so the bonded pipes). With 310 A and 0.24 Ω it is about 75 V: dangerous for long, which is why the breaker must open fast, but far less than the 230 V of an unearthed case. A thin or long earth wire raises it; a missing one leaves no current, no trip and the full mains voltage on the case.<span class="sym">$U_{\mathrm{t}}$ — touch voltage between the case and bonded metal nearby (V); $I_{\mathrm{f}}$ — fault current (A); $R_2$ — resistance of the protective conductor (Ω)</span></span>
+<h2>The earthing systems</h2>
+<ul>
+<li><b>TN-S (UK, older underground supplies):</b> the distributor's cable has a separate earth, usually its metal sheath, connected to the transformer's earthed neutral. The consumer's earthing terminal is clamped to that sheath.</li>
+<li><b>TN-C-S, or PME (most UK homes now):</b> the supply's neutral is also the earth (a combined protective and neutral conductor, PEN), earthed at the source and at intervals along its run. The distributor links your earthing terminal to the incoming neutral. Earth fault currents are high and breakers trip fast. Its weakness: if the PEN conductor breaks outside the house, the IET notes that a voltage can develop between everything connected to the PME earth and the ground. That is why PME is not allowed for supplies to caravans and boats, and why outdoor EV chargers get special care.</li>
+<li><b>TT (rural and overhead supplies):</b> the distributor provides no earth, and the home has its own earth electrode, usually a rod in the ground. The soil makes the loop impedance tens to hundreds of ohms, so the fault current is a few amperes, too small to trip a breaker. An RCD does the job instead, and BS 7671 asks for $R_{\mathrm{A}} \cdot I_{\Delta n} \le 50$ V.</li>
+<li><b>USA and Canada:</b> the neutral and the grounding system are bonded together at the service equipment only, by the main bonding jumper, so a ground fault returns along the equipment grounding conductor and the neutral to the transformer. In sub-panels neutral and ground are kept apart. Ground rods and other grounding electrodes connect the system to the earth; a single rod generally needs a second electrode unless it measures 25 Ω or less. The rods are not the fault path: their resistance is far too high to trip a breaker.</li>
+</ul>
+$$ R_{\mathrm{A}} \cdot I_{\Delta n} \le 50\ \mathrm{V} $$
+<span class="fx"><b>In words:</b> in a TT installation, the earth rod's resistance times the RCD's trip current must not exceed 50 V, so that a fault current just big enough to trip the RCD cannot lift the case more than 50 V above the ground. With a 30 mA RCD that allows up to 1667 Ω, but the IET notes that an electrode above 200 Ω may not be stable (dry summers and frozen ground raise it).<span class="sym">$R_{\mathrm{A}}$ — resistance of the earth electrode and its conductor (Ω); $I_{\Delta n}$ — rated residual operating current of the RCD (A; 0.03 A for 30 mA)</span></span>
+<h2>Bonding</h2>
+<p>Main protective bonding connects the incoming metal water and gas pipes (and other metal that enters from outside) to the main earthing terminal, usually with a clamp near where the pipe enters. It does not carry the fault current home; it makes sure that during a fault the taps, pipes and appliance cases all rise together, so a person touching two of them does not bridge a large voltage. Supplementary bonding in bathrooms does the same locally; in modern UK bathrooms it can be left out when every circuit has 30 mA RCD protection and the main bonding is in place (<a href="../../03-electricity-basics/special-locations/index.html">Special locations</a>).</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>No earth at all</b> on some circuits of older homes (two-core wiring with no earth wire, old lighting circuits, two-prong US receptacles), or an earth wire cut off behind a fitting.</li>
+<li><b>A loose or corroded connection</b> at the main earthing terminal, a bonding clamp or an earth rod.</li>
+<li><b>A TT rod</b> that has corroded, been disturbed by digging, or sits in ground that dries out; or an installation that relies on a metal water pipe that has since been replaced by plastic.</li>
+<li><b>Missing bonding</b> after pipework was altered, or bonding clamps painted over.</li>
+<li><b>A broken PEN conductor</b> on a PME supply, outside the house: lights may behave oddly and metalwork can become live. That is a job for the distributor, urgently.</li>
+</ul>
+<h2>Diagnose: signs you can check from outside</h2>
+<ul>
+<li>A tingle or a "buzz" from taps, pipes, radiators, a metal sink, a shower or an appliance case.</li>
+<li>A plug-in socket tester that shows "no earth" (it is a quick check, not a full test: a good result does not prove the earth is low enough to trip the breaker).</li>
+<li>No earth wire in light fittings or behind switches when they are opened, isolated, for another job; metal fittings without an earth.</li>
+<li>The main earthing terminal and the bonding clamps, seen without touching: is the green-and-yellow cable present, its label in place, the clamp not corroded? For a TT home, is the earth rod's pit intact?</li>
+<li>An RCD that never trips when you press its test button, on a TT supply where it is the only protection.</li>
+</ul>
+<h2>Meanwhile, and what to ask the electrician</h2>
+<ul>
+<li>Stop using metal-cased appliances on a circuit with a suspected missing earth; double-insulated appliances (marked with a square inside a square) do not rely on an earth. A plug-in RCD between the socket and a portable appliance adds shock protection until the repair, but it does not replace the earth.</li>
+<li>Ask for an Electrical Installation Condition Report (UK) or an inspection: the earthing type, the measured $Z_{\mathrm{e}}$ and $Z_{\mathrm{s}}$, the earth electrode resistance for TT, the size and condition of the bonding, and the RCD trip times.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any tingle or shock from metalwork, any "no earth" result, any damaged or missing earthing or bonding conductor: an electrician.</li>
+<li>Smell of burning, lights going bright and dim, or metalwork becoming live on a PME supply: switch off at the main switch if you can do so safely and call the distributor's emergency number (105 in Great Britain) or an electrician.</li>
+<li>Planning an outdoor socket, an EV charger, a garden building or a hot tub: the earthing arrangement for them is the electrician's decision.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V; TN-C-S (PME), TN-S and TT supplies; BS 7671 disconnection times 0.4 s (TN) and 0.2 s (TT) for final circuits; in England, new circuits and consumer unit replacements are notifiable under Part P.</li>
+<li><b>Europe:</b> 230 V; TN-C-S and TT are both common (TT in France and much of southern Europe), with RCDs as the usual protection; IEC 60364 sets the rules, national codes adopt it.</li>
+<li><b>USA and Canada:</b> 120/240 V; "grounding" for the connection to earth and "bonding" for joining metal parts together; the neutral is bonded to ground only at the service; the NEC asks for a low-impedance ground-fault path so the breaker opens; GFCIs add shock protection in the locations the NEC lists.</li>
+<li><b>Australia and New Zealand:</b> the multiple earthed neutral (MEN) system, similar to PME, under AS/NZS 3000; only licensed electricians may work on it.</li>
+</ul>
+<p><b>About the model.</b> The circuit is 20 m of cable: UK 2.5/1.5 mm² (line 0.148 Ω, earth 0.242 Ω at 20 °C) or US 12 AWG with a 12 AWG ground (0.104 Ω each). Outside impedances: 0.35 Ω (TN-C-S), 0.8 Ω (TN-S), 21 Ω plus the rod (TT), and an illustrative 0.15 Ω for the US service. The breaker is a type B 32 A (UK) or a 20 A (US) breaker that trips magnetically from 5 or 10 times its rating (the guaranteed end of the band) within 0.1 s, and otherwise follows the same toy thermal model as <a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>. The RCD trips from 22.5 mA in 300 ms (40 ms from 150 mA); the GFCI follows the UL 943 limit. Without main bonding, the lab adds the voltage drop on the supply's return path (taken as half of the outside impedance for TN and US supplies) to the touch voltage. Real installations, devices and earths vary.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with TN-C-S, a good earth wire and the breaker only: about 310 A flows, the case rises to about 75 V and the breaker trips magnetically in under 0.1 s, well inside the 0.4 s limit.</li>
+<li>Untick the main bonding: the touch voltage between the case and a water pipe rises to about 130 V for the same fault. Bonding does not change the current; it keeps the metal you can touch together.</li>
+<li>Choose TT with a 100 Ω rod: the fault current falls to about 1.9 A, the breaker never trips and the case sits at about 190 V above the ground. Add the 30 mA RCD: it trips in 40 ms. Push the rod to 1000 Ω: still tripped, but $R_{\mathrm{A}} I_{\Delta n}$ is now 30 V of the allowed 50 V.</li>
+<li>Back on TN-C-S, add 1.5 Ω of extra resistance in the earth path (a loose or corroded joint): about 100 A flows, below the breaker's magnetic trip, so it trips thermally after about 20 s, far beyond 0.4 s, while the case sits near 180 V.</li>
+<li>Now tick "earth wire missing": no current, no trip, 230 V on the case until someone touches it. With the RCD, it trips only once a person completes the circuit.</li>
+</ul></div>
+<div class="refs">References: G. Cronshaw, "Earthing: your questions answered", IET Wiring Matters (Autumn 2011: TN-S, TN-C-S/PME and TT systems, PEN faults, PME restrictions); IET Wiring Matters, "Earth fault loop impedance: revision of ENA Engineering Recommendation P23" (2018: Ze values 0.35, 0.8 and 21 Ω); IET Wiring Matters, "TT earthing considerations" (2021: Regulation 411.5.3, 1667 Ω, electrodes above 200 Ω may not be stable); BS 7671:2018+A4:2026 (Table 41.1 disconnection times, as summarised in IET guidance); IET On-Site Guide (resistance of copper conductors per metre); NFPA 70, National Electrical Code (main bonding jumper, equipment grounding conductors, grounding electrodes and the 25 Ω single-electrode rule, as discussed in EC&amp;M and NC Office of State Fire Marshal guidance); BS EN 60898-1 (type B magnetic trip band).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const SYS = {
+  tncs: { name: "TN-C-S (PME), UK", U: 230, Ze: 0.35, tt: false, us: false, limit: 0.4 },
+  tns: { name: "TN-S (cable sheath), UK", U: 230, Ze: 0.8, tt: false, us: false, limit: 0.4 },
+  tt: { name: "TT (own earth rod), UK", U: 230, Ze: 21, tt: true, us: false, limit: 0.2 },
+  us: { name: "US service (main bonding jumper)", U: 120, Ze: 0.15, tt: false, us: true, limit: null },
+};
+const ui = L.controls("#ctl", {
+  sys: { type: "select", label: "earthing system", options: { tncs: SYS.tncs.name, tns: SYS.tns.name, tt: SYS.tt.name, us: SYS.us.name }, value: "tncs" },
+  r2x: { label: "extra resistance in the earth path (loose or corroded joint)", min: 0, max: 5, step: 0.05, value: 0, fmt: (v) => v.toFixed(2) + " Ω" },
+  miss: { type: "check", label: "earth wire missing", value: false },
+  RA: { label: "earth rod resistance (TT only)", min: 1, max: 3, step: 0.01, value: 2, fmt: (v) => L.fmt(Math.pow(10, v), 0) + " Ω" },
+  rcd: { type: "check", label: "add 30 mA RCD (GFCI in the US)", value: false },
+  bond: { type: "check", label: "main bonding to water and gas pipes", value: true },
+  touch: { type: "check", label: "someone touches the case", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Make the fault", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+
+function breakerTime(If, sys) {            // s; Infinity if never
+  const In = sys.us ? 20 : 32, x = If / In, mag = sys.us ? 10 : 5, k = sys.us ? 1.2 : 1.3, tau = sys.us ? 150 : 120;
+  if (x >= mag) return 0.1;                 // within 0.1 s (worst case of the band)
+  if (x <= k) return Infinity;
+  return tau * Math.log((x * x) / (x * x - k * k));
+}
+function rcdTime(ImA, sys) {
+  if (sys.us) return ImA < 5 ? Infinity : Math.max(0.025, Math.pow(20 / ImA, 1.43));
+  return ImA < 22.5 ? Infinity : ImA >= 150 ? 0.04 : 0.3;
+}
+function state(o) {
+  const sys = SYS[o.sys], len = 20;
+  const R1 = sys.us ? 0.00521 * len : 0.00741 * len, R2c = sys.us ? 0.00521 * len : 0.0121 * len;
+  const R2 = R2c + o.r2x, RA = sys.tt ? Math.pow(10, o.RA) : 0;
+  const Zs = o.miss ? Infinity : sys.Ze + R1 + R2 + RA;
+  const If = o.miss ? 0 : sys.U / Zs;
+  // touch voltage: case relative to what you touch (bonded pipes in TN; the ground in TT)
+  let Ut;
+  if (o.miss) Ut = sys.U;
+  else if (sys.tt) Ut = If * (R2 + RA);
+  else Ut = If * (R2 + (o.bond ? 0 : sys.Ze / 2));
+  // body current if someone touches (hand on case, other hand on a pipe or feet on the floor): 1 kΩ
+  const Ib = o.touch ? Ut / 1000 : 0;
+  const tB = o.miss ? Infinity : breakerTime(If, sys);
+  const tR = o.rcd ? rcdTime((If + Ib) * 1000, sys) : Infinity;
+  const t = Math.min(tB, tR), by = !isFinite(t) ? "nothing" : tB <= tR ? "breaker" : (sys.us ? "GFCI" : "RCD");
+  return { sys, R1, R2, RA, Zs, If, Ut, Ib, tB, tR, t, by, ok: sys.limit ? t <= sys.limit : isFinite(t) && t <= 0.1 };
+}
+let anim = 1, playing = false;
+function init() { anim = 1; }
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(P.ctx);
+function draw() {
+  const o = ui.v, s = state(o);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H;
+  const g = K, W = g.W, H = g.H;
+  const fault = anim > 0.15, tripped = isFinite(s.t) && anim >= 1 && fault;
+  const flowing = fault && !tripped && (s.If > 0 || s.Ib > 0);
+  const xS = W * 0.03, xMet = W * 0.42, xApp = W * 0.78, yL = H * 0.16, yE = H * 0.5, yG = H * 0.84;
+  // source
+  g.box(xS, yL - 16, W * 0.12, yE - yL + 32, { tone: "s4", text: s.sys.U + " V", sub: "transformer", size: 12 });
+  // line conductor through the breaker
+  const lineTone = tripped ? "axis" : "s8";
+  g.line([[xS + W * 0.12, yL], [xApp, yL]], { color: lineTone, lw: 3 });
+  g.box(xMet - 26, yL - 15, 52, 30, { tone: tripped ? "s3" : null, text: tripped ? "OFF" : "MCB", size: 11, glow: tripped ? 1 : 0 });
+  if (o.rcd) g.box(xMet - 92, yL - 15, 56, 30, { tone: tripped && s.by !== "breaker" ? "s3" : null, text: s.sys.us ? "GFCI" : "RCD", size: 11 });
+  // appliance with its case
+  g.box(xApp, yL - 20, W * 0.19, yE - yL + 40, { tone: fault && !tripped ? "s8" : null, text: "metal case", sub: fault ? "line touches case" : "appliance", size: 12, alpha: 0.9 });
+  if (fault) g.line([[xApp + 10, yL], [xApp + 22, yL + 20], [xApp + 14, yL + 28]], { color: "s4", lw: 2.5 });
+  // protective conductor back to MET
+  const eTone = flowing && s.If > 0 ? "s3" : "ink2";
+  if (!o.miss) g.line([[xApp, yE], [xMet + 20, yE]], { color: eTone, lw: 3, dash: o.r2x > 0.01 ? [6, 3] : null });
+  else { g.line([[xApp, yE], [xApp - 60, yE]], { color: "ink2", lw: 3 }); g.text(xApp - 70, yE - 12, "earth wire cut", { size: 11, color: "s8", align: "right" }); }
+  g.box(xMet - 20, yE - 14, 40, 28, { text: "MET", size: 11 });
+  // return path depending on the system
+  const back = s.sys.tt ? null : [[xMet - 20, yE], [xS + W * 0.06, yE], [xS + W * 0.06, yE - 2]];
+  if (!s.sys.tt) { g.line([[xMet - 20, yE], [xS + W * 0.12, yE]], { color: eTone, lw: 3 }); g.text(xS + W * 0.13, yE + 16, s.sys.us ? "ground → main bonding jumper → neutral" : s.sys === SYS.tncs ? "PEN: neutral doubles as earth" : "cable sheath", { size: 10.5, color: "ink2", align: "left", max: xMet - xS - W * 0.17 }); }
+  else {
+    const xr = xMet, xr0 = xS + W * 0.06;
+    g.line([[xr, yE + 14], [xr, yG]], { color: eTone, lw: 3 }); g.line([[xr0, yE + 16], [xr0, yG]], { color: eTone, lw: 3 });
+    g.ctx.save(); g.ctx.fillStyle = g.a("s6", 0.18); g.ctx.fillRect(xr0 - 10, yG, xr - xr0 + 20, H * 0.1); g.ctx.restore();
+    g.text((xr + xr0) / 2, yG + H * 0.05, "soil: rod " + Math.round(s.RA) + " Ω + supply earth", { size: 10.5, color: "ink2" });
+  }
+  // pipes and bonding
+  const xP = W * 0.62;
+  g.line([[xP, yE + 40], [xP, yG + 10]], { color: "s1", lw: 6 }); g.text(xP + 8, yG, "water pipe", { size: 10.5, align: "left", color: "s1" });
+  if (o.bond && !s.sys.tt) g.line([[xP, yE + 46], [xMet + 10, yE + 46], [xMet + 10, yE + 14]], { color: "s3", lw: 2, dash: [4, 3] });
+  if (o.bond && s.sys.tt) g.line([[xP, yE + 46], [xMet + 10, yE + 46], [xMet + 10, yE + 14]], { color: "s3", lw: 2, dash: [4, 3] });
+  // person
+  if (o.touch) {
+    const px = W * 0.72, top = yE + 28, tone = flowing && s.Ib > 0 ? "s8" : "ink2";
+    g.dot(px, top, 8, { tone }); g.line([[px, top + 8], [px, top + 44]], { color: tone, lw: 3 });
+    g.line([[px, top + 16], [xApp + 6, yE + 10]], { color: tone, lw: 3 }); g.line([[px, top + 16], [xP + 4, top + 26]], { color: tone, lw: 3 });
+    g.line([[px, top + 44], [px - 7, top + 62]], { color: tone, lw: 3 }); g.line([[px, top + 44], [px + 7, top + 62]], { color: tone, lw: 3 });
+  }
+  // tokens for the fault current
+  if (flowing && s.If > 0) {
+    const pts = [[xS + W * 0.12, yL], [xApp + 14, yL], [xApp + 14, yE], [xMet, yE]].concat(s.sys.tt ? [[xMet, yG], [xS + W * 0.06, yG], [xS + W * 0.06, yE + 16]] : [[xS + W * 0.12, yE]]);
+    const n = s.If > 50 ? 14 : s.If > 1 ? 7 : 3;
+    for (let k = 0; k < n; k++) { const [x, y] = g.along(pts, (k / n + phase * 0.4) % 1); g.dot(x, y, s.If > 50 ? 4.5 : 3, { tone: "s2" }); }
+  }
+  g.chip(xApp + W * 0.095, yE + 34, "case: " + Math.round(fault && !tripped ? s.Ut : 0) + " V", { tone: fault && !tripped && s.Ut > 50 ? "s8" : "s3" });
+  const fmtT = (t) => !isFinite(t) ? "never" : t <= 0.1 && s.by === "breaker" ? "≤ 0.1 s (magnetic)" : t < 1 ? L.fmt(t * 1000, 0) + " ms" : L.fmt(t, 0) + " s";
+  L.readout("#ro", {
+    "loop impedance Zs": o.miss ? "open (no earth)" : L.fmt(s.Zs, s.Zs < 10 ? 2 : 0) + " Ω",
+    "fault current": o.miss ? "0 A" : L.fmt(s.If, s.If < 10 ? 1 : 0) + " A",
+    "touch voltage on the case": Math.round(s.Ut) + " V" + (o.touch ? " (" + L.fmt(s.Ib * 1000, 0) + " mA through the person)" : ""),
+    "disconnection": s.by === "nothing" ? "nothing trips" : s.by + ": " + fmtT(s.t),
+    "requirement": s.sys.limit ? "BS 7671: ≤ " + s.sys.limit + " s" + (s.sys.tt && o.rcd ? "; RA·IΔn = " + L.fmt(s.RA * 0.03, 1) + " V (≤ 50 V)" : "") + (isFinite(s.t) ? (s.t <= s.sys.limit ? " ✓" : " ✗") : " ✗") : "NEC: low-impedance path so the breaker opens" + (isFinite(s.t) && s.t <= 0.1 ? " ✓" : " ✗"),
+  });
+}
+let phase = 0;
+P.ondraw = draw;
+L.legend("#leg", [{ label: "line", color: L.col("s8"), kind: "line" }, { label: "earth path", color: L.col("s3"), kind: "line" }, { label: "main bonding", color: L.col("s3"), kind: "dash" }, { label: "fault current", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => {
+  if (!playing) { anim = 0; playing = true; }
+  anim = Math.min(1, anim + dt / 2.5); phase += dt; draw();
+  if (anim >= 1) { playing = false; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Make the fault", "⏸ Pause"]);
+
+// ---- mechanism flow -----------------------------------------------------------
+(() => {
+  const base = { sys: "tncs", r2x: 0, miss: false, RA: 2, rcd: false, bond: true, touch: false };
+  const a = state(base), b = state(Object.assign({}, base, { bond: false })), c = state(Object.assign({}, base, { sys: "tt" })), d = state(Object.assign({}, base, { sys: "tt", rcd: true }));
+  const If = Math.round(a.If), Ut = Math.round(a.Ut), Zs = a.Zs.toFixed(2);
+  const scene = (g, o) => {
+    const W = g.W, H = g.H, xS = W * 0.04, xM = W * 0.44, xA = W * 0.76, yL = H * 0.2, yE = H * 0.56, yG = H * 0.86;
+    g.box(xS, yL - 16, W * 0.13, yE - yL + 32, { tone: "s4", text: "230 V", sub: "transformer", size: 12 });
+    g.line([[xS + W * 0.13, yL], [xA, yL]], { color: o.off ? "axis" : "s8", lw: 3 });
+    g.box(xM - 28, yL - 15, 56, 30, { tone: o.off ? "s3" : o.hlBreaker ? "s4" : null, text: o.off ? "OFF" : "B32", size: 11.5, glow: o.hlBreaker ? 1 : 0 });
+    g.box(xA, yL - 18, W * 0.2, yE - yL + 36, { tone: o.live ? "s8" : null, text: "metal case", sub: o.fault ? "line touches case" : "appliance", size: 12 });
+    g.line([[xA, yE], [xM + 20, yE]], { color: o.hlEarth ? "s3" : "ink2", lw: o.hlEarth ? 4 : 3 });
+    g.box(xM - 20, yE - 14, 40, 28, { text: "MET", size: 11, tone: o.hlMet ? "s3" : null });
+    if (o.tt) { g.line([[xM, yE + 14], [xM, yG]], { color: o.hlEarth ? "s3" : "ink2", lw: 3 }); g.line([[xS + W * 0.065, yE + 16], [xS + W * 0.065, yG]], { color: "ink2", lw: 3 }); g.ctx.save(); g.ctx.fillStyle = g.a("s6", 0.18); g.ctx.fillRect(xS + W * 0.065 - 10, yG, xM - xS - W * 0.065 + 20, H * 0.09); g.ctx.restore(); g.text((xM + xS) / 2 + 20, yG + H * 0.045, "soil, rod 100 Ω", { size: 10.5, color: "ink2" }); }
+    else { g.line([[xM - 20, yE], [xS + W * 0.13, yE]], { color: o.hlEarth ? "s3" : "ink2", lw: o.hlEarth ? 4 : 3 }); g.text((xM + xS + W * 0.13) / 2, yE + 14, "PEN (neutral and earth)", { size: 10.5, color: "ink2" }); }
+    const xP = W * 0.63;
+    if (o.pipe) { g.line([[xP, yE + 34], [xP, yG]], { color: "s1", lw: 6 }); g.text(xP + 8, yG - 6, "water pipe", { size: 10.5, align: "left", color: "s1" }); if (o.bond) g.line([[xP, yE + 40], [xM + 10, yE + 40], [xM + 10, yE + 14]], { color: "s3", lw: 2.2, dash: [4, 3] }); }
+    return { xS, xM, xA, yL, yE, yG, W, H };
+  };
+  const tok = (g, pts, p, n, r) => { for (let k = 0; k < n; k++) { const [x, y] = g.along(pts, (k / n + p) % 1); g.dot(x, y, r, { tone: "s2" }); } };
+  const loopPts = (f, tt) => [[f.xS + f.W * 0.13, f.yL], [f.xA + 14, f.yL], [f.xA + 14, f.yE], [f.xM, f.yE]].concat(tt ? [[f.xM, f.yG], [f.xS + f.W * 0.065, f.yG], [f.xS + f.W * 0.065, f.yE + 16]] : [[f.xS + f.W * 0.13, f.yE]]);
+  const steps = [
+    { how: 0, title: "Every metal case has an earth wire", dur: 3.5, text: "A washing machine's metal case is connected by the circuit's earth wire (20 m, 0.24 Ω) to the main earthing terminal (MET) in the consumer unit. Nothing flows through it in normal use.",
+      draw(g, p) { scene(g, { hlEarth: g.seg(p, 0.2, 0.6) > 0.5, pipe: true, bond: true }); } },
+    { how: 1, title: "The MET is tied to the supply", dur: 3.5, text: "On a TN-C-S (PME) supply the distributor links the MET to the incoming neutral, which is earthed at the transformer. The outside part of the loop is at most 0.35 Ω.",
+      draw(g, p) { scene(g, { hlMet: true, hlEarth: p > 0.4, pipe: true, bond: true }); } },
+    { how: 2, title: "A fault: about " + If + " A", dur: 4, text: "A chafed line wire touches the case. The loop is $Z_s = 0.35 + 0.15 + 0.24 = " + Zs + "$ Ω, so $I_f = 230/" + Zs + " \\approx " + If + "$ A flows round it.",
+      draw(g, p) { const f = scene(g, { fault: true, live: true, hlEarth: true, pipe: true, bond: true }); tok(g, loopPts(f, false), p * 0.8, 14, 4.5); g.chip(f.xA + f.W * 0.1, f.yE + 30, "case ≈ " + Ut + " V", { tone: "s8", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 3, title: "The magnet trips the breaker", dur: 3.5, text: If + " A is about " + Math.round(a.If / 32) + " times the 32 A rating, above the 5 times at which a type B breaker must trip magnetically: it opens in under 0.1 s, inside BS 7671's 0.4 s. The case goes back to 0 V.",
+      draw(g, p) { const off = p > 0.45; const f = scene(g, { fault: true, live: !off, hlBreaker: !off, off, hlEarth: !off, pipe: true, bond: true }); if (!off) tok(g, loopPts(f, false), p, 14, 4.5); g.chip(f.xM, f.yL - 30, off ? "tripped in < 0.1 s" : If + " A > 5 × 32 A", { tone: off ? "s3" : "s4" }); } },
+    { how: 4, title: "Bonding keeps the metal together", dur: 4, text: "While the fault lasted, the case was about " + Ut + " V above the bonded water pipe. Without the bonding the pipe stays near true earth while the MET rises too: about " + Math.round(b.Ut) + " V between case and pipe in this model.",
+      draw(g, p) { const nb = p > 0.5; const f = scene(g, { fault: true, live: true, hlEarth: true, pipe: true, bond: !nb }); g.chip(f.xA + f.W * 0.02, f.yE + 60, (nb ? Math.round(b.Ut) : Ut) + " V case to pipe", { tone: nb ? "s8" : "s4" }); g.chip(f.xM + 60, f.yE + 62, nb ? "no bonding" : "bonded", { tone: nb ? "s8" : "s3" }); } },
+    { how: 3, title: "TT: too little current for the breaker", dur: 4.5, text: "With an earth rod of 100 Ω the loop goes through the soil: about " + c.If.toFixed(1) + " A. The breaker never trips and the case sits near " + Math.round(c.Ut) + " V above the ground. A 30 mA RCD sees all of it as residual current and trips in " + Math.round(d.t * 1000) + " ms.",
+      draw(g, p) { const off = p > 0.6; const f = scene(g, { fault: true, live: !off, tt: true, hlEarth: !off, off: false }); if (!off) tok(g, loopPts(f, true), p * 0.5, 4, 3); g.box(f.xM - 96, f.yL - 15, 58, 30, { tone: off ? "s3" : "s4", text: off ? "RCD off" : "RCD", size: 11, glow: off ? 1 : 0 }); g.chip(f.xA + f.W * 0.1, f.yE + 30, off ? "case 0 V" : "case ≈ " + Math.round(c.Ut) + " V", { tone: off ? "s3" : "s8" }); } },
+  ];
+  L.flow({ title: "Watch an earth fault clear", steps, height: (w) => Math.max(280, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arc faults: AFCIs and AFDDs</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="afci-afdd">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Signs of arcing</b>: crackling or buzzing from a socket, switch or plug; a smell of hot plastic or burning; brown or black marks; a socket, plug or switch plate that feels warm; lights that flicker when a cable is moved. Stop using it, switch the circuit off at the consumer unit or panel, and call an electrician.</li>
+<li>An arc-fault device that trips is reporting a possible fire risk. Do not keep resetting it, and never have it replaced by an ordinary breaker to stop the trips.</li>
+<li>AFCI breakers and AFDDs sit in the consumer unit or panel, which stays partly live with the main switch off: fitting, replacing or changing them is a job for a licensed electrician. Owners only reset them and press the test button.</li>
+<li>Smoke or flames from an electrical fitting: get everyone out, close the door behind you and call the fire service from outside. Never throw water on live electrics.</li>
+</ul></div>
+<div class="callout pro"><b>Job for a licensed professional</b>Installing or replacing AFCI breakers and AFDDs, finding the cause of repeated arc-fault trips in the fixed wiring, and repairing damaged cables and loose terminals inside walls, the panel or the consumer unit. This page explains how arc faults and their detectors work and what the trips mean; it is not a guide to fitting the devices.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A fuse or a breaker watches how much current flows; an RCD watches whether any current is leaking to earth. A loose screw on a socket terminal does neither. The current through it is the ordinary current of the kettle or heater plugged in, so nothing looks wrong, but at the bad contact the current jumps a tiny gap as an arc, hot enough to char the plastic around it. Over hours, weeks or months the char becomes a conductive track and the arcing gets worse until something catches fire. What gives an arc away is not its size but its shape: each time the current passes through zero the arc goes out and has to strike again, which leaves a flat spot in the waveform, and while it burns it fills the current with crackling, irregular high-frequency noise. An arc-fault detector is a small computer that looks for exactly that signature.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A loose terminal, a broken strand or a crushed cord leaves a tiny gap or a carbonised track in the current's path.</li>
+    <li>Every half-cycle, the current stops at zero, the arc goes out, and it only strikes again once the voltage across the gap is high enough: a flat "shoulder" in the current.</li>
+    <li>While it burns, the arc adds irregular high-frequency noise to the current, different from one half-cycle to the next.</li>
+    <li>The detector samples the current, compares each half-cycle with what motors, dimmers and switches normally do, and counts the half-cycles that look like an arc.</li>
+    <li>When enough arc-like half-cycles pile up within a short time, it opens the circuit, faster for a larger arc current.</li>
+  </ol>
+</div>
+<h2>Series and parallel arcs</h2>
+<ul>
+<li><b>Series arc:</b> in the path of the load current, at a loose connection or a broken conductor. BEAMA's guide notes its current is the load current or less, so its RMS value and its $I^2 t$ are too low for a fuse or a breaker to notice. Only an arc-fault device detects it.</li>
+<li><b>Parallel arc, line to neutral:</b> across damaged insulation between the conductors, in parallel with the load: short, high current peaks that may still be too small and too brief for a breaker to trip.</li>
+<li><b>Parallel arc, line to earth:</b> through damaged insulation to earth: an RCD usually catches this one too.</li>
+</ul>
+<p>BEAMA puts arc temperatures above 6000 °C. Its guide cites UK fire statistics for 2017/18: more than 17 000 electrical fires a year in homes, about 23% of them caused by faulty appliances and leads, and about 12% starting in the wiring, cables and plugs.</p>
+<h2>How fast it must act</h2>
+<p>The AFDD standard (IEC 62606, BS EN 62606 in the UK) sets maximum break times for series arcs that get shorter as the arc current rises: 1 s at 2.5 A, 0.5 s at 5 A, 0.25 s at 10 A, 0.15 s at 16 A and 0.12 s at 32 A and 63 A. BEAMA explains where they come from: about 100 J of arc energy, with an arc voltage of about 40 V, is enough to start degrading cable insulation, so</p>
+$$ t_{\mathrm{B}} = \frac{100\ \mathrm{J}}{40\ \mathrm{V} \cdot I_{\mathrm{arc}}} = \frac{2.5\ \mathrm{A\,s}}{I_{\mathrm{arc}}} \qquad (I_{\mathrm{arc}} \le 20\ \mathrm{A};\ \text{above that } 0.12\ \mathrm{s}) $$
+<span class="fx"><b>In words:</b> the arc dissipates its voltage times its current, about 40 V times the current, and the device must open before that has added up to 100 joules. A 2.5 A arc makes about 100 W, so it gets 1 s; a 10 A arc makes 400 W and gets a quarter of that. Below 2.5 A the standard does not ask for a trip at all, because such small arcs were judged unlikely to ignite cable insulation.<span class="sym">$t_{\mathrm{B}}$ — maximum break time (s); $I_{\mathrm{arc}}$ — RMS current through the arc (A); 40 V — typical arc voltage; 100 J — the energy limit behind the table</span></span>
+<h2>Telling an arc from a drill</h2>
+<p>Normal equipment arcs too: a switch sparks as it opens, the brushes of a drill or vacuum-cleaner motor spark continuously, and a dimmer chops every half-cycle. BEAMA's guide lists what detectors weigh up to avoid tripping on them: the waveform's signature, the arc's duration (a switch arcs for a very short time) and its irregularity (a motor's sparking repeats regularly from cycle to cycle). Manufacturers use different, proprietary methods; the product standards test them against dimmers, drills, vacuum cleaners and switch-mode power supplies, and check that they still trip on a real arc while such loads are running.</p>
+<h2>Where they are required</h2>
+<ul>
+<li><b>USA (NEC):</b> AFCIs were first required in 1999, for bedroom circuits (in force from January 2002). The 2008 code extended them to most living areas (family and living rooms, dining rooms, dens, sunrooms, closets, hallways and similar rooms) and the 2014 code added kitchens and laundry areas. The list for 120 V, 15 and 20 A branch circuits in dwellings has stayed the same through the 2017, 2020, 2023 and 2026 editions. The device standard is UL 1699; BEAMA notes it tests series arcs from 5 A.</li>
+<li><b>UK (BS 7671):</b> since Amendment 2 (2022), AFDDs to BS EN 62606 are required on single-phase final circuits up to 32 A that supply socket-outlets in houses in multiple occupation, purpose-built student accommodation and care homes, and in high-rise residential buildings (Amendment 4 of 2026 wording: any storey more than 18 m above the ground). In all other premises they are recommended for the same circuits. They go at the origin of the circuit, in the consumer unit.</li>
+<li><b>Elsewhere:</b> IEC 60364 and national codes vary: some countries require AFDDs in sleeping rooms or premises with particular fire risks; check the local rules.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Real arcs:</b> screws not tightened on sockets and switches (and back-stab push-in terminals), cables crushed under floorboards or by furniture, nails and screws through cables, flexes trapped in doors or chewed by rodents, worn plugs and extension leads.</li>
+<li><b>A heating connection without an arc:</b> a loose or overtightened terminal can overheat without sustained arcing; BEAMA notes the detector only operates once the deterioration has turned into arcing. Hot plugs and sockets are covered on <a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket outlet or receptacle</a>.</li>
+<li><b>Unwanted trips:</b> rare with modern devices; sometimes an old or faulty appliance, or (in older US AFCIs) shared neutrals and certain motors. The electrician decides; replacing the device with a plain breaker is not the fix.</li>
+</ul>
+<h2>Diagnose: an arc-fault trip (owner level)</h2>
+<ol>
+<li>Note what was running and what happened just before the trip. Many AFDDs show a coloured or flashing indicator telling what kind of fault they saw; the maker's instructions explain the codes.</li>
+<li>Unplug everything on that circuit and reset the device once.</li>
+<li>If it trips again with everything unplugged, the problem is in the fixed wiring: leave it off and call an electrician.</li>
+<li>If it holds, plug things back in one at a time. If one appliance or extension lead trips it, stop using that item and have it checked or replaced.</li>
+<li>Test the device as its label says: BEAMA's guide says the test button of an AFDD without an automatic self-test should be pressed every six months; for devices that test themselves, follow the maker's instructions.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any sign of arcing in sockets, switches or fittings, any scorch mark or burning smell, and any arc-fault trip that recurs with nothing plugged in.</li>
+<li>Adding AFDD or AFCI protection to existing circuits: whether the consumer unit or panel accepts them is for the electrician and the manufacturer to decide.</li>
+<li>Smoke or fire: the fire service first.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> 230 V, 50 Hz; AFDDs to IEC/BS EN 62606, as stand-alone units or combined with an MCB or RCBO; required for socket circuits in certain premises in the UK, recommended elsewhere.</li>
+<li><b>USA and Canada:</b> 120 V, 60 Hz; AFCIs to UL 1699, usually "combination" AFCI breakers (or outlet-branch-circuit AFCI receptacles), required in most living areas of new homes by the NEC; Canada's code has its own list. Which edition applies depends on the state or province.</li>
+<li>BEAMA points out that at 230 V an arc's power is not simply twice that at 120 V: it is the arc's own current times its voltage, which is why both systems need detection.</li>
+</ul>
+<p><b>About the model.</b> The waveform is a toy built half-cycle by half-cycle. A series arc stays near zero after each zero crossing for a random 0.3&ndash;1.3 ms, adds random noise of 5&ndash;15% of the peak and sometimes goes out for a whole half-cycle; a parallel arc adds random spikes of 50&ndash;150 A lasting about 0.6 ms (in about a third of the half-cycles). A dimmer cuts the first 3 ms of every half-cycle and a drill adds brush noise, both the same every time. The toy detector flags a half-cycle when it has a flat spot or noise <i>and</i> differs from the previous one by a set amount, and trips when 8 flagged half-cycles fall within 0.5 s. Real detectors use other, proprietary features; only the break-time limit is taken from the standard.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Choose "loose terminal (series arc)" at 10 A and press ▶: flat spots and noise appear, the counter climbs and the detector trips after about 90 ms, inside the standard's 0.25 s for 10 A. The RMS current stays at about 10 A: a 16 A breaker would never notice.</li>
+<li>Choose a tight connection and add a drill motor: plenty of noise, but the same every half-cycle, so nothing is flagged and the detector never trips. Try the dimmer: a big flat spot every half-cycle, still no trip.</li>
+<li>Now keep the drill running and loosen the terminal: the detector still trips, because the arc's irregularity sits on top of the motor's regular noise.</li>
+<li>Try a damaged cord (parallel arc): spikes of up to about 140 A in some half-cycles, but each lasts well under a millisecond, and the RMS current over a second rises by only a few amperes, nowhere near what trips a 16 A breaker quickly. The arc detector catches it.</li>
+</ul></div>
+<div class="refs">References: BEAMA, "Guide to Arc Fault Detection Devices (AFDDs)" (types of arc, how AFDDs work, testing, UK fire statistics 2017/18); BEAMA, "Arc Fault Detection Device (AFDD) FAQs" (BS EN 62606 Table 1 break times, the 100 J and 40 V derivation, 2.5 A threshold, UL 1699 5 A series-arc test); BEAMA fact sheet "What's new for AFDDs in BS 7671:2018+A2:2022" (Regulation 421.1.7); SELECT, "2026 Amendment 4: what's new" (high-rise residential buildings); IEC 62606, General requirements for arc fault detection devices; NAHB and IAEI News, history of AFCI requirements in the NEC (1999, 2002, 2008, 2014); UL 1699, Arc-fault circuit-interrupters.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const ui = L.controls("#ctl", {
+  conn: { type: "select", label: "connection", options: { tight: "tight, healthy", loose: "loose terminal (series arc)", cord: "damaged cord (parallel arc)" }, value: "loose" },
+  I: { label: "load current (RMS)", min: 1, max: 20, step: 0.5, value: 10, fmt: (v) => v + " A" },
+  load: { type: "select", label: "harmless load running too", options: { none: "none", dimmer: "lamp on a dimmer", drill: "drill motor (brushes)" }, value: "none" },
+  sup: { type: "select", label: "supply", options: { eu: "230 V 50 Hz (AFDD)", us: "120 V 60 Hz (AFCI)" }, value: "eu" },
+  btns: { type: "buttons", items: [{ label: "▶ Run 1 second", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); runAll(); draw(); });
+
+const N_TRIP = 8, WIN = 0.5;
+let R, hcs, tripAt, hcIndex;
+function hcLen() { return ui.v.sup === "us" ? 1 / 120 : 1 / 100; }
+function init() { R = L.Random(7); hcs = []; tripAt = null; hcIndex = 0; }
+// one half-cycle: its parameters and the detector's view of it
+function makeHC(k) {
+  const o = ui.v, Ipk = o.I * Math.SQRT2, T = hcLen();
+  const h = { k, t0: k * T, T, Ipk, sign: k % 2 ? -1 : 1, flat: 0, noise: 0, spike: 0, out: false, cut: 0, brush: 0 };
+  if (o.load === "dimmer") h.cut = 0.003;                       // leading-edge cut, the same every time
+  if (o.load === "drill") h.brush = 0.10;                       // brush noise, the same every time
+  if (o.conn === "loose") { h.flat = 0.0003 + 0.001 * R.u(); h.noise = 0.05 + 0.10 * R.u(); h.out = R.u() < 0.06; h.seed = R.int(1e6); }
+  if (o.conn === "cord" && R.u() < 0.35) { h.spike = 50 + 100 * R.u(); h.spikeAt = 0.3 + 0.4 * R.u(); h.noise = 0.04 + 0.06 * R.u(); h.seed = R.int(1e6); }
+  // detector features (what the toy looks at)
+  const flatF = Math.max(h.flat, h.cut), noiseF = h.noise + h.brush, spk = h.spike;
+  const prev = hcs.length ? hcs[hcs.length - 1] : null;
+  const irr = prev ? Math.abs(flatF - prev.flatF) / 0.0003 + Math.abs(noiseF - prev.noiseF) / 0.03 + (h.out !== prev.out ? 2 : 0) + (spk > 0 !== prev.spk > 0 ? 2 : 0) : 0;
+  h.flatF = flatF; h.noiseF = noiseF; h.spk = spk; h.irr = irr;
+  h.flag = prev !== null && (flatF > 0.0002 || noiseF > 0.03 || spk > 0 || h.out) && irr > 1;
+  return h;
+}
+function current(h, t) {           // instantaneous current (A) at time t inside half-cycle h
+  const T = h.T, u = t / T, w = Math.PI * u;
+  if (h.out) return 0;
+  let i = h.Ipk * Math.sin(w);
+  if (t < Math.max(h.flat, h.cut)) i = h.flat > h.cut ? 0.02 * h.Ipk * Math.sin(w * 7) : 0;
+  const n = (a, s) => a * h.Ipk * (Math.sin(t * 2 * Math.PI * 3100 + s) * 0.6 + Math.sin(t * 2 * Math.PI * 5300 + 2.1 * s) * 0.4);
+  if (h.brush && i !== 0) i += n(h.brush, 1.3);
+  if (h.noise && i !== 0) { const r = L.Random(h.seed + Math.floor(t * 40000)); i += h.noise * h.Ipk * (r.u() * 2 - 1); }
+  if (h.spike) { const d = (u - h.spikeAt) / 0.03; if (Math.abs(d) < 1) i += h.spike * (1 - d * d); }
+  return h.sign * i;
+}
+function stepHC() {
+  if (tripAt !== null || hcIndex * hcLen() >= 1) return false;
+  const h = makeHC(hcIndex++); hcs.push(h);
+  const tEnd = h.t0 + h.T, recent = hcs.filter((x) => x.flag && x.t0 > tEnd - WIN).length;
+  h.count = recent;
+  if (recent >= N_TRIP) tripAt = tEnd;
+  return true;
+}
+function runAll() { while (stepHC()); }
+const limitIEC = (I) => I < 2.5 ? Infinity : I <= 20 ? 2.5 / I : 0.12;
+function rmsOver(list) { let s = 0, n = 0; list.forEach((h) => { for (let j = 0; j < 200; j++) { const i = current(h, (j + 0.5) / 200 * h.T); s += i * i; n++; } }); return n ? Math.sqrt(s / n) : 0; }
+
+// ---- waveform plot: the last 4 cycles shown --------------------------------------
+const P = new L.Plot("#c", { height: 240, xlim: [0, 80], ylim: [-40, 40], pad: { l: 50, b: 36, r: 10, t: 8 } });
+const P2 = new L.Plot("#c2", { height: 150, xlim: [0, 1000], ylim: [0, 10], pad: { l: 50, b: 36, r: 10, t: 8 } });
+function draw() {
+  const o = ui.v, T = hcLen(), shown = hcs.slice(-8), t0 = shown.length ? shown[0].t0 : 0;
+  const peakAll = Math.max(o.I * Math.SQRT2 * 1.3, ...shown.map((h) => h.spike ? h.spike + h.Ipk : 0));
+  const yl = Math.ceil(peakAll / 10) * 10, span = 8 * T * 1000;
+  P.setLimits([0, span], [-yl, yl]);
+  const stp = [5, 10, 20, 25, 50, 100].find((v) => yl / v <= 3) || 100, yt = []; for (let v = -Math.floor(yl / stp) * stp; v <= yl + 1e-9; v += stp) yt.push(v);
+  P.clear().axes({ xlabel: "time (ms), last 4 cycles", ylabel: "current (A)", yticks: yt });
+  shown.forEach((h) => { const xa = (h.t0 - t0) * 1000, xb = xa + T * 1000; if (h.flag) P.rect(xa, -yl, xb, yl, { fill: L.col("s8"), alpha: 0.1 }); });
+  // ideal sine
+  const xs = [], ys = [], zs = [];
+  shown.forEach((h) => { for (let j = 0; j <= 60; j++) { const t = j / 60 * h.T; xs.push((h.t0 - t0 + t) * 1000); ys.push(h.sign * h.Ipk * Math.sin(Math.PI * j / 60)); } });
+  P.line(xs, ys, { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  const xa = [], ya = [];
+  shown.forEach((h) => { for (let j = 0; j <= 160; j++) { const t = j / 160 * h.T; xa.push((h.t0 - t0 + t) * 1000); ya.push(current(h, t)); } });
+  P.line(xa, ya, { color: L.col(tripAt !== null && shown.length && shown[shown.length - 1].t0 + T >= tripAt - 1e-9 ? "s1" : "s1"), width: 1.8 });
+  // detector timeline
+  P2.setLimits([0, 1000], [0, N_TRIP + 2]);
+  P2.clear().axes({ xlabel: "time (ms)", ylabel: "arc-like in last 0.5 s", yticks: [0, 4, 8] });
+  P2.hline(N_TRIP, { color: L.col("s8"), dash: [5, 4] });
+  P2.text("trip at " + N_TRIP, 990, N_TRIP, { size: 10.5, align: "right", dy: -8, color: L.col("s8") });
+  if (hcs.length) P2.line(hcs.map((h) => (h.t0 + h.T) * 1000), hcs.map((h) => h.count || 0), { color: L.col("s2"), width: 2 });
+  if (tripAt !== null) { P2.vline(tripAt * 1000, { color: L.col("s3"), width: 2 }); P2.text("tripped at " + Math.round(tripAt * 1000) + " ms", tripAt * 1000, N_TRIP / 2, { size: 11.5, align: "left", dx: 6, weight: 700, color: L.col("s3") }); }
+  hcs.forEach((h) => { if (h.flag) P2.rect(h.t0 * 1000, 0, (h.t0 + h.T) * 1000, 0.6, { fill: L.col("s8"), alpha: 0.7 }); });
+  const lim = limitIEC(o.I), irms = rmsOver(hcs.slice(-Math.round(1 / T)));
+  const arcI = o.conn === "loose" ? o.I : null;
+  L.readout("#ro", {
+    "RMS current": L.fmt(irms, 1) + " A",
+    "breaker (16 A) sees": irms < 16 * 1.13 ? "a normal load: no trip" : "an overload",
+    "arc detector": tripAt !== null ? "tripped at " + Math.round(tripAt * 1000) + " ms" : hcIndex * T >= 1 ? "no trip in 1 s" : "watching…",
+    "standard's limit": o.sup === "us" ? "UL 1699 (not modelled)" : arcI === null ? (o.conn === "cord" ? "parallel arcs: tested separately" : "no arc") : !isFinite(lim) ? "below 2.5 A: no trip required" : "≤ " + L.fmt(lim * 1000, 0) + " ms at " + o.I + " A",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "current", color: L.col("s1"), kind: "line" }, { label: "healthy sine", color: L.col("ink2"), kind: "dash" }, { label: "half-cycle flagged as arc-like", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg2", [{ label: "flagged half-cycles in the last 0.5 s", color: L.col("s2"), kind: "line" }, { label: "trip threshold (toy)", color: L.col("s8"), kind: "dash" }]);
+let acc = 0;
+const loop = L.loop((dt) => {
+  if (hcIndex * hcLen() >= 1 || tripAt !== null) { init(); }
+  acc += dt * 12;                                        // about 12 half-cycles per second on screen
+  while (acc >= 1) { acc -= 1; if (!stepHC()) { draw(); return false; } }
+  draw();
+});
+L.playButton(ui.els.play, loop, ["▶ Run 1 second", "⏸ Pause"]);
+
+// ---- mechanism flow -----------------------------------------------------------------
+(() => {
+  const T = 10, Ipk = 14.1;
+  const wave = (g, x, y, w, h, o) => {         // draw one cycle (two half-cycles) of current in a box
+    const pts = [], ideal = [];
+    for (let j = 0; j <= 200; j++) {
+      const u = j / 200, half = u < 0.5 ? 0 : 1, uu = (u % 0.5) / 0.5, t = uu * T;
+      let i = Math.sin(Math.PI * uu);
+      if (o.flat && t < o.flat[half]) i = 0;
+      if (o.noise) i += (o.noise[half] || 0) * Math.sin(j * 2.3 + half * 5) * (i !== 0 ? 1 : 0);
+      if (o.brush) i += o.brush * Math.sin(j * 1.7) * (i !== 0 ? 1 : 0);
+      i *= half ? -1 : 1;
+      pts.push([x + u * w, y + h / 2 - i * h * 0.4]); ideal.push([x + u * w, y + h / 2 - (half ? -1 : 1) * Math.sin(Math.PI * uu) * h * 0.4]);
+    }
+    g.line([[x, y + h / 2], [x + w, y + h / 2]], { color: "axis", lw: 1 });
+    if (o.ideal) g.line(ideal, { color: "ink2", lw: 1.2, dash: [4, 4] });
+    g.line(pts, { color: o.tone || "s1", lw: 2 });
+  };
+  const steps = [
+    { how: 0, title: "A gap where there should be metal", dur: 3.5, text: "A socket terminal screw was never tightened. A 10 A heater runs through it; the copper only touches the brass at a few points, with tiny gaps between.",
+      draw(g, p) { const cx = g.W * 0.3, cy = g.H * 0.5; g.box(cx - 70, cy - 40, 140, 80, { text: "terminal", sub: "screw loose", size: 12 }); g.line([[cx - 200, cy], [cx - 70, cy]], { color: "s2", lw: 5 }); g.line([[cx + 70, cy], [g.W * 0.9, cy]], { color: "s2", lw: 5 });
+        for (let k = 0; k < 4; k++) g.dot(cx - 40 + k * 26, cy + 26 + 4 * Math.sin(k * 2), 3, { tone: "s4", alpha: g.seg(p, 0.3, 0.7) });
+        g.chip(g.W * 0.7, cy - 50, "10 A heater", { tone: "ink2" }); } },
+    { how: 1, title: "The arc goes out at every zero", dur: 4, text: "Each time the current passes zero the arc goes out. It strikes again only when the voltage across the gap has risen to a few tens of volts, so the current stays flat for about a millisecond: the shoulder.",
+      draw(g, p) { wave(g, g.W * 0.08, g.H * 0.12, g.W * 0.84, g.H * 0.72, { ideal: true, flat: [g.lerp(0, 1.0, g.seg(p, 0, 0.6)), g.lerp(0, 0.7, g.seg(p, 0, 0.6))] });
+        g.chip(g.W * 0.12, g.H * 0.86, "flat spots after each zero", { tone: "s8", align: "left", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "Crackling noise, never the same twice", dur: 4, text: "While the arc burns, it adds high-frequency noise to the current (kHz to MHz). Its size and the shoulder's width change at random from one half-cycle to the next.",
+      draw(g, p) { const a = g.seg(p, 0, 0.5); wave(g, g.W * 0.08, g.H * 0.12, g.W * 0.84, g.H * 0.72, { ideal: true, flat: [1.0, 0.7], noise: [0.12 * a, 0.05 * a] });
+        g.chip(g.W * 0.5, g.H * 0.9, "noise 12% here, 5% there", { tone: "s8", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 3, title: "A drill is noisy too, but regular", dur: 4, text: "A drill's brushes also spark, but the pattern repeats every half-cycle. The detector compares each half-cycle with the last: the drill's look alike, the arc's do not.",
+      draw(g, p) { const w = g.W * 0.4, h = g.H * 0.6; wave(g, g.W * 0.05, g.H * 0.16, w, h, { brush: 0.1, tone: "s3" }); wave(g, g.W * 0.55, g.H * 0.16, w, h, { flat: [1.1, 0.5], noise: [0.13, 0.04] });
+        g.chip(g.W * 0.05 + w / 2, g.H * 0.86, "drill: same each time", { tone: "s3" }); g.chip(g.W * 0.55 + w / 2, g.H * 0.86, "arc: different each time", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 4, title: "Enough evidence: trip", dur: 4.5, text: "The toy detector trips once 8 half-cycles within 0.5 s look like an arc: about 90 ms here. The standard allows at most $2.5/10 = 0.25$ s for a 10 A arc. The breaker, seeing a normal 10 A, would never have tripped.",
+      draw(g, p) { const n = Math.min(8, Math.floor(g.seg(p, 0, 0.7) * 9)); g.bars(g.W * 0.1, g.H * 0.12, g.W * 0.5, g.H * 0.6, L.range(10).map((k) => k < n ? 1 : 0.15), { tone: "s8", labels: L.range(10).map((k) => "" + (k + 1)) });
+        g.text(g.W * 0.35, g.H * 0.85, "arc-like half-cycles", { size: 11, color: "ink2" });
+        g.box(g.W * 0.66, g.H * 0.3, g.W * 0.28, 52, { tone: n >= 8 ? "s3" : null, text: n >= 8 ? "TRIPPED" : "counting " + n + " / 8", sub: n >= 8 ? "≈ 90 ms, limit 250 ms" : "", size: 13, glow: n >= 8 ? 1 : 0 }); } },
+  ];
+  L.flow({ title: "Watch an arc being caught", steps, height: (w) => Math.max(260, Math.min(330, w * 0.5)) });
+})();
+init(); runAll(); draw();
+L.preview(ui.els.play, () => {}, init);
+</script>
+</body></html>

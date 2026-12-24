@@ -158,6 +158,21 @@ window.TOPICS = [
   { slug: "permits-codes", cat: "safety", year: null, title: "Permits, codes and inspections",
     who: "", paper: "",
     blurb: "What wiring and building codes are, why some jobs need a permit or a notification and an inspection, and what unpermitted work means when you claim on insurance or sell the house." },
+  { slug: "electric-shock", cat: "elec", year: null, title: "Electric shock and the body",
+    who: "", paper: "",
+    blurb: "Why the current through you, the path it takes and how long it flows decide whether a shock is a tingle or a killer, and why 230 V is worse than 120 V." },
+  { slug: "earthing-grounding", cat: "elec", year: null, title: "Earthing and grounding",
+    who: "", paper: "",
+    blurb: "How the earth wire turns a live metal case into a big, brief fault current that trips the breaker, and why TT homes with an earth rod rely on an RCD instead." },
+  { slug: "afci-afdd", cat: "elec", year: null, title: "Arc faults: AFCIs and AFDDs",
+    who: "", paper: "",
+    blurb: "Why a loose terminal or a crushed cord can spark for hours without tripping a breaker, and how an arc-fault detector recognises the arc in the shape of the current." },
+  { slug: "special-locations", cat: "elec", year: null, title: "Special locations: bathrooms and outdoors",
+    who: "", paper: "",
+    blurb: "Why water changes the electrical rules: the UK bathroom zones and IP ratings, the US tub and shower space, extra-low voltage near baths, and why sockets stay well away." },
+  { slug: "water-supply-layout", cat: "plumb", year: null, title: "How water gets into your home",
+    who: "", paper: "",
+    blurb: "From the main under the street to your taps: the stop taps, the meter, the main stopcock, and the difference between a mains-fed home and a British one with a cold-water tank in the loft." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

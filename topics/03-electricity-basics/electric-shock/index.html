@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electric shock and the body</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="electric-shock">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>If someone is being shocked, do not touch them</b> while they are still in contact with the source. Switch off at the main switch, or unplug the appliance, first. If you cannot, St John Ambulance advises standing on dry insulating material (a plastic mat, a wooden box) and pushing the limb away from the source with a broom handle or wooden pole.</li>
+<li>Then call the emergency services (999 or 112 in the UK and Europe, 911 in North America, 000 in Australia) and start CPR if the person is not breathing normally. Victoria's Better Health Channel says a medical examination is important after <i>any</i> electric shock, even when the person seems unharmed.</li>
+<li><b>Fallen power lines:</b> keep well away (Better Health: more than 8&ndash;10 m) and call the network operator or the emergency services. A broom handle is no protection at high voltage.</li>
+<li>Prevention is isolation: before touching any wiring, switch off, lock off and prove dead (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). An RCD or GFCI shortens a shock; it does not make live work safe.</li>
+<li>A tingle from a tap, a shower, a metal sink or an appliance case is a fault warning. Stop using it, switch off the circuit and call an electrician (a professional's job: do not go looking for the fault yourself).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Voltage is the push, but what hurts you is the current: how much flows through your body, which way it goes, and for how long. Your body is a resistor in the circuit. Its skin is the thick part of the resistance, and at mains voltage it breaks down in a fraction of a second, leaving the salty, conductive inside of the body. The current then follows the path between the two places you touch. If that path crosses the chest, part of it passes the heart, and a heart can be thrown out of rhythm by a current that the muscles of an arm would barely notice for long. So two shocks from the same socket can be completely different: a dry fingertip brushing a terminal for a moment, or a wet hand gripping it while bare feet stand on a wet floor.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>One part of you touches something live; another part touches earth (a wet floor, a tap, a metal pipe) or the neutral. A circuit closes through you.</li>
+    <li>The skin resists at first, but at mains voltage it breaks down within milliseconds; the body's total impedance falls to roughly a thousand ohms between two hands.</li>
+    <li>A current $I = U/Z$ flows along the path between the contacts; how much of it crosses the heart depends on that path.</li>
+    <li>Above a few milliamps the muscles contract on their own: a hand gripping a live part may not be able to let go, which makes the shock last longer.</li>
+    <li>Whether the heart goes into fibrillation depends on the current <i>and</i> the time. Cutting the time with an RCD or GFCI is what keeps a severe shock survivable.</li>
+  </ol>
+</div>
+<h2>Current, not voltage</h2>
+<p>Through the 20th century physiologists measured what currents people feel and tolerate, and pieced together, from experiments on animals and from accidents, what currents stop the heart. The international summary is IEC 60479-1, "Effects of current on human beings and livestock". It is the basis for the 30 mA rating of RCDs and for the disconnection times of the wiring regulations. Its first lesson is that the voltage only matters through the current it drives:</p>
+$$ I_{\mathrm{B}} = \frac{U}{Z_{\mathrm{T}} + R_{\mathrm{ext}}} $$
+<span class="fx"><b>In words:</b> the current through the body is the voltage across the whole path divided by the body's own impedance plus anything else in series with it, such as shoes, a floor covering or gloves. Change the shoes from wet to dry rubber and the same 230 V can drive a thousand times less current. Never count on it: a hand on a tap or a radiator bypasses the shoes completely.<span class="sym">$I_{\mathrm{B}}$ — current through the body (A, usually quoted in mA); $U$ — voltage between the two contact points (V); $Z_{\mathrm{T}}$ — total impedance of the body along that path (Ω); $R_{\mathrm{ext}}$ — resistance outside the body in the same path: footwear, floor, gloves (Ω)</span></span>
+<h2>The body's impedance</h2>
+<p>IEC 60479-1 tabulates the total body impedance for a hand-to-hand path, with large contact areas (a full grip) on dry skin. The values fall as the voltage rises, because the skin breaks down. For the middle of the population (the 50th percentile) they are 3250 Ω at 25 V, 2000 Ω at 75 V, 1725 Ω at 100 V and 1225 Ω at 225 V (the standard says to use the 225 V row for 230 V). Even for the 95th percentile, the people with the highest impedance, it is only 1900 Ω at 225 V. At very high voltages it settles at the impedance of the body's interior, about 775 Ω for the middle of the population.</p>
+<ul>
+<li><b>Why 230 V is more dangerous than 120 V.</b> The voltage is about twice as high, and the body's impedance is lower at the higher voltage (about 1225 Ω instead of about 1590 Ω at 120 V), so the current is about 2.5 times larger, not 1.9 times.</li>
+<li><b>Wet skin</b> removes most of the skin's share. It makes the biggest difference at low voltages; at mains voltage dry skin has already broken down.</li>
+<li><b>The path.</b> A hand-to-both-feet path has about three quarters of the hand-to-hand impedance, and both hands to both feet about half, because the limbs then act in parallel (the factors used with IEC 60479-1 in earthing studies).</li>
+<li><b>Contact area.</b> A fingertip touching a small terminal has a much higher impedance than a full grip; IEC TR 60479-5 counts a finger as roughly 1000 Ω on its own. A full grip, often forced by the muscle contraction itself, is the dangerous case.</li>
+</ul>
+<h2>The path: how much reaches the heart</h2>
+<p>The time&ndash;current chart of IEC 60479-1 is drawn for a current from the left hand to both feet. For other paths the standard gives a <b>heart-current factor</b> $F$: the same current is more or less dangerous to the heart depending on how directly it crosses it.</p>
+$$ I_{\mathrm{ref}} = F \cdot I_{\mathrm{B}} $$
+<span class="fx"><b>In words:</b> to read a shock along another path on the chart, multiply its current by the path's factor. Left hand to the feet, and both hands to both feet, have $F = 1$; right hand to the feet 0.8; hand to hand only 0.4, because most of that current crosses the chest above the heart; chest to left hand 1.5. A hand-to-hand current of 100 mA is about as dangerous to the heart as 40 mA from the left hand to the feet.<span class="sym">$I_{\mathrm{ref}}$ — the left-hand-to-feet current with the same danger of fibrillation (mA); $F$ — heart-current factor of the actual path (no unit); $I_{\mathrm{B}}$ — the actual body current along that path (mA)</span></span>
+<h2>The time: zones AC-1 to AC-4</h2>
+<p>IEC 60479-1 divides the chart of current (across) against duration (up) into four zones for 50/60 Hz:</p>
+<ul>
+<li><b>AC-1</b>, below 0.5 mA (curve a): perception is possible, usually no startle.</li>
+<li><b>AC-2</b>, up to curve b: perception and involuntary muscle contractions, usually no harmful effects. Curve b is the let-go boundary: about 5 mA for shocks longer than about 6 s, rising to 200 mA for 10 ms. A startle in this zone can still throw you off a ladder.</li>
+<li><b>AC-3</b>, between b and c1: strong contractions, difficulty breathing, reversible disturbances of the heart; usually no organ damage.</li>
+<li><b>AC-4</b>, beyond c1: the probability of ventricular fibrillation rises, to about 5% at curve c2 and about 50% at c3, together with burns and respiratory arrest. Curve c1 is near 500 mA for shocks under about 0.1 s, about 50 mA at 1 s and about 40 mA for long shocks.</li>
+</ul>
+<p>That last number is the reason for the 30 mA RCD: a residual current device rated at 30 mA keeps the current it allows for a long time below c1, and for the large currents of a real mains shock it cuts the duration to tens of milliseconds, where c1 is far to the right. The <a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a> page uses a different, simpler limit (Dalziel's, from IEEE Std 80); both fall steeply with time, but they are different models and differ in detail. Neither is a line between safe and deadly.</p>
+<div class="callout"><b>Not only the heart</b>Current also burns, worst where it enters and leaves the body, because it is concentrated in a small contact area; the burns can be deep while the skin looks small. Muscle contractions can throw a person off a ladder or against something sharp. These are reasons why everyone who has had a mains shock should be examined by a doctor.</div>
+<h2>How people get shocked at home</h2>
+<ul>
+<li><b>Working on something "switched off" that was not dead:</b> a light switched off at the wall but not at the breaker, the wrong breaker, a shared or borrowed neutral (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>).</li>
+<li><b>Damaged cords and plugs</b>, appliances opened while plugged in, and appliances with a broken earth (<a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>).</li>
+<li><b>Water:</b> appliances near baths and sinks, wet hands on switches, outdoor sockets and cables in the rain.</li>
+<li><b>Drilling or nailing into a hidden cable</b> in a wall or floor.</li>
+<li><b>No residual-current protection</b> on the circuit, as in many older installations.</li>
+</ul>
+<h2>If you feel a tingle or get a shock</h2>
+<ol>
+<li>Let go and step back from the source; do not touch it again to "check".</li>
+<li>Switch off the circuit at the consumer unit or panel, or the main switch, and unplug the appliance once the power is off.</li>
+<li>If you were the one shocked, tell someone and get a medical check, especially after a hand-to-hand or hand-to-feet mains shock, a burn, a fall, or any palpitations, dizziness or chest pain.</li>
+<li>Leave the circuit or appliance off and out of use until an electrician has found the cause.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Always, after any shock from the fixed wiring, a socket, a light fitting, a tap, a pipe or the metal case of an appliance: something is live that should not be, or an earth or bond is missing. An electrician tests the installation before it is used again.</li>
+<li>When an RCD or GFCI did not trip during a shock, or there is none on the circuit (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>).</li>
+<li>A doctor or the emergency services for the person, as above.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK, Europe, Australia and most of the world:</b> 230 V, 50 Hz. 30 mA RCDs, which must trip within 300 ms at their rating and within 40 ms at five times it. Emergency numbers 999 or 112 (UK), 112 (EU), 000 (Australia).</li>
+<li><b>USA and Canada:</b> 120 V, 60 Hz on ordinary outlets (240 V for large appliances). GFCIs trip from about 5 mA, faster the larger the current. Emergency number 911.</li>
+<li><b>Japan:</b> 100 V at 50 or 60 Hz: the lowest household voltage, but still able to drive a dangerous current through wet skin.</li>
+<li>The zones of IEC 60479-1 are for 15&ndash;100 Hz, so they cover both 50 Hz and 60 Hz supplies.</li>
+</ul>
+<p><b>About the model.</b> The body impedance is the IEC 60479-1 table for a hand-to-hand path, large contact areas, dry skin, 50th percentile, interpolated between its voltage rows and recomputed for the voltage actually across the body. "Wet skin" uses the internal impedance of 775 Ω (skin bypassed, slightly pessimistic); "damp skin" lies halfway between dry and wet. Other paths scale the impedance by 0.75 (one hand to both feet) or 0.5 (both hands to both feet). The footwear and floor values (none, 10 kΩ, 1 MΩ) are illustrative round numbers: real shoes and floors vary from almost nothing when wet to far more when dry. The zone curves are approximate, traced from the published chart, so treat points near a boundary as "near the boundary". The 30 mA RCD trips from 22.5 mA and takes the slowest time its standard allows (300 ms, or 40 ms from 150 mA); the GFCI trips from 5 mA after the UL 943 limit $(20/I)^{1.43}$ s, but never sooner than 25 ms. With no device, the shock is drawn as lasting 5 s.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start at 230 V, dry skin, left hand to both feet, bare feet on a wet floor, no protection, and press ▶: about 250 mA flows and the point climbs deep into AC-4, past c3. Choose the 30 mA RCD: the same 250 mA lasts at most 40 ms and stops in AC-3, left of c1.</li>
+<li>Switch to 120 V with no protection: about 100 mA, still in AC-4 by 5 s. Choose the GFCI: it trips in about 0.1 s and the point stops in AC-3.</li>
+<li>At 230 V, change the path to hand to hand: the body current is about 190 mA, but with $F = 0.4$ it counts as about 75 mA for the heart.</li>
+<li>Back on hand to feet, change the floor to "indoor shoes on a dry floor" (10 kΩ): about 19 mA, still in AC-3 after 5 s. With rubber boots (1 MΩ) about 0.23 mA, below perception. Now tick "hand also on an earthed tap": the boots no longer count.</li>
+</ul></div>
+<div class="refs">References: IEC TS 60479-1:2005, "Effects of current on human beings and livestock, Part 1: General aspects" (Table 1, total body impedance hand to hand; Table 12, heart-current factors; Figure 20, time/current zones), as reproduced in S. Weingartsberger, "Quantification of Personal Safety for Real Influence Situations" (master's thesis, TU Graz); IEC TR 60479-5:2007, touch voltage threshold values for physiological effects (zone descriptions, long-duration thresholds, finger impedance); IEEE Std 80, Guide for safety in AC substation grounding (Dalziel's limit); St John Ambulance, "Electrocution" first aid advice; Better Health Channel (Victoria State Government), "Electric shock"; UL 943 trip-time limit as given by Schneider Electric FAQ FA105578.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- IEC 60479-1 data -------------------------------------------------------
+const ZT_V = [25, 50, 75, 100, 125, 150, 175, 200, 225, 400, 500, 700, 1000];          // V
+const ZT_50 = [3250, 2500, 2000, 1725, 1550, 1400, 1325, 1275, 1225, 950, 850, 775, 775]; // Ω, hand to hand, dry, large, 50 %
+const Z_INT = 775;
+function zDry(U) {
+  if (U <= ZT_V[0]) return ZT_50[0];
+  if (U >= 225 && U <= 240) return 1225;               // IEC: use the 225 V row for 230 V
+  for (let i = 1; i < ZT_V.length; i++) if (U <= ZT_V[i]) { const t = (U - ZT_V[i - 1]) / (ZT_V[i] - ZT_V[i - 1]); return ZT_50[i - 1] + t * (ZT_50[i] - ZT_50[i - 1]); }
+  return Z_INT;
+}
+const SKIN = { dry: (U) => zDry(U), damp: (U) => 0.5 * (zDry(U) + Z_INT), wet: () => Z_INT };
+const PATHS = {
+  lhf: { name: "left hand to both feet", F: 1.0, k: 0.75, feet: true },
+  rhf: { name: "right hand to both feet", F: 0.8, k: 0.75, feet: true },
+  bhf: { name: "both hands to both feet", F: 1.0, k: 0.5, feet: true },
+  hh: { name: "hand to hand (live part, earthed tap)", F: 0.4, k: 1.0, feet: false },
+};
+const FLOORS = { wet: 0, shoes: 1e4, boots: 1e6 };
+// zone boundaries, approximate (time ms -> current mA), traced from IEC 60479-1 Figure 20
+const CURVES = {
+  c1: [[10, 500], [100, 480], [200, 400], [300, 250], [400, 170], [500, 120], [700, 75], [1000, 52], [2000, 45], [3000, 42], [10000, 40]],
+  c2: [[10, 1000], [100, 980], [200, 800], [300, 550], [500, 300], [700, 180], [1000, 105], [2000, 88], [10000, 80]],
+  c3: [[10, 1800], [100, 1700], [200, 1300], [300, 900], [500, 520], [700, 320], [1000, 190], [2000, 130], [10000, 110]],
+};
+const lg = Math.log10;
+function curveAt(name, tms) {                       // log-log interpolation
+  const c = CURVES[name], lt = lg(L.clamp(tms, 10, 10000));
+  for (let i = 1; i < c.length; i++) if (lt <= lg(c[i][0])) { const a = c[i - 1], b = c[i], u = (lt - lg(a[0])) / (lg(b[0]) - lg(a[0])); return Math.pow(10, lg(a[1]) + u * (lg(b[1]) - lg(a[1]))); }
+  return c[c.length - 1][1];
+}
+const curveB = (tms) => tms >= 6000 ? 5 : 200 * Math.pow(L.clamp(tms, 10, 6000) / 10, -Math.log(40) / Math.log(600));
+function zoneOf(I, tms) {
+  if (I < 0.5) return { z: "AC-1", say: "perception possible, usually no startle", tone: "s3" };
+  if (I < curveB(tms)) return { z: "AC-2", say: "felt, involuntary contractions; usually no harm", tone: "s3" };
+  if (I < curveAt("c1", tms)) return { z: "AC-3", say: "strong contractions, hard to breathe, reversible heart effects", tone: "s4" };
+  if (I < curveAt("c2", tms)) return { z: "AC-4.1", say: "fibrillation possible (up to about 5%)", tone: "s8" };
+  if (I < curveAt("c3", tms)) return { z: "AC-4.2", say: "fibrillation up to about 50%", tone: "s8" };
+  return { z: "AC-4.3", say: "fibrillation more likely than not", tone: "s8" };
+}
+
+const ui = L.controls("#ctl", {
+  V: { type: "select", label: "supply", options: { 230: "230 V (UK, EU, AU)", 120: "120 V (US, Canada)", 100: "100 V (Japan)" }, value: "230" },
+  skin: { type: "select", label: "skin", options: { dry: "dry", damp: "damp (sweaty)", wet: "wet" }, value: "dry" },
+  path: { type: "select", label: "path through the body", options: { lhf: PATHS.lhf.name, rhf: PATHS.rhf.name, bhf: PATHS.bhf.name, hh: PATHS.hh.name }, value: "lhf" },
+  floor: { type: "select", label: "feet on", options: { wet: "bare feet on a wet floor (0 Ω)", shoes: "indoor shoes on a dry floor (10 kΩ, illustrative)", boots: "rubber boots on a dry floor (1 MΩ, illustrative)" }, value: "wet" },
+  tap: { type: "check", label: "other hand also on an earthed tap", value: false },
+  dev: { type: "select", label: "protection", options: { none: "none", rcd: "30 mA RCD", gfci: "GFCI (about 5 mA)" }, value: "none" },
+  btns: { type: "buttons", items: [{ label: "▶ Touch it", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+function tripTime(dev, ImA) {                        // seconds, Infinity if no trip
+  if (dev === "rcd") return ImA < 22.5 ? Infinity : ImA >= 150 ? 0.04 : 0.3;
+  if (dev === "gfci") return ImA < 5 ? Infinity : Math.max(0.025, Math.pow(20 / ImA, 1.43));
+  return Infinity;
+}
+function shock(o) {
+  const U = +o.V, pth = PATHS[o.path];
+  let path = pth, Rext = pth.feet ? FLOORS[o.floor] : 0, viaTap = false;
+  if (pth.feet && o.tap) { path = PATHS.hh; Rext = 0; viaTap = true; }      // the tap bypasses the feet
+  // the impedance depends on the voltage across the body, which depends on the current: iterate
+  let Z = path.k * SKIN[o.skin](U), I = U / (Z + Rext);
+  for (let i = 0; i < 60; i++) { const Ub = Math.min(U, I * Z); Z = path.k * SKIN[o.skin](Ub); I = U / (Z + Rext); }
+  const Ub = I * Z, ImA = I * 1000, Iref = path.F * ImA;
+  const t = tripTime(o.dev, ImA), dur = isFinite(t) ? t : 5;
+  return { U, Z, Rext, Ub, ImA, Iref, F: path.F, path, viaTap, t, dur, zone: zoneOf(Iref, dur * 1000) };
+}
+const cur = () => shock(ui.v);
+
+// ---- animation: the shock runs from 10 ms up to its end (null = show the finished shock) ----
+let tNow = null;
+function init() { tNow = null; }
+function step(dt) {
+  const s = cur();
+  if (tNow === null || tNow >= s.dur) tNow = 0.01;
+  tNow = Math.min(s.dur, tNow * Math.pow(10, dt * 0.9));
+  return tNow < s.dur;
+}
+const tShown = (s) => tNow === null ? s.dur : L.clamp(tNow, 0.01, s.dur);
+
+// ---- chart ---------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 300, xlim: [-1, 4], ylim: [1, 4], pad: { l: 58, b: 40, r: 12, t: 10 } });
+function zonePoly(left, right, color, alpha) {
+  const ts = L.linspace(1, 4, 50), ctx = P.ctx;
+  ctx.save(); ctx.beginPath();
+  ts.forEach((lt, i) => { const x = P.X(lg(left(Math.pow(10, lt)))), y = P.Y(lt); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
+  ts.slice().reverse().forEach((lt) => ctx.lineTo(P.X(lg(right(Math.pow(10, lt)))), P.Y(lt)));
+  ctx.closePath(); ctx.fillStyle = L.rgba(color, alpha); ctx.fill(); ctx.restore();
+}
+function curveLine(f, color, width, dash) { const ts = L.linspace(1, 4, 80); P.line(ts.map((lt) => lg(f(Math.pow(10, lt)))), ts, { color, width, dash }); }
+function draw() {
+  const s = cur();
+  P.clear().axes({ xlabel: "current for the heart, left hand to feet (mA, log scale)", ylabel: "duration (log scale)", xticks: [-1, 0, 1, 2, 3, 4], xfmt: (v) => L.fmt(Math.pow(10, v), v < 0 ? 1 : 0), yticks: [1, 2, 3, 4], yfmt: (v) => ["10 ms", "100 ms", "1 s", "10 s"][Math.round(v) - 1] });
+  P.clip(true);
+  zonePoly(() => 0.5, curveB, L.col("s3"), 0.10);
+  zonePoly(curveB, (t) => curveAt("c1", t), L.col("s4"), 0.16);
+  zonePoly((t) => curveAt("c1", t), () => 1e4, L.col("s8"), 0.14);
+  P.vline(lg(0.5), { color: L.col("ink2"), width: 1.5 });
+  curveLine(curveB, L.col("ink2"), 1.5);
+  curveLine((t) => curveAt("c1", t), L.col("s8"), 2.4);
+  curveLine((t) => curveAt("c2", t), L.col("s8"), 1.4, [5, 4]);
+  curveLine((t) => curveAt("c3", t), L.col("s8"), 1.4, [2, 3]);
+  P.clip(false);
+  const lab = (t, x, y, c) => P.text(t, x, y, { size: 11, color: c || L.col("ink"), weight: 700 });
+  lab("AC-1", -0.65, 2.6); lab("AC-2", 0.55, 1.6); lab("AC-3", 1.45, 3.0); lab("AC-4", 3.5, 2.6, L.col("s8"));
+  P.text("a", lg(0.5), 3.9, { size: 11, dx: 6, color: L.col("ink2") }); P.text("b", lg(5), 3.9, { size: 11, dx: 6, color: L.col("ink2") });
+  P.text("c1", lg(40), 3.9, { size: 11, dx: -10, color: L.col("s8") });
+  // the shock
+  const x = L.clamp(lg(Math.max(0.1, s.Iref)), -1, 4), yEnd = lg(s.dur * 1000), yNow = lg(tShown(s) * 1000);
+  P.line([x, x], [1, yNow], { color: L.col(s.zone.tone), width: 3 });
+  P.dot(x, yNow, { r: 7, color: L.col(zoneOf(s.Iref, Math.pow(10, yNow)).tone) });
+  if (!isFinite(s.t)) P.text("no device: drawn as 5 s", x, yEnd, { size: 10.5, dy: -12, color: L.col("ink2") });
+  else P.hline(yEnd, { color: L.col("s1"), dash: [4, 4] });
+  const zNow = zoneOf(s.Iref, Math.pow(10, yNow) );
+  const fmtT = (t) => t < 1 ? L.fmt(t * 1000, 0) + " ms" : L.fmt(t, 1) + " s";
+  L.readout("#ro", {
+    "body impedance": L.fmt(s.Z, 0) + " Ω" + (s.Rext ? " + " + (s.Rext >= 1e6 ? "1 MΩ" : L.fmt(s.Rext / 1000, 0) + " kΩ") + " outside" : ""),
+    "current through you": L.fmt(s.ImA, s.ImA < 1 ? 2 : s.ImA < 10 ? 1 : 0) + " mA",
+    "counts for the heart as": L.fmt(s.Iref, s.Iref < 1 ? 2 : s.Iref < 10 ? 1 : 0) + " mA (F = " + s.F + ")",
+    "duration": isFinite(s.t) ? "device trips in " + fmtT(s.t) : "nothing trips",
+    "zone now": zNow.z,
+    "what it means": zNow.say,
+  });
+  drawBody(s);
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "c1: fibrillation starts to be possible", color: L.col("s8"), kind: "line" }, { label: "c2 (about 5%)", color: L.col("s8"), kind: "dash" }, { label: "a and b: perception, let-go", color: L.col("ink2"), kind: "line" }, { label: "this shock (colour = its zone)", color: L.col("ink2"), kind: "dot" }, { label: "device trips", color: L.col("s1"), kind: "dash" }]);
+
+// ---- body picture -----------------------------------------------------------------
+const P2 = new L.Plot("#c2", { height: 200, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(P2.ctx);
+P2.ondraw = () => draw();
+function drawBody(s) {
+  P2.clear(); K.colors = {}; K.W = P2.W; K.H = P2.H;
+  const g = K, W = g.W, H = g.H, cx = W * 0.3, top = H * 0.12;
+  const pts = { head: [cx, top + 12], neck: [cx, top + 26], hip: [cx, top + 92], lh: [cx + 46, top + 70], rh: [cx - 46, top + 70], lf: [cx + 18, H * 0.9], rf: [cx - 18, H * 0.9], heart: [cx + 7, top + 44] };
+  const on = s.ImA > 0.5, tone = s.zone.tone;
+  const limb = (a, b, hot) => g.line([a, b], { color: hot ? tone : "ink2", lw: hot ? 4 : 2.5 });
+  const sh = [cx, top + 34];
+  const p = s.path, ui_ = ui.v;
+  const hotL = true, hotR = p === PATHS.hh || p === PATHS.bhf, hotFeet = p.feet;
+  g.dot(pts.head[0], pts.head[1], 11, { tone: "ink2" });
+  limb(pts.neck, pts.hip, on && hotFeet); limb(sh, pts.lh, on && hotL); limb(sh, pts.rh, on && hotR);
+  limb(pts.hip, pts.lf, on && hotFeet); limb(pts.hip, pts.rf, on && hotFeet);
+  g.dot(pts.heart[0], pts.heart[1], 6, { tone: on ? "s8" : "ink2", alpha: on ? L.clamp(0.3 + s.F * 0.6, 0, 1) : 0.4 });
+  g.box(pts.lh[0] + 4, pts.lh[1] - 12, 60, 24, { tone: "s8", text: s.U + " V", size: 11 });
+  if (p === PATHS.hh) g.box(pts.rh[0] - 64, pts.rh[1] - 12, 60, 24, { tone: "s3", text: "earthed tap", size: 10.5 });
+  else { const fl = ui_.floor; g.line([[cx - 60, H * 0.93], [cx + 60, H * 0.93]], { color: fl === "wet" ? "s1" : "ink2", lw: fl === "boots" ? 8 : 4 }); g.text(cx, H * 0.985, fl === "wet" ? "wet floor" : fl === "shoes" ? "shoes, dry floor" : "rubber boots", { size: 10.5, color: "ink2" }); }
+  const x0 = W * 0.6;
+  g.text(x0, H * 0.18, "path: " + s.path.name, { size: 11.5, align: "left", bold: true, max: W * 0.39 });
+  g.text(x0, H * 0.36, "Z body ≈ " + Math.round(s.Z) + " Ω", { size: 11.5, align: "left" });
+  g.text(x0, H * 0.52, "I = " + s.U + " V / " + (s.Rext ? "(" + Math.round(s.Z) + " Ω + R outside)" : Math.round(s.Z) + " Ω"), { size: 11, align: "left", max: W * 0.39 });
+  g.text(x0, H * 0.68, "= " + L.fmt(s.ImA, s.ImA < 10 ? 1 : 0) + " mA", { size: 13, align: "left", bold: true, color: tone });
+  g.text(x0, H * 0.84, "heart factor F = " + s.F + (s.viaTap ? " (the tap bypasses your feet)" : ""), { size: 11, align: "left", color: "ink2", max: W * 0.39 });
+}
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) return false; });
+L.playButton(ui.els.play, loop, ["▶ Touch it", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------------
+(() => {
+  const s = shock({ V: 230, skin: "dry", path: "lhf", floor: "wet", tap: false, dev: "none" });
+  const sR = shock({ V: 230, skin: "dry", path: "lhf", floor: "wet", tap: false, dev: "rcd" });
+  const Zhh = Math.round(s.Z / 0.75), Zp = Math.round(s.Z), I = Math.round(s.ImA);
+  const person = (g, o) => {
+    const W = g.W, H = g.H, cx = W * 0.26, top = H * 0.14, tone = o.tone || "ink2";
+    const sh = [cx, top + 40], hip = [cx, top + 110], lh = [cx + 58, top + 78], rh = [cx - 50, top + 92], lf = [cx + 22, H * 0.86], rf = [cx - 22, H * 0.86], heart = [cx + 8, top + 52];
+    g.dot(cx, top + 14, 13, { tone: "ink2" });
+    const hot = o.hot ? tone : "ink2", lw = o.hot ? 4.5 : 2.5;
+    g.line([[cx, top + 28], hip], { color: hot, lw }); g.line([sh, lh], { color: hot, lw }); g.line([sh, rh], { color: "ink2", lw: 2.5 });
+    g.line([hip, lf], { color: hot, lw }); g.line([hip, rf], { color: hot, lw });
+    g.dot(heart[0], heart[1], 7, { tone: o.heart ? "s8" : "ink2", alpha: o.heart ? 1 : 0.4, glow: o.heart ? 1 : 0 });
+    g.box(lh[0] + 4, lh[1] - 14, 62, 28, { tone: "s8", text: "230 V", size: 12 });
+    g.line([[cx - 70, H * 0.9], [cx + 70, H * 0.9]], { color: "s1", lw: 4 }); g.text(cx, H * 0.96, "wet floor, bare feet", { size: 10.5, color: "ink2" });
+    return { lh, hip, lf, rf, heart, sh };
+  };
+  const tokens = (g, pts, p, n, tone) => { for (let k = 0; k < n; k++) { const [x, y] = g.along(pts, (k / n + p) % 1); g.dot(x, y, 3.5, { tone }); } };
+  const right = (g) => g.W * 0.56;
+  const steps = [
+    { how: 0, title: "A circuit closes through you", dur: 3.5,
+      text: "The left hand grips a live part at 230 V while bare feet stand on a wet floor connected to earth. The supply now has a path: in at the hand, out at the feet.",
+      draw(g, p) { const b = person(g, { hot: p > 0.4, tone: "s4" }); g.chip(right(g) + 100, g.H * 0.3, "live → hand … feet → earth", { tone: "s4", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "The skin gives way", dur: 4,
+      text: "At 230 V the skin breaks down within milliseconds. IEC 60479-1 gives about " + Zhh + " Ω hand to hand for the middle of the population; one hand to both feet is about three quarters of that, " + Zp + " Ω.",
+      draw(g, p) { person(g, { hot: true, tone: "s4" }); const v = Math.round(g.lerp(3250, Zhh, g.seg(p, 0.1, 0.8)));
+        g.box(right(g), g.H * 0.2, g.W * 0.4, 46, { text: "hand to hand: " + v + " Ω", sub: "25 V row: 3250 Ω, 225 V row: 1225 Ω", size: 12 });
+        g.box(right(g), g.H * 0.2 + 60, g.W * 0.4, 40, { tone: "s4", text: "hand to feet ≈ " + Zp + " Ω", size: 12, alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "A current of about " + I + " mA", dur: 4,
+      text: "$I = U/Z = 230/" + Zp + " \\approx " + I + "$ mA flows from the hand through the chest and down both legs. This path passes the heart: its heart-current factor is $F = 1$.",
+      draw(g, p) { const b = person(g, { hot: true, tone: "s8", heart: true }); tokens(g, [b.lh, b.sh, b.heart, b.hip, b.lf], p, 7, "s2"); tokens(g, [b.hip, b.rf], p, 3, "s2");
+        g.chip(right(g) + 90, g.H * 0.32, "I ≈ " + I + " mA", { tone: "s8" }); g.chip(right(g) + 90, g.H * 0.5, "F = 1 (hand to feet)", { tone: "ink2", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 3, title: "The hand cannot let go", dur: 3.5,
+      text: "The let-go boundary for a long shock is about 5 mA. At " + I + " mA the forearm muscles clamp the hand onto the live part: the shock keeps going until something breaks the circuit.",
+      draw(g, p) { const b = person(g, { hot: true, tone: "s8", heart: true }); g.ring(b.lh[0], b.lh[1], 12 + 6 * Math.sin(p * 18), { tone: "s4", lw: 3 });
+        g.bars(right(g), g.H * 0.18, g.W * 0.38, g.H * 0.5, [5, I], { tone: "s4", hl: 1, labels: ["let-go 5 mA", I + " mA"] }); } },
+    { how: 4, title: "Time decides: with and without an RCD", dur: 5,
+      text: "With nothing to stop it, " + I + " mA for 1 s is beyond curve c3 (about 190 mA at 1 s): fibrillation is more likely than not. A 30 mA RCD sees all " + I + " mA as residual current and must open within 40 ms, where c1 is about 500 mA: zone " + sR.zone.z + ".",
+      draw(g, p) { person(g, { hot: p < 0.5, tone: "s8", heart: p < 0.5 });
+        const x = right(g), w = g.W * 0.4;
+        g.box(x, g.H * 0.16, w, 48, { tone: "s8", text: "no RCD, 1 s: " + I + " mA > c3", sub: "fibrillation likely", size: 12, alpha: g.seg(p, 0, 0.3) });
+        g.box(x, g.H * 0.16 + 62, w, 48, { tone: "s3", text: "30 mA RCD: off by 40 ms", sub: "c1 there ≈ 500 mA → " + sR.zone.z, size: 12, alpha: g.seg(p, 0.45, 0.75) }); } },
+  ];
+  L.flow({ title: "Watch a mains shock, step by step", steps, height: (w) => Math.max(280, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gutters and downpipes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="gutters">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Most gutter jobs are ladder jobs, and falls from ladders kill.</b> Clean or check gutters yourself only at low eaves (a bungalow or a single-storey extension), from a ladder set at the 1-in-4 angle on firm level ground, secured, with three points of contact and no overreaching (<a href="../../01-safety-first/ladder-safety/index.html">Ladders and working at height</a>). Better still, use tools that work from the ground: telescopic gutter scoops, gutter vacuums, a camera on a pole.</li>
+<li><b>Never lean a ladder on a plastic gutter:</b> it cracks or snaps and the ladder slides. Use a stand-off (ladder stay) that rests on the wall.</li>
+<li><b>Two storeys and above, roofs, or any work you can't reach comfortably from a short ladder</b>: a professional with scaffold, a tower or a cherry picker. Working on the roof itself is a professional job.</li>
+<li><b>Overhead power lines</b> and the cable to the house: keep ladders and long poles well away; metal and wet poles conduct.</li>
+<li><b>Old gutters and downpipes</b> made of grey asbestos cement (common in the UK before 2000) must not be drilled, cut, broken or scrubbed with a wire brush (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>). Wear gloves: gutter debris holds bird droppings, sharp metal edges and sometimes needles.</li>
+<li><b>When to call a professional:</b> gutters above single-storey height, sagging or broken gutters and brackets, leaking joints at height, damp walls below an overflowing gutter, and resizing a gutter system.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A roof is a big funnel. Every square metre of it catches rain and sends it to the eaves, so the gutter receives water all along its length, not just at one end: the flow in it starts at zero at the stop end and grows steadily until it reaches the outlet. To push that water along a level gutter, the water itself has to slope: it piles up deepest at the far end and runs down to the outlet, where it is shallowest, like a crowd thinning out toward an exit. So when a gutter is too small for the storm, or leaves choke its outlet, it does not overflow at the outlet first but at the far end, where the water is deepest, and the overflow runs down the wall. Two things make a gutter cope: a bigger cross-section, and shorter runs to each outlet. An outlet in the middle instead of at one end halves both the length and the flow of each run.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Rain on the roof makes a flow: the rainfall intensity times the roof's effective area.</li>
+    <li>That flow enters along the whole gutter, so the flow in it grows from zero at the stop end to its full value at the outlet.</li>
+    <li>The water surface slopes to drive the flow: deepest at the far end, shallowest at the outlet.</li>
+    <li>The gutter's capacity depends on its cross-section, less for a long run; a gentle fall helps long runs.</li>
+    <li>More outlets, or an outlet in the middle, shorten each run and share the flow.</li>
+    <li>When the flow beats the capacity, or leaves block the outlet, the gutter spills first at the far end and the water runs down the wall.</li>
+  </ol>
+</div>
+<h2>How much water comes off a roof</h2>
+<p>Design rainfall intensities for gutters are given in litres per second per square metre. In England and Wales, the map in Approved Document H runs from about 0.012 l/s/m² in the Welsh mountains to 0.022 l/s/m² in London and East Anglia (about 43 to 79 mm of rain an hour, for a short, intense storm). Short downpours are most intense in the dry south-east, because that is where summer thunderstorms are strongest.</p>
+$$ Q = r\, A_{\mathrm{eff}} $$
+<span class="fx"><b>In words:</b> the flow arriving at the gutter is the rainfall intensity times the roof area that drains into it. The effective area allows for the pitch, because wind-driven rain also hits the sloping face: Approved Document H multiplies the plan area by 1.29 for a 30° roof, 1.50 for 45° and 1.87 for 60°. A rainfall of 75 mm an hour is 0.021 l/s/m²; on 40 m² of effective roof, that is 0.83 litres every second, about a bucket every 12 seconds.<span class="sym">$Q$ — flow into the gutter (l/s); $r$ — design rainfall intensity (l/s per m²; 1 mm/h = 1/3600 l/s per m²); $A_{\mathrm{eff}}$ — effective roof area draining into the gutter (m²)</span></span>
+<h2>How much a gutter can carry</h2>
+<p>The European standard BS EN 12056-3 gives the capacity of a level half-round eaves gutter from its cross-section alone, provided its outlets are big enough to let it discharge freely; HR Wallingford's design manual for the standard (SR 620) explains where the numbers come from.</p>
+$$ Q_L = 0.9\, F_L\, Q_N, \qquad Q_N = 2.78\times10^{-5}\, A_E^{1.25} $$
+<span class="fx"><b>In words:</b> the nominal capacity grows a bit faster than the gutter's cross-sectional area: a 150 mm gutter carries 2.8 times what a 100 mm gutter does, not 2.25 times. The factor 0.9 is a safety margin for debris, sagging and uneven fixing. The factor $F_L$ is 1 for a short run, up to 50 times the gutter's depth from the stop end to the outlet (2.5 m for a 100 mm gutter), and less for longer runs, because friction then holds the water back: 0.8 for a run 200 times the depth. A fall of 4 to 10 mm per metre toward the outlet raises it again, to as much as 1.55 for long runs at 10 mm/m; falls of 3 mm/m or less count as level. These numbers reproduce Approved Document H's table to within about 1 %: a 100 mm gutter carries 0.78 l/s, which is 37 m² of roof at 0.021 l/s/m².<span class="sym">$Q_L$ — design capacity of one run of gutter (l/s); $Q_N$ — nominal capacity of a level, short run (l/s); $A_E$ — cross-sectional area of the gutter filled to the brim (mm²; for a half-round gutter of width $d$, $\pi d^2/8$); $F_L$ — length and fall factor</span></span>
+<p>Approved Document H's table, for half-round gutters laid level with a sharp-edged outlet at one end and a short run: 75 mm gutter, 50 mm outlet, 0.38 l/s, 18 m²; 100 mm, 63 mm outlet, 0.78 l/s, 37 m²; 115 mm, 63 mm, 1.11 l/s, 53 m²; 125 mm, 75 mm, 1.37 l/s, 65 m²; 150 mm, 89 mm, 2.16 l/s, 103 m². Where the outlet is not at the end, the gutter is sized for the larger of the areas draining to it; two end outlets may be up to 100 times the flow depth apart. Downpipes must be at least as big as the outlet they serve.</p>
+<p>No design storm is the biggest there will ever be: by HR Wallingford's sums, a storm expected once in 50 years has about a 64 % chance of happening in a 50-year building life. That is why Approved Document H asks for gutters laid so that any overflow is thrown clear of the building, and why eaves gutters, which can spill outward harmlessly, are allowed to be designed for ordinary storms.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Overflow in heavy rain at the far end</b> of a run: too much roof for the gutter, a run too long for one outlet, or a gutter laid with a fall the wrong way.</li>
+<li><b>Overflow in light rain:</b> a blocked outlet or downpipe (leaves, moss, a ball, a bird's nest), or a gutter full of silt.</li>
+<li><b>Dripping at joints</b> and stains on the wall below: perished seals in plastic gutters, rusted joints in cast iron.</li>
+<li><b>Sagging gutter, ponding water:</b> broken or too few brackets, or brackets loosened by a ladder leaned on the gutter.</li>
+<li><b>Damp patches high on the wall or at its foot</b>, green algae, and rot in the fascia board: water from the gutter running down or splashing back. This is a leak, not condensation (<a href="../../08-damp-mould/dew-point-condensation/index.html">Condensation</a> explains the difference); damp plaster grows mould (<a href="../../08-damp-mould/mould-cleanup/index.html">Mould clean-up</a>).</li>
+<li><b>Water pooling at the foot of a downpipe:</b> a blocked gully or drain (<a href="../../06-plumbing-repairs/blocked-drain/index.html">Blocked drains</a>).</li>
+</ul>
+<h2>Diagnose from the ground</h2>
+<ol>
+<li><b>Watch it in heavy rain</b>, from the ground, with binoculars: where does it overflow? At the far end of a run means too little capacity or a blocked outlet; at a joint means a leaking joint.</li>
+<li><b>Look at the downpipe</b>: water gushing from its joints or nothing coming out at its foot means a blockage in the pipe.</li>
+<li><b>Look along the gutter line</b>: dips, sags, plants growing in it, gaps between gutter and roof edge.</li>
+<li><b>Check the wall and fascia</b>: streaks, algae, peeling paint, damp patches inside.</li>
+<li><b>Measure</b> (from the ground or from drawings): the gutter's width, the number of outlets, and the roof area that drains to each, and compare with the lab.</li>
+</ol>
+<h2>Fix it: clearing gutters at low eaves (owner level)</h2>
+<p>You need: a ladder suited to the job with a stand-off, someone to foot or steady it, or gutter tools used from the ground; gloves, safety glasses, a bucket with a hook, a hand scoop, a hose, a downpipe rod or a plumber's snake.</p>
+<ol>
+<li><b>Set up safely:</b> firm level ground, 1-in-4 angle, stand-off against the wall (not the gutter), ladder tied or footed. Never stand on the top three rungs or lean out: move the ladder instead.</li>
+<li><b>Start at the outlet</b>: lift out the leaves and silt around it first, so that water can drain, then scoop along the gutter toward it.</li>
+<li><b>Flush with a hose</b> from the far end, and watch the water reach the outlet and come out at the foot of the downpipe.</li>
+<li><b>Clear a blocked downpipe</b> from the bottom where you can (most have an access hatch or a shoe), with a rod or a hose pushed up; from the top only at low eaves.</li>
+<li><b>Fit leaf guards or outlet cages</b> if trees are near, and clean them; they block too.</li>
+<li><b>Test:</b> pour a bucket of water in at the far end and check that it all reaches the downpipe without dripping at joints.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Gutters on a two-storey house or higher, over a conservatory or glass roof, or on a steep or fragile roof: a roofer or gutter cleaner with the right access equipment.</li>
+<li>Sagging runs, broken brackets, leaking joints, rotten fascias, cast-iron gutters, and asbestos-cement gutters and downpipes.</li>
+<li>Gutters that overflow even when clean: a roofer can add outlets, fit a bigger or deeper profile, or reset the falls.</li>
+<li>Valley, parapet and box gutters (between roofs or behind walls): when they overflow, water goes into the building; BS EN 12056-3 sets stricter rules for them.</li>
+<li>Damp inside the house that follows rain.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> Approved Document H (part H3) sizes gutters from the rainfall map and its table and asks for falls toward the outlets; Scotland and Northern Ireland have their own technical guidance. Larger or riskier systems are designed to BS EN 12056-3.</li>
+<li><b>USA:</b> the International Plumbing Code sizes gutters from the local 100-year, 1-hour rainfall rate in inches per hour (its maps and tables, as adopted by each state or city); most houses have 5 in or 6 in "K-style" gutters with 2×3 in or 3×4 in downspouts.</li>
+<li><b>Australia:</b> the National Construction Code's housing provisions (with AS/NZS 3500.3) set, according to the ABCB's guidance, a minimum eaves-gutter fall of 1:500 (2 mm per metre), brackets no more than 1.2 m apart, no more than 12 m of gutter per downpipe, and overflow measures so that heavy rain spills outward, not into the roof space.</li>
+<li>Rainfall differs hugely: tropical downpours are far heavier than British ones. Use your local design figure.</li>
+</ul>
+<p><b>About the model.</b> The lab's gutter is 10 m long, half-round, and collects evenly along its length from the roof area you set (an effective area, with any pitch allowance already included). Each run from a stop end or a midpoint to an outlet is treated separately; its design capacity follows the BS EN 12056-3 equations above, with the length factor for nominally level gutters (0–3 mm/m) or for sloping ones (4–10 mm/m), and each run is assumed to fall toward its own outlet. The leaf blockage is a simple stand-in: it reduces the capacity of the runs feeding the first outlet in proportion (the standard itself assumes outlets large enough for free discharge). The water levels drawn are sketched, not computed: full to the brim at the far end when the flow reaches the design capacity (which still keeps the standard's margins), and the critical depth at the outlet.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>A 100 mm gutter with one outlet at the end, 40 m² of roof, 75 mm of rain an hour: 0.83 l/s arrives, but a 10 m run is 200 times the gutter's depth, so its capacity drops to 0.62 l/s: it overflows (134 %), at the stop end.</li>
+<li>Move the outlet to the middle: each 5 m run carries 0.42 l/s against a capacity of 0.73 l/s: 57 %, fine. The same gutter, the same roof.</li>
+<li>Back to the end outlet, but lay the gutter with a fall of 10 mm per metre: the long run's capacity rises to 1.21 l/s (69 %). At 3 mm per metre it still counts as level: 134 %; at 4 mm per metre it just copes (97 %).</li>
+<li>With the outlet in the middle, block it 50 % with leaves: the runs feeding it can now take only 0.36 l/s each: 115 %, overflowing at both ends in an ordinary storm.</li>
+<li>Choose a 75 mm gutter, an outlet at each end and 20 m² of roof: each 5 m run carries 0.21 l/s against 0.34 l/s, 62 %. Now double the rain to 150 mm an hour, a cloudburst: 124 %.</li>
+</ul></div>
+<div class="refs">References: HM Government, "The Building Regulations 2010, Approved Document H: Drainage and waste disposal" (2015 edition), section H3, paragraphs 1.1–1.10, Table 1 (effective areas), Table 2 (gutter and outlet sizes) and Diagram 1 (rainfall intensities); BS EN 12056-3:2000, "Gravity drainage systems inside buildings, Part 3: Roof drainage, layout and calculation"; HR Wallingford, "Manual for the design of roof drainage systems: a guide to the use of European Standard BS EN 12056-3:2000", Report SR 620 (2003) (eaves gutter capacity equations, length and slope factors, overflow at the zero-flow point, storm risk); International Code Council, "International Plumbing Code", storm drainage chapter (as adopted in state and city codes); Australian Building Codes Board, guidance on gutters, downpipes and overflow (summarised from the ABCB's guidance page, a secondary source here); HSE, "Safe use of ladders and stepladders" (INDG455) and "Asbestos: where can you find it?".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: a 10 m half-round eaves gutter, runs to each outlet sized by BS EN 12056-3 ----
+const GL = 10; // gutter length (m)
+const LAYOUT = { end: "one outlet at one end", mid: "one outlet in the middle", ends: "an outlet at each end", three: "three outlets (ends and middle)" };
+const OUTS = { end: [10], mid: [5], ends: [0, 10], three: [0, 5, 10] };
+const AE = (d) => Math.PI * d * d / 8; // mm²
+const QN = (d) => 2.78e-5 * Math.pow(AE(d), 1.25); // l/s, level and short
+function FL(lenM, d, fall) {
+  const lam = Math.min(500, lenM * 1000 / (d / 2));
+  if (lam <= 50) return 1;
+  if (fall <= 3) return lam <= 200 ? 1 - 0.2 / 150 * (lam - 50) : 0.8 - 0.2 / 300 * (lam - 200);
+  return lam <= 200 ? 1 + (0.10 + 0.075 * (fall - 4)) / 150 * (lam - 50) : 1.10 + 0.075 * (fall - 4);
+}
+function runs(v) { // drainage lengths: [from (zero-flow point), to (outlet)] in m
+  const o = OUTS[v.out], out = [];
+  o.forEach((x, i) => {
+    const left = i === 0 ? 0 : (o[i - 1] + x) / 2, right = i === o.length - 1 ? GL : (x + o[i + 1]) / 2;
+    if (x - left > 1e-9) out.push({ a: left, b: x, outlet: i }); if (right - x > 1e-9) out.push({ a: right, b: x, outlet: i });
+  });
+  return out;
+}
+function solve(v) {
+  const r = v.rain / 3600, Q = r * v.area, q = Q / GL, R = runs(v).map((u) => {
+    const len = Math.abs(u.b - u.a), cap = 0.9 * FL(len, v.d, v.fall) * QN(v.d) * (u.outlet === 0 ? 1 - v.block / 100 : 1), flow = q * len;
+    return Object.assign(u, { len, cap, flow, use: flow / Math.max(cap, 1e-9) });
+  });
+  const worst = R.reduce((m, u) => (u.use > m.use ? u : m)), total = R.reduce((s, u) => s + u.cap, 0);
+  return { r, Q, q, R, worst, total, maxArea: Math.min(...R.map((u) => u.cap / (r * u.len / GL))) };
+}
+// critical depth at an outlet for a flow (half-round of width d): Q = 9.90e-5 (A^3/B)^0.5, SR 620 eq. 6.1
+function seg(d, y) { const R0 = d / 2, h = Math.min(y, R0), c = R0 - h, A = R0 * R0 * Math.acos(c / R0) - c * Math.sqrt(Math.max(0, 2 * R0 * h - h * h)), B = 2 * Math.sqrt(Math.max(0, 2 * R0 * h - h * h)); return { A, B }; }
+function ycrit(d, Q) { let lo = 0.01, hi = d / 2; for (let k = 0; k < 40; k++) { const m = (lo + hi) / 2, s = seg(d, m), q = 9.9e-5 * Math.sqrt(s.A ** 3 / Math.max(s.B, 1e-9)); if (q < Q) lo = m; else hi = m; } return lo; }
+const ui = L.controls("#ctl", {
+  area: { label: "roof area draining into the gutter (effective)", min: 5, max: 120, step: 1, value: 40, fmt: (v) => v + " m²" },
+  rain: { label: "rainfall intensity", min: 20, max: 200, step: 5, value: 75, fmt: (v) => v + " mm/h (" + (v / 3600).toFixed(3) + " l/s/m²)" },
+  d: { type: "select", label: "half-round gutter size", options: { 75: "75 mm", 100: "100 mm", 115: "115 mm", 125: "125 mm", 150: "150 mm" }, value: "100" },
+  fall: { label: "fall toward the outlets", min: 0, max: 10, step: 1, value: 0, fmt: (v) => v + " mm per m" + (v <= 3 ? " (counts as level)" : "") },
+  out: { type: "select", label: "outlets", options: LAYOUT, value: "end" },
+  block: { label: "leaves blocking the first outlet", min: 0, max: 90, step: 5, value: 0, fmt: (v) => v + " %" },
+}, () => draw());
+const P = new L.Plot("#c", { height: 250, xlim: [-0.6, 10.6], ylim: [-4.2, 1.6], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, 10], ylim: [0, 1.2], pad: { l: 52, b: 38, r: 12, t: 12 } });
+function draw() {
+  const v = Object.assign({}, ui.v, { d: +ui.v.d }), S = solve(v), o = OUTS[v.out];
+  // ---- house wall, gutter and water (gutter depth drawn much larger) ----
+  P.clear();
+  P.rect(-0.5, -4.1, 10.5, -0.35, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2") });
+  P.polyline([[-0.6, 0.15], [5, 1.5], [10.6, 0.15]], { color: L.col("ink2"), width: 2 });
+  for (let k = 0; k < 7; k++) { const x = 0.7 + k * 1.45; P.arrow(x, 1.45 - 0.05 * Math.abs(x - 5), x, 0.5, { color: L.col("s1"), width: 1.2, head: 6 }); }
+  const D = 0.32; // drawn depth of the gutter
+  P.rect(0, -0.32, 10, 0, { fill: false, stroke: L.col("ink"), width: 1.5 });
+  S.R.forEach((u) => {
+    const yc = ycrit(v.d, Math.min(u.flow, u.cap * 2)) / (v.d / 2), yu = Math.min(1, Math.pow(Math.max(u.flow, 1e-9) / u.cap, 0.8)), n = 30, xs = [], top = [];
+    for (let i = 0; i <= n; i++) { const s = i / n, x = u.a + (u.b - u.a) * s; xs.push(x); top.push(-D + D * (yu - (yu - Math.min(yc, yu)) * s * s)); }
+    P.band(xs, xs.map(() => -D), top, { alpha: 0.55, color: L.col(u.use > 1 ? "s8" : "s1") });
+    if (u.use > 1) { for (let k = 0; k < 4; k++) P.line([u.a + (u.b > u.a ? 0.15 : -0.15) * k, u.a + (u.b > u.a ? 0.15 : -0.15) * k], [-0.35, -0.9 - 0.5 * k], { color: L.col("s8"), width: 2, dash: [4, 3] }); P.text("overflow", u.a + (u.b > u.a ? 0.1 : -0.1), -2.6, { size: 11, weight: "bold", align: u.b > u.a ? "left" : "right", color: L.col("s8") }); }
+  });
+  o.forEach((x, i) => { P.rect(x - 0.12, -4.1, x + 0.12, -0.32, { fill: L.col(i === 0 && v.block > 0 ? "s4" : "ink2"), alpha: 0.85 }); if (i === 0 && v.block > 0) P.text("leaves " + v.block + " %", x + (x > 5 ? -0.2 : 0.2), -0.75, { size: 10.5, align: x > 5 ? "right" : "left", color: L.col("ink") }); });
+  P.text("10 m of gutter; its depth is drawn much larger", 7.5, -3.9, { size: 10.5, color: L.col("ink2") });
+  // ---- flow along the gutter vs the capacity of each run ----
+  const ymax = Math.max(1.2 * Math.max(...S.R.map((u) => Math.max(u.flow, u.cap))), 0.2);
+  P2.setLimits([0, GL], [0, ymax]);
+  P2.clear().axes({ xlabel: "along the gutter (m)", ylabel: "flow (l/s)", grid: true });
+  S.R.forEach((u) => {
+    P2.area([u.a, u.b], [0, u.flow], { base: 0, alpha: 0.3, color: L.col(u.use > 1 ? "s8" : "s1") });
+    P2.line([u.a, u.b], [0, u.flow], { color: L.col(u.use > 1 ? "s8" : "s1"), width: 2 });
+    P2.line([u.a, u.b], [u.cap, u.cap], { color: L.col("ink"), width: 1.5, dash: [6, 4] });
+    P2.text(Math.round(100 * u.use) + " %", (u.a + u.b) / 2, Math.max(u.cap, u.flow), { size: 11, weight: "bold", dy: -9, color: L.col(u.use > 1 ? "s8" : "ink") });
+  });
+  o.forEach((x) => P2.vline(x, { color: L.col("ink2"), width: 2 }));
+  const w = S.worst, adh = { 75: 18, 100: 37, 115: 53, 125: 65, 150: 103 }[v.d];
+  L.readout("#ro", {
+    "rain arriving": L.fmt(S.Q, 2) + " l/s (" + L.fmt(S.Q * 60, 0) + " litres a minute)",
+    "busiest run": L.fmt(w.len, 1) + " m: " + L.fmt(w.flow, 2) + " of " + L.fmt(w.cap, 2) + " l/s",
+    "used": Math.round(100 * w.use) + " %",
+    "verdict": w.use > 1 ? "overflows at the far end of the busiest run" : w.use > 0.85 ? "copes, with little to spare" : "copes",
+    "most roof area at this rainfall": L.fmt(S.maxArea, 0) + " m²",
+    "Approved Document H table": adh + " m² (short level run, end outlet, 0.021 l/s/m²)",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "water in the gutter (sketch)", color: L.col("s1"), kind: "box" }, { label: "overflowing run", color: L.col("s8"), kind: "box" }, { label: "outlet and downpipe", color: L.col("ink2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "flow building up along each run", color: L.col("s1"), kind: "line" }, { label: "capacity of that run", color: L.col("ink"), kind: "dash" }, { label: "outlet", color: L.col("ink2"), kind: "line" }]);
+function init() {}
+
+// ---- mechanism flow: 40 m² of roof, 75 mm/h, 100 mm gutter ----
+(() => {
+  const base = { area: 40, rain: 75, d: 100, fall: 0, out: "end", block: 0 }, A = solve(base), B = solve(Object.assign({}, base, { out: "mid" })), C = solve(Object.assign({}, base, { out: "mid", block: 50 }));
+  const f2 = (x) => x.toFixed(2);
+  const scene = (g, S, o) => {
+    const W = g.W, H = g.H, x0 = W * 0.08, x1 = W * 0.92, gy = H * 0.42, X = (m) => x0 + (x1 - x0) * m / 10, dep = 34, outs = OUTS[o.out || "end"];
+    g.line([[x0 - 10, gy - 40], [W / 2, gy - 90], [x1 + 10, gy - 40]], { color: "ink2", lw: 2 });
+    g.box(x0, gy, x1 - x0, dep, { fill: g.a("ink2", 0.06), stroke: g.c("ink"), r: 0 });
+    if (S) S.R.forEach((u) => { const n = 24, pts = [], yu = Math.min(1, Math.pow(u.flow / u.cap, 0.8)) * (o.fill === undefined ? 1 : o.fill), yc = 0.3 * yu;
+      for (let i = 0; i <= n; i++) { const s = i / n; pts.push([X(u.a + (u.b - u.a) * s), gy + dep - dep * (yu - (yu - yc) * s * s)]); }
+      g.line(pts.concat([[X(u.b), gy + dep], [X(u.a), gy + dep]]), { color: u.use > 1 ? "s8" : "s1", lw: 1, fill: g.a(u.use > 1 ? "s8" : "s1", 0.45), close: true }); });
+    outs.forEach((m, i) => g.box(X(m) - 7, gy + dep, 14, H * 0.42, { fill: g.c(o.leaves && i === 0 ? "s4" : "ink2"), r: 0 }));
+    return { W, H, X, gy, dep };
+  };
+  const steps = [
+    { how: 0, title: "Rain on the roof", dur: 3.5, text: `75 mm of rain an hour is 0.021 l/s on every square metre; 40 m² of roof sends ${f2(A.Q)} l/s to the gutter, about a bucket every 12 seconds.`,
+      draw(g, p) { const s = scene(g, null, {}); for (let k = 0; k < 9; k++) { const x = s.X(0.5 + k * 1.1), y0 = s.gy - 110 + 40 * g.seg(p, 0, 1) * ((k % 3) + 1) / 3; g.arrow(x, y0, x, y0 + 24, { color: "s1", lw: 1.5, head: 6 }); } g.chip(s.W / 2, s.H * 0.9, "Q = 0.021 × 40 = " + f2(A.Q) + " l/s", { tone: "s1", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 1, title: "Flow builds along the gutter", dur: 4, text: `The water enters all along the 10 m: ${f2(A.q)} l/s per metre. The flow in the gutter grows from zero at the stop end to ${f2(A.Q)} l/s at the outlet.`,
+      draw(g, p) { const s = scene(g, A, { fill: g.seg(p, 0, 0.8) }); const n = Math.min(5, Math.floor(1 + 5 * g.seg(p, 0, 1))); for (let k = 0; k < n; k++) g.chip(s.X(1 + 2 * k), s.gy - 18, f2(A.q * (1 + 2 * k)) + " l/s", { tone: "s1" }); } },
+    { how: 2, title: "The water slopes", dur: 4, text: "To move the water along a level gutter, its surface slopes: deepest at the stop end, shallowest at the outlet, where it pours over the edge into the downpipe.",
+      draw(g, p) { const s = scene(g, A, {}); g.chip(s.X(0.8), s.gy + s.dep + 22, "deepest", { tone: "s8", alpha: g.seg(p, 0.2, 0.5) }); g.chip(s.X(9.0), s.gy + s.dep + 22, "shallowest", { tone: "s3", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 3, title: "Capacity of the run", dur: 4.5, text: `A 100 mm half-round gutter carries 0.78 l/s on a short run. This run is 10 m, 200 times the gutter's depth, so friction cuts that to ${f2(A.worst.cap)} l/s: ${Math.round(100 * A.worst.use)} %, it overflows at the stop end.`,
+      draw(g, p) { const s = scene(g, A, {}); if (p > 0.4) for (let k = 0; k < 3; k++) g.line([[s.X(0.2 + 0.3 * k), s.gy + s.dep], [s.X(0.2 + 0.3 * k), s.gy + s.dep + 30 + 40 * g.seg(p, 0.4, 1)]], { color: "s8", lw: 2, dash: [4, 3] }); g.chip(s.W / 2, s.H * 0.9, f2(A.Q) + " l/s into a " + f2(A.worst.cap) + " l/s run", { tone: "s8", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 4, title: "An outlet in the middle", dur: 4.5, text: `Move the outlet to the middle: two 5 m runs, each carrying ${f2(B.worst.flow)} l/s, each able to take ${f2(B.worst.cap)} l/s. ${Math.round(100 * B.worst.use)} %: the same gutter now copes.`,
+      draw(g, p) { const s = scene(g, B, { out: "mid" }); g.chip(s.X(2.5), s.gy - 18, f2(B.worst.flow) + " / " + f2(B.worst.cap), { tone: "s1", alpha: g.seg(p, 0.2, 0.5) }); g.chip(s.X(7.5), s.gy - 18, f2(B.worst.flow) + " / " + f2(B.worst.cap), { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); g.chip(s.X(7.5), s.H * 0.9, Math.round(100 * B.worst.use) + " %: copes", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 5, title: "Leaves in the outlet", dur: 4.5, text: `Half block that outlet with leaves: each run can now pass only about ${f2(C.worst.cap)} l/s. ${Math.round(100 * C.worst.use)} %: water spills over both stop ends and runs down the wall.`,
+      draw(g, p) { const s = scene(g, C, { out: "mid", leaves: true }); if (p > 0.3) [0.2, 9.8].forEach((m) => { for (let k = 0; k < 3; k++) { const x = s.X(m + (m < 5 ? 0.3 : -0.3) * k); g.line([[x, s.gy + s.dep], [x, s.gy + s.dep + 30 + 40 * g.seg(p, 0.3, 1)]], { color: "s8", lw: 2, dash: [4, 3] }); } }); g.chip(s.X(7.5), s.H * 0.9, "overflow at both ends", { tone: "s8", alpha: g.seg(p, 0.5, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch the gutter fill", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

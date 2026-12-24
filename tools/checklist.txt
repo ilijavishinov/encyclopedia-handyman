@@ -121,7 +121,7 @@ Radon and soil gas | Radon is a radioactive gas from the ground that collects in
 ## Walls, ceilings & surfaces
 What your walls are made of | How to tell solid brick or block, cavity walls, timber or metal stud partitions, plasterboard on dabs and lath and plaster apart, and why the build decides fixings, damp behaviour and insulation.
 Wall anchors and fixings | Matching the fixing to the wall (plugs in masonry, screws into studs, spring toggles, metal cavity anchors and plasterboard plugs in hollow walls), shear versus pull-out, and why leverage loads the top fixings most. | wall-anchors
-Patching plasterboard and drywall | Small holes are filled, medium ones get a mesh or paper-backed patch and large ones are cut back to the studs for a new piece, then taped and finished with thin coats of joint compound feathered out wide.
+Patching plasterboard and drywall | Small holes are filled, medium ones get a mesh or paper-backed patch and large ones are cut back to the studs for a new piece, then taped and finished with thin coats of joint compound feathered out wide. | drywall-patching
 Cracks in walls and ceilings | Reading cracks: hairline shrinkage cracks, cracks along board joints, seasonal movement and diagonal tapering cracks from foundation movement, the BRE damage categories by width, and monitoring a crack with a tell-tale.
 Preparing to paint | Cleaning, sanding, priming and drying: why paint peels from dusty or glossy surfaces, why new plaster needs a thinned mist coat, why stains bleed through, and why old paint must be tested for lead before sanding.
 Painting: coverage and coats | How much paint a room needs (the spreading rate in square metres per litre), why two thin coats beat one thick one, how a big colour change adds coats, and how to avoid lap marks.
@@ -136,14 +136,14 @@ Wood movement: grain and moisture | Wood takes up and gives off moisture with th
 Saws and cutting safely | Choosing a handsaw, jigsaw, circular saw or mitre saw, cutting on the waste side of the line, supporting the work so the cut opens rather than pinches, and why a pinched blade kicks back.
 Screws, nails and pilot holes | How screws grip by their threads and nails by friction, why pilot holes prevent splits, and how to choose length and gauge for sideways (shear) and pulling (withdrawal) loads.
 Wood joints | How butt, lap, dowel, pocket-screw and mortise-and-tenon joints carry load, why glue on long grain is stronger than the wood while end grain glues poorly, and which joint suits frames, boxes and shelves.
-Shelves that hold | How shelf sag grows with the fourth power of the span, why thickness matters more than depth, how MDF, pine, plywood and glass compare, and how brackets and fixings share the load.
+Shelves that hold | How shelf sag grows with the fourth power of the span, why thickness matters more than depth, how MDF, pine, plywood and glass compare, and how brackets and fixings share the load. | shelves-sag
 Stud frames and boxing in | How to build a square, rigid stud frame (studs, noggins, bracing or a board facing) to box in pipes or make a small partition, and why a frame racks sideways without diagonals or boards.
 Cabinet hinges and drawer runners | How concealed cup hinges adjust in three directions (side, depth and height), why cabinet doors sag or rub, and how drawer runners and soft-close dampers work.
 Sanding and finishing wood | The grit sequence, sanding with the grain, raising the grain, and how oils, varnishes and paints keep moisture out of wood.
 
 ## Doors & windows
 How a door hangs | The top hinge is pulled away from the frame and the bottom one pushed into it, which is why loose top-hinge screws make a door drop and rub at its far top corner, and what the gaps around a door should be.
-Fixing a sticking or sagging door | Finding where the door rubs, tightening or lengthening the hinge screws into the frame or stud, packing a hinge, and planing only after checking for seasonal swelling.
+Fixing a sticking or sagging door | Finding where the door rubs, tightening or lengthening the hinge screws into the frame or stud, packing a hinge, and planing only after checking for seasonal swelling. | sticking-doors
 Latches, strike plates and locks | Why a door won't latch (a misaligned strike plate, a latch that is too short), how a pin-tumbler cylinder works, and what anti-snap cylinders and multipoint locks add.
 Adjusting uPVC doors and windows | How uPVC friction stays, flag hinges, locking bars and keeps work, why a uPVC door drops and becomes hard to lock, and how hinge and keep adjustments bring it back.
 Draughts: finding and sealing air leaks | How wind and the warm-air stack effect push air through gaps around doors, windows, letterboxes, loft hatches and floors, and which draught strip suits which gap.
@@ -155,7 +155,7 @@ Garage doors and their springs | How torsion and extension springs balance a hea
 ## Floors & stairs
 Floor joists, spans and bounce | Joists carry a floor like a row of beams, and their depth, spacing and span set how far they bend and how bouncy the floor feels.
 Notching and drilling joists | Where you may cut a joist for pipes and cables (UK guidance: shallow notches in the top edge near the ends, holes on the centre line between a quarter and four-tenths of the span; US rules are similar) and why cutting the middle of the top or bottom edge weakens it most.
-Squeaky floors | Floors squeak when boards or the subfloor rub against nails or each other as they flex, and are fixed from below (shims, blocks, screws) or from above (screws into the joists, squeak-repair kits).
+Squeaky floors | Floors squeak when boards or the subfloor rub against nails or each other as they flex, and are fixed from below (shims, blocks, screws) or from above (screws into the joists, squeak-repair kits). | squeaky-floors
 Laminate and wood floors: gaps and buckling | Wood and laminate swell with humidity: floating floors need an expansion gap at the walls, solid boards cup when wetter underneath than on top, and gaps open in dry winters.
 Cracked and hollow floor tiles | Why floor tiles crack (a bouncy subfloor, patchy adhesive, missing movement joints), the tap test for hollow tiles, and replacing a single tile.
 Levelling a floor | How to measure flatness with a straightedge, when to use self-levelling compound, a feather finish or a plywood overlay, and how much compound a floor needs.
@@ -163,7 +163,7 @@ Suspended floors and air bricks | Why the void under a suspended timber floor ne
 Stairs: creaks, spindles and safe steps | Why stairs creak (loose wedges and glue blocks), how to fix wobbly spindles and handrails, and the rise-and-going rules that make steps safe to use.
 
 ## Roofs, gutters & outside
-Gutters and downpipes | How big a gutter must be for its roof area and a heavy downpour, why it needs a slight fall toward the outlets, and how blockages make it overflow down the wall.
+Gutters and downpipes | How big a gutter must be for its roof area and a heavy downpour, why it needs a slight fall toward the outlets, and how blockages make it overflow down the wall. | gutters
 How a pitched roof keeps water out | Tiles and slates shed water by overlap and slope, the underlay behind them is a second line of defence, and flashings seal the joints where roofs meet walls and chimneys.
 Finding a roof leak | Water gets in at one point and runs along the underlay, rafters or ceiling before it shows, so the stain is rarely under the hole, and flashings, valleys, vents and slipped tiles are the usual culprits.
 Flat roofs and ponding | How felt, EPDM rubber and GRP flat roofs drain (they still need a fall), why water ponds where the deck sags, how ponding feeds on itself, and how to spot blisters and splits.

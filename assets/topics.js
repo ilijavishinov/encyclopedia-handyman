@@ -113,6 +113,21 @@ window.TOPICS = [
   { slug: "wall-anchors", cat: "walls", year: null, title: "Wall anchors and fixings",
     who: "", paper: "",
     blurb: "Matching the fixing to the wall, why a shelf or a TV arm pulls hardest on its top screws, and how to check that a fixing will hold before you hang anything heavy." },
+  { slug: "drywall-patching", cat: "walls", year: null, title: "Patching plasterboard and drywall",
+    who: "", paper: "",
+    blurb: "Fill a small hole, bridge a medium one with a mesh or paper patch, replace a big one with new board, then build thin coats out wide: light at a low angle shows every hump you leave." },
+  { slug: "shelves-sag", cat: "carp", year: null, title: "Shelves that hold",
+    who: "", paper: "",
+    blurb: "Why a shelf's sag grows with the fourth power of its span, why thickness beats depth, how MDF, chipboard, pine, plywood and glass compare, and why MDF keeps sagging for months." },
+  { slug: "sticking-doors", cat: "doors", year: null, title: "Fixing a sticking or sagging door",
+    who: "", paper: "",
+    blurb: "Find where the door rubs, fix the hinge it hangs from (tight screws, longer screws into the stud, packing), and plane only what still rubs once you know whether the wood has just swollen for the season." },
+  { slug: "squeaky-floors", cat: "floors", year: null, title: "Squeaky floors",
+    who: "", paper: "",
+    blurb: "A floor squeaks when a board slides up and down a loose nail in stick–slip jerks; close the gap under it (a glued shim from below, screws from above) and there is nothing left to slide." },
+  { slug: "gutters", cat: "roof", year: null, title: "Gutters and downpipes",
+    who: "", paper: "",
+    blurb: "How big a gutter must be for its roof and a heavy downpour, why a level gutter still flows, why outlets in the middle double its reach, and why it overflows first at the far end when leaves block the outlet." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

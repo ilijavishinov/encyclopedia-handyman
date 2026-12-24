@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fixing a sticking or sagging door</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="sticking-doors" data-noterms="stile">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Fire doors are not for planing.</b> Doors to flats in a block, doors between an integral garage and the house, and some doors in houses of three or more storeys are fire doors: altering them can stop them holding back fire and smoke. Report a sticking fire door to the landlord or building manager.</li>
+<li><b>Doors are heavy and awkward:</b> take one off its hinges with a helper, wedge it upright while you work on it, and keep fingers away from the hinge side when it swings.</li>
+<li><b>Planes and power planes:</b> sharp blades; clamp the door, keep both hands on the tool and unplug a power plane before touching the blade. Wear safety glasses and a dust mask.</li>
+<li><b>Old paint and old doors:</b> paint from before 1978 (US), or old paint elsewhere, may contain lead: don't plane or sand through it without dust control. Some old fire doors contain asbestos insulating board (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+<li><b>Seal any planed edge</b> with paint or varnish the same day, so it does not take up moisture and swell again.</li>
+<li><b>When to call a professional:</b> fire doors, front doors with multipoint locks, uPVC and composite doors (they have adjustable hinges and must not be planed), and doors that stick because cracks are opening in the walls around them.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A door hangs from its hinges like a picture from a nail, except that it hangs off to one side. Its weight acts in the middle of the door, a long way from the hinge edge, so it tries to swing the top of the door away from the hinges: the top hinge is pulled outward all the time, and the bottom hinge is pushed inward. When the screws of the top hinge loosen in their holes, the top of the door leans over a millimetre or two toward the latch side. A millimetre at the hinge becomes more at the far corner: the top corner on the latch side now rubs the frame, and the latch side drops, so the latch misses its strike plate. Wood adds a second cause: it swells across the grain when the air is humid and shrinks when it is dry, so a door that sticks in a wet autumn may close easily in a heated winter. Find which of the two it is before you take a plane to it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A well-hung door has an even gap of about 3 mm (⅛ in) at the top and sides.</li>
+    <li>The door's weight pulls the top hinge outward; when its screws loosen, the door rotates about the bottom hinge: the top latch corner moves toward the frame and the latch side drops.</li>
+    <li>In humid weather the wood swells across its grain, and the door grows a little wider.</li>
+    <li>Tightening the top hinge, or giving it longer screws that reach the stud behind the frame, swings the door back.</li>
+    <li>Packing or deepening a hinge recess fine-tunes the tilt; plane only what still rubs, and only after checking the season.</li>
+    <li>Seal any planed edge with paint or varnish so it does not swell again.</li>
+  </ol>
+</div>
+<h2>The lever of a loose hinge</h2>
+<p>The door is a stiff panel. If the top hinge moves out by a distance $\delta$ while the bottom hinge stays put, the whole door turns about the bottom hinge through a small angle $\delta / s$, where $s$ is the distance between the hinges. Every point of the door moves by that angle times its distance from the bottom hinge.</p>
+$$ \Delta x_{\mathrm{top}} = \frac{\delta\,(h - y_b)}{s}, \qquad \Delta y_{\mathrm{latch}} = \frac{\delta\, w}{s} $$
+<span class="fx"><b>In words:</b> the top corner on the latch side moves toward the latch side of the frame by a little more than the hinge moved out, because it is a little further from the bottom hinge than the top hinge is. The latch side drops by the hinge movement times the door's width divided by the hinge spacing. For a 762 mm × 1981 mm door with hinges 1551 mm apart (the lab's door), a top hinge that has worked 1 mm loose moves the top latch corner 1.1 mm toward the frame and drops the latch 0.5 mm: a third of a 3 mm gap gone from one loose hinge.<span class="sym">$\Delta x_{\mathrm{top}}$ — sideways movement of the top latch-side corner (mm); $\Delta y_{\mathrm{latch}}$ — drop of the latch side (mm); $\delta$ — how far the top hinge has moved out (mm); $h$ — door height (mm); $y_b$ — height of the bottom hinge (mm); $s$ — distance between the hinges (mm); $w$ — door width (mm)</span></span>
+<h2>Wood moves with the weather</h2>
+<p>Wood takes up moisture from humid air and gives it back when the air is dry, settling at a moisture content set by the room's humidity. Within the normal range (about 6 to 14 %), the US Forest Products Laboratory's Wood Handbook gives a simple rule for how much a piece of wood changes in width:</p>
+$$ \Delta W = W_{\perp}\; C_T\; (M_F - M_I) $$
+<span class="fx"><b>In words:</b> the change in width is the width of wood measured across its grain, times a coefficient for the species, times the change in moisture content in percentage points. Along the grain wood hardly moves. In a panel door, the long upright stiles run along the grain, so only their widths (two stiles of about 100 mm) move across the door's width: with pine's coefficient of about 0.0025, a 4-point rise in moisture content adds 200 × 0.0025 × 4 = 2.0 mm. A door made of solid boards glued edge to edge across its whole 762 mm width would grow by 7.6 mm; flush doors with plywood or hardboard faces move much less.<span class="sym">$\Delta W$ — change in width (mm); $W_{\perp}$ — total width of wood across the grain (mm); $C_T$ — dimensional change coefficient, tangential (for pines and firs about 0.0021–0.0029 per % of moisture content); $M_F, M_I$ — moisture content at the end and at the start (%)</span></span>
+<p>Paint and varnish do not stop this: the Wood Handbook stresses that a coating only slows the exchange of moisture, it cannot change where the wood ends up. But a door whose edges are sealed follows the slow seasonal average instead of every wet week, and an unsealed planed edge (or an unpainted bottom edge) drinks moisture fast. In the US, the Handbook recommends interior woodwork be installed at about 8 % moisture content in most regions (6 % in the dry southwest, 11 % in damp warm coastal areas), so that it starts in the middle of the range it will live in.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Rubs at the top of the latch side, and the latch misses the strike plate:</b> a loose top hinge (the most common cause), or a hinge whose screws only grip the soft door lining.</li>
+<li><b>Rubs all along the latch side, and only in damp weather:</b> seasonal swelling, often with an unpainted edge.</li>
+<li><b>Rubs on the head of the frame near the latch side, and the gap is uneven along the top:</b> the frame is out of square, perhaps because the house has settled.</li>
+<li><b>Springs open when closed, or the hinge side binds:</b> hinges set too deep, paint built up on the hinge side, or screw heads standing proud of the hinge leaf.</li>
+<li><b>Catches on the floor or a new carpet:</b> the floor got thicker, or the door dropped.</li>
+</ul>
+<h2>Diagnose: where does it rub?</h2>
+<ol>
+<li><b>Look at the gaps</b> with the door closed: a tapering gap along the latch side or along the top shows which way the door has moved. Shine a torch from the other side, or close the door on a sheet of paper and feel where it grips.</li>
+<li><b>Mark the rub</b>: rub chalk on the frame, close the door, and the chalk transfers where they touch. Shiny worn paint shows it too.</li>
+<li><b>Check the hinges</b>: open the door halfway, lift its latch side by the handle and watch the top hinge. If it moves, or a screw turns without biting, that is your cause.</li>
+<li><b>Check the season</b>: does it stick only in wet weather, or after the heating went off? A moisture meter on the door's edge, compared with a reading in winter, settles it. If it is swelling, wait or plane only a little.</li>
+<li><b>Check the frame</b>: a spirit level on the head and the jambs, and a look for diagonal cracks in the wall above the door's corners. New, widening cracks are a reason to call a professional.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: screwdrivers, screws the same gauge as the hinge holes and about 65–75 mm (2½–3 in) long, matchsticks or glued wooden plugs for stripped holes, thin card for packing, a sharp chisel, a block plane or a power plane, sandpaper, primer and paint or varnish, chalk, wedges and a helper.</p>
+<ol>
+<li><b>Tighten every hinge screw</b>, top hinge first, door and frame side. If a screw just spins, its hole is stripped: glue in a few wooden matchsticks or a dowel, trim flush, and drive the screw again.</li>
+<li><b>Give the top hinge a longer screw.</b> Replace the frame-side screw nearest the doorstop with a 65–75 mm screw driven through the lining into the stud behind it. It pulls the top of the door back toward the hinge side. Check first that no cable runs there, and drill a pilot hole.</li>
+<li><b>Close the door and check the gaps</b> again. Most sticking doors are cured here.</li>
+<li><b>Fine-tune with packing:</b> a strip of card behind a hinge leaf pushes the door away from the hinge side at that hinge. Behind the bottom hinge it lifts the latch side (when the latch sits too low or the corner drags on the floor); behind the top hinge it drops the latch side. Deepening a hinge recess with a chisel does the opposite.</li>
+<li><b>Plane only what still rubs</b>, and in a damp season take off only what is needed. Mark the rub, take the door off if the rub is on the hinge side or the bottom, plane toward the corners (not off them, or the end grain splits), and leave the normal 3 mm gap.</li>
+<li><b>Seal the planed edge</b> the same day: primer and paint, or varnish to match. Seal the top and bottom edges while the door is off.</li>
+<li><b>Test</b>: open and close it slowly, check the latch catches cleanly in the strike plate, and look at the gaps again after a month of different weather.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Fire doors (flat entrance doors, doors to an integral garage, doors on escape routes): their gaps, seals and self-closers are part of their fire rating. Tell the landlord or building manager.</li>
+<li>uPVC and composite doors, and front doors with multipoint locks: they are adjusted at their hinges and keeps, often with special tools; a locksmith or the installer can do it.</li>
+<li>Doors that stick together with new or widening cracks in walls and ceilings, sloping floors or windows that stick: the building may be moving (<a href="../../01-safety-first/when-to-call-a-pro/index.html">When to call a professional</a>).</li>
+<li>Frames that have come loose from the wall, rotten frames or thresholds on outside doors.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Ireland:</b> internal doors are commonly 762 mm (2 ft 6 in) or 838 mm (2 ft 9 in) wide and 1981 mm (6 ft 6 in) high, hung on a pair or three hinges. Fire doors in blocks of flats are checked under the Fire Safety (England) Regulations 2022; London Fire Brigade advises that the gaps at the top and sides of a fire door should be less than 4 mm. Don't plane a fire door yourself.</li>
+<li><b>USA and Canada:</b> interior doors are commonly 30–36 in wide and 80 in high, often sold pre-hung in their frame with three hinges; frames are fixed to the framing with shims, so a long hinge screw into the stud is the standard fix. For fire doors NFPA 80 limits the clearance at the top and sides of wood fire doors to ⅛ in (3 mm).</li>
+<li><b>Climate:</b> the drier the winter and the damper the summer, the more doors move. The Wood Handbook's recommended moisture contents for interior wood range from 6 % in the US southwest to 11 % on damp coasts.</li>
+</ul>
+<p><b>About the model.</b> The lab's door is 762 mm × 1981 mm, hung with 3 mm gaps at the top and sides and 10 mm at the floor, on hinges at 250 mm and 1801 mm above its bottom edge (1551 mm apart). It is a rigid panel that turns about its hinges: the top hinge's looseness, packing (1 mm of card) or a deepened recess (1 mm) move each hinge sideways, and the door rotates and shifts accordingly. Swelling uses the Wood Handbook rule with 200 mm of wood across the grain (the two stiles of a panel door) and a coefficient of 0.0025, and only widens the door; height changes are ignored because the stiles run lengthwise. The frame's head can be lowered at the latch end to model a frame out of square; the jambs stay plumb. "Plane where it rubs" removes a straight strip from the latch edge and the top edge, enough to leave a 2 mm gap at their tightest point in the present conditions; it stays planed when you change the weather. The gaps are drawn magnified.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the top hinge 1.5 mm loose and the door 3 points wetter than when it was hung: the top of the latch side rubs (gap −0.2 mm) and the latch has dropped 0.7 mm. Tick "tighten the top hinge (longer screws)": the tightest gap goes back to 1.5 mm, a clearance all round.</li>
+<li>Untick it and pack 1 mm behind the bottom hinge instead: the latch side rises (the drop falls to 0.2 mm), but the top corner still rubs. Packing tunes the tilt; it does not replace a tight top hinge.</li>
+<li>With the hinge loose and the door swollen, press "Plane where it rubs", then set the moisture back to −2 % (a dry, heated winter): the latch-side gap opens to 4.5 mm at the top and 6.4 mm at the bottom. Planed in the wrong season, the door rattles in winter. Undo the planing, tighten the hinge instead, and the winter gap is an even 4.0 mm.</li>
+<li>Set the hinge tight and the weather normal, and lower the head 3.5 mm at the latch end: the door now rubs on the head (−0.5 mm). Pack 1 mm behind the top hinge: the latch side drops 0.5 mm and the door just touches (0 mm); plane the top edge to finish the job.</li>
+</ul></div>
+<div class="refs">References: US Forest Products Laboratory, "Wood Handbook: Wood as an Engineering Material" (FPL-GTR-190, 2010), chapter 13 (dimensional change coefficients and the equation for change in width; recommended moisture content values for interior woodwork) and chapter 16 (moisture-excluding effectiveness of finishes: coatings slow, but do not stop, moisture exchange); Fine Homebuilding, "First Aid for Doors" (long screws through the jamb into the framing, shimming hinges), and Family Handyman, "How to Fix Hinge Screws" (trade magazines); London Fire Brigade, "Fire doors" (gaps under 4 mm); UK government, Fire Safety (England) Regulations 2022 fire door guidance and fact sheet; NFPA 80, "Standard for Fire Doors and Other Opening Protectives" (⅛ in clearance for wood fire doors, as described by the Door and Hardware Institute's fire door commentary, a secondary source); HSE, "Asbestos: where can you find it?".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: a rigid door turning about its hinges inside a frame -----------------------------------
+const DW = 762, DH = 1981, GAP = 3, FLOOR = 10, YB = 250, YT = 1801, SH = YT - YB, CROSS = 200, CT = 0.0025;
+const plan = { latch: 0, top: 0 }; // how much has been planed off each edge (mm)
+const PACK = { none: "none", bot: "1 mm card behind the bottom hinge", top: "1 mm card behind the top hinge", deep: "top hinge recess deepened 1 mm" };
+function state(v, pl) {
+  pl = pl || plan;
+  const dt = (v.tight ? 0 : v.loose) + (v.pack === "top" ? 1 : 0) - (v.pack === "deep" ? 1 : 0), db = v.pack === "bot" ? 1 : 0;
+  const th = (dt - db) / SH, dw = CROSS * CT * v.mc; // rotation (radians, top toward the latch side) and swelling of the width
+  const dx = (y) => db + (y - YB) * th; // sideways shift of the hinge edge at height y
+  const latch = (y) => DW + GAP - (DW + dw - pl.latch + dx(y)); // gap at the latch side
+  const hinge = (y) => GAP + dx(y);
+  const head = (x) => DH + GAP - v.rack * (x + GAP) / (DW + 2 * GAP);
+  const top = (x) => head(x) - (DH - pl.top - x * th);
+  const bottom = (x) => FLOOR - x * th;
+  return { th, dw, dx, latch, hinge, top, bottom, drop: DW * th };
+}
+const N = 40;
+function edges(S) { // gap samples along the four edges, in order: top (hinge → latch), latch side (top → bottom), bottom (latch → hinge), hinge side (bottom → top)
+  const out = [];
+  for (let i = 0; i <= N; i++) { const x = DW * i / N; out.push({ e: "top", s: x, g: S.top(x) }); }
+  for (let i = 0; i <= N; i++) { const y = DH * (1 - i / N); out.push({ e: "latch", s: DW + DH * i / N, g: S.latch(y) }); }
+  for (let i = 0; i <= N; i++) { const x = DW * (1 - i / N); out.push({ e: "bottom", s: DW + DH + DW * i / N, g: S.bottom(x) }); }
+  for (let i = 0; i <= N; i++) { const y = DH * i / N; out.push({ e: "hinge", s: 2 * DW + DH + DH * i / N, g: S.hinge(y) }); }
+  return out;
+}
+const NAMES = { top: "the top", latch: "the latch side", bottom: "the floor", hinge: "the hinge side" };
+function summary(v, pl) {
+  const S = state(v, pl), E = edges(S), frame = E.filter((p) => p.e !== "bottom");
+  const tight = frame.reduce((a, b) => (b.g < a.g ? b : a));
+  const rubs = [...new Set(E.filter((p) => p.g <= 0).map((p) => NAMES[p.e]))];
+  const minOf = (e) => Math.min(...E.filter((p) => p.e === e).map((p) => p.g)), maxOf = (e) => Math.max(...E.filter((p) => p.e === e).map((p) => p.g));
+  return { S, E, tight, rubs, minOf, maxOf };
+}
+const ui = L.controls("#ctl", {
+  loose: { label: "top hinge worked loose by", min: 0, max: 3, step: 0.1, value: 1.5, fmt: (v) => v.toFixed(1) + " mm" },
+  mc: { label: "moisture content of the door since it was hung", min: -3, max: 6, step: 0.5, value: 3, fmt: (v) => (v > 0 ? "+" : "") + v + " %" },
+  rack: { label: "frame head lower at the latch end by", min: 0, max: 4, step: 0.1, value: 0, fmt: (v) => v.toFixed(1) + " mm" },
+  tight: { type: "check", label: "tighten the top hinge (longer screws into the stud)", value: false },
+  pack: { type: "select", label: "hinge packing", options: PACK, value: "none" },
+  btns: { type: "buttons", items: [{ label: "Plane where it rubs", primary: true, onClick: () => planeNow() }, { label: "Undo planing", onClick: () => { plan.latch = 0; plan.top = 0; draw(); } }] },
+}, () => draw());
+function planeNow() {
+  const R = summary(ui.v);
+  plan.latch += Math.max(0, 2 - R.minOf("latch")); plan.top += Math.max(0, 2 - R.minOf("top"));
+  draw();
+}
+const P = new L.Plot("#c", { height: 430, xlim: [-300, 1060], ylim: [-170, 2160], pad: { l: 6, r: 6, t: 6, b: 6 }, equal: true });
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, 2 * (DW + DH)], ylim: [-2, 8], pad: { l: 48, b: 40, r: 12, t: 14 } });
+const tone = (g) => (g <= 0 ? "s8" : g < 1 ? "s4" : "s3");
+function poly(Pl, pts, fill, alpha, stroke, width) { // filled polygon in data coordinates (page-local helper)
+  const c = Pl.ctx; c.save(); c.beginPath(); pts.forEach((q, i) => (i ? c.lineTo(Pl.X(q[0]), Pl.Y(q[1])) : c.moveTo(Pl.X(q[0]), Pl.Y(q[1])))); c.closePath();
+  c.globalAlpha = alpha; c.fillStyle = fill; c.fill(); if (stroke) { c.globalAlpha = 1; c.strokeStyle = stroke; c.lineWidth = width || 1; c.stroke(); } c.restore();
+}
+function draw() {
+  const v = ui.v, R = summary(v), S = R.S, M = 25; // gaps drawn 25 times larger than they are
+  P.clear();
+  // the frame (nominal opening, gaps magnified)
+  const hx = -GAP * M, lx = DW + GAP * M, fy = -FLOOR * M * 0.3;
+  P.rect(hx - 60, fy, hx, DH + GAP * M + 60, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2") });
+  P.rect(lx, fy, lx + 60, DH + GAP * M + 60, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2") });
+  const hd = (x) => DH + GAP * M - v.rack * M * (x + GAP) / (DW + 2 * GAP);
+  poly(P, [[hx - 60, hd(-GAP) + 60], [lx + 60, hd(DW + GAP) + 60], [lx + 60, hd(DW + GAP)], [hx - 60, hd(-GAP)]], L.col("neutral"), 1, L.col("ink2"), 1);
+  P.line([hx - 120, lx + 120], [fy, fy], { color: L.col("ink2"), width: 2 });
+  // the door: nominal rectangle displaced by the magnified movement
+  const pos = (x, y) => [x + M * (S.dx(y) + (x / DW) * (S.dw - plan.latch)), y - M * (x * S.th) - (y > DH - 1 ? M * plan.top : 0)];
+  const corners = [pos(0, 0), pos(DW, 0), pos(DW, DH), pos(0, DH)];
+  poly(P, corners, L.col("s2"), 0.18, L.col("ink"), 1.5);
+  [[60, 40, DW - 60, DH / 2 - 60], [60, DH / 2 + 60, DW - 60, DH - 60]].forEach(([x0, y0, x1, y1]) => { const q = [pos(x0, y0), pos(x1, y0), pos(x1, y1), pos(x0, y1)]; P.polyline(q.concat([q[0]]), { color: L.col("ink2"), width: 1 }); });
+  const [kx, ky] = pos(DW - 60, 1000); P.dot(kx, ky, { r: 4, color: L.col("ink") });
+  P.line([lx, lx + 30], [1000, 1000], { color: L.col("ink2"), width: 3 }); // strike plate at the door's original latch height
+  // gap colour bands along each edge
+  const band = (pts) => { for (let i = 0; i < pts.length - 1; i++) P.line([pts[i][0], pts[i + 1][0]], [pts[i][1], pts[i + 1][1]], { color: L.col(tone(pts[i][2])), width: 6 }); };
+  band(L.range(N + 1).map((i) => { const x = DW * i / N, [a, b] = pos(x, DH); return [a, b, S.top(x)]; }));
+  band(L.range(N + 1).map((i) => { const y = DH * i / N, [a, b] = pos(DW, y); return [a, b, S.latch(y)]; }));
+  band(L.range(N + 1).map((i) => { const y = DH * i / N, [a, b] = pos(0, y); return [a, b, S.hinge(y)]; }));
+  band(L.range(N + 1).map((i) => { const x = DW * i / N, [a, b] = pos(x, 0); return [a, b, S.bottom(x)]; }));
+  [YB, YT].forEach((y) => { const [x, yy] = pos(0, y); P.rect(x - 22, yy - 50, x - 4, yy + 50, { fill: L.col("ink"), alpha: 0.85 }); });
+  P.text("hinges", hx - 70, YT, { size: 10.5, align: "right", color: L.col("ink2") });
+  P.text("latch", DW + 175, 1000, { size: 10.5, color: L.col("ink2") });
+  P.text("gaps and movements drawn × 25", 385, -130, { size: 10.5, color: L.col("ink2") });
+  // ---- the gap all round, unrolled ----
+  const E = R.E, xs = E.map((p) => p.s), gs = E.map((p) => p.g), lo = Math.min(-1.5, Math.min(...gs) - 0.5), hi = Math.max(6, Math.max(...gs.filter((g, i) => E[i].e !== "bottom")) + 1);
+  P2.setLimits([0, 2 * (DW + DH)], [lo, hi]);
+  P2.clear().axes({ xlabel: "around the door: top → latch side → floor → hinge side (mm)", ylabel: "gap (mm)", grid: true });
+  P2.rect(0, lo, 2 * (DW + DH), 0, { fill: L.col("s8"), alpha: 0.12 });
+  P2.hline(GAP, { color: L.col("ink2"), dash: [5, 4] }); P2.hline(0, { color: L.col("s8"), width: 1.5 });
+  ["top", "latch", "hinge"].forEach((e) => { const p = E.filter((q) => q.e === e); P2.line(p.map((q) => q.s), p.map((q) => Math.min(q.g, hi)), { color: L.col("s1"), width: 2 }); });
+  P2.text("gap to the floor " + L.fmt(R.minOf("bottom"), 1) + "–" + L.fmt(R.maxOf("bottom"), 1) + " mm", 1.5 * DW + DH, GAP + 0.55 * (hi - GAP), { size: 10.5, color: L.col("ink2") });
+  [DW, DW + DH, 2 * DW + DH].forEach((s) => P2.vline(s, { color: L.col("ink2"), width: 1 }));
+  [["top", DW / 2], ["latch side", DW + DH / 2], ["floor", 1.5 * DW + DH], ["hinge side", 2 * DW + 1.5 * DH]].forEach(([t, s]) => P2.text(t, s, hi, { size: 10.5, baseline: "top", dy: 4, color: L.col("ink2") }));
+  P2.marker(R.tight.s, R.tight.g, { r: 7 });
+  L.readout("#ro", {
+    "tightest gap": L.fmt(R.tight.g, 1) + " mm at " + NAMES[R.tight.e],
+    "rubs at": R.rubs.length ? R.rubs.join(", ") : "nowhere",
+    "latch has dropped by": L.fmt(Math.max(0, S.drop), 1) + " mm",
+    "swelling of the width": (S.dw >= 0 ? "+" : "") + L.fmt(S.dw, 1) + " mm",
+    "planed off": plan.latch + plan.top > 0 ? L.fmt(plan.latch, 1) + " mm latch edge, " + L.fmt(plan.top, 1) + " mm top" : "nothing",
+    "latch-side gap, top to bottom": L.fmt(R.S.latch(DH), 1) + " → " + L.fmt(R.S.latch(0), 1) + " mm",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "gap over 1 mm", color: L.col("s3"), kind: "line" }, { label: "0–1 mm", color: L.col("s4"), kind: "line" }, { label: "rubbing", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "gap to the frame", color: L.col("s1"), kind: "line" }, { label: "as hung: 3 mm", color: L.col("ink2"), kind: "dash" }, { label: "tightest point", color: L.col("ink"), kind: "dot" }]);
+function init() { plan.latch = 0; plan.top = 0; }
+
+// ---- mechanism flow: the loose top hinge, the swelling, the fixes ----
+(() => {
+  const base = { loose: 0, mc: 0, rack: 0, tight: false, pack: "none" }, none = { latch: 0, top: 0 };
+  const sA = summary(Object.assign({}, base, { loose: 1.5 }), none), sB = summary(Object.assign({}, base, { loose: 1.5, mc: 3 }), none), sC = summary(Object.assign({}, base, { loose: 1.5, mc: 3, tight: true }), none);
+  const f1 = (x) => x.toFixed(1);
+  const scene = (g, o) => { // door elevation with gaps × 25
+    const W = g.W, H = g.H, k = Math.min(H * 0.8 / 2100, W * 0.5 / 1100), ox = W * 0.32, oy = H * 0.9, P0 = (x, y) => [ox + x * k, oy - y * k], M = 25, S = o.S;
+    const pos = (x, y) => P0(x + M * (S.dx(y) + (x / DW) * S.dw), y - M * x * S.th);
+    g.line([P0(-GAP * M, -30), P0(-GAP * M, DH + GAP * M), P0(DW + GAP * M, DH + GAP * M), P0(DW + GAP * M, -30)], { color: "ink2", lw: 4 });
+    const c = [pos(0, 0), pos(DW, 0), pos(DW, DH), pos(0, DH)];
+    g.line(c, { color: "ink", lw: 1.5, fill: g.a("s2", 0.2), close: true });
+    [YB, YT].forEach((y) => { const [x, yy] = pos(0, y); g.box(x - 4, yy - 12, 8, 24, { fill: g.c(o.hl === y ? "s8" : "ink2"), r: 1 }); });
+    const Ls = L.range(21).map((i) => { const y = DH * i / 20, g2 = S.latch(y); return [pos(DW, y), g2]; });
+    for (let i = 0; i < 20; i++) g.line([Ls[i][0], Ls[i + 1][0]], { color: Ls[i][1] <= 0 ? "s8" : Ls[i][1] < 1 ? "s4" : "s3", lw: 5 });
+    return { W, H, pos, P0 };
+  };
+  const steps = [
+    { how: 0, title: "Hung square", dur: 3, text: "When it was hung, the door had an even 3 mm gap at the top and sides (drawn here 25 times larger).",
+      draw(g, p) { const s = scene(g, { S: summary(base, none).S }); g.chip(s.W * 0.78, s.H * 0.2, "3 mm all round", { tone: "s3" }); } },
+    { how: 1, title: "The top hinge works loose", dur: 4.5, text: `The door's weight pulls the top hinge out 1.5 mm. The door turns about the bottom hinge: the top latch corner moves ${f1(1.5 * (DH - YB) / SH)} mm toward the frame and the latch drops ${f1(sA.S.drop)} mm.`,
+      draw(g, p) { const u = g.seg(p, 0, 0.7), S = summary(Object.assign({}, base, { loose: 1.5 * u }), none).S, s = scene(g, { S, hl: YT }); const [x, y] = s.pos(0, YT); g.arrow(x - 40, y, x - 40 + 30 * u, y, { color: "s8", lw: 2.5 }); g.chip(s.W * 0.78, s.H * 0.2, "latch gap at the top " + f1(S.latch(DH)) + " mm", { tone: S.latch(DH) < 1 ? "s4" : "s3" }); } },
+    { how: 2, title: "Damp weather swells it", dur: 4, text: `Three points more moisture in the wood: 200 mm of stiles × 0.0025 × 3 = ${f1(sB.S.dw)} mm wider. Now the top of the latch side rubs (${f1(sB.minOf("latch"))} mm).`,
+      draw(g, p) { const u = g.seg(p, 0, 0.7), S = summary(Object.assign({}, base, { loose: 1.5, mc: 3 * u }), none).S, s = scene(g, { S }); g.chip(s.W * 0.78, s.H * 0.2, S.latch(DH) <= 0 ? "rubs!" : "gap " + f1(S.latch(DH)) + " mm", { tone: S.latch(DH) <= 0 ? "s8" : "s4" }); } },
+    { how: 3, title: "Long screws pull it back", dur: 4, text: `A 75 mm screw through the top hinge into the stud behind the frame takes out the looseness: the door swings back and the tightest gap is ${f1(sC.tight.g)} mm, even while it is swollen.`,
+      draw(g, p) { const u = g.seg(p, 0.1, 0.8), S = summary(Object.assign({}, base, { loose: 1.5 * (1 - u), mc: 3 }), none).S, s = scene(g, { S, hl: YT }); const [x, y] = s.pos(0, YT); g.line([[x - 6, y], [x - 6 - 70 * g.seg(p, 0, 0.4), y]], { color: "s1", lw: 3 }); g.chip(s.W * 0.78, s.H * 0.2, "gap " + f1(S.latch(DH)) + " mm", { tone: "s3", alpha: g.seg(p, 0.5, 0.9) }); } },
+    { how: 4, title: "Pack, deepen, then plane", dur: 4, text: "Card behind a hinge leaf, or a deeper recess, tilts the door a little either way. Plane only what still rubs, and not in the wettest week of the year: the gap opens again when the wood dries.",
+      draw(g, p) { const pk = p < 0.5 ? "bot" : "top", S = summary(Object.assign({}, base, { loose: 0, mc: 3, tight: true, pack: pk }), none).S, s = scene(g, { S, hl: pk === "bot" ? YB : YT }); g.chip(s.W * 0.78, s.H * 0.2, pk === "bot" ? "card behind bottom hinge: latch side rises" : "card behind top hinge: latch side drops", { tone: "s1" }); } },
+    { how: 5, title: "Seal the edge", dur: 3, text: "Prime and paint (or varnish) any planed edge the same day, and the top and bottom edges while the door is off. The coating slows moisture exchange, so the door follows the seasons slowly instead of every wet week.",
+      draw(g, p) { const s = scene(g, { S: sC.S }), a = s.pos(DW, 0), b = s.pos(DW, DH); g.line([[a[0] + 5, a[1]], [b[0] + 5, b[1]]], { color: "s7", lw: 4 * g.seg(p, 0, 0.6) + 0.1 }); g.chip(s.W * 0.78, s.H * 0.2, "sealed edge", { tone: "s7", alpha: g.seg(p, 0.4, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch the door drop, swell and come back", steps, height: (w) => Math.max(320, Math.min(400, w * 0.62)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -184,7 +184,7 @@
   G("wall plug|Rawlplug|masonry plug|rawl plug", "A plug, today usually nylon, that is pushed into a hole drilled in masonry and spread by a screw so that it grips the hole's walls.", "wall-anchors");
   G("cavity fixing|cavity anchor|hollow-wall anchor|molly bolt", "A fixing for hollow walls such as plasterboard that opens up or folds behind the board to clamp it and spread the load.", "wall-anchors");
   G("spring toggle|toggle bolt", "A cavity fixing with spring-loaded wings that fold to pass through a hole and flip open behind the board.", "wall-anchors");
-  G("plasterboard|drywall|gypsum board|gypsum plasterboard", "Sheets of gypsum plaster faced with paper (12.5 mm thick in the UK, ½ in in North America), fixed to studs or battens to form walls and ceilings.", "wall-anchors");
+  G("plasterboard|drywall|gypsum board|gypsum plasterboard", "Sheets of gypsum plaster faced with paper (12.5 mm thick in the UK, ½ in in North America), fixed to studs or battens to form walls and ceilings.", "drywall-patching");
   G("stud wall|timber stud|wall stud", "A wall made of a frame of vertical timber or metal studs, usually at 400 or 600 mm (16 or 24 in) centres, covered with plasterboard; heavy items are screwed into the studs.", "wall-anchors");
   G("recommended load", "A fixing maker's published load for one fixing in a given wall, with the safety factors already included; not the same as the failure load.", "wall-anchors");
   G("safety factor|factor of safety", "How many times a part's failure load exceeds the load it is allowed to carry; it covers variable materials, workmanship and unexpected loads.", "wall-anchors");
@@ -194,6 +194,62 @@
   G("aerated concrete|aircrete|AAC", "Lightweight concrete block full of tiny air bubbles; good insulation, but soft, so ordinary plugs hold less in it.", "wall-anchors");
   G("lath and plaster", "The wall and ceiling finish of older homes before plasterboard: lime plaster pressed onto thin strips of wood nailed to the studs.", "wall-anchors");
   G("anti-tip kit|tip restraint|anti-tip strap", "A strap or bracket that ties tall furniture or a TV to the wall so that it cannot topple onto a child.", "wall-anchors");
+
+  G("joint compound|jointing compound|drywall mud", "The paste used to fill and finish plasterboard joints and patches: ready-mixed (drying-type) compound hardens as it dries and shrinks a little; setting-type compound is mixed from powder and hardens by a chemical reaction.", "drywall-patching");
+  G("setting-type compound|setting compound|hot mud", "Joint compound sold as a powder that hardens by a chemical reaction in a stated time (for example 90 minutes) rather than by drying, so it shrinks less and suits deep fills.", "drywall-patching");
+  G("joint tape|paper tape|drywall tape", "A strip of paper, about 50 mm (2 in) wide, bedded in joint compound over the joints between plasterboards so that they do not crack.", "drywall-patching");
+  G("mesh tape|fibreglass mesh tape|fiberglass mesh tape", "Self-adhesive fibreglass mesh used instead of paper tape over joints and small repairs; compound is pressed through it.", "drywall-patching");
+  G("mesh patch|self-adhesive patch", "A square of fibreglass mesh, often with a thin metal plate in the middle, that sticks over a medium-sized hole in plasterboard so that it can be filled.", "drywall-patching");
+  G("California patch|butterfly patch", "A plasterboard patch cut bigger than the hole, with the gypsum snapped off around its edges so that only the face paper overlaps the wall and serves as the tape.", "drywall-patching");
+  G("raking light|critical lighting", "Light that strikes a wall or ceiling at a low angle (from a window beside it or a wall lamp), which makes every small hump, ridge and dip of the surface show as light and shadow.", "drywall-patching");
+  G("feathering|feathered edge", "Spreading each coat of filler or compound thinner and thinner toward its edges, so that the repair blends into the wall without a step.", "drywall-patching");
+  G("skim coat|skim finish", "A thin coat of plaster or joint compound over a whole wall or ceiling, to make it uniformly smooth; in the UK most plasterboard walls are skimmed with about 2 mm of finishing plaster.", "drywall-patching");
+  G("spackle|spackling paste", "North American name for a ready-mixed filler for small holes and dents in walls.", "drywall-patching");
+  G("nail pop|screw pop", "A small bump or crack over a fixing in plasterboard, where the board has moved on the nail or screw (often as new timber framing dries and shrinks).", "drywall-patching");
+  G("noggin|nogging", "A short piece of timber fixed between studs or joists, to stiffen them or to give a fixing for the edge of a board or a heavy item.", "drywall-patching");
+
+  G("Young's modulus|modulus of elasticity|elastic modulus", "How hard a material is to stretch or squeeze: stress divided by strain, in pascals (GPa for most solids). MDF is about 3 GPa, pine about 8, glass about 70, steel about 200.", "shelves-sag");
+  G("second moment of area", "A number for how a beam's cross-section resists bending: for a rectangular board, depth times thickness cubed divided by 12, which is why a thicker shelf is so much stiffer.", "shelves-sag");
+  G("material creep|timber creep|creep deformation", "The slow, continuing deformation of a material under a load that stays on: an MDF or chipboard shelf keeps sagging for months after it is loaded.", "shelves-sag");
+  G("deformation factor|kdef", "Eurocode 5's allowance for creep: the long-term sag of a timber or board member is its first sag times one plus this factor (0.6 for solid timber, 2.25 for MDF in a dry heated room).", "shelves-sag");
+  G("simply supported", "A beam that rests on supports at its ends without being clamped, free to rotate there, like a shelf lying loose on two brackets.", "shelves-sag");
+  G("MDF|medium-density fibreboard|medium-density fiberboard", "A board made of fine wood fibres pressed with resin: smooth and easy to paint, but less stiff than solid wood and prone to creep and to swelling when wet.", "shelves-sag");
+  G("chipboard|particleboard", "A board made of wood chips and resin, often melamine-faced in flat-pack furniture; like MDF it is fairly flexible and creeps under a steady load.", "shelves-sag");
+  G("toughened glass|tempered glass|safety glass", "Glass heat-treated so that it is several times stronger than ordinary glass and breaks into small blunt pieces instead of sharp shards.", "shelves-sag");
+  G("Eurocode 5|EN 1995", "The European standard for the design of timber structures, which gives, among other things, the creep factors for timber and wood-based boards.", "shelves-sag");
+  G("lipping", "A strip of solid wood glued along the edge of a board, to hide the edge and, on edge under a shelf's front, to stiffen it.", "shelves-sag");
+
+  G("hinge recess|hinge mortise", "The shallow pocket cut into a door's edge or its frame so that a hinge leaf sits flush; deepening it pulls the door toward the hinge side at that hinge.", "sticking-doors");
+  G("strike plate|striker plate", "The metal plate on the door frame with a hole that the latch springs into; if the door drops, the latch misses it.", "sticking-doors");
+  G("door lining|door jamb", "The timber frame fixed inside a doorway that the door hangs in: two upright jambs and a head across the top.", "sticking-doors");
+  G("hinge packing", "A thin strip of card or plastic slipped behind a hinge leaf to move the door slightly away from the hinge side at that hinge, tilting it in its frame.", "sticking-doors");
+  G("fire door|FD30", "A door built and tested to hold back fire and smoke for a stated time (FD30: 30 minutes), with tight gaps, seals and a self-closer; it must not be planed or altered by its users.", "sticking-doors");
+  G("intumescent strip|intumescent seal", "A strip in the edge of a fire door or its frame that swells up in heat and seals the gap.", "sticking-doors");
+  G("equilibrium moisture content|EMC", "The moisture content that wood settles at in air of a given humidity and temperature; indoor wood moves between about 6 and 14 % with the seasons.", "sticking-doors");
+  G("dimensional change coefficient", "The fraction by which wood changes size for each percentage point of change in its moisture content, different along the growth rings (tangential) and across them (radial).", "sticking-doors");
+  G("multipoint lock", "A door lock that throws bolts or hooks at several points along the edge of the door at once, common on uPVC and composite front doors.", "sticking-doors");
+
+  G("floor joist|joist", "One of the parallel timber (or steel) beams, usually about 400 mm (16 in) apart, that carry a floor and the ceiling below it.", "squeaky-floors");
+  G("subfloor", "The structural layer of boards or sheets (plywood, OSB, chipboard) fixed to the joists, under the finished floor.", "squeaky-floors");
+  G("stick–slip|stick-slip", "Jerky sliding in which two surfaces grip, then slip suddenly when the push exceeds the grip, then grip again: the cause of squeaks, creaks and squeals.", "squeaky-floors");
+  G("static friction", "The largest sideways force a resting contact can hold before it starts to slide; it is usually a little larger than the friction while sliding.", "squeaky-floors");
+  G("kinetic friction|sliding friction", "The friction force while two surfaces are already sliding over each other; usually a little less than static friction.", "squeaky-floors");
+  G("tongue and groove|T&G", "Boards with a tongue along one edge and a groove along the other, so that they interlock; they can creak where they rub.", "squeaky-floors");
+  G("shim|packer", "A thin wedge or strip of wood or plastic pushed into a gap to fill it and stop movement.", "squeaky-floors");
+  G("OSB|oriented strand board", "A board made of large wood strands pressed with resin in crossing layers, used for subfloors, roof decks and wall sheathing.", "squeaky-floors");
+  G("underfloor heating|UFH", "Heating by warm-water pipes or electric mats under the floor surface; the pipes are easy to pierce with a nail or screw.", "squeaky-floors");
+
+  G("gutter|eaves gutter", "The open channel fixed along the eaves that catches the rain running off a roof and carries it to an outlet and downpipe.", "gutters");
+  G("downpipe|downspout|rainwater pipe", "The vertical pipe that takes rainwater from a gutter outlet down to a drain, gully, soakaway or water butt.", "gutters");
+  G("stop end", "The closed cap at the end of a gutter run; with a level gutter the water stands deepest here, so this is where it overflows first.", "gutters");
+  G("half-round gutter", "The common semicircular eaves gutter, sized by its width across the top (for example 100 mm or 112 mm); its capacity tables are the baseline in UK guidance.", "gutters");
+  G("Approved Document H", "The official guidance for Part H (drainage and waste disposal) of the Building Regulations in England; section H3 covers gutters and rainwater pipes, with a rainfall map and a table of gutter sizes. Wales publishes its own version.", "gutters");
+  G("BS EN 12056-3", "The European standard for roof drainage inside and outside buildings: it gives how to size gutters, outlets and rainwater pipes from the rainfall and the roof area.", "gutters");
+  G("effective roof area", "The roof area used to size a gutter: the plan area, increased for a pitched roof because wind-driven rain also hits the sloping face (Approved Document H uses ×1.29 at 30°, ×1.50 at 45°).", "gutters");
+  G("rainfall intensity|design rainfall intensity", "How hard it rains in the storm a gutter is designed for, in mm per hour or litres per second per square metre (75 mm/h is about 0.021 l/s per m²).", "gutters");
+  G("leaf guard|gutter guard", "A mesh, brush or cage fitted over a gutter or its outlet to keep leaves out; it reduces blockages but also needs cleaning.", "gutters");
+  G("fascia|fascia board", "The board fixed along the ends of the rafters at the eaves; the gutter brackets are usually screwed to it.", "gutters");
+  G("K-style", "The common US gutter profile, flat-backed with a decorative front that looks like crown moulding, usually 5 or 6 inches wide.", "gutters");
 
   window.GLOSSARY = out;
 })();

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squeaky floors</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="squeaky-floors">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Pipes and cables run under floorboards</b>, often through notches cut in the tops of the joists, right under the boards you want to screw down. Before you drive a screw, look from below if you can, lift a nearby board, or use a pipe and cable detector, and keep screws on the centre line of the joist. Boards that have been lifted before, held by screws instead of nails, usually have services under them.</li>
+<li><b>Underfloor heating pipes</b> lie just under the boards or in the screed, and are easy to pierce: find the layout drawing, or don't screw at all. A pierced heating pipe floods the floor and drains a sealed heating system.</li>
+<li><b>If you might hit a cable, switch the circuits off first</b> (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>), and if you do hit one, leave the circuit off and call an electrician.</li>
+<li><b>Old floor finishes:</b> vinyl floor tiles and their black bitumen adhesive in older buildings can contain asbestos; don't sand or break them up (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>). Old varnish and paint may contain lead.</li>
+<li><b>When to call a professional:</b> floors that bounce, sag or slope, soft or rotten boards and joists, joists that have been notched or drilled a lot, squeaks with cracks in the ceiling below, and any floor with underfloor heating whose layout you don't know.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Run a wet finger round the rim of a glass and it sings; push a door over a dry floor and it judders. Both are stick–slip: two surfaces grip until the push builds up past what the grip can hold, then slide suddenly, slow down, grip again, and repeat. A squeaky floor does the same thing at a nail. The boards (or the subfloor sheets) are nailed down to joists, but as the house dries out the joists shrink and twist a little and the nails lose some of their grip, so a board ends up sitting a millimetre or two above its joist, held by nails that are no longer tight. Step on it, and the board is pushed down along the nail's shank in a series of tiny jerks: stick, slip, stick, slip, each slip a squeak. Step off, and it springs back up the nail and squeaks again. Take away the gap, so that the board sits hard on the joist, and nothing can slide.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Floorboards or subfloor sheets are nailed down to joists, usually about 400 mm (16 in) apart.</li>
+    <li>As the joists dry, they shrink and twist slightly and nails lose their grip: a gap of a millimetre or two opens between board and joist.</li>
+    <li>A footstep pushes the board down along the nail; friction holds it until the push exceeds the grip, then it slips, grips again and slips again: each slip is a squeak.</li>
+    <li>When the foot lifts, the board springs back up along the nail, with more slips.</li>
+    <li>Closing the gap, with a glued shim from below or screws that pull the board down from above, leaves nothing that can slide.</li>
+  </ol>
+</div>
+<h2>Why houses start to squeak</h2>
+<p>Framing timber is often installed fairly wet: the US Forest Products Laboratory's Wood Handbook notes that "dry" softwood lumber may have up to 19 % moisture, while wood inside a heated home settles at about 8 % on average in most of the United States. Wood shrinks across its grain as it dries: with the Handbook's coefficients for Douglas-fir, a 220 mm deep joist drying from 18 % to 8 % loses 3.6 to 5.9 mm of depth. Joists do not all shrink and twist the same amount, and the wood around each nail shrinks away from it too, so gaps open at some joists and nails get looser. The Handbook also notes that subfloors glued to the joists with construction adhesive, as well as nailed, give floors that are less bouncy, with fewer squeaks and nail pops.</p>
+<h2>Stick and slip</h2>
+<p>Friction has two values: the static friction that a resting contact can hold, and the somewhat smaller kinetic friction while it slides. That difference is what makes the squeak.</p>
+$$ P - k\,z > F_s \quad\Rightarrow\quad \text{slip} $$
+<span class="fx"><b>In words:</b> the foot pushes the board down at the nail with a force $P$; the board's own springiness pulls it back up with a force that grows with how far it has already moved, $k z$. While the difference is less than the nail's static grip $F_s$, the board stays put. As the step loads up, the push grows until it beats the grip, and the board starts to slide.<span class="sym">$P$ — push of the footstep on the board at the nail (N); $k$ — stiffness of the board, how hard it springs back (N/m); $z$ — how far the board has moved down the nail (m); $F_s$ — static friction grip of the nail and the wood around it (N)</span></span>
+$$ \Delta z \approx \frac{2\,(F_s - F_k)}{k} $$
+<span class="fx"><b>In words:</b> once moving, the board only feels the smaller kinetic friction $F_k$, so it overshoots: it slides until it has gone about twice the distance at which the forces would balance, stops, and grips again. Each slip releases the difference between the two frictions in a sudden jerk, and that jerk is the squeak. The bigger the difference, the bigger and louder the slips. Very loose nails (little grip) slide quietly; tight nails don't slide at all; it is the half-loose ones that squeak. Powder in the joint lowers the difference and quietens the slips; closing the gap stops them.<span class="sym">$\Delta z$ — length of one slip (m); $F_k$ — kinetic (sliding) friction (N)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A squeak at one spot</b> every time you step there: a board or subfloor sheet loose on a nail over a joist that has dropped away from it.</li>
+<li><b>A creak along a seam</b>: two boards rubbing each other along their tongue and groove, or a sheet edge rubbing its neighbour.</li>
+<li><b>Squeaks that come and go with the seasons</b>: the timber swells in humid months and shrinks when the heating is on.</li>
+<li><b>Popping or clicking under a carpet</b>: nails working up through the subfloor, or a loose sheet edge between joists without support.</li>
+<li><b>Bounce, sag or slope</b> as well as squeaks: an undersized, notched or damaged joist. That is structural.</li>
+</ul>
+<h2>Diagnose: where, and what is under it?</h2>
+<ol>
+<li><b>Find the spot</b>: have someone walk slowly while you listen, or rock your weight on each board. Mark the squeaks.</li>
+<li><b>Find the joists</b>: the lines of nail heads across the boards mark them, or a stud finder, or measure from a wall at 400 mm (16 in) spacing.</li>
+<li><b>Look from below</b> if there is a cellar, basement or open ceiling: with someone stepping on the spot, look for the subfloor moving on a nail, a visible gap above a joist, or boards rubbing.</li>
+<li><b>Find the services</b>: pipes, cables and heating runs under the spot. Look for notches in the tops of joists, screwed-down boards, and radiators, sinks or sockets nearby.</li>
+<li><b>Check for bigger problems</b>: bounce, sag, soft spots, damp or rot are not squeak repairs.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: wooden shims (wedges) and wood glue or construction adhesive, a block of timber and screws for fixing from below, countersunk wood screws about 2½ times the board thickness (for example 50 mm for 18–22 mm boards), a drill with pilot and countersink bits, wood filler, a stud or cable and pipe detector, and for carpeted floors a squeak-repair kit with depth-limited screws that snap off below the carpet.</p>
+<p><b>From below</b> (best, where you can reach the underside):</p>
+<ol>
+<li><b>Have a helper step on the squeak</b> while you watch: find the gap between the subfloor and the joist.</li>
+<li><b>Glue a thin shim</b> into the gap, tapping it in only until it is snug: driving it hard lifts the board and makes a hump. Let the glue set.</li>
+<li><b>For a longer gap</b>, glue and screw a block of timber to the side of the joist, pressed up hard against the underside of the subfloor; screws from below into the subfloor must be shorter than the subfloor is thick.</li>
+</ol>
+<p><b>From above</b>:</p>
+<ol>
+<li><b>Check for pipes and cables</b> at the spot, and switch off circuits that could be there.</li>
+<li><b>Drill a pilot hole and countersink</b> through the board, on the joist's centre line, close to the old nail.</li>
+<li><b>Drive the screw</b> so that it pulls the board down onto the joist, head just below the surface. Add a second screw if it still moves. Fill the holes.</li>
+<li><b>Seams that creak</b> between boards can be quietened, for a while, with talc or powdered graphite brushed into the joint.</li>
+</ol>
+<p>Test it: walk over the spot again, and once more after the next change of season.</p>
+<h2>When to call a professional</h2>
+<ul>
+<li>Bouncy, sagging or sloping floors, cracks in the ceiling below, or joists that are cracked, heavily notched or drilled: a builder or structural engineer.</li>
+<li>Soft, damp or rotten boards and joists, or signs of woodworm: find the cause first (<a href="../../08-damp-mould/dew-point-condensation/index.html">damp</a>, leaks).</li>
+<li>Floors with underfloor heating, and screed or concrete floors that creak (the noise is in the covering or its adhesive).</li>
+<li>Floors in flats with acoustic layers, and listed or historic floors.</li>
+<li>Any doubt about cables and pipes under the boards.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Ireland:</b> softwood tongue-and-groove boards or chipboard flooring panels nailed or screwed to joists at 400 mm centres; older houses have square-edged boards with cut nails. BS 7671 requires cables passing through joists to be at least 50 mm below the top or above the bottom of the joist, or mechanically protected (as explained in NICEIC guidance), but cables in older homes, and pipes, may lie in notches just under the boards.</li>
+<li><b>USA and Canada:</b> plywood or OSB subfloor, often glued and nailed or screwed to joists at 16 in centres, under the finished floor. The National Electrical Code requires holes for cables in wood framing to be at least 1¼ in (32 mm) from the nearest edge, or protected by a steel plate (as explained by IAEI); squeak kits for carpeted floors are widely sold.</li>
+<li>Everywhere: wet heating pipes and plumbing run under floors; check before you screw.</li>
+</ul>
+<p><b>About the model.</b> One spot of the board is followed, at a nail over a joist. A footstep of 800 N (an 80 kg person) loads the board for 1.2 s; the share of it that reaches this nail is assumed to fall from 45 % when you stand on the nail to nothing about 450 mm away. The board springs back with a stiffness of 150 kN/m (so the full push moves an unheld board 2.4 mm). The nail's static grip runs from 505 N (tight) to 5 N (very loose); kinetic friction is 70 % of it (95 % with powder), and each slip overshoots as a lightly damped spring would (damping ratio 0.05). The board cannot move below the joist; a screw clamps it and a shim closes the gap. A slip whose force drop is over 8 N is counted as a squeak and over 25 N as a loud one: assumed round numbers for illustration, as are the grip, stiffness and share; real floors vary widely. The physics of stick and slip is the real point.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with a 1 mm gap, a half-loose nail and your foot on the nail, and press ▶ Step on it: the force on the nail climbs, snaps down, climbs again: two slips on the way down, each releasing 72 N, then a small nudge onto the joist, and one more slip on the way back up: three squeaks. Make the gap 3 mm: seven.</li>
+<li>Move your foot 300 mm away from the nail: the push reaching it peaks at 120 N, under the 130 N grip, and the floor is silent. Squeaks are local.</li>
+<li>Back at the nail, make the nail tight: the grip (505 N) beats the push (360 N) and nothing moves. Make it very loose (90 %): the board slides down in dozens of tiny 5.6 N slips, too small to hear.</li>
+<li>Choose "powder where it rubs": the slips shrink to 12 N each; there are more of them, but only a faint creak. Choose "glue a shim into the gap" or "screw the board down": zero slips, silence.</li>
+</ul></div>
+<div class="refs">References: US Forest Products Laboratory, "Wood Handbook: Wood as an Engineering Material" (FPL-GTR-190, 2010), chapter 13 (moisture content of dry lumber and recommended moisture content of interior wood; dimensional change coefficients) and chapter 10 (glued floor systems: less bounce, fewer squeaks and nail pops); B. N. J. Persson, "Sliding Friction: Physical Principles and Applications" (Springer), on stick–slip motion; IET, BS 7671 Requirements for Electrical Installations, cables through joists (as explained in NICEIC guidance on Voltimum); NFPA 70, National Electrical Code, protection of cables in bored holes (as explained in IAEI Magazine, "NEC 300.4 Protection Against Physical Damage"); HSE, "Asbestos: where can you find it?".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: one spot of a board at a nail over a joist; a footstep loads it; stick–slip friction on the nail ----
+const WFOOT = 800, KB = 1.5e5, ZETA = 0.05, ETA = 1 + Math.exp(-Math.PI * ZETA / Math.sqrt(1 - ZETA * ZETA)), TDUR = 1.2, NS = 600, HEARD = 8, LOUD = 25;
+const share = (d) => 0.45 * Math.max(0, 1 - d / 450);
+const FIX = { none: "no fix yet", screw: "screw the board down into the joist", shim: "glue a shim into the gap from below", talc: "powder (talc) where it rubs" };
+function params(v) {
+  const Fs0 = 5 + 500 * (1 - v.loose / 100) ** 2;
+  let g = v.gap, Fs = Fs0, ratio = 0.7;
+  if (v.fix === "screw") { g = 0; Fs = 5000; } if (v.fix === "shim") g = 0; if (v.fix === "talc") ratio = 0.95;
+  return { g: g / 1000, Fs, Fk: ratio * Fs, Pmax: WFOOT * share(v.d) };
+}
+function simulate(v) {
+  const p = params(v), ts = [], Ps = [], zs = [], Fs = [], ev = [];
+  let z = 0;
+  for (let i = 0; i <= NS; i++) {
+    const t = TDUR * i / NS, P = p.Pmax * Math.sin(Math.PI * t / TDUR) ** 2;
+    for (let guard = 0; guard < 200; guard++) {
+      const F = P - KB * z;
+      // the drive is slow next to the board's own vibration, so each slip starts exactly when the force reaches the grip
+      if (F > p.Fs && z < p.g - 1e-12) { let zn = z + ETA * (p.Fs - p.Fk) / KB; const hit = zn >= p.g; if (hit) zn = p.g; ev.push({ t, i, dir: 1, drop: KB * (zn - z), dz: zn - z, hit }); z = zn; }
+      else if (F < -p.Fs && z > 1e-12) { const zn = Math.max(0, z - ETA * (p.Fs - p.Fk) / KB); ev.push({ t, i, dir: -1, drop: KB * (z - zn), dz: z - zn, hit: false }); z = zn; }
+      else break;
+    }
+    ts.push(t); Ps.push(P); zs.push(z); Fs.push(P - KB * z);
+  }
+  const heard = ev.filter((e) => e.drop >= HEARD), maxDrop = ev.reduce((m, e) => Math.max(m, e.drop), 0);
+  return { p, ts, Ps, zs, Fs, ev, heard, maxDrop, zmax: Math.max(...zs), down: heard.filter((e) => e.dir > 0).length, up: heard.filter((e) => e.dir < 0).length };
+}
+const ui = L.controls("#ctl", {
+  gap: { label: "gap between board and joist", min: 0, max: 3, step: 0.1, value: 1, fmt: (v) => v.toFixed(1) + " mm" },
+  loose: { label: "how loose the nail is (0 = tight)", min: 0, max: 100, step: 5, value: 50, fmt: (v) => v + " %" },
+  d: { label: "where you step: distance from the nail", min: 0, max: 400, step: 10, value: 0, fmt: (v) => v + " mm" },
+  fix: { type: "select", label: "fix", options: FIX, value: "none" },
+  btns: { type: "buttons", items: [{ label: "▶ Step on it", primary: true, id: "play" }] },
+}, () => { run = simulate(ui.v); k = NS; draw(); });
+let run = null, k = NS, flash = 0;
+const P = new L.Plot("#c", { height: 210, xlim: [-460, 460], ylim: [-70, 75], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const P2 = new L.Plot("#c2", { height: 190, xlim: [0, TDUR], ylim: [-200, 200], pad: { l: 56, b: 36, r: 12, t: 10 } });
+const P3 = new L.Plot("#c3", { height: 170, xlim: [0, TDUR], ylim: [0, 3], pad: { l: 56, b: 36, r: 12, t: 10 } });
+function draw() {
+  const v = ui.v, R = run, p = R.p, z = R.zs[k], P0 = R.Ps[k], MAG = 12; // vertical movements drawn 12 times larger
+  P.clear();
+  // joists at the nail and 400 mm either side; the board rests on the outer ones
+  [-400, 0, 400].forEach((x) => P.rect(x - 24, -68, x + 24, -20, { fill: L.col("s4"), alpha: 0.45, stroke: L.col("ink2") }));
+  const gpx = (v.fix === "screw" ? 0 : v.gap) * MAG, board = (x, zz) => { const u = Math.min(1, Math.abs(x) / 400); return -20 + gpx * (1 - u) - zz * 1000 * MAG * (1 - u) * (1 - u) * (1 + 2 * u); };
+  const xs = L.linspace(-460, 460, 93), top = xs.map((x) => board(x, z) + 20), bot = xs.map((x) => board(x, z));
+  P.band(xs, bot, top, { alpha: 0.5, color: L.col("s2") }); P.line(xs, top, { color: L.col("ink2"), width: 1 }); P.line(xs, bot, { color: L.col("ink2"), width: 1 });
+  if (v.fix === "shim") P.rect(-30, -20, 30, -20 + v.gap * MAG, { fill: L.col("s3"), alpha: 0.9 });
+  const nh = board(0, z) + 20, tip = -55; // the nail: its head is in the board, its shank in the joist
+  P.line([0, 0], [nh, tip], { color: L.col(v.fix === "screw" ? "s1" : "ink"), width: 3 }); P.line([-9, 9], [nh, nh], { color: L.col(v.fix === "screw" ? "s1" : "ink"), width: 4 });
+  const fx = Math.min(v.d, 430); P.arrow(fx, 70, fx, nh + 6, { color: L.col("s7"), width: 2 + 4 * (P0 / WFOOT) });
+  P.text("foot", fx + 10, 66, { size: 10.5, align: "left", color: L.col("s7") });
+  if (gpx > 0) P.text("gap " + (gpx / MAG).toFixed(1) + " mm", -32, -20 + Math.max(0, gpx - z * 1000 * MAG) / 2, { size: 10.5, align: "right", baseline: "middle", color: L.col("ink2") });
+  if (flash > 0) P.text("squeak!", 40, 40, { size: 15, weight: "bold", color: L.col("s8"), align: "left" });
+  P.text("joists", -400, -62, { size: 10.5, color: L.col("ink") }); P.text("movements drawn × 12", -455, 66, { size: 10.5, align: "left", color: L.col("ink2") });
+  // force on the nail contact and travel against time
+  const fl = Math.max(80, 1.2 * p.Fs, 1.1 * p.Pmax);
+  const tstep = fl > 300 ? 200 : fl > 150 ? 100 : 50, yt = []; for (let q = -Math.floor(fl / tstep) * tstep; q <= fl; q += tstep) yt.push(q);
+  P2.setLimits([0, TDUR], [-fl, fl]); P2.clear().axes({ xlabel: "time during the step (s)", ylabel: "force on the nail (N)", grid: true, yticks: yt });
+  if (p.Fs < 4000) { P2.hline(p.Fs, { color: L.col("s8"), dash: [5, 4] }); P2.hline(-p.Fs, { color: L.col("s8"), dash: [5, 4] }); }
+  P2.line(R.ts, R.Ps, { color: L.col("s7"), width: 1.2, dash: [3, 3] });
+  P2.line(R.ts.slice(0, k + 1), R.Fs.slice(0, k + 1), { color: L.col("s1"), width: 2 });
+  R.heard.forEach((e) => { if (e.i <= k) P2.vline(e.t, { color: L.col(e.drop >= LOUD ? "s8" : "s4"), width: 1 }); });
+  P3.setLimits([0, TDUR], [0, Math.max(1, v.gap * 1.3)]); P3.clear().axes({ xlabel: "time during the step (s)", ylabel: "board moved down (mm)", grid: true });
+  if (p.g > 0) P3.hline(p.g * 1000, { color: L.col("ink"), dash: [6, 4] });
+  P3.line(R.ts.slice(0, k + 1), R.zs.slice(0, k + 1).map((q) => q * 1000), { color: L.col("s2"), width: 2 });
+  const verdict = !R.ev.length ? "silent: nothing slides" : R.maxDrop < HEARD ? "silent: slips too small to hear" : R.maxDrop < LOUD ? "a faint creak" : "squeaks";
+  L.readout("#ro", {
+    "squeaks this step": R.heard.length + " (" + R.down + " down, " + R.up + " up)",
+    "biggest force drop in a slip": L.fmt(R.maxDrop, 1) + " N",
+    "board travel": L.fmt(R.zmax * 1000, 2) + " mm" + (p.g > 0 && R.zmax >= p.g - 1e-9 ? ": bottoms out on the joist" : ""),
+    "peak push at the nail": Math.round(p.Pmax) + " N",
+    "nail's grip": p.Fs > 4000 ? "clamped" : Math.round(p.Fs) + " N",
+    "verdict": verdict,
+  });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "board", color: L.col("s2"), kind: "box" }, { label: "joist", color: L.col("s4"), kind: "box" }, { label: "footstep", color: L.col("s7"), kind: "line" }]);
+L.legend("#leg2", [{ label: "force on the nail contact", color: L.col("s1"), kind: "line" }, { label: "push of the step", color: L.col("s7"), kind: "dash" }, { label: "nail's grip (both ways)", color: L.col("s8"), kind: "dash" }, { label: "squeak", color: L.col("s8"), kind: "line" }, { label: "faint creak", color: L.col("s4"), kind: "line" }]);
+L.legend("#leg3", [{ label: "board moved down the nail", color: L.col("s2"), kind: "line" }, { label: "joist (gap closed)", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => {
+  const k0 = k; k = Math.min(NS, k + Math.max(1, Math.round(dt / TDUR * NS * 0.6)));
+  if (run.heard.some((e) => e.i > k0 && e.i <= k)) flash = 0.18; else flash = Math.max(0, flash - dt);
+  draw(); if (k >= NS) { flash = 0; draw(); return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Step on it", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (k >= NS) k = 0; }, true);
+function init() { run = simulate(ui.v); k = NS; flash = 0; }
+
+// ---- mechanism flow: 1 mm gap, half-loose nail, foot on the nail ----
+(() => {
+  const R = simulate({ gap: 1, loose: 50, d: 0, fix: "none" }), p = R.p, down = R.heard.filter((e) => e.dir > 0), up = R.heard.filter((e) => e.dir < 0);
+  const scene = (g, o) => {
+    const W = g.W, H = g.H, cx = W * 0.5, jy = H * 0.62, gap = (o.gap === undefined ? 1 : o.gap) * 14, zz = (o.z || 0) * 14;
+    g.box(cx - 24, jy, 48, H * 0.3, { fill: g.a("s4", 0.45), stroke: g.c("ink2"), r: 0 }); g.text(cx, jy + H * 0.2, "joist", { size: 10.5, color: "ink" });
+    const by = jy - gap + zz;
+    g.box(cx - W * 0.42, by - 18, W * 0.84, 18, { fill: g.a("s2", 0.5), stroke: g.c("ink2"), r: 0 });
+    if (o.shim) g.box(cx - 30, jy - gap, 60, gap, { fill: g.c("s3"), r: 0 });
+    g.line([[cx, by - 18], [cx, jy + 40]], { color: "ink", lw: 3 }); g.line([[cx - 8, by - 18], [cx + 8, by - 18]], { color: "ink", lw: 4 });
+    const rem = (o.gap === undefined ? 1 : o.gap) - (o.z || 0);
+    if (rem > 0.05 && !o.shim) g.text(cx + 40, jy - (gap - zz) / 2, "gap " + rem.toFixed(1) + " mm", { size: 10.5, color: "ink2", align: "left" });
+    return { W, H, cx, by, jy };
+  };
+  const zAt = (frac) => R.zs[Math.round(frac * NS)] * 1000;
+  const steps = [
+    { how: 0, title: "Nailed down", dur: 3, text: "A board nailed to a joist, sitting hard on it. Nothing can slide, so nothing squeaks.",
+      draw(g, p) { const s = scene(g, { gap: 0 }); g.chip(s.cx, s.H * 0.12, "board tight on the joist", { tone: "s3" }); } },
+    { how: 1, title: "The joist shrinks away", dur: 3.5, text: `The joist dries and shrinks; the nail loosens. Now the board sits 1 mm above the joist, held only by the nail's grip of about ${Math.round(p.Fs)} N.`,
+      draw(g, p) { const s = scene(g, { gap: g.seg(p, 0, 0.7) }); g.chip(s.cx, s.H * 0.12, "a 1 mm gap opens", { tone: "s4", alpha: g.seg(p, 0.5, 0.9) }); } },
+    { how: 2, title: "Stick, slip, stick", dur: 5, text: `The step pushes harder and harder (up to ${Math.round(p.Pmax)} N). Each time the push beats the ${Math.round(p.Fs)} N grip, the board jerks down the nail: ${down.length} squeaking slips of ${Math.round(R.maxDrop)} N each, then it bottoms out on the joist.`,
+      draw(g, p) { const f = 0.5 * g.seg(p, 0, 1), z = zAt(f), s = scene(g, { z }); g.arrow(s.cx, s.H * 0.08, s.cx, s.by - 24, { color: "s7", lw: 2 + 4 * Math.sin(Math.PI * f) ** 2 }); const n = down.filter((e) => e.t <= f * TDUR).length;
+        g.chip(s.cx + s.W * 0.26, s.H * 0.14, n + " squeak" + (n === 1 ? "" : "s"), { tone: n ? "s8" : "ink2" }); } },
+    { how: 3, title: "And back up", dur: 4, text: `As the foot lifts, the board's springiness pushes it back up the nail: ${up.length} more slip${up.length === 1 ? "" : "s"}, another squeak.`,
+      draw(g, p) { const f = 0.5 + 0.5 * g.seg(p, 0, 1), z = zAt(f), s = scene(g, { z }); g.arrow(s.cx, s.H * 0.08, s.cx, s.by - 24, { color: "s7", lw: 0.5 + 6 * Math.sin(Math.PI * f) ** 2 }); const n = up.filter((e) => e.t <= f * TDUR).length;
+        g.chip(s.cx + s.W * 0.26, s.H * 0.14, n + " more", { tone: n ? "s8" : "ink2" }); } },
+    { how: 4, title: "Close the gap", dur: 4, text: "A thin shim glued into the gap from below (or a screw that pulls the board down from above) leaves the board resting on wood: the same step now moves nothing.",
+      draw(g, p) { const s = scene(g, { gap: 1, shim: p > 0.3 }); g.arrow(s.cx, s.H * 0.08, s.cx, s.by - 24, { color: "s7", lw: 4 }); g.chip(s.cx + s.W * 0.26, s.H * 0.14, p > 0.3 ? "silent" : "…", { tone: "s3" }); } },
+  ];
+  L.flow({ title: "Watch a floor squeak", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

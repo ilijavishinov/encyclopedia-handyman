@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shelves that hold</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="shelves-sag">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>A loaded shelf is heavy.</b> A metre of books can weigh 30–60 kg. Shelves that carry books, crockery or tools need brackets fixed into studs or solid masonry with fixings rated for the load; <a href="../../09-walls-surfaces/wall-anchors/index.html">Wall anchors and fixings</a> shows how the bracket's lever pulls on the top screws. Never hang a heavily loaded shelf on plasterboard alone, and never above a bed, a cot or a sofa without that margin.</li>
+<li><b>Before you drill:</b> check for cables and pipes with a detector and think about where they run (straight up and down from sockets and switches in the UK; through the studs in North America). Wear safety glasses when drilling.</li>
+<li><b>Glass shelves:</b> use toughened (tempered) safety glass with polished edges, the maker's supports and no more than the maker's load. Glass does not sag first as a warning: it breaks.</li>
+<li><b>Tall bookcases tip:</b> fix them to the wall with the anti-tip kit, and load the bottom shelves first. Children climb shelves.</li>
+<li><b>When to call a professional:</b> long runs of heavy shelving (a library wall, a garage full of tools), heavy kitchen shelves and cabinets, floating shelves meant for heavy loads, and any wall you cannot identify or that crumbles when you drill it.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A shelf is a small bridge. The books press down along its length, and the shelf bends between its two brackets: its top edge is squeezed and its bottom edge stretched. How far it bends depends on two things: how hard it is to squeeze and stretch the material (its stiffness, measured as Young's modulus) and how far the top and bottom faces are from the middle (the thickness). A thicker board puts more material far from the middle, where it resists bending best: that is why stiffness grows with the thickness cubed. Span works the other way and even faster: a longer shelf carries more books, those books sit further from the brackets, and the longer board bends more under each kilogram. Together, sag grows with the fourth power of the span: a shelf a quarter longer sags about two and a half times as much. And some boards, MDF and chipboard above all, are a little like very stiff toffee: under a load that never leaves, they keep slowly bending for months.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The load spreads along the shelf: books and the shelf's own weight make a load $w$ in newtons per metre.</li>
+    <li>The shelf bends between its brackets: its top is squeezed, its bottom stretched, resisted by its bending stiffness $E I$.</li>
+    <li>The sag in the middle grows with the fourth power of the span: $\delta = 5 w L^4 / (384 E I)$.</li>
+    <li>Thickness enters cubed through $I = b t^3 / 12$; depth only once, and a deeper shelf holds more books, so depth does not help.</li>
+    <li>Under a permanent load the board creeps: MDF and chipboard end up sagging 3.25 times their first sag, solid timber 1.6 times.</li>
+    <li>The brackets each carry their share of the load and pass it to their fixings in the wall.</li>
+  </ol>
+</div>
+<h2>The beam formula</h2>
+<p>The sag of a beam under a load spread evenly along it was worked out in the 18th and 19th centuries (the Euler–Bernoulli beam theory) and is the first formula in every structural engineering table. A shelf sitting loose on two brackets is exactly that case: a "simply supported" beam with a uniform load.</p>
+$$ \delta = \frac{5\, w\, L^{4}}{384\, E\, I}, \qquad I = \frac{b\, t^{3}}{12} $$
+<span class="fx"><b>In words:</b> the sag in the middle grows with the load per metre and with the fourth power of the span, and shrinks with the stiffness of the material and the "second moment of area" $I$ of the board's cross-section. $I$ grows with the depth of the shelf (front to back) but with the cube of its thickness. So: span 25 % longer, sag × 2.4; span doubled, sag × 16. Thickness doubled, sag ÷ 8. Depth doubled, sag halved, but only if you don't fill the deeper shelf with twice the books.<span class="sym">$\delta$ — sag in the middle (m; × 1000 for mm); $w$ — load per metre of shelf, books plus the shelf's own weight (N/m; 1 kg weighs 9.81 N); $L$ — span between the brackets (m); $E$ — Young's modulus of the material (Pa; 1 GPa = 10⁹ Pa); $I$ — second moment of area (m⁴); $b$ — depth of the shelf, front to back (m); $t$ — thickness (m)</span></span>
+$$ \delta_{\mathrm{fin}} = \delta\,(1 + k_{\mathrm{def}}) $$
+<span class="fx"><b>In words:</b> under a load that stays on, wood and wood-based boards keep deforming slowly (creep). Eurocode 5, the European timber design standard, allows for it with a deformation factor $k_{\mathrm{def}}$: the final sag is the first sag times $(1 + k_{\mathrm{def}})$. In a dry, heated room it is 0.6 for solid timber, 0.8 for plywood and 2.25 for MDF and load-bearing chipboard, so an MDF shelf that sags 2 mm on the day you load it is heading for about 6.5 mm. Glass does not creep at room temperature.<span class="sym">$\delta_{\mathrm{fin}}$ — final long-term sag (m); $k_{\mathrm{def}}$ — deformation factor for the material in a dry heated room (service class 1)</span></span>
+<h2>How much sag is too much?</h2>
+<p>There is no building standard for a bookshelf. Woodworkers use a rule of thumb: the eye notices a sag of about 1/32 inch per foot of span (about 2.6 mm per metre, 1/384 of the span), and a good target is 0.02 inch per foot (about 1.7 mm per metre) or less, to leave room for creep. The lab uses 1/384 of the span as the line where sag becomes visible. Structural floors are designed to similar limits (span/360 is a common one in North America), and for the same reason: beyond that, people see it and feel it.</p>
+<h2>Which board?</h2>
+<ul>
+<li><b>MDF</b> (medium-density fibreboard): smooth, cheap and easy to paint, but floppy: Young's modulus about 3.0 GPa for 12–19 mm boards (EN 12369-1 mean value for load-bearing MDF), and it creeps (k<sub>def</sub> 2.25). Fine for short spans and light loads.</li>
+<li><b>Chipboard</b> (particleboard, often melamine-faced in flat-pack furniture): about 2.9 GPa for a 13–20 mm load-bearing board (type P4), and it creeps as much as MDF. Furniture-grade boards can be weaker.</li>
+<li><b>Softwood board</b> (pine, spruce): about 8 GPa along the grain for strength class C16, and little creep (k<sub>def</sub> 0.6). Stiffer than MDF by more than 2.5 times, and stiffer still in the long run.</li>
+<li><b>Plywood</b>: depends on its grade; a mid-range panel with its face grain running along the shelf is about 8 GPa (stiffness class E80), with k<sub>def</sub> 0.8. Its edges need lipping to look good.</li>
+<li><b>Glass</b>: about 70 GPa, the stiffest by far, so a thin glass shelf barely sags, but it breaks without warning if overloaded or knocked. Use toughened glass and the maker's load ratings.</li>
+<li><b>Hardwood</b> (oak, beech): stiffer than pine (beech about 12 GPa at 12 % moisture, Wood Handbook) and handsome, but heavier and dearer.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>The shelf sags in the middle</b> and the books lean together: span too long for the board, or the board too thin or too floppy. If it got worse over months, that is creep.</li>
+<li><b>The sag stays when you unload it:</b> creep is partly permanent. Turning the shelf over helps for a while, but it will creep back.</li>
+<li><b>The shelf is level but the bracket leans forward</b> or the top screws are pulling out: the fixings, not the shelf, are the weak point (see <a href="../../09-walls-surfaces/wall-anchors/index.html">Wall anchors</a>).</li>
+<li><b>Swollen or flaking MDF and chipboard</b> near a kettle, a bathroom or an outside wall: they lose stiffness when damp.</li>
+<li><b>Glass shelves crack</b> at a support or a chipped edge.</li>
+</ul>
+<h2>Fix it: a shelf that does not sag (owner level)</h2>
+<p>You need: the shelf board, brackets or standards rated for the load, fixings for your wall, a drill and bits, a stud or cable detector, a spirit level, a tape measure, safety glasses.</p>
+<ol>
+<li><b>Work out the load</b>: books at roughly 30–60 kg per metre, crockery more. Use the lab to choose the board, thickness and bracket spacing so that the long-term sag stays under about 1/384 of the span.</li>
+<li><b>Shorten the span</b> first: brackets closer together, or a third bracket in the middle. Halving the span divides the sag by 16.</li>
+<li><b>Or stiffen the board</b>: go thicker (18 to 25 mm cuts the sag by more than half), switch to solid timber or plywood, or glue and screw a hardwood strip (a lipping) on edge along the front; a 40 mm deep strip under the front edge stiffens a shelf enormously.</li>
+<li><b>Check the wall and the fixings</b> (cables, pipes, studs or masonry), then fix the brackets level and firm, top screws first.</li>
+<li><b>Test</b>: load the shelf gradually and lay a straight edge along it, or measure the gap under a taut string from end to end. Check again after a few weeks: an MDF shelf will have crept.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Shelving for heavy loads over a long wall, or in a library, garage or shop: a joiner or carpenter will choose frames, uprights and fixings to match.</li>
+<li>Heavy kitchen shelves, wall cabinets and floating shelves for real loads: the hidden supports make a long lever on the fixings.</li>
+<li>Walls that crumble, are damp, hollow brick or lath and plaster, or that you cannot identify.</li>
+<li>Glass shelves that are not part of a maker's system.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> boards are sold in metric thicknesses (12, 15, 18, 22, 25 mm); MDF to EN 622-5, chipboard to EN 312, and Eurocode 5 gives the creep factors used here. Stud walls are on 400 or 600 mm centres.</li>
+<li><b>USA and Canada:</b> a "1-by" softwood board is ¾ in (19 mm) thick; MDF and particleboard are made to ANSI A208 standards. Studs are on 16 or 24 in centres. Woodworkers' sag calculators use the same beam formula.</li>
+<li>Everywhere: the beam formula is universal; only the board sizes and names change.</li>
+</ul>
+<p><b>About the model.</b> The shelf rests loose on two brackets (simply supported), or runs continuously over three equally spaced brackets, and carries a load spread evenly along it plus its own weight. Young's moduli are mean values: MDF 3.7 GPa (up to 12 mm), 3.0 (to 19 mm), 2.9 (to 30 mm), 2.7 above, and load-bearing chipboard type P4 3.2, 2.9, 2.7, 2.4, 2.1 and 1.8 GPa over the thickness ranges of EN 12369-1; C16 softwood 8.0 GPa and plywood class E80 8.0 GPa (Eurocode 5 material tables); toughened glass 70 GPa (glass makers' data). Densities 700 (MDF), 650 (chipboard), 370 (C16), 500 (plywood) and 2500 kg/m³ (glass). The creep factors are Eurocode 5's for a dry heated room (service class 1): 2.25, 2.25, 0.6, 0.8 and 0 for glass. The visible-sag line, 1/384 of the span, and the book weights are woodworkers' rules of thumb (the Sagulator), not a standard. The lab checks sag only, not the strength of the board, the brackets or the fixings: a glass shelf breaks long before it sags visibly, and a deep shelf on short brackets can overload its top fixings.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>An 18 mm MDF shelf, 250 mm deep, 800 mm between brackets, loaded with books at 40 kg per metre: it sags 6.2 mm today and about 20 mm in the long run, ten times the 2.1 mm you would notice.</li>
+<li>Same shelf, brackets 600 mm apart: 2.0 mm today, 6.4 mm long-term. A quarter less span, less than a third of the sag.</li>
+<li>Back at 800 mm, switch to softwood: 2.2 mm today and 3.6 mm long-term, because pine is stiffer and creeps much less. Plywood: 2.3 and 4.1 mm.</li>
+<li>Make the MDF shelf 25 mm thick: 2.5 mm today. Instead make it 400 mm deep (and 18 mm thick) with the same 40 kg per metre: 4.0 mm; but a deeper shelf holds more books, so raise the load to 64 kg per metre: 6.2 mm, exactly as before.</li>
+<li>Tick "a third bracket in the middle" on the original MDF shelf: the sag drops to 0.16 mm today, about 0.5 mm long-term.</li>
+</ul></div>
+<div class="refs">References: Swedish Wood and Timber Development UK, "Design of timber structures, Volume 2: Rules and formulas according to Eurocode 5" (UK edition 2022) (k<sub>def</sub> table from EN 1995-1-1; mean stiffness values for MDF and particleboard from EN 12369-1, structural timber classes from EN 338, plywood stiffness classes from EN 12369-2); American Institute of Steel Construction, "Steel Construction Manual", beam diagrams and formulas (simply supported beam under uniform load, 5wL⁴/384EI; two equal continuous spans, wl⁴/185EI); US Forest Products Laboratory, "Wood Handbook" (FPL-GTR-190); WoodBin, "The Sagulator" (visible sag of about 1/32 in per foot, target 0.02 in per foot, loads of 20–40 lb per running foot for full bookshelves), a woodworkers' calculator, used here as a rule of thumb; AGC, Planibel float glass data (Young's modulus 70 GPa).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: a shelf as a beam, simply supported on two brackets (or continuous over three), uniform load ----
+const G = 9.81;
+const band = (t, edges, vals) => { for (let i = 0; i < edges.length; i++) if (t <= edges[i]) return vals[i]; return vals[vals.length - 1]; };
+const MAT = {
+  mdf: { name: "MDF", E: (t) => band(t, [12, 19, 30], [3700, 3000, 2900, 2700]), kdef: 2.25, rho: 700 },
+  chip: { name: "chipboard (particleboard P4)", E: (t) => band(t, [13, 20, 25, 32, 40], [3200, 2900, 2700, 2400, 2100, 1800]), kdef: 2.25, rho: 650 },
+  pine: { name: "softwood board (pine, C16)", E: () => 8000, kdef: 0.6, rho: 370 },
+  ply: { name: "plywood (stiffness class E80)", E: () => 8000, kdef: 0.8, rho: 500 },
+  glass: { name: "toughened glass", E: () => 70000, kdef: 0, rho: 2500 },
+};
+const VIS = 384; // the eye notices a sag of about 1/384 of the span (1/32 in per foot)
+function sag(v, span) { // span in mm; returns sags in mm
+  const m = MAT[v.mat], Lm = (span || v.span) / 1000, b = v.depth / 1000, t = v.t / 1000, E = m.E(v.t) * 1e6, I = b * t * t * t / 12;
+  const wself = m.rho * b * t, w = (v.load + wself) * G, coef = v.mid ? 1 / 185 / 16 : 5 / 384; // mid bracket: two spans of L/2
+  const d = coef * w * Math.pow(Lm, 4) / (E * I) * 1000;
+  return { d, dfin: d * (1 + m.kdef), w, wself, E, I, total: (v.load + wself) * Lm, lim: (span || v.span) / VIS, m };
+}
+function longest(v) { // longest span (mm) whose long-term sag stays under span/384
+  let lo = 50, hi = 6000; for (let k = 0; k < 50; k++) { const mid = (lo + hi) / 2, s = sag(v, mid); if (s.dfin < s.lim) lo = mid; else hi = mid; } return lo;
+}
+function shapeAt(v, x, d) { // deflected shape (mm, downward positive) at x in [0, span] for a sag d at the maximum
+  const Ls = v.span; if (!v.mid) { const u = x / Ls; return d * (u - 2 * u * u * u + u * u * u * u) / (5 / 16); }
+  const l = Ls / 2, xx = x <= l ? x : Ls - x, u = xx / l, f = (q) => q - 3 * q * q * q + 2 * q * q * q * q; return d * f(u) / f(0.4215);
+}
+const ui = L.controls("#ctl", {
+  mat: { type: "select", label: "material", options: Object.fromEntries(Object.entries(MAT).map(([k, m]) => [k, m.name])), value: "mdf" },
+  t: { label: "thickness", min: 6, max: 40, step: 1, value: 18, fmt: (v) => v + " mm" },
+  depth: { label: "depth (front to back)", min: 100, max: 400, step: 10, value: 250, fmt: (v) => v + " mm" },
+  span: { label: "span between brackets", min: 300, max: 1500, step: 10, value: 800, fmt: (v) => v + " mm" },
+  load: { label: "load per metre of shelf (books: about 30–60)", min: 0, max: 80, step: 1, value: 40, fmt: (v) => v + " kg/m" },
+  mid: { type: "check", label: "a third bracket in the middle", value: false },
+}, () => draw());
+const P = new L.Plot("#c", { height: 230, xlim: [-120, 1620], ylim: [-60, 150], pad: { l: 10, b: 10, r: 10, t: 10 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [300, 1500], ylim: [0, 20], pad: { l: 52, b: 38, r: 12, t: 12 } });
+const P3 = new L.Plot("#c3", { height: 210, xlim: [-0.5, 4.5], ylim: [0, 20], pad: { l: 52, b: 28, r: 12, t: 12 } });
+function draw() {
+  const v = ui.v, S = sag(v), Lmax = longest(v), ex = Math.min(10, 40 / Math.max(S.dfin, 0.5));
+  // ---- side view, sag exaggerated ----
+  const x0 = (1500 - v.span) / 2, n = 60;
+  P.clear();
+  const top = (x, d) => 50 - shapeAt(v, x, d) * ex;
+  const xs = L.linspace(0, v.span, n);
+  P.polyline(xs.map((x) => [x0 + x, top(x, S.dfin)]), { color: L.col("s8"), width: 1.5, dash: [6, 4] });
+  P.polyline(xs.map((x) => [x0 + x, top(x, S.d)]), { color: L.col("s1"), width: Math.max(2, v.t / 3) });
+  const nb = Math.round(v.load / 80 * v.span / 22); // book spines
+  for (let k = 0; k < nb; k++) { const x = (k + 0.5) * v.span / nb, y = top(x, S.d), h = 40 + 25 * ((k * 7) % 5) / 4; P.rect(x0 + x - v.span / nb * 0.42, y + v.t / 6, x0 + x + v.span / nb * 0.42, y + v.t / 6 + h, { fill: L.series(k % 5), alpha: 0.55 }); }
+  const br = v.mid ? [0, v.span / 2, v.span] : [0, v.span];
+  br.forEach((x) => { P.line([x0 + x, x0 + x], [50 - 6, -40], { color: L.col("ink2"), width: 4 }); P.line([x0 + x - 18, x0 + x + 18], [-40, -40], { color: L.col("ink2"), width: 3 }); });
+  P.text("sag exaggerated, not to scale", 1600, -52, { size: 10.5, align: "right", color: L.col("ink2") });
+  P.text("span " + v.span + " mm", x0 + v.span / 2, -24, { size: 10.5, color: L.col("ink") });
+  // ---- sag against span ----
+  const spans = L.linspace(300, 1500, 121), di = spans.map((L1) => sag(v, L1).d), df = spans.map((L1) => sag(v, L1).dfin);
+  const ymax = Math.max(6, Math.min(40, 2.2 * Math.max(S.dfin, 1500 / VIS)));
+  P2.setLimits([300, 1500], [0, ymax]);
+  P2.clear().axes({ xlabel: "span between brackets (mm)", ylabel: "sag in the middle (mm)", grid: true });
+  P2.line(spans, spans.map((s) => s / VIS), { color: L.col("ink"), dash: [6, 4], width: 1.5 });
+  P2.line(spans, df.map((y) => Math.min(y, ymax * 1.5)), { color: L.col("s8"), width: 2 });
+  P2.line(spans, di.map((y) => Math.min(y, ymax * 1.5)), { color: L.col("s1"), width: 2 });
+  P2.vline(v.span, { color: L.col("ink2"), dash: [3, 3] });
+  P2.dot(v.span, Math.min(S.d, ymax), { r: 5, color: L.col("s1") }); P2.dot(v.span, Math.min(S.dfin, ymax), { r: 5, color: L.col("s8") });
+  if (Lmax >= 300 && Lmax <= 1500) { P2.marker(Lmax, Lmax / VIS, { r: 7 }); P2.text("longest span: " + Math.round(Lmax) + " mm", Lmax, Lmax / VIS, { size: 10.5, dy: -16, color: L.col("ink") }); }
+  // ---- the same shelf in every material ----
+  const keys = Object.keys(MAT), res = keys.map((k) => sag(Object.assign({}, v, { mat: k })));
+  const ym3 = Math.max(S.lim * 2, Math.min(40, 1.15 * Math.max(...res.map((r) => r.dfin))));
+  P3.setLimits([-0.5, keys.length - 0.5], [0, ym3]);
+  P3.clear().axes({ ylabel: "sag (mm)", grid: true, xticks: keys.map((k, i) => i), xfmt: (i) => ["MDF", "chipboard", "pine", "plywood", "glass"][Math.round(i)] || "" });
+  res.forEach((r, i) => { P3.rect(i - 0.3, 0, i + 0.3, Math.min(r.dfin, ym3), { fill: L.col("s8"), alpha: 0.45 }); P3.rect(i - 0.3, 0, i + 0.3, Math.min(r.d, ym3), { fill: L.col("s1"), alpha: 0.85 }); if (keys[i] === v.mat) P3.rect(i - 0.36, 0, i + 0.36, Math.min(r.dfin, ym3), { fill: false, stroke: L.col("ink"), width: 2 }); });
+  P3.text("the same shelf and load in each material", -0.45, ym3, { size: 10.5, align: "left", baseline: "top", dy: 4, color: L.col("ink2") }); P3.hline(S.lim, { color: L.col("ink"), dash: [6, 4] }); P3.text("you would notice: " + L.fmt(S.lim, 1) + " mm", keys.length - 0.55, S.lim, { size: 10.5, align: "right", dy: -8, color: L.col("ink") });
+  const per = v.mid ? "ends " + L.fmt(0.1875 * S.total, 1) + " kg, middle " + L.fmt(0.625 * S.total, 1) + " kg" : L.fmt(S.total / 2, 1) + " kg each";
+  L.readout("#ro", {
+    "sag today": L.fmt(S.d, 2) + " mm",
+    "sag in the long run": L.fmt(S.dfin, 2) + " mm",
+    "you would notice": L.fmt(S.lim, 1) + " mm (1/384 of the span)",
+    "verdict": S.dfin < S.lim ? "stays straight" : S.d < S.lim ? "fine today, sags over time" : "visibly sagging",
+    "longest span for this shelf": (Lmax > 5900 ? "> 5900" : Math.round(Lmax)) + " mm",
+    "total load and per bracket": L.fmt(S.total, 1) + " kg; " + per,
+  });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "shelf today", color: L.col("s1"), kind: "line" }, { label: "in the long run (creep)", color: L.col("s8"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "sag today", color: L.col("s1"), kind: "line" }, { label: "long run", color: L.col("s8"), kind: "line" }, { label: "you would notice (span/384)", color: L.col("ink"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "sag today", color: L.col("s1"), kind: "box" }, { label: "extra from creep", color: L.col("s8"), kind: "box" }, { label: "you would notice", color: L.col("ink"), kind: "dash" }]);
+function init() {}
+
+// ---- mechanism flow: the 18 mm MDF shelf, 250 mm deep, 800 mm span, 40 kg of books per metre ----
+(() => {
+  const v = { mat: "mdf", t: 18, depth: 250, span: 800, load: 40, mid: false }, S = sag(v), S6 = sag(v, 600), S25 = sag(Object.assign({}, v, { t: 25 })), Sp = sag(Object.assign({}, v, { mat: "pine" }));
+  const f1 = (x) => x.toFixed(1);
+  const shelf = (g, o) => {
+    const W = g.W, H = g.H, x0 = W * 0.14, x1 = W * 0.86, y = H * 0.42, d = (o.d || 0) * (o.ex || 2.2), n = 40, pts = [];
+    for (let k = 0; k <= n; k++) { const u = k / n; pts.push([x0 + (x1 - x0) * u, y + d * (u - 2 * u ** 3 + u ** 4) / (5 / 16)]); }
+    if (o.books) for (let k = 0; k < 14; k++) { const u = (k + 0.5) / 14, [bx, by] = g.along(pts, u); g.box(bx - (x1 - x0) / 30, by - 34 - (k % 3) * 6, (x1 - x0) / 15 - 2, 32 + (k % 3) * 6, { fill: g.a(["s1", "s2", "s3", "s5", "s7"][k % 5], 0.45), r: 2 }); }
+    g.line(pts, { color: o.tone || "s1", lw: o.lw || 6 });
+    [x0, x1].forEach((x) => { g.line([[x, y + 4], [x, y + 60]], { color: "ink2", lw: 4 }); g.line([[x - 14, y + 60], [x + 14, y + 60]], { color: "ink2", lw: 3 }); });
+    return { W, H, x0, x1, y, pts };
+  };
+  const steps = [
+    { how: 0, title: "The load spreads along the shelf", dur: 3.5, text: `Books at 40 kg per metre plus the shelf's own ${f1(S.wself)} kg per metre: a load of ${Math.round(S.w)} N on every metre, ${f1(S.total)} kg on the 800 mm shelf.`,
+      draw(g, p) { const s = shelf(g, { books: 1 }); for (let k = 0; k < 6; k++) { const x = s.x0 + (s.x1 - s.x0) * (k + 0.5) / 6; g.arrow(x, s.y - 70, x, s.y - 70 + 26 * g.seg(p, 0.1, 0.6), { color: "s7", lw: 2 }); } g.chip(s.W / 2, s.H * 0.08, "w = " + Math.round(S.w) + " N/m", { tone: "s7", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 1, title: "The shelf bends", dur: 3.5, text: "Between the brackets the board bends: its top face is squeezed and its bottom face stretched. MDF's stiffness is about 3.0 GPa.",
+      draw(g, p) { const s = shelf(g, { books: 1, d: S.d * g.seg(p, 0, 0.6), ex: 4 }); g.chip(s.W / 2, s.y - 92, "top: squeezed", { tone: "s1", alpha: g.seg(p, 0.4, 0.7) }); g.chip(s.W / 2, s.y + 60, "bottom: stretched", { tone: "s2", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "Span to the fourth power", dur: 4.5, text: `The sag is ${f1(S.d)} mm with the brackets 800 mm apart. Move them to 600 mm and it drops to ${f1(S6.d)} mm: (600/800)⁴ is about a third.`,
+      draw(g, p) { const W = g.W, H = g.H, vals = [S.d, S6.d, S.lim], shown = vals.map((x, k) => (k <= Math.floor(p * 3.2) ? x : 0));
+        g.bars(W * 0.2, H * 0.12, W * 0.6, H * 0.6, shown, { max: 8, labels: ["800 mm span", "600 mm span", "noticeable at 800"], toneOf: (k) => (k === 2 ? "ink2" : "s1") });
+        shown.forEach((x, k) => { if (x > 0) g.text(W * 0.2 + (k + 0.5) * W * 0.6 / 3, H * 0.72 - x / 8 * H * 0.6 - 10, f1(x) + " mm", { size: 11, bold: true }); }); } },
+    { how: 3, title: "Thickness beats depth", dur: 4, text: `25 mm instead of 18 mm thick: ${f1(S25.d)} mm instead of ${f1(S.d)} mm, because stiffness grows with the cube of the thickness. A deeper shelf holds more books, so depth gains nothing.`,
+      draw(g, p) { const W = g.W, H = g.H, cx = W / 2, y = H * 0.45, a = g.seg(p, 0, 0.5), b = g.seg(p, 0.45, 0.9);
+        g.box(cx - 170, y - 9, 120, 18, { tone: "s1", text: "18 mm" }); g.box(cx + 50, y - 12.5 - 6 * a, 120, 25 + 12 * a, { tone: "s3", text: "25 mm" });
+        g.text(cx - 110, y + 40, "I ∝ 18³", { size: 12 }); g.text(cx + 110, y + 40, "I ∝ 25³: 2.7 × stiffer", { size: 12, alpha: a }); g.chip(cx, H * 0.85, "sag " + f1(S.d) + " → " + f1(S25.d) + " mm", { tone: "s3", alpha: b }); } },
+    { how: 4, title: "MDF creeps", dur: 4.5, text: `Under a load that stays on, MDF keeps bending: Eurocode 5's factor 2.25 takes ${f1(S.d)} mm to about ${f1(S.dfin)} mm. Pine of the same size: ${f1(Sp.d)} → ${f1(Sp.dfin)} mm.`,
+      draw(g, p) { const s = shelf(g, { books: 1, d: S.d + (S.dfin - S.d) * g.seg(p, 0.1, 0.85), ex: 1.6, tone: "s8" }); g.chip(s.W / 2, s.H * 0.08, "months later: " + f1(S.d + (S.dfin - S.d) * g.seg(p, 0.1, 0.85)) + " mm", { tone: "s8" }); } },
+    { how: 5, title: "The brackets carry it", dur: 3.5, text: `Each of the two brackets carries half: ${f1(S.total / 2)} kg, which its fixings pass into the wall. The lever of a deep shelf pulls on the top screws.`,
+      draw(g, p) { const s = shelf(g, { books: 1, d: S.d, ex: 2.2 }); [s.x0, s.x1].forEach((x) => { g.arrow(x, s.y + 64, x, s.y + 64 + 30 * g.seg(p, 0.1, 0.6), { color: "s2", lw: 3 }); g.chip(x, s.y + 112, f1(S.total / 2) + " kg", { tone: "s2", alpha: g.seg(p, 0.4, 0.8) }); }); } },
+  ];
+  L.flow({ title: "Watch the shelf take the load", steps, height: (w) => Math.max(270, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

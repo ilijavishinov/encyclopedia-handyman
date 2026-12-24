@@ -49,7 +49,7 @@
   G("meter control handle|emergency control valve", "The lever on the gas pipe at the meter that shuts off the supply to the home; in the UK it is off when the lever is at right angles to the pipe.", "gas-leak");
   G("Gas Safe Register|Gas Safe", "The official register of gas engineers in the UK (including Northern Ireland), the Isle of Man and Guernsey; anyone doing gas work as a business must be on it.", "gas-leak");
   G("carbon monoxide", "A colourless, odourless poisonous gas made when fuel burns badly. Detected only by a CO alarm.", "carbon-monoxide");
-  G("BS 7671|IET Wiring Regulations", "The UK standard for electrical installations in buildings.", "permits-codes");
+  G("BS 7671|IET Wiring Regulations", "The UK standard for electrical installations in buildings, published by the IET and BSI as the IET Wiring Regulations (18th edition, from 2018, since amended). Not itself a law, but following it is how electrical work shows it meets the Building Regulations.", "permits-codes");
   G("National Electrical Code|NEC", "The US model code for electrical installations, adopted with local changes by states and cities.", "permits-codes");
   G("Part P", "The part of the Building Regulations in England (Wales has its own version) on electrical safety in dwellings; it makes some electrical work notifiable to building control.", "permits-codes");
 
@@ -66,7 +66,7 @@
   G("ghost voltage|phantom voltage", "A voltage a high-impedance meter shows on a disconnected conductor, picked up by capacitance from a live cable running alongside. It is real but carries almost no current, and it disappears on a two-pole tester.", "multimeter");
   G("root mean square|RMS|true-RMS", "The steady (DC) value that would produce the same heating as an alternating waveform. Mains \"230 V\" is an RMS value; the peaks reach about 325 V.", "multimeter");
 
-  G("voltage drop", "The voltage lost along a cable or through a joint because of its own resistance, so that less than the supply voltage arrives at the appliance. It grows with the current and with the length and thinness of the cable.", "ohms-law");
+  G("voltage drop", "The voltage lost along a cable or through a joint because of its own resistance, so that less than the supply voltage arrives at the appliance. It grows with the current and with the length and thinness of the cable.", "voltage-drop");
   G("short circuit", "A fault where live and neutral (or live and earth) touch directly, with almost no resistance in between, so a very large current flows until the fuse or breaker opens the circuit.", "ohms-law");
   G("open circuit", "A break in the path, so no current can flow at all. A meter on the resistance range shows \"OL\" across an open circuit.", "ohms-law");
   G("watt", "The unit of power: one joule of energy per second. An appliance's rating in watts, divided by the supply voltage, gives the current it draws.", "ohms-law");
@@ -79,9 +79,9 @@
   G("switch wire|switch line", "In a lighting circuit, the conductor that runs from the switch back up to the lamp. It is a line conductor and should be sleeved brown, even though the cable core is often blue or black.", "live-neutral-earth");
   G("double insulated|class II", "An appliance or fitting built with two layers of insulation instead of an earth connection, marked with a square-inside-a-square symbol. It needs no protective conductor.", "live-neutral-earth");
 
-  G("notifiable work", "Building work you must tell building control about before you start, or have certified by an installer registered with a competent person scheme. In England that includes new electrical circuits and a replacement consumer unit.", "when-to-call-a-pro");
-  G("competent person scheme", "A registration scheme whose members may certify their own work as meeting the building regulations instead of notifying building control for each job.", "when-to-call-a-pro");
-  G("permit", "Permission from the local building or permit office to start controlled work, usually followed by an inspection before the work is covered up. The rules are set town by town in the USA and Canada.", "when-to-call-a-pro");
+  G("notifiable work", "Building work you must tell building control about before you start, or have certified by an installer registered with a competent person scheme. In England that includes new electrical circuits and a replacement consumer unit.", "permits-codes");
+  G("competent person scheme", "A registration scheme whose members may certify their own work as meeting the building regulations instead of notifying building control for each job.", "permits-codes");
+  G("permit", "Permission from the local building or permit office to start controlled work, usually followed by an inspection before the work is covered up. The rules are set town by town in the USA and Canada.", "permits-codes");
   G("special location", "In the UK wiring rules, a place where the shock risk is higher and extra rules apply: the zones around a bath or shower, and rooms containing a swimming pool or sauna. Electrical work there is notifiable.", "when-to-call-a-pro");
 
   G("bimetal strip|bimetallic strip", "Two metals bonded together that expand by different amounts when heated, so the strip bends as it warms. In a circuit breaker it bends with the current's heat and trips it on a sustained overload.", "fuses-breakers");
@@ -96,8 +96,8 @@
   G("ventricular fibrillation", "A chaotic quivering of the heart's main chambers that stops it pumping. Electric current through the chest can cause it; it is the usual cause of death from mains shocks.", "rcd-gfci");
   G("let-go current|let-go", "The largest current at which a person can still release a gripped live object; above it the muscles clamp on. Roughly 6 to 30 mA at 50 or 60 Hz.", "rcd-gfci");
   G("nuisance tripping|nuisance trip", "A protective device operating when nothing is dangerously wrong, for example an RCD tripped by the normal leakage of many appliances added together.", "tripping-breaker");
-  G("ring final circuit|ring main|ring circuit", "The usual UK socket circuit: a cable that leaves the consumer unit, visits each socket and returns to the same breaker, so each socket is fed from both directions.", "replace-socket");
-  G("radial circuit", "A circuit that runs from the board out to its outlets and ends at the last one, without returning; the usual socket circuit outside the UK.", "replace-socket");
+  G("ring final circuit|ring main|ring circuit", "The usual UK socket circuit: a cable that leaves the consumer unit, visits each socket and returns to the same breaker, so each socket is fed from both directions.", "ring-radial-circuits");
+  G("radial circuit", "A circuit that runs from the board out to its outlets and ends at the last one, without returning; the usual socket circuit outside the UK.", "ring-radial-circuits");
   G("push-in terminal|back-stab|backstab", "A screwless hole on the back of some US receptacles where a conductor is held by a spring clip. Limited to 14 AWG solid copper on 15 A circuits, and more prone to poor contact than a screw.", "replace-socket");
   G("pigtail", "A short piece of conductor joining a device to the circuit conductors in a wire connector, so the current for the rest of the circuit does not pass through the device's terminals.", "replace-socket");
   G("contact resistance", "The extra resistance where two conductors touch, such as a wire under a terminal screw. Tiny when the joint is tight; a loose joint can have fifty times more, and heats as the current squared times that resistance.", "replace-socket");
@@ -176,8 +176,8 @@
   G("trickle vent", "A small slotted vent, usually in a window frame, that lets a little fresh air in all the time to carry moisture out.", "dew-point-condensation");
   G("ISO 13788", "The international standard for calculating surface temperatures to avoid condensation and mould (80 % surface humidity) and condensation inside building elements.", "dew-point-condensation");
   G("Awaab's Law", "Rules in force in England from 27 October 2025 that set deadlines for social landlords to investigate and fix damp, mould and emergency hazards.", "dew-point-condensation");
-  G("N95|N95 respirator", "A US-certified disposable respirator mask that filters at least 95 % of test particles; enough for small mould clean-ups.", "mould-cleanup");
-  G("FFP2|FFP2 mask|FFP3", "European classes of disposable respirator mask (EN 149): FFP2 filters at least 94 % of test particles, FFP3 at least 99 %.", "mould-cleanup");
+  G("N95|N95 respirator", "A US-certified disposable respirator mask that filters at least 95 % of test particles; enough for small mould clean-ups.", "ppe");
+  G("FFP2|FFP2 mask|FFP3", "European classes of disposable respirator mask (EN 149): FFP2 filters at least 94 % of test particles, FFP3 at least 99 %.", "ppe");
   G("HEPA|HEPA filter", "High-efficiency particulate air filter, which captures very fine particles such as mould spores and asbestos fibres; used in professional clean-up vacuums and air scrubbers.", "mould-cleanup");
   G("biocide", "A chemical that kills living organisms, such as bleach against mould. Killing mould does not remove it, and dead mould can still cause allergies.", "mould-cleanup");
   G("mould remediation|mold remediation", "Professional removal of mould: containing the area, removing contaminated material, cleaning with HEPA filtration and checking the result.", "mould-remediation");
@@ -270,7 +270,7 @@
   G("decontamination chamber", "A small sealed room between a contaminated work area and the clean part of a building, where workers remove protective clothing so that dust is not carried out.", "mould-remediation");
   G("negative air machine|air scrubber", "A portable fan unit with a HEPA filter; exhausted outdoors it keeps an enclosure under negative pressure, while returning its air inside it only filters the air.", "mould-remediation");
   G("manometer", "A gauge that measures a pressure difference, such as the few pascals between a containment enclosure and the rest of a building.", "mould-remediation");
-  G("P100|P100 filter", "A US class of respirator filter that stops at least 99.97 % of test particles and resists oil; used for mould remediation and asbestos work.", "mould-remediation");
+  G("P100|P100 filter", "A US class of respirator filter that stops at least 99.97 % of test particles and resists oil; used for mould remediation and asbestos work.", "ppe");
   G("powered air-purifying respirator|PAPR", "A respirator with a battery-powered fan that blows filtered air into a hood or full-face mask; used where exposure is high.", "mould-remediation");
   G("mould assessor|mold assessor", "An independent specialist who inspects a mould problem, writes the scope of the clean-up and checks the result, without doing the remediation work.", "mould-remediation");
 
@@ -316,6 +316,51 @@
   G("coefficient of performance|COP|SCOP|seasonal performance factor|SPF", "Heat delivered divided by electricity used, for a heat pump; \"seasonal\" figures average it over a whole heating season.", "home-energy-use");
   G("condensing boiler", "A gas or oil boiler that also recovers heat from the water vapour in its flue gases, which makes it more efficient than older boilers; it drains condensate and works best at low flow temperatures.", "home-energy-use");
   G("Energy Performance Certificate|EPC", "A rating of a home's energy efficiency (A to G in the UK and EU) with recommendations, required when a home is sold or let.", "home-energy-use");
+
+  G("dedicated circuit|dedicated circuits", "A circuit that feeds one appliance only, such as a cooker, an electric shower, an immersion heater or a car charger, because its load is too big or too long-running to share a socket circuit.", "ring-radial-circuits");
+  G("ring continuity test|end-to-end test", "The electrician's test that a ring final circuit is a complete loop: with the circuit isolated, the resistance of each conductor's loop is measured end to end, then the ends are cross-connected and every socket is checked for the same reading.", "ring-radial-circuits");
+  G("current-carrying capacity|current rating|Iz", "The largest current a cable can carry continuously without its insulation getting hotter than allowed (70 °C for ordinary PVC). It depends on the conductor size and on how the cable is installed: buried in insulation it is much lower.", "ring-radial-circuits");
+  G("Electrical Installation Condition Report|EICR", "A UK report on the state of an existing electrical installation, made by an electrician after inspecting and testing it; faults are coded by urgency. Required at least every five years for private rented homes in England.", "ring-radial-circuits");
+  G("unfused spur|non-fused spur|fused spur", "A branch cable taken off a ring final circuit to feed an extra socket or a fixed appliance; a fused spur passes through a fused connection unit that protects the thinner branch.", "ring-radial-circuits");
+
+  G("mV/A/m|millivolts per amp per metre", "The way UK cable tables give a cable's voltage drop: millivolts lost for each amp of current and each metre of run, with both conductors and a warm conductor already included.", "voltage-drop");
+  G("resistivity|electrical resistivity", "How strongly a material resists current, independent of its shape: copper's is about 1.72 × 10⁻⁸ ohm-metres at 20 °C, rising by about 0.4 % per degree. A conductor's resistance is its resistivity times its length divided by its cross-section.", "voltage-drop");
+  G("American Wire Gauge|AWG", "The North American wire-size scale: a smaller number is a thicker wire, and every 3 gauges roughly halves the cross-section. 14 AWG is about 2.1 mm², 12 AWG 3.3 mm², 10 AWG 5.3 mm².", "voltage-drop");
+  G("steel-wire-armoured cable|SWA cable|SWA", "Cable with a layer of steel wires under its outer sheath, used for buried runs to outbuildings and other places where it could be damaged; the armour can also serve as a protective earth conductor.", "voltage-drop");
+
+  G("busbar|bus bar", "A solid copper bar inside a consumer unit or panel that carries the supply from the main switch to the row of breakers clipped or screwed onto it.", "consumer-unit-panel");
+  G("split-load board|split-load consumer unit|dual RCD board", "A UK consumer unit whose circuits are shared between two RCDs, each protecting about half of them, so a leak on one circuit switches off its whole group.", "consumer-unit-panel");
+  G("cut-out fuse|service head|service fuse|supplier's fuse", "The network operator's sealed fuse where the supply cable enters a UK home, typically 60, 80 or 100 A. Everything up to the consumer unit's main switch stays live when you switch off; only the network can isolate it.", "consumer-unit-panel");
+  G("meter tails", "The short heavy cables from the supplier's cut-out to the meter and from the meter to the consumer unit's main switch. They are always live and are not the householder's to touch.", "consumer-unit-panel");
+  G("neutral bar|neutral block", "The terminal bar in a consumer unit or panel where the circuits' neutral conductors are connected; a split-load board has one for each RCD group.", "consumer-unit-panel");
+  G("earth bar|ground bar|earth block", "The terminal bar where every circuit's earth (ground) conductor is connected; it links to the main earthing terminal and the means of earthing.", "consumer-unit-panel");
+  G("main bonding jumper", "In a US main service panel, the link that bonds the neutral bar to the grounding system. It belongs only in the main panel, never in a sub-panel.", "consumer-unit-panel");
+  G("two-pole breaker|double-pole breaker", "A US breaker that spans both 120 V legs of the supply to give 240 V for a range, dryer or water heater, and switches both legs off together.", "consumer-unit-panel");
+  G("surge protective device|SPD", "A device in a consumer unit or panel that diverts short voltage spikes (from lightning or switching) to earth before they reach the circuits.", "consumer-unit-panel");
+  G("arc-fault circuit interrupter|AFCI|arc-fault detection device|AFDD", "A protective device that watches the current's waveform for the signature of sparking at a loose terminal or damaged cord and switches the circuit off; called AFCI in North America and AFDD in the UK and Europe.", "afci-afdd");
+
+  G("assigned protection factor|APF|protection factor", "The factor by which a correctly fitted respirator of a given class is assumed to cut the dust you breathe: 4 for FFP1, 10 for FFP2 and N95 or any half mask under OSHA's rules, 20 for FFP3 under HSE guidance.", "ppe");
+  G("single number rating|SNR", "The European label figure for how many decibels a hearing protector removes, measured in a laboratory with a perfect fit; HSE advises crediting 4 dB less in real use.", "ppe");
+  G("noise reduction rating|NRR", "The US label figure for how many decibels a hearing protector removes in a laboratory test; OSHA's guidance for real use with A-weighted levels is (NRR − 7) ÷ 2.", "ppe");
+  G("daily noise dose|noise dose", "The day's noise exposure as a fraction of the allowed amount: 100 % means the limit, reached by 8 hours at 85 dB(A), or 15 minutes at 100 dB(A), under the 3 dB rule.", "ppe");
+  G("exchange rate|3 dB rule|5 dB rule", "In noise rules, how many decibels more halve the allowed exposure time: 3 dB in the UK, the EU and NIOSH's recommendation (each 3 dB doubles the sound energy), 5 dB in OSHA's US workplace rule.", "ppe");
+  G("dB(A)|dBA|A-weighted decibel", "A sound level in decibels weighted the way the ear hears, playing down very low and very high pitches; the unit of noise limits and tool noise labels.", "ppe");
+  G("fit test|face-fit test", "A test that a tight-fitting respirator seals on a particular wearer's face, done with a test agent or a particle counter; stubble or a beard under the seal makes it fail.", "ppe");
+  G("respirable crystalline silica|silica dust|RCS", "The very fine quartz dust made by cutting, drilling or grinding concrete, brick, tile and stone; it causes silicosis and lung cancer. GB workplace limit 0.1 mg/m³ over 8 hours.", "ppe");
+  G("workplace exposure limit|WEL|exposure limit", "The highest average concentration of a hazardous substance in the air that workers may breathe over a reference period (usually 8 hours), set in Great Britain in HSE's EH40.", "ppe");
+  G("EN 166|EN ISO 16321", "The European standards for eye protection; letters on the frame show the impact rating (in EN 166: F low, B medium, A high energy).", "ppe");
+  G("ANSI Z87.1|Z87+", "The US standard for eye and face protection; \"Z87+\" marks high-impact eyewear.", "ppe");
+
+  G("building control|building control body", "The council service (or a registered private approver) that checks building work against the Building Regulations in England and Wales: you notify it before notifiable work, and it inspects and issues a completion certificate.", "permits-codes");
+  G("building notice", "A short notice to building control, given before you start, that you are about to do notifiable work; the work is then inspected as it goes.", "permits-codes");
+  G("regularisation certificate|regularisation", "A certificate a council in England or Wales can issue for building work done without approval (on or after 11 November 1985) once it has inspected the work, sometimes after parts are opened up.", "permits-codes");
+  G("Electrical Installation Certificate|EIC", "The UK certificate for a new installation, a new circuit or a consumer unit replacement, recording the design, the inspection and the test results; given to the person who ordered the work.", "permits-codes");
+  G("Minor Electrical Installation Works Certificate|Minor Works Certificate", "The UK certificate for a small addition or alteration that does not add a circuit, such as an extra socket or light, with its test results.", "permits-codes");
+  G("International Residential Code|IRC", "The US model building code for one- and two-family homes published by the International Code Council; states and towns adopt it, with changes, alongside the NEC and a plumbing code.", "permits-codes");
+  G("authority having jurisdiction|AHJ", "In US codes, the official body (usually the local building department) that adopts the code, issues permits, interprets the rules and inspects the work.", "permits-codes");
+  G("rough-in inspection|rough-in", "The US inspection of wiring, plumbing or ducts after they are installed but before walls and ceilings are closed, so hidden work can still be seen.", "permits-codes");
+  G("AS/NZS 3000|Wiring Rules", "The Australian and New Zealand standard for electrical installations; fixed wiring to it must be done by a licensed electrician.", "permits-codes");
+  G("IEC 60364", "The international series of standards for electrical installations of buildings on which BS 7671 and most European national wiring rules are based.", "permits-codes");
 
   window.GLOSSARY = out;
 })();

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protective gear that protects</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ppe">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Protective gear is the last line of defence.</b> First remove or reduce the hazard: cut wet or with on-tool dust extraction, use a quieter or smaller tool, work for shorter spells, isolate power and water. Then wear the gear for what is left.</li>
+<li>Masks sold for "nuisance dust" have no protection rating and do not stop silica, wood or mould dust. Use FFP3 (or at least FFP2) in Europe, N95 or better P100 in the US, and make sure it seals on a clean-shaven face.</li>
+<li>No respirator in this page protects against gases, solvent vapours or a lack of oxygen (a dust mask is useless in a tank, a pit or near paint stripper fumes). Never mix bleach with ammonia or acids.</li>
+<li>Gloves protect against cuts, rough materials and chemicals, but never wear them near rotating parts (a drill chuck, a lathe, a bench grinder): a glove that is caught pulls your hand in.</li>
+<li>Some dust is beyond any home kit. Suspected asbestos: don't drill, cut or sand it at all (see <a href="../../01-safety-first/asbestos-awareness/index.html">asbestos awareness</a>). Mould over about 1 m² (10 square feet), after sewage or contaminated water, or in the ventilation system: a professional job (see <a href="../../08-damp-mould/mould-remediation/index.html">large mould problems</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Harm from noise and dust is a dose: how strong the exposure is times how long it lasts. A loud saw for a few minutes can do as much damage to your hearing as a quieter one all day, because decibels are a logarithmic scale and every 3 dB more is twice the sound energy. Protection works by cutting the strength of what reaches you: ear defenders take away decibels, a respirator divides the dust by a factor. Both only work if they fit: an earplug that is half in or a mask over stubble lets the hazard straight past.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Name the hazard and how strong it is: the sound level at your ear in dB(A), the dust in the air compared with its exposure limit, flying chips, sharp edges, chemicals.</li>
+    <li>The dose builds with time: with the 3 dB rule, each 3 dB more halves the time you can be exposed for the same dose.</li>
+    <li>Hearing protection lowers the level at your ear by its rating, minus a real-world allowance (in the UK, 4 dB off the SNR).</li>
+    <li>A respirator divides the concentration you breathe by its assigned protection factor: 10 for FFP2 or N95, 20 for FFP3, but only with a good seal.</li>
+    <li>Compare what is left with the limits. If the dose or the dust is still over, more gear is not the answer: cut the hazard at its source or shorten the job.</li>
+  </ol>
+</div>
+<h2>Hearing: the daily noise dose</h2>
+<p>Noise damage is permanent and painless, so it creeps up unnoticed. In Great Britain the Control of Noise at Work Regulations 2005 set a lower action value of 80 dB(A) and an upper action value of 85 dB(A) (daily or weekly average), above which hearing protection must be provided, and an exposure limit of 87 dB(A) at the ear, taking the protection into account. NIOSH in the US recommends the same 85 dB(A) over 8 hours with the same 3 dB rule. OSHA's legal limit in US workplaces is 90 dB(A) over 8 hours with a 5 dB rule (and a hearing conservation programme from 85 dB(A)). These are workplace rules, but your ears do not know whether you are being paid.</p>
+$$ D = \frac{t}{8\ \text{h}} \times 2^{(L - L_c)/q} $$
+<span class="fx"><b>In words:</b> the dose is the fraction of an 8-hour day you are exposed, doubled for every exchange step $q$ above the criterion level. With the 3 dB rule (UK, EU, NIOSH: $L_c = 85$ dB(A), $q = 3$ dB) a tool at 100 dB(A) is 15 dB over, $2^5 = 32$ times the allowed energy, so 8 h ÷ 32 = 15 minutes uses the whole day's allowance. With OSHA's rule ($L_c = 90$, $q = 5$) the same 15 minutes counts as only 12.5 %. A dose of 100 % is the limit.<span class="sym">$D$ — daily noise dose (1 = 100 %); $t$ — exposure time (h); $L$ — sound level at the ear (dB(A)); $L_c$ — criterion level for 8 hours (dB(A)); $q$ — exchange rate (dB per doubling)</span></span>
+<p>Typical levels at the operator's ear are well above the action values: HSE's woodworking examples give 97–102 dB for circular saws and 97–101 dB for planer thicknessers, and its construction guidance gives 90–110 dB for angle grinding and cutting. Check the sound pressure level declared in your tool's manual; the same tool is louder cutting hard material than running free.</p>
+<p>A protector's label gives its attenuation: the SNR (single number rating) in Europe, the NRR (noise reduction rating) in the US, both measured in a laboratory with a perfect fit. Real wearers get less. HSE advises taking 4 dB off the SNR; OSHA's guidance for A-weighted measurements is to use (NRR − 7) ÷ 2. Pick enough protection to bring the level at the ear below about 80 dB(A), not so much that you cannot hear warnings or a colleague. Wear it the whole time the noise is on: taking muffs off for a few minutes of a loud job loses much of their benefit.</p>
+<h2>Lungs: protection factors</h2>
+<p>Dust from cutting concrete, brick, tile or stone contains respirable crystalline silica, which causes silicosis and lung cancer; its workplace exposure limit in Great Britain is 0.1 mg/m³ averaged over 8 hours (OSHA: 0.05 mg/m³). Hardwood dust causes nasal cancer and asthma (GB limit 3 mg/m³). Mould spores and lead dust from old paint are other home-repair dusts. A respirator's job is to bring what you breathe below the limit:</p>
+$$ C_{\text{inside}} = \frac{C_{\text{outside}}}{\text{APF}} $$
+<span class="fx"><b>In words:</b> the air inside a well-fitting respirator has the outside concentration divided by its assigned protection factor. HSE's guidance gives 4 for FFP1, 10 for FFP2 and 20 for FFP3 disposable respirators (EN 149); OSHA gives 10 for any half-mask respirator, which includes N95 and P100 half masks. If the air is 50 times the limit, even an FFP3 leaves you at 2.5 times the limit: the dust has to be reduced at source.<span class="sym">$C_{\text{inside}}$, $C_{\text{outside}}$ — dust concentration inside the mask and in the room (mg/m³, or as a multiple of the limit); APF — assigned protection factor (a number, no unit)</span></span>
+<ul>
+<li><b>The seal is everything.</b> Air takes the easy way round the edges. Stubble, a beard, glasses arms or a wrong size break the seal; tight-fitting respirators should be fit-tested, and checked each time they go on.</li>
+<li><b>Filters stop particles only.</b> For solvent-based products you need a gas or vapour filter cartridge of the right type, or better, ventilation and a safer product.</li>
+<li><b>Disposable means single shift.</b> Replace a disposable respirator when it is damaged, dirty, wet or harder to breathe through.</li>
+</ul>
+<h2>Eyes and hands</h2>
+<ul>
+<li><b>Eyes:</b> safety glasses marked to EN 166 (or its successor EN ISO 16321) or ANSI Z87.1. In EN 166 the letter shows the impact energy: F for low-energy impact (a 6 mm steel ball at about 45 m/s), B medium, A high; "Z87+" is the US high-impact mark. Glasses for drilling and cutting; sealed goggles for grinding, dust overhead, and splashes of chemicals or caustic drain cleaner; a face shield over glasses for an angle grinder.</li>
+<li><b>Hands:</b> cut-resistant gloves for glass, sheet metal and plasterboard edges; nitrile for chemicals, mould clean-up and wet work; leather for rough timber and masonry. No gloves near anything that spins and could catch them.</li>
+<li><b>Head and feet:</b> a bump cap or helmet in lofts and under work at height; safety boots with toe protection when moving heavy materials.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li>A cheap "dust mask" with no FFP or NIOSH rating, worn for sanding, silica cutting or mould.</li>
+<li>A good respirator worn over a beard, or upside down, or with the nose clip not shaped.</li>
+<li>Earplugs pushed half in, or muffs taken off "just for a minute".</li>
+<li>Ordinary glasses instead of impact-rated ones; glasses instead of goggles for fine dust overhead.</li>
+<li>Gloves worn on a drill press or with a wire wheel.</li>
+<li>Relying on gear instead of controlling the hazard: dry-cutting a stone worktop indoors with an FFP3 still overloads it.</li>
+</ul>
+<h2>Choosing for a job</h2>
+<ol>
+<li>Can you avoid the hazard? A cordless saw at the bench outside instead of an angle grinder indoors, a wet cutter, a tool with extraction to an M-class or H-class vacuum.</li>
+<li>Find the tool's noise level in its manual and work out the dose (the lab does this).</li>
+<li>Estimate the dust: dry cutting of masonry and power sanding are the worst. Choose FFP3 or a half mask with P3/P100 filters for those, FFP2/N95 for light dust.</li>
+<li>Do a fit check every time: cover the mask, breathe in sharply, and feel for leaks at the edges.</li>
+<li>Eyes: impact-rated, and goggles where dust or splashes come from above or the side.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any suspected asbestos; any large-scale dust job you cannot extract or wet (chasing walls, cutting many tiles or stone indoors).</li>
+<li>Mould over about 1 m² (10 square feet), after sewage or contaminated water, in the heating or ventilation system, or when someone in the home has asthma or a weakened immune system (EPA guidance).</li>
+<li>Lead paint removal in pre-1978 homes in the US done for pay (an EPA lead-safe certified firm); old paint elsewhere that may contain lead and must be stripped over a large area.</li>
+<li>Anyone with existing hearing loss, tinnitus or lung disease planning a dusty or noisy job: ask your doctor, and consider hiring the job out.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and EU:</b> respirators to EN 149 (FFP1, FFP2, FFP3) or half masks with P1–P3 filters (EN 140, EN 143); hearing protectors labelled with SNR (EN 352); eye protection to EN 166 or EN ISO 16321. Noise action values 80 and 85 dB(A), limit 87 dB(A), 3 dB rule.</li>
+<li><b>US:</b> NIOSH-approved respirators (N95, P100 and others) and OSHA's protection factors; hearing protectors labelled with NRR; eye protection to ANSI Z87.1. OSHA: 90 dB(A) limit with a 5 dB rule; NIOSH recommends 85 dB(A) with 3 dB.</li>
+<li><b>Australia and New Zealand:</b> respirators to AS/NZS 1716 (P1, P2, P3); P2 is the common choice for silica and mould.</li>
+</ul>
+<p><b>About the model.</b> The noise is one steady level for the time you set; real tools vary while cutting, and other noise in the day adds to the dose. The protector is credited with its rating minus 4 dB (3 dB rule, as HSE advises) or (NRR − 7) ÷ 2 (OSHA rule). The dust is given as a multiple of its exposure limit rather than in mg/m³, because how much a job makes depends on the material, the tool, extraction and the room; real concentrations from dry-cutting masonry can be many times the limit. A poor seal is modelled as a protection factor of 2, an illustrative figure (not from a standard) to show how much a leak loses; a "nuisance dust" mask is credited with no protection at all, as it has no rating.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Set 100 dB(A), 15 minutes and no protector with the 3 dB rule: the daily dose is 100 %, the whole day's allowance (an equivalent 8-hour level of about 85 dB(A)). Switch to OSHA's 5 dB rule: the same 15 minutes counts as 12.5 %.</li>
+<li>Back to the 3 dB rule, set 2 hours at 100 dB(A): 800 % without protection. Add ear defenders with an SNR of 25: they are credited 21 dB, the level at the ear is 79 dB(A) and the dose falls to 6.3 %.</li>
+<li>Set the dust to 15 times its limit. An FFP2 or N95 (factor 10) leaves you at 1.5 times the limit; an FFP3 (factor 20) brings you to 0.75 times, under the limit. Untick "good seal": the FFP3 now leaves 7.5 times the limit.</li>
+<li>Set the dust to 50 times its limit: even the FFP3 leaves 2.5 times. No mask in the list fixes that: wet cutting or extraction has to bring the dust down first.</li>
+</ul></div>
+<div class="refs">References: Health and Safety Executive, "Noise at work: the Control of Noise at Work Regulations 2005" and "Accounting for real-world factors" (4 dB derating); HSE, noise in woodworking (example levels) and assessing noise on construction sites; NIOSH, Criteria for a Recommended Standard: Occupational Noise Exposure (1998); OSHA 29 CFR 1910.95 (occupational noise exposure) and its interpretation letter on NRR derating; HSE, HSG53 "Respiratory protective equipment at work" and "All you need to know about disposable dust masks" (protection factors 4, 10 and 20); OSHA 29 CFR 1910.134 (respiratory protection, assigned protection factors); HSE, EH40/2005 Workplace exposure limits and wood dust guidance; OSHA 29 CFR 1926.1153 (respirable crystalline silica); EN 149, EN 166 and EN ISO 16321; ANSI/ISEA Z87.1; HSENI guidance on gloves near rotating machinery; US EPA, "A Brief Guide to Mold, Moisture, and Your Home".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RULES = { uk: { n: "3 dB rule: 85 dB(A) for 8 h (UK, EU, NIOSH)", Lc: 85, q: 3, credit: (r) => Math.max(0, r - 4) },
+  osha: { n: "OSHA 5 dB rule: 90 dB(A) for 8 h", Lc: 90, q: 5, credit: (r) => Math.max(0, (r - 7) / 2) } };
+const MASKS = { none: ["no mask", 1], nuis: ['"nuisance dust" mask (no rating)', 1], ffp1: ["FFP1", 4], ffp2: ["FFP2 or N95", 10], ffp3: ["FFP3", 20] };
+const ui = L.controls("#ctl", {
+  L: { label: "sound level at your ear", min: 75, max: 115, step: 1, value: 100, fmt: (v) => v + " dB(A)" },
+  t: { label: "time with the tool running, per day", min: 1, max: 480, step: 1, value: 15, fmt: (v) => (v < 60 ? v + " min" : (v / 60).toFixed(v % 60 ? 1 : 0) + " h") },
+  snr: { label: "hearing protector rating (SNR or NRR; 0 = none)", min: 0, max: 35, step: 1, value: 0, fmt: (v) => (v ? v + " dB" : "none") },
+  rule: { type: "select", label: "noise rule", options: Object.fromEntries(Object.entries(RULES).map(([k, r]) => [k, r.n])), value: "uk" },
+  dust: { label: "dust in the air (× its exposure limit)", min: 0.5, max: 100, step: 0.5, value: 15, fmt: (v) => v + " ×" },
+  mask: { type: "select", label: "respirator", options: Object.fromEntries(Object.entries(MASKS).map(([k, m]) => [k, m[0]])), value: "ffp2" },
+  seal: { type: "check", label: "good seal (fit-tested, clean-shaven)", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Run the working day", primary: true, id: "play" }] },
+}, () => draw());
+const POOR = 2;   // illustrative protection factor with a leaking seal
+function noise(o = {}) {
+  const R = RULES[o.rule || ui.v.rule], L0 = o.L ?? ui.v.L, tmin = o.t ?? ui.v.t, snr = o.snr ?? ui.v.snr;
+  const credit = R.credit(snr), Lear = L0 - credit, h = tmin / 60;
+  const dose = (lev, hrs) => (hrs / 8) * Math.pow(2, (lev - R.Lc) / R.q);
+  const allowed = (lev) => 8 * 60 / Math.pow(2, (lev - R.Lc) / R.q);   // minutes to reach 100 %
+  return { R, L0, tmin, credit, Lear, D0: dose(L0, h), D1: dose(Lear, h), lex0: L0 + 10 * Math.log10(h / 8), lex1: Lear + 10 * Math.log10(h / 8), allow0: allowed(L0), allow1: allowed(Lear), dose };
+}
+function dust(o = {}) {
+  const C = o.dust ?? ui.v.dust, m = MASKS[o.mask || ui.v.mask], seal = o.seal ?? ui.v.seal;
+  const apf = m[1] > 1 && !seal ? Math.min(POOR, m[1]) : m[1];
+  return { C, apf, inside: C / apf };
+}
+const P = new L.Plot("#c", { height: 250, xlim: [0, 480], ylim: [0, 200], pad: { l: 56, b: 40, r: 14, t: 12 } });
+const P2 = new L.Plot("#c2", { height: 180, xlim: [0, 1], ylim: [-1.5, 2.2], pad: { l: 56, b: 30, r: 14, t: 12 } });
+let clock = null;   // minutes into the day while the play button runs
+const fmtT = (m) => (m < 60 ? Math.round(m) + " min" : (m / 60).toFixed(1) + " h");
+function draw() {
+  const n = noise(), d = dust(), tShow = clock == null ? n.tmin : Math.min(clock, n.tmin), h = tShow / 60;
+  const xmax = Math.min(480, Math.max(30, 2 * n.tmin)), top = Math.min(400, Math.max(150, 100 * n.dose(n.L0, n.tmin / 60) * 1.15));
+  P.setLimits([0, xmax], [0, top]);
+  P.clear().axes({ xlabel: "time with the tool running (minutes)", ylabel: "noise dose (%)" });
+  P.rect(0, 100, xmax, top, { fill: L.col("s8"), alpha: 0.07 });
+  P.hline(100, { color: L.col("s8"), dash: [5, 4], width: 2 }); P.text("100 % = the daily limit", 6, 100, { size: 10.5, align: "left", dy: -8, color: L.col("s8") });
+  P.clip(true);
+  P.fn((m) => 100 * n.dose(n.L0, m / 60), { from: 0, to: xmax, n: 120, color: L.col("s2"), width: 1.6, dash: [5, 4] });
+  P.fn((m) => 100 * n.dose(n.Lear, m / 60), { from: 0, to: xmax, n: 120, color: L.col("s1"), width: 2.6 });
+  P.vline(n.tmin, { color: L.col("ink2"), dash: [3, 3] });
+  P.dot(tShow, 100 * n.dose(n.L0, h), { r: 5, color: L.col("s2") });
+  P.dot(tShow, 100 * n.dose(n.Lear, h), { r: 6, color: L.col("s1") });
+  P.clip(false);
+  // dust bars on a log scale
+  const lg = (v) => Math.log10(Math.max(0.03, v));
+  P2.clear().axes({ ylabel: "× exposure limit", yticks: [-1, 0, 1, 2], yfmt: (v) => String(+Math.pow(10, v).toPrecision(1)), xticks: [] });
+  P2.hline(0, { color: L.col("s8"), dash: [5, 4], width: 2 });
+  P2.text("exposure limit", 0.01, 0, { size: 10.5, align: "left", dy: 10, color: L.col("s8") });
+  const bar = (x, v, tone, lab) => { P2.rect(x - 0.13, -1.5, x + 0.13, lg(v), { fill: L.col(tone), alpha: 0.75, stroke: L.col(tone) }); P2.text(lab, x, lg(v), { size: 11, dy: -10, weight: 700, color: L.col("ink") }); };
+  bar(0.25, d.C, "s2", "room air: " + L.fmt(d.C, 1) + " ×");
+  bar(0.7, d.inside, d.inside > 1 ? "s8" : "s3", "inside the mask: " + L.fmt(d.inside, d.inside < 1 ? 2 : 1) + " ×");
+  L.readout("#ro", {
+    "level at your ear": L.fmt(n.Lear, 0) + " dB(A)" + (n.credit ? " (protector credited " + L.fmt(n.credit, 1) + " dB)" : ""),
+    "daily noise dose": L.fmt(100 * n.D1, 1) + " %" + (n.credit ? " (unprotected " + L.fmt(100 * n.D0, 1) + " %)" : ""),
+    "equivalent 8-hour level": L.fmt(n.lex1, 1) + " dB(A)",
+    "time to use up the day": n.allow1 >= 480 ? "more than 8 h" : fmtT(n.allow1),
+    "dust you breathe": L.fmt(d.inside, d.inside < 1 ? 2 : 1) + " × the limit (protection factor " + d.apf + ")",
+    "verdict": (n.D1 > 1.005 ? "noise over the limit; " : n.D1 > 0.995 ? "noise at the limit; " : "noise within the limit; ") + (d.inside > 1 ? "dust over the limit: cut it at source" : "dust under the limit"),
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "dose with your protector", color: L.col("s1"), kind: "line" }, { label: "dose with no protector", color: L.col("s2"), kind: "dash" }, { label: "the limit", color: L.col("s8"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "dust in the room", color: L.col("s2"), kind: "box" }, { label: "dust you breathe: under the limit", color: L.col("s3"), kind: "box" }, { label: "over the limit", color: L.col("s8"), kind: "box" }]);
+const loop = L.loop((dt) => { clock = (clock ?? 0) + Math.max(4, ui.v.t / 3) * dt; draw(); if (clock >= ui.v.t) { clock = null; draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Run the working day", "⏸ Pause"]);
+function init() { clock = null; }
+
+// ---- mechanism flow: 15 minutes with a 100 dB(A) saw, then a dusty cut ---------------
+(() => {
+  const n0 = noise({ rule: "uk", L: 100, t: 15, snr: 0 }), n1 = noise({ rule: "uk", L: 100, t: 15, snr: 25 });
+  const bar = (g, y, lab, frac, tone, txt) => { const x0 = 150, w = g.W - 190; g.text(x0 - 10, y + 13, lab, { size: 11.5, align: "right", color: "ink" }); g.box(x0, y, w, 26, { fill: "surface", stroke: "axis", r: 4 }); g.box(x0, y, Math.max(2, w * Math.min(1.2, frac) / 1.2), 26, { tone, r: 4 }); g.text(x0 + 8, y + 13, txt, { size: 11.5, align: "left", bold: true, color: "ink" }); const xl = x0 + w / 1.2; g.line([[xl, y - 6], [xl, y + 32]], { color: "s8", lw: 2, dash: [4, 3] }); };
+  const steps = [
+    { how: 0, title: "Name the hazard", dur: 3.5, text: "A circular saw cutting timber: about 100 dB(A) at your ear (HSE's examples: 97–102 dB). Dust: say 15 times its exposure limit in the air around you.",
+      draw(g, p) { g.box(g.W / 2 - 150, 40, 140, 60, { tone: "s2", text: "noise", sub: "100 dB(A)", alpha: g.seg(p, 0, 0.4) }); g.box(g.W / 2 + 10, 40, 140, 60, { tone: "s7", text: "dust", sub: "15 × limit", alpha: g.seg(p, 0.3, 0.7) }); g.wrap(40, 140, "15 dB over the 85 dB(A) action value: that is 2⁵ = 32 times the sound energy allowed for an 8-hour day.", g.W - 80, { size: 12 }); } },
+    { how: 1, title: "The dose builds with time", dur: 4.5, text: "With the 3 dB rule, 100 dB(A) uses the whole day's allowance in 8 h ÷ 32 = 15 minutes. After 15 minutes the dose is " + Math.round(100 * n0.D0) + " %.",
+      draw(g, p) { const t = 15 * p; bar(g, 70, "no protector", n0.dose(100, t / 60), n0.dose(100, t / 60) >= 0.999 ? "s8" : "s2", Math.round(100 * n0.dose(100, t / 60)) + " % after " + t.toFixed(0) + " min"); g.text(g.W / 2, 140, "dashed line: 100 %, the daily limit", { size: 11, color: "ink2" }); } },
+    { how: 2, title: "Ear defenders take off decibels", dur: 4, text: "Muffs with an SNR of 25 are credited 25 − 4 = 21 dB, so 79 dB(A) reaches your ear and 15 minutes is only " + (100 * n1.D1).toFixed(1) + " % of the day.",
+      draw(g, p) { bar(g, 50, "no protector", n0.D0, "s8", "100 %"); bar(g, 100, "SNR 25 muffs", n1.D1 * g.seg(p, 0.2, 0.8) + n0.D0 * (1 - g.seg(p, 0.2, 0.8)), "s1", (100 * n1.D1).toFixed(1) + " %"); } },
+    { how: 3, title: "A respirator divides the dust", dur: 4, text: "With a good seal an FFP2 or N95 divides 15 × by 10 (1.5 × the limit, still over); an FFP3 divides by 20 (0.75 ×, under). Over stubble the same FFP3 leaks and protects perhaps 2 times: 7.5 ×.",
+      draw(g, p) { const rows = [["FFP2 / N95", 1.5, "s8"], ["FFP3, sealed", 0.75, "s3"], ["FFP3, poor seal", 7.5, "s8"]]; rows.forEach(([lab, v, tone], i) => { if (p > i * 0.28) { const x0 = 150, w = g.W - 190, lgv = (Math.log10(v) + 1) / 2.3; g.text(x0 - 10, 50 + i * 46 + 13, lab, { size: 11.5, align: "right", color: "ink" }); g.box(x0, 50 + i * 46, w, 26, { fill: "surface", stroke: "axis", r: 4 }); g.box(x0, 50 + i * 46, w * lgv, 26, { tone, r: 4 }); g.text(x0 + 8, 50 + i * 46 + 13, v + " × the limit", { size: 11.5, align: "left", bold: true, color: "ink" }); g.line([[x0 + w / 2.3, 40], [x0 + w / 2.3, 190]], { color: "s8", lw: 2, dash: [4, 3] }); } }); g.text(150 + (g.W - 190) / 2.3, 204, "limit", { size: 11, color: "s8" }); } },
+    { how: 4, title: "Still over? Fix the source", dur: 4, text: "At 50 times the limit even a sealed FFP3 leaves 2.5 times. More gear cannot fix it: cut wet, extract at the tool, work outside or hire the job out.",
+      draw(g, p) { const steps = ["remove the hazard", "safer tool or method", "extraction, water, guards", "shorter spells", "protective gear"]; steps.forEach((s, i) => { const w = g.W * (0.86 - i * 0.12), x = (g.W - w) / 2, y = 30 + i * 38; g.box(x, y, w, 30, { tone: i === 4 ? "s4" : "s3", alpha: g.seg(p, i * 0.12, i * 0.12 + 0.3) * 0.9, text: s, size: 12 }); }); } },
+  ];
+  L.flow({ title: "Watch a dose build and the gear cut it", steps, height: (w) => Math.max(240, Math.min(260, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

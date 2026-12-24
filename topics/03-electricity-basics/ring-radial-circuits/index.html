@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ring and radial circuits</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ring-radial-circuits" data-noterms="ring">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>This page explains how socket circuits are laid out. Opening a socket or a junction box means first switching the circuit off at its breaker, locking or tagging it off, and proving it dead with a two-pole tester that you prove on a known live source before and after (see <a href="../../01-safety-first/isolating-power/index.html">isolating power</a> and <a href="../../01-safety-first/proving-dead/index.html">proving dead</a>).</li>
+<li>A ring is fed from <i>both</i> ends. Disconnecting one cable at a socket does not make the other one dead, and a broken ring still powers every socket, so you cannot tell from the sockets that anything is wrong.</li>
+<li>Testing a ring (end-to-end continuity of each conductor), adding to a circuit, running a new circuit or anything inside the <a href="../consumer-unit-panel/index.html">consumer unit</a> is a job for an electrician. In England a new circuit is notifiable building work; in Australia and many US states all fixed wiring is licensed work.</li>
+<li>A socket faceplate that is warm, discoloured or smells of hot plastic: stop using it, switch that circuit off and call an electrician.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A socket circuit is a road from the consumer unit to the sockets. A <b>radial</b> is a cul-de-sac: one road out, and it ends at the last socket, so every amp a socket draws travels down the same stretch of cable from the board. A UK <b>ring</b> is a loop road: the cable leaves the board, calls at every socket and comes back to the same terminals. Every socket can be reached two ways, the current splits between them, and each half of the loop carries only part of the load. That is the trick that lets a thin 2.5 mm² cable sit on a 32 A breaker. The catch: if the loop is broken somewhere, every socket still works, fed the long way round, and now one stretch of cable can carry the whole load with no breaker to notice.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Each circuit starts at one protective device in the consumer unit or panel: a 32 A breaker for a UK ring, 20 A or 32 A for UK radials, 15 A or 20 A for US branch circuits.</li>
+    <li>In a ring, the line, neutral and earth conductors leave the board, visit every socket in turn and return to the same terminals, so each socket is fed from both directions.</li>
+    <li>A socket's current splits between the two routes in inverse proportion to their length: a kettle near one end draws most of its current along the short side.</li>
+    <li>With loads spread round the ring, each leg carries well under the breaker's rating, which is why 2.5 mm² cable rated about 20–27 A is allowed on a 32 A breaker.</li>
+    <li>If the ring breaks, the sockets carry on working from one end; the leg next to the board can now carry up to the full 32 A, more than the cable is rated for, and the breaker cannot tell.</li>
+  </ol>
+</div>
+<h2>Rings, radials and dedicated circuits</h2>
+<p>The ring final circuit was worked out in Britain between 1942 and 1947 by the Electrical Installations Committee of the government's Post War Building Studies, as a cheaper way to give every room plenty of sockets with less material: one loop of cable serves a whole floor, and each plug carries its own fuse sized for its flex. It is still the most common socket circuit in UK homes: 2.5 mm² twin-and-earth cable on a 32 A breaker. BS 7671's informative guidance (Appendix 15) treats a ring as able to serve any number of sockets, with a floor area of up to about 100 m² as the long-standing rule of thumb.</p>
+<p>A radial is what the rest of the world uses, and many UK electricians prefer it for new work. The same guidance gives two common UK versions: 2.5 mm² cable on a 20 A device for up to about 50 m², and 4 mm² cable on a 32 A device for up to about 75 m². In the US a receptacle branch circuit is a radial on a 15 A breaker with 14 AWG copper or a 20 A breaker with 12 AWG. Kitchens, bathrooms and laundries get their own 20 A circuits there.</p>
+<p>Lighting circuits are radials too, usually 6 A or 10 A in the UK and 15 A in the US, wired with thinner cable. Anything big and long-running gets a <b>dedicated circuit</b> of its own: a cooker, an electric shower (8.5–10.5 kW, so about 37–46 A at 230 V), an immersion heater, an electric vehicle charger. These would overload a shared socket circuit on their own.</p>
+<h2>How the current splits round a ring</h2>
+<p>Both ends of a ring are joined at the board, so they sit at the same voltage. A load at a point along the ring sees two cables in parallel, one short and one long. The current divides like water between two pipes, more through the one with less resistance, and a cable's resistance is proportional to its length.</p>
+$$ I_A = I\,(1 - x), \qquad I_B = I\,x $$
+<span class="fx"><b>In words:</b> a load drawing current $I$ at a fraction $x$ of the way round the ring (measured from end A) draws the share $1-x$ through end A and the share $x$ through end B. The two shares always add up to $I$. A kettle one-ninth of the way round takes eight-ninths of its 13 A, 11.6 A, along the short side and only 1.4 A the long way round. With several loads the shares simply add (superposition), section by section.<span class="sym">$I$ — the load's current (A); $x$ — its position as a fraction of the ring's length from end A (0 to 1); $I_A$, $I_B$ — the current arriving from end A and from end B (A)</span></span>
+<p>The cable's rating is the current it can carry continuously without its PVC insulation going above 70 °C, and it depends on how the cable is installed. For 2.5 mm² twin and earth, BS 7671's table gives 27 A clipped to a wall, 23 A in conduit on a wall, 21 A in an insulated stud wall touching the plasterboard and only 17 A above a ceiling under more than 100 mm of loft insulation (4 mm²: 37, 30, 27 and 22 A). How hot it runs at other currents follows from the fact that the heat made in a cable grows with the current squared:</p>
+$$ \theta \approx \theta_a + (\theta_{max} - \theta_a)\left(\frac{I}{I_z}\right)^2 $$
+<span class="fx"><b>In words:</b> the conductor settles at the room temperature plus a rise; the rise is the full allowed rise (from 30 °C to 70 °C) scaled by the square of how loaded the cable is. At its rated current it reaches 70 °C; at 1.12 times its rating it reaches about 80 °C, past what the insulation is made for, which ages it and in the end makes it crack and fail. This is the usual estimate behind the cable tables; it ignores the time a cable takes to warm up.<span class="sym">$\theta$ — conductor temperature (°C); $\theta_a$ — surrounding temperature, 30 °C in the tables; $\theta_{max}$ — the insulation's limit, 70 °C for PVC; $I$ — current in that stretch of cable (A); $I_z$ — the cable's rated current where it is installed (A)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A broken ring.</b> A conductor works loose in one socket, a nail goes through the cable, or someone replaces a socket and connects only one of the two cables. The sockets beyond the break are now fed from the other end, everything still works, and one leg can carry more than its rating. A break in the line or neutral overloads a leg; a break in the earth leaves sockets with a long, high-resistance earth path that slows the breaker in a fault.</li>
+<li><b>Heavy loads bunched at one end.</b> Even on a healthy ring, a kettle, a heater and a tumble dryer in the sockets nearest the board put most of their current into one short leg. If that leg is buried in insulation it can run over its rating.</li>
+<li><b>A ring that is really two radials,</b> or two rings joined by mistake, or a ring with long spurs hung off it. All look normal from the sockets.</li>
+<li><b>US circuits tripping.</b> A 15 A circuit with a 1500 W space heater (12.5 A at 120 V) has room for little else; add a hair dryer and the breaker trips. That is the breaker doing its job (see <a href="../../04-electrical-repairs/tripping-breaker/index.html">a breaker that keeps tripping</a>).</li>
+</ul>
+<h2>Diagnose</h2>
+<p>From the sockets alone, an owner cannot see whether a ring is broken. What you can notice: a faceplate or plug that feels warm with an ordinary load, brown marks or a smell of hot plastic, a breaker that trips with loads that used to be fine, and, in a UK home, a cable count that does not add up (an electrician sees two cables at most ring sockets and one at the end of a spur). The real test is the electrician's ring continuity test: with the circuit isolated they measure the end-to-end resistance of the line, neutral and earth loops at the board, then cross-connect the ends and check every socket reads the same. An Electrical Installation Condition Report includes it. A plug-in socket tester cannot find a broken ring.</p>
+<h2>What you can do</h2>
+<ul>
+<li><b>Spread heavy loads.</b> Don't run two heaters, or a heater and a tumble dryer, from one double socket for hours, and avoid extension leads for heaters (see <a href="../../03-electricity-basics/fuses-breakers/index.html">fuses and breakers</a> for why the breaker does not protect you from this).</li>
+<li><b>If you replace a socket on a ring</b> (an owner-level job in England and Wales, done with the circuit isolated and proved dead, see <a href="../../04-electrical-repairs/replace-socket/index.html">replacing a socket</a>): both cables' line conductors go into the same L terminal, both neutrals into N and both earths into E. Leaving one cable disconnected breaks the ring.</li>
+<li><b>Test the RCD</b> with its test button at least every six months (IET guidance).</li>
+<li><b>Don't add spurs or extend a ring yourself</b> unless you can have it tested: whether a new socket is safe depends on the circuit you cannot see.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any warm, scorched or crackling socket or plug; a breaker or RCD that keeps tripping.</li>
+<li>A socket that went dead and came back, or a cable damaged by a nail or screw.</li>
+<li>To find out whether your ring is a ring: ask for a ring continuity test, or a full Electrical Installation Condition Report (EICR). In England, private landlords must have one done at least every five years; owner-occupiers are commonly advised to have one at least every ten years.</li>
+<li>For any new socket circuit, a dedicated circuit (shower, cooker, car charger), or adding to a circuit in a kitchen, bathroom or outdoors.</li>
+</ul>
+<div class="callout pro"><b>Job for a licensed professional</b>New circuits, alterations at the consumer unit, ring continuity testing and fault-finding on fixed wiring. This page explains the circuit so you can recognise a problem and ask the right questions; it is not a guide to wiring one.</div>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V. Rings (2.5 mm², 32 A) and radials (2.5 mm² on 20 A, 4 mm² on 32 A) for sockets; every plug carries its own 3 A or 13 A fuse. Since 2008 BS 7671 has required 30 mA RCD protection for most socket circuits. In England only a new circuit, a new consumer unit or work in a bathroom's special location is notifiable (see <a href="../../01-safety-first/when-to-call-a-pro/index.html">when to call a professional</a>); Wales also includes work in kitchens and outdoors.</li>
+<li><b>Ireland:</b> rings exist in older homes; radials are now usual.</li>
+<li><b>Continental Europe:</b> radial socket circuits, typically 16 A or 20 A, with the cable size and the number of sockets per circuit set by national rules (NF C 15-100 in France, DIN VDE 0100 in Germany). Plugs are unfused, so the circuit breaker protects the flex too.</li>
+<li><b>USA and Canada:</b> 120 V radials (15 A on 14 AWG, 20 A on 12 AWG), with 240 V two-pole circuits for ranges, dryers and water heaters. The NEC requires GFCI protection for receptacles in bathrooms, kitchens, outdoors and other wet places, and AFCI protection in most living areas. Plugs are unfused.</li>
+<li><b>Australia and New Zealand:</b> 230 V radials, usually 16 A or 20 A for sockets; all fixed wiring is licensed work.</li>
+</ul>
+<p><b>About the model.</b> Eight sockets sit at equal spacing along the cable, the cable is uniform and the board's two ring ends are joined, so the current splits exactly as the first formula says. Appliances are pure resistive loads at their rated power (UK 230 V, US 120 V). Cable ratings are the BS 7671 values for twin-and-earth at 30 °C ambient; for the US circuits the rating is the conductor's 60 °C ampacity, without derating for bundling or hot spaces. The temperature is the steady-state estimate above, so a short overload heats the cable less than it shows. The breaker is treated as tripping only when the total current exceeds its rating; real breakers allow small overloads for minutes to an hour.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Choose the preset "kettle and two heaters next to the board". On a healthy ring the busiest leg carries 24.2 A and the far leg 6.3 A; the breaker sees 30.4 A, under its 32 A. Clipped to a wall (27 A) that leg is fine, at an estimated 62 °C.</li>
+<li>Now set the installation to "in an insulated stud wall": the same 24.2 A is over the cable's 21 A and the leg is estimated at about 83 °C. Bunched loads can overheat a healthy ring.</li>
+<li>Back to "clipped direct", then break the ring between the board and socket 1. Every socket still works, the breaker still sees 30.4 A and does not trip, but the whole 30.4 A now goes round the long leg: over its 27 A rating, about 81 °C.</li>
+<li>Switch to "US branch circuit, 20 A" with the same loads: at 120 V the kettle and two heaters draw 37.5 A in total, so the breaker trips. A radial's breaker always protects its own cable; a ring relies on the load being shared.</li>
+<li>Click the sockets to place your own loads, and click a stretch of cable to break it there.</li>
+</ul></div>
+<div class="refs">References: IET, BS 7671:2018 Requirements for Electrical Installations (IET Wiring Regulations), Appendix 15 (ring and radial final circuit arrangements) and Table 4D5 (current-carrying capacity of flat twin-and-earth cable, as reproduced by Eland Cables); IET Wiring Matters, "Back to the forum" (May 2020) on the 100 m² rule of thumb; IET, consumer guidance on consumer units and RCD testing; NFPA 70, National Electrical Code (2026), Article 210 (branch circuits) and Table 310.16 (ampacities); The Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020; HM Government, Approved Document P (2013).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const APPS = { none: { n: "empty", uk: 0, us: 0 }, kettle: { n: "kettle", uk: 3000, us: 1500 }, heater: { n: "heater", uk: 2000, us: 1500 }, micro: { n: "microwave", uk: 1200, us: 1200 }, tv: { n: "TV", uk: 100, us: 100 } };
+const ORDER = ["none", "kettle", "heater", "micro", "tv"];
+const CIRC = {
+  ring: { n: "UK ring final: 2.5 mm², 32 A", ring: true, V: 230, In: 32, size: "2.5 mm²", us: false },
+  r20: { n: "UK radial: 2.5 mm², 20 A", ring: false, V: 230, In: 20, size: "2.5 mm²", us: false },
+  r32: { n: "UK radial: 4 mm², 32 A", ring: false, V: 230, In: 32, size: "4 mm²", us: false },
+  us20: { n: "US branch circuit: 12 AWG, 20 A", ring: false, V: 120, In: 20, size: "12 AWG", us: true, Iz: 20 },
+  us15: { n: "US branch circuit: 14 AWG, 15 A", ring: false, V: 120, In: 15, size: "14 AWG", us: true, Iz: 15 },
+};
+// BS 7671 Table 4D5, flat twin-and-earth, 30 °C ambient
+const METH = {
+  C: { n: "clipped direct to a wall", "2.5 mm²": 27, "4 mm²": 37 },
+  B: { n: "in conduit or trunking on a wall", "2.5 mm²": 23, "4 mm²": 30 },
+  W: { n: "in an insulated stud wall, touching the plasterboard", "2.5 mm²": 21, "4 mm²": 27 },
+  M: { n: "above a ceiling, under more than 100 mm of insulation", "2.5 mm²": 17, "4 mm²": 22 },
+};
+const PRESETS = {
+  spread: ["none", "kettle", "none", "tv", "heater", "none", "micro", "none"],
+  bunch: ["kettle", "heater", "heater", "none", "none", "none", "none", "none"],
+  empty: ["none", "none", "none", "none", "none", "none", "none", "none"],
+};
+const NS = 8;
+let sockets = PRESETS.bunch.slice(), brk = -1, phase = 0;
+const BRK = { "-1": "no break" };
+for (let j = 0; j <= NS; j++) BRK[j] = "between " + (j === 0 ? "the board" : "socket " + j) + " and " + (j === NS ? "the board (ring only)" : "socket " + (j + 1));
+
+const ui = L.controls("#ctl", {
+  circ: { type: "select", label: "circuit", options: Object.fromEntries(Object.entries(CIRC).map(([k, c]) => [k, c.n])), value: "ring" },
+  meth: { type: "select", label: "how the cable is installed (UK)", options: Object.fromEntries(Object.entries(METH).map(([k, m]) => [k, m.n])), value: "C" },
+  preset: { type: "select", label: "loads (or click the sockets)", options: { bunch: "kettle and two heaters next to the board", spread: "spread round the circuit", empty: "nothing plugged in", custom: "my own (click the sockets)" }, value: "bunch" },
+  brk: { type: "select", label: "break in the cable (or click a cable section)", options: BRK, value: "-1" },
+  btns: { type: "buttons", items: [{ label: "▶ Show the current flowing", primary: true, id: "play" }] },
+}, (k, v) => {
+  if (k === "preset" && PRESETS[v]) sockets = PRESETS[v].slice();
+  if (k === "brk") brk = +v;
+  draw();
+});
+
+function model(cfg) {
+  const c = CIRC[cfg.circ], xs = L.range(1, NS + 1).map((k) => k / (NS + 1));
+  const I = cfg.sockets.map((a) => APPS[a][c.us ? "us" : "uk"] / c.V);
+  const nseg = c.ring ? NS + 1 : NS, b = cfg.brk >= nseg ? -1 : cfg.brk;
+  const seg = new Array(nseg).fill(0), live = I.map(() => true);
+  for (let k = 0; k < NS; k++) {
+    const node = k + 1;
+    if (c.ring) {
+      if (b < 0) { for (let j = 0; j < nseg; j++) seg[j] += j < node ? I[k] * (1 - xs[k]) : -I[k] * xs[k]; }
+      else if (node <= b) { for (let j = 0; j < node; j++) seg[j] += I[k]; }
+      else { for (let j = node; j < nseg; j++) seg[j] -= I[k]; }
+    } else {
+      if (b >= 0 && node > b) { live[k] = false; continue; }
+      for (let j = 0; j < node; j++) seg[j] += I[k];
+    }
+  }
+  const Iz = c.us ? c.Iz : METH[cfg.meth][c.size];
+  const total = L.sum(I.filter((_, k) => live[k]));
+  const mags = seg.map(Math.abs), jmax = L.argmax(mags), Imax = mags[jmax];
+  const temp = (i) => 30 + 40 * Math.pow(i / Iz, 2);
+  return { c, I, seg, nseg, b, live, Iz, total, jmax, Imax, temp, tmax: temp(Imax), trips: total > c.In + 1e-9 };
+}
+const cfgNow = () => ({ circ: ui.v.circ, meth: ui.v.meth, sockets, brk });
+const secName = (j, n) => (j === 0 ? "board" : "socket " + j) + " → " + (j === NS ? "board" : "socket " + (j + 1));
+const tone = (r) => (r < 0.75 ? "s3" : r <= 1 ? "s4" : "s8");
+
+// geometry of the loop in pixels
+function geom(g) {
+  const W = g.W, H = g.H, bx = 12, bw = 78, yT = 46, yB = H - 50, xL = bx + bw, xR = W - 26;
+  const pts = [[xL, yT], [xR, yT], [xR, yB], [xL, yB]];
+  const at = (u) => g.along(pts, u);
+  const sub = (u0, u1) => L.range(13).map((i) => at(u0 + (u1 - u0) * i / 12));
+  return { W, H, bx, bw, yT, yB, xL, xR, pts, at, sub, cx: (xL + xR) / 2, cy: (yT + yB) / 2 };
+}
+function drawCircuit(g, m, o = {}) {
+  const G = geom(g), c = m.c, segU = (j) => [j / (NS + 1), (j + 1) / (NS + 1)];
+  // board
+  g.box(G.bx, G.yT - 22, G.bw, G.yB - G.yT + 44, { fill: "surface", stroke: "ink2", r: 6, lw: 1.5 });
+  g.text(G.bx + G.bw / 2, G.cy - 18, "board", { size: 11, bold: true, color: "ink" });
+  g.text(G.bx + G.bw / 2, G.cy, c.In + " A", { size: 13, bold: true, color: m.trips ? "s8" : "ink" });
+  g.text(G.bx + G.bw / 2, G.cy + 17, m.trips ? "trips" : c.us ? "120 V" : "230 V", { size: 10.5, color: m.trips ? "s8" : "ink2" });
+  // cable sections
+  for (let j = 0; j < m.nseg; j++) {
+    const [u0, u1] = segU(j), I = Math.abs(m.seg[j]), r = I / m.Iz, t = tone(r), hl = o.hl == null || o.hl.includes(j);
+    const pts = G.sub(u0, u1);
+    g.line(pts, { color: I > 0.01 ? t : o.idleTone && o.hl ? o.idleTone : "axis", lw: 3 + 5 * Math.min(r, 1.4), alpha: hl ? 1 : 0.35 });
+    const mid = G.at((u0 + u1) / 2), dx = mid[0] - G.cx, dy = mid[1] - G.cy, nrm = Math.hypot(dx * 0.35, dy) || 1;
+    const lx = mid[0] - (Math.abs(dy) > 20 ? 0 : 34 * Math.sign(dx)), ly = mid[1] + (Math.abs(dy) > 20 ? 17 * Math.sign(dy) : 0);
+    if (o.labels !== false && hl) g.text(lx, ly, L.fmt(I, 1) + " A", { size: 10.5, bold: r > 1, color: r > 1 ? "s8" : "ink2" });
+    if (j === m.b) { const p = G.at((u0 + u1) / 2); g.box(p[0] - 9, p[1] - 9, 18, 18, { fill: "surface", stroke: "s8", r: 3, lw: 2 }); g.text(p[0], p[1], "✕", { size: 13, bold: true, color: "s8" }); }
+    // moving charges
+    if (o.flow != null && I > 0.05 && j !== m.b) {
+      const n = 3, dir = Math.sign(m.seg[j]), speed = Math.min(1.5, I / 10);
+      for (let q = 0; q < n; q++) { let f = ((q / n + dir * o.flow * speed) % 1 + 1) % 1; const p = G.at(u0 + (u1 - u0) * f); g.dot(p[0], p[1], 3.2, { tone: "s1" }); }
+    }
+  }
+  if (!c.ring) { const p = G.at(NS / (NS + 1)); g.text(p[0] - 40, p[1] + 16, "radial ends here", { size: 10.5, color: "ink2" }); }
+  // sockets
+  for (let k = 0; k < NS; k++) {
+    const p = G.at((k + 1) / (NS + 1)), a = (o.sockets || sockets)[k], live = m.live[k];
+    const lit = APPS[a].uk > 0 && live;
+    g.box(p[0] - 15, p[1] - 11, 30, 22, { fill: lit ? "s2" : "surface", stroke: live ? "ink" : "axis", r: 4, alpha: lit ? 0.9 : 1, lw: 1.5 });
+    g.text(p[0], p[1], String(k + 1), { size: 11, bold: true, color: live ? "ink" : "ink2" });
+    const ix = G.cx - p[0], iy = G.cy - p[1], d = Math.hypot(ix, iy) || 1, side = Math.abs(iy) > 30;
+    const tx = side ? p[0] : p[0] + 48 * Math.sign(ix), ty = side ? p[1] + 26 * Math.sign(iy) : p[1];
+    if (APPS[a].uk > 0) g.text(tx, ty, live ? APPS[a].n + " " + L.fmt(m.I[k], 1) + " A" : APPS[a].n + " (dead)", { size: 10.5, color: live ? "ink" : "s8" });
+  }
+  // centre summary
+  g.text(G.cx + 20, G.cy - 10, "breaker sees " + L.fmt(m.total, 1) + " A of " + c.In + " A", { size: 12, bold: true, color: m.trips ? "s8" : "ink" });
+  g.text(G.cx + 20, G.cy + 10, "busiest cable: " + L.fmt(m.Imax, 1) + " A, rated " + m.Iz + " A", { size: 11.5, color: m.Imax > m.Iz ? "s8" : "ink2" });
+}
+
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+const P2 = new L.Plot("#c2", { height: 210, xlim: [-0.5, NS + 0.5], ylim: [0, 40], pad: { l: 50, b: 40, r: 12, t: 10 } });
+P.interact({
+  click(x, y) {
+    const px = P.X(x), py = P.Y(y), G = geom(K), m = model(cfgNow());
+    for (let k = 0; k < NS; k++) { const p = G.at((k + 1) / (NS + 1)); if (Math.hypot(p[0] - px, p[1] - py) < 20) { sockets[k] = ORDER[(ORDER.indexOf(sockets[k]) + 1) % ORDER.length]; ui.set("preset", "custom", false); draw(); return; } }
+    for (let j = 0; j < m.nseg; j++) { const p = G.at((j + 0.5) / (NS + 1)); if (Math.hypot(p[0] - px, p[1] - py) < 26) { brk = brk === j ? -1 : j; ui.set("brk", String(brk), false); draw(); return; } }
+  },
+});
+function draw() {
+  const m = model(cfgNow());
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H;
+  drawCircuit(K, m, { flow: loop.running ? phase : null, sockets });
+  const top = Math.max(m.c.In * 1.25, m.Imax * 1.15, 10);
+  P2.setLimits([-0.5, m.nseg - 0.5], [0, top]);
+  P2.clear().axes({ xlabel: "cable section", ylabel: "current (A)", xticks: L.range(m.nseg), xfmt: (v) => (v === 0 ? "B–1" : v === NS ? NS + "–B" : v + "–" + (v + 1)) });
+  P2.bars(L.range(m.nseg), m.seg.map(Math.abs), 0.7, { colors: m.seg.map((s) => L.col(tone(Math.abs(s) / m.Iz))) });
+  P2.hline(m.Iz, { color: L.col("s8"), dash: [5, 4], width: 2 });
+  P2.text("cable rating " + m.Iz + " A", -0.4, m.Iz, { size: 10.5, align: "left", dy: 9, color: L.col("s8") });
+  P2.hline(m.c.In, { color: L.col("ink2"), dash: [2, 3] });
+  P2.text("breaker " + m.c.In + " A", -0.4, m.c.In, { size: 10.5, align: "left", dy: -8, color: L.col("ink2") });
+  L.readout("#ro", {
+    "total at the breaker": L.fmt(m.total, 1) + " A of " + m.c.In + " A" + (m.trips ? ": trips" : ""),
+    "busiest cable section": L.fmt(m.Imax, 1) + " A, " + secName(m.jmax, m.nseg),
+    "cable rating there": m.Iz + " A",
+    "estimated conductor temperature": m.trips ? "not reached: the breaker trips first" : L.fmt(m.tmax, 0) + " °C (limit 70 °C)",
+    "verdict": m.trips ? "breaker trips: the circuit protects its own cable" : m.Imax > m.Iz ? "cable overloaded and the breaker cannot see it" : m.Imax > 0.75 * m.Iz ? "within rating, but close" : "within rating",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "cable well within rating", color: L.col("s3"), kind: "line" }, { label: "near rating (over 75 %)", color: L.col("s4"), kind: "line" }, { label: "over rating", color: L.col("s8"), kind: "line" }, { label: "socket in use", color: L.col("s2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "current in each cable section", color: L.col("s3"), kind: "box" }, { label: "cable rating", color: L.col("s8"), kind: "dash" }, { label: "breaker rating", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { phase += dt * 0.6; draw(); if (phase > 12) { phase = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Show the current flowing", "⏸ Pause"]);
+function init() { phase = 0; }
+
+// ---- mechanism flow: a ring, healthy and broken -----------------------------------
+(() => {
+  const cfg = (s, b) => ({ circ: "ring", meth: "C", sockets: s, brk: b });
+  const one = ["kettle", "none", "none", "none", "none", "none", "none", "none"];
+  const bunch = PRESETS.bunch, empty = PRESETS.empty;
+  const mE = model(cfg(empty, -1)), m1 = model(cfg(one, -1)), mB = model(cfg(bunch, -1)), mX = model(cfg(bunch, 0));
+  const show = (g, m, s, o) => { drawCircuit(g, m, Object.assign({ sockets: s }, o)); };
+  const steps = [
+    { how: 0, title: "One breaker feeds the circuit", dur: 3.5,
+      text: "The ring starts at a single 32 A breaker in the consumer unit. Its two cable ends both land on that breaker's terminals (and on the neutral and earth bars).",
+      draw(g, p) { show(g, mE, empty, { labels: false, hl: [0, NS], idleTone: "s1" }); g.chip(g.W / 2 + 20, g.H / 2 + 36, "both ends land on one 32 A breaker", { tone: "s1", alpha: g.seg(p, 0, 0.4) }); } },
+    { how: 1, title: "Out, round every socket, and back", dur: 4,
+      text: "The cable visits sockets 1 to 8 in turn and comes back to the same terminals: every socket can be reached two ways.",
+      draw(g, p) { const k = Math.round(g.seg(p, 0, 0.9) * NS); show(g, mE, empty, { labels: false, hl: L.range(k + 1), idleTone: "s1" }); } },
+    { how: 2, title: "A kettle's current splits", dur: 4.5,
+      text: "A 3 kW kettle at socket 1 draws 13.0 A. It is one-ninth of the way round, so $13.0 \\times 8/9 = 11.6$ A comes the short way and $13.0 \\times 1/9 = 1.4$ A the long way.",
+      draw(g, p) { show(g, m1, one, { flow: p * 3 }); } },
+    { how: 3, title: "Loads share the two legs", dur: 4.5,
+      text: "Add two 2 kW heaters at sockets 2 and 3. The board-end legs carry 24.2 A and 6.3 A, both under the cable's 27 A (clipped to a wall). The breaker sees the total, 30.4 A: under 32 A.",
+      draw(g, p) { show(g, mB, bunch, { flow: p * 3 }); } },
+    { how: 4, title: "A break nobody notices", dur: 5,
+      text: "Now the cable breaks between the board and socket 1. Every socket still works, fed the long way: one leg carries all 30.4 A, over its 27 A rating (about 81 °C, limit 70 °C), and the breaker, still under 32 A, never trips.",
+      draw(g, p) { show(g, mX, bunch, { flow: p * 3 }); g.chip(g.W / 2 + 20, g.H / 2 + 36, "overloaded leg: about " + Math.round(mX.tmax) + " °C", { tone: "s8", alpha: g.seg(p, 0.4, 0.7) }); } },
+  ];
+  L.flow({ title: "Watch the current go round a ring", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

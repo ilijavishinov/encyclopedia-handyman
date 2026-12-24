@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The consumer unit or breaker panel</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="consumer-unit-panel">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never remove the cover</b> of a consumer unit, fuse box or breaker panel. Behind it are bare live parts, and the incoming cables and their terminals stay live even with the main switch off: only the network operator's sealed fuse upstream can make them dead.</li>
+<li>The householder's jobs are only these: switch the main switch or a circuit breaker off and on, reset a device that has tripped, and press the RCD or GFCI test buttons. All of them are done from the outside with the cover on.</li>
+<li>Burning smell, heat, smoke, scorch marks, crackling or buzzing from the board: if you can do it without touching anything hot or damaged, switch the main switch off, keep away, and call an electrician (or the network operator's emergency number if the fault is at the meter or the supplier's fuse). If there is fire, get out and call the fire service.</li>
+<li>Stand on a dry floor with dry hands when you operate switches. A board that is wet, has water running down it, or sits in a flooded room is not to be touched at all: call the network operator's emergency line or your utility.</li>
+</ul></div>
+<div class="callout pro"><b>Job for a licensed professional</b>Everything behind the cover: replacing or adding a breaker, RCD, RCBO or the whole unit, connecting a new circuit, changing the main switch, or touching the meter tails, the meter or the supplier's fuse. In England replacing a consumer unit is notifiable building work; in the US panel work needs a permit and usually a licensed electrician; in Australia and New Zealand it is licensed work. This page explains what is in the box so you can recognise problems and talk to an electrician; it does not show how to work on one.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>The consumer unit (UK) or breaker panel (US) is the junction where one big supply cable becomes a dozen small circuits, each with its own guard. Think of a water main splitting into separate pipes for the kitchen, the bathroom and the garden, each with a valve that slams shut if it bursts. The supply comes in through the network's fuse and the meter, passes the main switch, and runs along a copper bar that feeds a row of breakers, one per circuit. RCDs watch for current leaking to earth, either one RCD over a whole group of circuits or one device per circuit. Where those guards sit decides how much of the house goes dark when something goes wrong.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The supply enters through the network operator's sealed cut-out fuse (in UK homes typically 60, 80 or 100 A) and the meter. These belong to the network and the supplier, and they stay live whatever you switch.</li>
+    <li>The main switch disconnects everything after it at once; it is for isolation and emergencies, not protection.</li>
+    <li>A copper busbar carries the supply to the protective devices. An RCD compares the current out on the line with the current back on the neutral for its group of circuits and trips if some is missing, leaking to earth.</li>
+    <li>Each circuit has its own breaker (or fuse) that trips on overload or short circuit; an RCBO is a breaker and an RCD in one, protecting a single circuit.</li>
+    <li>Neutrals return to a neutral bar (one per RCD group in a split-load board) and every circuit's earth conductor lands on the earth bar, which is connected to the means of earthing.</li>
+    <li>When a device trips, every circuit downstream of it goes dark, and nothing else does.</li>
+  </ol>
+</div>
+<h2>What is inside</h2>
+<p>The IET's consumer guidance lists the parts of a modern UK consumer unit: a <b>main switch</b> (isolation only, no protection), one <b>circuit breaker</b> per final circuit (cooker, shower, sockets, lights; see <a href="../ring-radial-circuits/index.html">ring and radial circuits</a>), <b>RCDs</b> rated in milliamps (usually 30 mA) to protect people from shock, often an <b>arc-fault detection device</b> or a <b>surge protective device</b>, labels for each circuit, and a metal enclosure. Since January 2016 new domestic consumer units have had to be non-combustible, because plastic units can burn and give off toxic smoke, which matters most on an escape route such as a hallway or the cupboard under the stairs.</p>
+<p>A US panel does the same job with different parts. The utility's service comes through the meter to a <b>main breaker</b>, commonly 100 to 200 A. Two hot busbars carry the two 120 V legs of the split-phase supply: a single-pole breaker clips onto one leg and gives 120 V; a two-pole breaker spans both and gives 240 V for a range, a dryer or a water heater. The neutral bar and the ground bar are bonded together in the main service panel only, never in a sub-panel. GFCI protection is either a GFCI breaker in the panel or a GFCI receptacle at the first outlet of the circuit; AFCI breakers watch for arcing.</p>
+<h2>How circuits are grouped</h2>
+<p>An RCD has to see every circuit it protects, so the board's layout decides what trips together:</p>
+<ul>
+<li><b>Old fuse board, no RCD.</b> Rewirable fuses or old breakers, one per circuit. An overload blows only its own fuse; a small leak to earth (the kind that kills) trips nothing at all.</li>
+<li><b>Split-load board.</b> The main switch feeds two RCDs, each covering half of the circuits. One cheap RCD protects many circuits, but a leak on any of them takes the whole half down. Good layouts put the upstairs lights on one RCD and the downstairs lights on the other, so a trip never leaves the whole house dark.</li>
+<li><b>All-RCBO board.</b> Each circuit has its own RCBO. A fault takes out only its own circuit, and small background leakages from many appliances no longer add up on one RCD to cause nuisance tripping.</li>
+<li><b>US panel.</b> Each breaker protects one circuit; GFCI and AFCI protection is per circuit too (in the breaker or at a receptacle), so a ground fault usually takes out only that circuit, or only the outlets downstream of the GFCI receptacle.</li>
+</ul>
+<p>Overload, short circuit and earth leakage are different faults and are caught by different parts. A breaker measures the current in its own circuit; an RCD measures the <i>difference</i> between line and neutral, which a kettle drawing 13 A normally keeps at almost zero:</p>
+$$ I_\Delta = I_L - I_N $$
+<span class="fx"><b>In words:</b> everything that goes out on the line should come back on the neutral. If 40 mA is missing it is going somewhere else, through damp, a faulty element or a person, to earth. A 30 mA RCD must trip within 300 ms at its rating and within 40 ms at five times its rating; it does not care how large the normal load is, only how much is missing.<span class="sym">$I_\Delta$ — residual (leakage) current (A or mA); $I_L$ — current out on the line conductor (A); $I_N$ — current back on the neutral conductor (A)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Half the house goes dark</b> when one appliance develops a leak: a split-load board's RCD has tripped and taken all its circuits with it.</li>
+<li><b>Nuisance tripping</b>: many appliances each leaking a little (filters in computers, heating elements) add up on one RCD. See <a href="../../04-electrical-repairs/tripping-breaker/index.html">a breaker that keeps tripping</a> and <a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>.</li>
+<li><b>A device that will not reset</b>: the fault is still there (an appliance, or the fixed wiring).</li>
+<li><b>Heat and scorching</b>: loose terminals on breakers or on the meter tails, an overloaded main switch, or a cable too small for its breaker. Often there is a smell before anything visible.</li>
+<li><b>Old installations</b>: rewirable fuses, no RCD at all, a wooden-backed board, a plastic unit in a hallway, missing labels, or a test button that does not trip the RCD.</li>
+</ul>
+<h2>Diagnose (from outside, cover on)</h2>
+<ol>
+<li>Look at the board: which device has moved to off (or to the middle "tripped" position on some US breakers)? An RCD tripping means leakage to earth; a single breaker means overload or short circuit on that circuit.</li>
+<li>For an RCD or RCBO trip, follow the IET's advice: unplug every appliance on the affected circuits (unplug, not just switch off), reset, then plug them back one at a time. The one that trips it again is the suspect; don't use it until it is repaired.</li>
+<li>If it trips with everything unplugged, or will not reset, the fault is in the fixed wiring or a fixed appliance (shower, immersion heater, cooker, outdoor light). Leave it off and call an electrician. Keep resetting attempts few: repeated resets can damage the device.</li>
+<li>Test each RCD with its button at least every six months (UK guidance) and a US GFCI monthly. If it does not trip, it needs an electrician.</li>
+<li>Look, without touching, for gaps or holes in the casing big enough for a finger, cables without protection, unsupported meter tails or exposed inner cores: all are for an electrician.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any smell of burning, heat, buzzing, discolouration or damage at the board, the meter or the tails (call the network operator for the supplier's fuse and the meter).</li>
+<li>A device that trips again with everything unplugged, will not reset, or does not trip when tested.</li>
+<li>Rewirable fuses, no RCD protection, a wooden or plastic-cased board in an escape route, or a board that has no circuit labels: ask for an Electrical Installation Condition Report and advice on an upgrade.</li>
+<li>Any new circuit, extra breaker, a car charger, a heat pump, solar panels or a battery: all need work inside the board.</li>
+</ul>
+<p>Questions worth asking: will the new unit have RCBOs or split RCDs, and how will the lighting circuits be spread? Is surge protection or arc-fault protection included? Will it be registered with building control (England) or permitted and inspected (US), and will I get the certificate?</p>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V single phase. The network operator owns the cut-out and its fuse, the supplier or meter operator owns the meter; the consumer unit and everything after it are yours. Replacing a consumer unit is notifiable work in England and Wales (Part P). RCD test interval on the board's label: six months.</li>
+<li><b>EU:</b> 230 V single phase or 230/400 V three phase; boards are similar to UK split-load or RCBO boards, with national rules (for example NF C 15-100 in France, DIN VDE 0100 in Germany) and often a requirement that a registered installer connects to the network.</li>
+<li><b>USA and Canada:</b> 120/240 V split phase; main breaker commonly 100–200 A; single-pole breakers for 120 V, two-pole for 240 V; neutral and ground bonded only at the service panel. GFCI and AFCI rules come from the NEC as adopted locally; panel work needs a permit in most places.</li>
+<li><b>Australia and New Zealand:</b> the switchboard has a main switch, RCDs and circuit breakers to AS/NZS 3000; all work inside it is for a licensed electrician.</li>
+</ul>
+<p><b>About the model.</b> The lab's house has eight circuits. Each fault is applied to one circuit at a time, and each device trips exactly when its rule says (an RCD on any leakage to earth on its circuits, a breaker on overload or short circuit); real devices have tolerances and trip curves. The US panel assumes GFCI protection on the kitchen counter, bathroom and laundry circuits only, as a typical layout; which circuits need GFCI or AFCI protection depends on the NEC edition your area has adopted. The layouts are examples, not the only correct ones.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>On the split-load board, choose the kitchen sockets and "small earth leakage" and press Trip: RCD 1 operates and 4 of the 8 circuits go off, including the downstairs lights and the cooker. Upstairs still has light because its lighting circuit is on RCD 2.</li>
+<li>Same fault on the all-RCBO board: only the kitchen sockets go off, 1 of 8.</li>
+<li>Same fault on the old fuse board: nothing trips at all. The leak (and the shock risk) carries on.</li>
+<li>Choose "overload" on any board: only that circuit's own breaker or fuse operates, because an overload is not a leak.</li>
+<li>On the US panel, put the leakage on the range circuit: in this layout it has no GFCI, so nothing trips; on the kitchen counter circuit its GFCI takes out only that circuit.</li>
+</ul></div>
+<div class="refs">References: IET, consumer guidance "Consumer units" (parts of a consumer unit, what a householder may do, six-monthly RCD test, non-combustible units since January 2016); IET, BS 7671:2018 Requirements for Electrical Installations (IET Wiring Regulations); HM Government, Approved Document P (2013); BS EN 61008-1 and BS EN 61009-1 (RCD and RCBO trip times); NFPA 70, National Electrical Code (2026), Articles 230 (services), 240 (overcurrent protection) and 250 (grounding and bonding); UK Power Networks, "Fuse upgrade" (ownership of the cut-out, meter and tails).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const ROOMS = [
+  { k: "bed1", n: "bedroom 1", f: 1, x: 0 }, { k: "bed2", n: "bedroom 2", f: 1, x: 1 }, { k: "bath", n: "bathroom", f: 1, x: 2 },
+  { k: "living", n: "living room", f: 0, x: 0 }, { k: "hall", n: "hall", f: 0, x: 1 }, { k: "kitchen", n: "kitchen", f: 0, x: 2 },
+];
+// each circuit: label, rating, what it feeds [room, thing], bank (RCD group) for split-load boards
+const UKCIRC = [
+  { n: "lights, downstairs", short: "lights ↓", A: 6, feeds: [["living", "light"], ["hall", "light"], ["kitchen", "light"]], bank: 0 },
+  { n: "sockets, upstairs", short: "sockets ↑", A: 32, feeds: [["bed1", "sockets"], ["bed2", "sockets"]], bank: 0 },
+  { n: "kitchen sockets", short: "kitchen", A: 32, feeds: [["kitchen", "sockets"]], bank: 0 },
+  { n: "cooker", short: "cooker", A: 32, feeds: [["kitchen", "cooker"]], bank: 0 },
+  { n: "lights, upstairs", short: "lights ↑", A: 6, feeds: [["bed1", "light"], ["bed2", "light"], ["bath", "light"]], bank: 1 },
+  { n: "sockets, downstairs", short: "sockets ↓", A: 32, feeds: [["living", "sockets"], ["hall", "sockets"]], bank: 1 },
+  { n: "shower", short: "shower", A: 40, feeds: [["bath", "shower"]], bank: 1 },
+  { n: "immersion heater", short: "immersion", A: 16, feeds: [["bath", "hot water"]], bank: 1 },
+];
+const USCIRC = [
+  { n: "lights, downstairs", short: "lights ↓", A: 15, feeds: [["living", "light"], ["hall", "light"], ["kitchen", "light"]], gfci: false },
+  { n: "bedrooms (AFCI)", short: "bedrooms", A: 15, feeds: [["bed1", "sockets"], ["bed2", "sockets"], ["bed1", "light"], ["bed2", "light"], ["bath", "light"]], gfci: false },
+  { n: "kitchen counter A (GFCI)", short: "counter A", A: 20, feeds: [["kitchen", "sockets"]], gfci: true },
+  { n: "kitchen counter B (GFCI)", short: "counter B", A: 20, feeds: [["kitchen", "sockets"]], gfci: true },
+  { n: "bathroom (GFCI)", short: "bath", A: 20, feeds: [["bath", "sockets"]], gfci: true },
+  { n: "living room and hall (AFCI)", short: "living", A: 15, feeds: [["living", "sockets"], ["hall", "sockets"]], gfci: false },
+  { n: "range, 240 V", short: "range", A: 40, feeds: [["kitchen", "cooker"]], gfci: false, two: true },
+  { n: "water heater, 240 V", short: "water htr", A: 30, feeds: [["bath", "hot water"]], gfci: false, two: true },
+];
+const BOARDS = { split: "UK split-load board (two RCDs)", rcbo: "UK board of RCBOs", old: "old fuse board (no RCD)", us: "US breaker panel" };
+const FAULTS = { leak: "small earth leakage (about 40 mA)", over: "overload (too many heaters)", short: "short circuit (crushed flex)", main: "main switch off" };
+let tripped = new Set(), lastMsg = "nothing has operated";
+const ui = L.controls("#ctl", {
+  board: { type: "select", label: "board", options: BOARDS, value: "split" },
+  circ: { type: "select", label: "circuit with the fault (or click a breaker)", options: Object.fromEntries(UKCIRC.map((c, i) => [i, c.n])), value: "2" },
+  fault: { type: "select", label: "fault", options: FAULTS, value: "leak" },
+  btns: { type: "buttons", items: [{ label: "⚡ Trip", primary: true, onClick: () => { fire(); draw(); } }, { label: "Reset everything", onClick: () => { init(); draw(); } }, { label: "▶ Try every circuit", id: "play" }] },
+}, (k) => { if (k === "board") { setCircOptions(); init(); } draw(); });
+const circs = () => (ui.v.board === "us" ? USCIRC : UKCIRC);
+function setCircOptions() {
+  const sel = ui.els.circ, cur = sel.value; sel.innerHTML = "";
+  circs().forEach((c, i) => { const o = document.createElement("option"); o.value = String(i); o.textContent = c.n; sel.appendChild(o); });
+  sel.value = cur; ui.v.circ = cur;
+}
+// which device operates for a fault on circuit i: returns a device id, or null if nothing does
+function operates(board, i, fault) {
+  const cs = board === "us" ? USCIRC : UKCIRC;
+  if (fault === "main") return "main";
+  if (fault === "leak") {
+    if (board === "split") return "rcd" + cs[i].bank;
+    if (board === "rcbo") return "c" + i;
+    if (board === "us") return cs[i].gfci ? "c" + i : null;
+    return null;
+  }
+  return "c" + i;
+}
+// devices that cut each circuit
+function circuitOff(board, i, set) {
+  if (set.has("main")) return true;
+  if (set.has("c" + i)) return true;
+  if (board === "split" && set.has("rcd" + UKCIRC[i].bank)) return true;
+  return false;
+}
+function state(board, set) {
+  const cs = board === "us" ? USCIRC : UKCIRC, off = cs.map((_, i) => circuitOff(board, i, set));
+  const has = {}; ROOMS.forEach((r) => (has[r.k] = {}));
+  cs.forEach((c, i) => c.feeds.forEach(([r, t]) => { has[r][t] = has[r][t] === true || !off[i]; }));
+  return { cs, off, has, nOff: off.filter(Boolean).length };
+}
+function fire(board = ui.v.board, i = +ui.v.circ, fault = ui.v.fault) {
+  const dev = operates(board, i, fault), cs = circs();
+  if (dev) tripped.add(dev);
+  const name = dev === "main" ? "the main switch" : dev && dev.startsWith("rcd") ? "RCD " + (+dev.slice(3) + 1) : dev ? (board === "old" ? "the fuse for " : board === "rcbo" ? "the RCBO for " : board === "us" && fault === "leak" ? "the GFCI on " : "the breaker for ") + cs[i].n : null;
+  lastMsg = dev ? name + " operated" : "nothing operated: " + (fault === "leak" ? "no RCD or GFCI sees this circuit, so the leak carries on" : "");
+  return dev;
+}
+
+// ---- drawing: the board ----------------------------------------------------------
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const P2 = new L.Plot("#c2", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx), K2 = L.flow.kit(P2.ctx);
+function boardGeom(g, board) {
+  const W = g.W, x0 = 112, x1 = W - 10, n = 8, cw = (x1 - x0) / n;
+  return { W, x0, x1, n, cw, yBus: 40, yRcd: 64, yDev: board === "split" ? 118 : 74, devH: 58, yN: 232, yE: 280, cx: (i) => x0 + cw * (i + 0.5) };
+}
+function drawBoard(g, board, set, o = {}) {
+  const G = boardGeom(g, board), cs = board === "us" ? USCIRC : UKCIRC, sel = o.sel ?? -1;
+  const offTone = "s8", main = set.has("main");
+  // supply side (not the householder's)
+  g.box(8, 16, 90, 44, { fill: "surface", stroke: "ink2", dash: [4, 3], r: 4, text: board === "us" ? "utility service" : "cut-out fuse", sub: board === "us" ? "and meter" : "100 A, sealed", size: 11 });
+  if (board !== "us") g.box(8, 70, 90, 34, { fill: "surface", stroke: "ink2", dash: [4, 3], r: 4, text: "meter", size: 11 });
+  g.box(8, 116, 90, 54, { tone: main ? offTone : o.hlMain ? "s4" : null, fill: main ? null : "surface", stroke: "ink", r: 5, text: board === "us" ? "main breaker" : "main switch", sub: main ? "OFF" : board === "us" ? "200 A" : "100 A", size: 11, glow: o.hlMain ? 1 : 0 });
+  g.text(53, 186, "always live above", { size: 10.5, color: "s8" }); g.text(53, 200, "the main switch", { size: 10.5, color: "s8" });
+  g.line([[53, 60], [53, board !== "us" ? 70 : 116]], { color: "s8", lw: 3 }); if (board !== "us") g.line([[53, 104], [53, 116]], { color: "s8", lw: 3 });
+  // busbar
+  const live = !main;
+  g.line([[98, 143], [104, 143], [104, G.yBus], [G.x1, G.yBus]], { color: live ? "s8" : "axis", lw: 4 });
+  g.text(G.x0 + 2, G.yBus - 12, board === "us" ? "two hot busbars (120 V each, 240 V across)" : "busbar", { size: 10.5, align: "left", color: "ink2" });
+  // RCDs
+  if (board === "split") [0, 1].forEach((b) => {
+    const t = set.has("rcd" + b), xa = G.x0 + G.cw * 4 * b + 4, w = G.cw * 4 - 8;
+    g.box(xa, G.yRcd - 8, w, 40, { fill: t ? "s8" : o.hlRcd === b ? "s4" : "surface", alpha: t || o.hlRcd === b ? 0.55 : 1, stroke: t ? "s8" : o.hlRcd === b ? "s4" : "s1", lw: 2, r: 5, glow: o.hlRcd === b ? 1 : 0 });
+    g.text(xa + w / 2, G.yRcd + 12, "RCD " + (b + 1) + ", 30 mA" + (t ? ": OFF" : ""), { size: 11.5, bold: true, color: "ink" });
+    g.line([[xa + w / 2, G.yBus], [xa + w / 2, G.yRcd - 8]], { color: live ? "s8" : "axis", lw: 3 });
+  });
+  // circuit devices
+  cs.forEach((c, i) => {
+    const x = G.cx(i), t = set.has("c" + i), off = circuitOff(board, i, set), w = G.cw - 8;
+    const feedTop = board === "split" ? G.yRcd + 32 : G.yBus;
+    g.line([[x, feedTop], [x, G.yDev]], { color: off ? "axis" : "s8", lw: 2.5 });
+    const lab = board === "old" ? "fuse" : board === "rcbo" ? "RCBO" : board === "us" ? (c.gfci ? "GFCI" : c.two ? "2-pole" : "breaker") : "MCB";
+    g.box(x - w / 2, G.yDev, w, G.devH, { tone: t ? offTone : i === sel ? "s4" : null, fill: t || i === sel ? null : "surface", stroke: i === sel ? "s4" : "ink", lw: i === sel ? 2.5 : 1.2, r: 4, alpha: t ? 0.9 : i === sel ? 0.35 : 1 });
+    g.text(x, G.yDev + 13, (board === "old" ? { 6: 5, 32: 30, 40: 45, 16: 15 }[c.A] : c.A) + " A", { size: 12, bold: true, color: "ink" });
+    g.text(x, G.yDev + 29, lab, { size: 10.5, color: "ink" });
+    g.text(x, G.yDev + 45, t ? "OFF" : "on", { size: 10.5, bold: t, color: t ? "ink" : "ink2" });
+    g.wrap(x - w / 2, G.yDev + G.devH + 14, c.short, w, { size: 10.5, maxLines: 2 });
+    // neutral and earth returns
+    g.line([[x - 6, G.yDev + G.devH + 34], [x - 6, G.yN]], { color: off ? "axis" : "s1", lw: 1.6, alpha: 0.8 });
+    g.line([[x + 6, G.yDev + G.devH + 34], [x + 6, G.yE]], { color: "s3", lw: 1.6, alpha: 0.8 });
+    if (o.flow != null && i === sel && !off) for (let q = 0; q < 3; q++) { const u = ((q / 3 + o.flow) % 1); g.dot(x, g.lerp(G.yBus, G.yDev, u), 4, { tone: "s2" }); }
+  });
+  // neutral bars and earth bar
+  if (board === "split") [0, 1].forEach((b) => { const xa = G.x0 + G.cw * 4 * b + 4, w = G.cw * 4 - 8; g.box(xa, G.yN, w, 14, { tone: "s1", alpha: 0.35, r: 3 }); g.text(xa + w / 2, G.yN + 24, "neutral bar " + (b + 1), { size: 10.5, color: "ink2" }); });
+  else { g.box(G.x0 + 4, G.yN, G.x1 - G.x0 - 8, 14, { tone: "s1", alpha: 0.35, r: 3 }); g.text((G.x0 + G.x1) / 2, G.yN + 24, "neutral bar", { size: 10.5, color: "ink2" }); }
+  g.box(G.x0 + 4, G.yE, G.x1 - G.x0 - 8, 14, { tone: "s3", alpha: 0.35, r: 3 });
+  g.text((G.x0 + G.x1) / 2, G.yE + 24, board === "us" ? "ground bar (bonded to neutral in the main panel only)" : "earth bar, to the main earthing terminal", { size: 10.5, color: "ink2" });
+  if (o.leak != null) { const x = G.cx(o.leak); g.arrow(x + 6, G.yDev + G.devH + 40, x + 6, G.yE - 4, { color: "s5", lw: 3, p: o.leakP ?? 1 }); g.chip(x + 6, (G.yDev + G.devH + G.yE) / 2 + 14, "40 mA to earth", { tone: "s5" }); }
+}
+// ---- drawing: the house ------------------------------------------------------------
+function drawHouse(g, board, set) {
+  const s = state(board, set), W = g.W, H = g.H, x0 = 10, w = (W - 20) / 3, fh = (H - 44) / 2;
+  g.line([[x0, 34], [W / 2, 6], [W - 10, 34]], { color: "ink2", lw: 2 });
+  ROOMS.forEach((r) => {
+    const x = x0 + r.x * w, y = 34 + (1 - r.f) * fh, h = s.has[r.k], things = Object.keys(h), lit = h.light;
+    g.box(x, y, w, fh, { fill: lit ? "surface" : "ink2", alpha: lit ? 1 : 0.28, stroke: "ink2", r: 0, lw: 1.5 });
+    g.text(x + 8, y + 14, r.n, { size: 11.5, bold: true, align: "left", color: "ink" });
+    things.forEach((t, j) => {
+      const on = h[t], ty = y + 34 + j * 18, tx = x + 18;
+      if (t === "light") g.dot(tx, ty, 6, { tone: on ? "s4" : "ink2", alpha: on ? 1 : 0.6 });
+      else g.box(tx - 6, ty - 6, 12, 12, { fill: on ? "s3" : "ink2", stroke: on ? "s3" : "ink2", alpha: on ? 1 : 0.6, r: 2 });
+      g.text(tx + 12, ty, t + (on ? "" : ": off"), { size: 10.5, align: "left", color: on ? "ink" : "s8", bold: !on });
+    });
+  });
+  return s;
+}
+function draw() {
+  const board = ui.v.board, sel = +ui.v.circ;
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; drawBoard(K, board, tripped, { sel, flow: loop.running ? phase : null });
+  P2.clear(); K2.colors = {}; K2.W = P2.W; K2.H = P2.H; const s = drawHouse(K2, board, tripped);
+  const darkRooms = ROOMS.filter((r) => s.has[r.k].light === false).map((r) => r.n);
+  L.readout("#ro", {
+    "what happened": lastMsg,
+    "circuits off": s.nOff + " of " + s.cs.length,
+    "rooms without light": darkRooms.length ? darkRooms.join(", ") : "none",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+P.interact({ click(x, y) { const px = P.X(x), py = P.Y(y), G = boardGeom(K, ui.v.board); if (py < G.yDev - 6 || py > G.yDev + G.devH + 40) return; const i = Math.floor((px - G.x0) / G.cw); if (i >= 0 && i < 8) { ui.set("circ", String(i), false); ui.v.circ = String(i); draw(); } } });
+L.legend("#leg", [{ label: "light on", color: L.col("s4"), kind: "dot" }, { label: "power on", color: L.col("s3"), kind: "box" }, { label: "off", color: L.col("ink2"), kind: "box" }]);
+let phase = 0, tour = 0;
+const loop = L.loop((dt) => {
+  phase += dt; if (phase > 1.2) { phase = 0; tripped = new Set(); ui.set("circ", String(tour), false); ui.v.circ = String(tour); fire(); tour++; }
+  draw(); if (tour > 7 && phase > 1.1) { tour = 0; phase = 0; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Try every circuit", "⏸ Pause"]);
+function init() { tripped = new Set(); lastMsg = "nothing has operated"; phase = 0; tour = 0; }
+
+// ---- mechanism flow: a leak on the kitchen sockets, split-load vs RCBO ---------------
+(() => {
+  const leak = new Set(["rcd0"]), rc = new Set(["c2"]);
+  const steps = [
+    { how: 0, title: "The supply comes in", dur: 3.5, text: "The network's sealed 100 A cut-out fuse and the meter. Everything from here up to the main switch is live whatever you switch: this part is never the householder's.",
+      draw(g, p) { drawBoard(g, "split", new Set(), { sel: -1 }); g.chip(53, 230, "not yours", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 1, title: "Main switch to the busbar", dur: 3.5, text: "The main switch feeds the busbar along the top. Switched off, it isolates every circuit at once; it gives no protection of its own.",
+      draw(g, p) { drawBoard(g, "split", new Set(), { sel: -1, hlMain: true }); } },
+    { how: 2, title: "RCD 1 watches four circuits", dur: 4.5, text: "A damp kettle on the kitchen sockets: 13.04 A goes out on the line, 13.00 A comes back on the neutral. RCD 1 sees $I_\\Delta = 40$ mA missing, over its 30 mA rating.",
+      draw(g, p) { drawBoard(g, "split", new Set(), { sel: 2, hlRcd: 0, flow: p * 2, leak: 2, leakP: g.seg(p, 0.2, 0.7) }); } },
+    { how: 3, title: "Breakers watch their own circuit", dur: 3.5, text: "The kitchen's 32 A breaker sees only 13 A, which is normal: an overload is not this fault, so the breaker stays on.",
+      draw(g, p) { drawBoard(g, "split", new Set(), { sel: 2, leak: 2 }); g.chip(boardGeom(g, "split").cx(2), 108, "13 A of 32 A: fine", { tone: "s3", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 4, title: "The leak returns by earth", dur: 3.5, text: "The missing 40 mA runs down the earth conductor to the earth bar instead of the neutral. That difference is exactly what the RCD measures.",
+      draw(g, p) { drawBoard(g, "split", new Set(), { sel: 2, leak: 2, leakP: p }); } },
+    { how: 5, title: "RCD 1 trips: four circuits go dark", dur: 5, text: "RCD 1 trips within 300 ms and takes all four of its circuits with it: downstairs lights, upstairs sockets, kitchen sockets and the cooker. With an RCBO board only the kitchen sockets would go off.",
+      draw(g, p) { const set = p < 0.6 ? leak : rc; drawBoard(g, p < 0.6 ? "split" : "rcbo", set, { sel: 2 }); g.chip(g.W / 2 + 50, 22, p < 0.6 ? "split-load: 4 of 8 circuits off" : "RCBO board: 1 of 8 off", { tone: p < 0.6 ? "s8" : "s3" }); } },
+  ];
+  L.flow({ title: "Watch a leak trip the board", steps, height: (w) => Math.max(320, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

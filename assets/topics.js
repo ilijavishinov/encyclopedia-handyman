@@ -143,6 +143,21 @@ window.TOPICS = [
   { slug: "home-energy-use", cat: "energy", year: null, title: "Where your home's energy goes",
     who: "", paper: "",
     blurb: "The big slices of household energy (space heating, hot water, appliances, cooking, lighting, cooling), how they change with climate, insulation and heating system, and how to read a bill in kilowatt-hours." },
+  { slug: "ring-radial-circuits", cat: "elec", year: null, title: "Ring and radial circuits",
+    who: "", paper: "",
+    blurb: "How power reaches your sockets: UK rings that loop back to the board, radials that stop at the last socket, and why a broken ring keeps working while one cable quietly overheats." },
+  { slug: "voltage-drop", cat: "elec", year: null, title: "Voltage drop on long runs",
+    who: "", paper: "",
+    blurb: "Every metre of cable has resistance, so a long run to a garage or garden office delivers less voltage: how to estimate the drop and why the limits are 3 % for lighting and 5 % for everything else." },
+  { slug: "consumer-unit-panel", cat: "elec", year: null, title: "The consumer unit or breaker panel",
+    who: "", paper: "",
+    blurb: "What sits inside the box where your circuits start, how circuits are grouped, why one fault can take half the house with it, and what a householder may (and must never) do there." },
+  { slug: "ppe", cat: "safety", year: null, title: "Protective gear that protects",
+    who: "", paper: "",
+    blurb: "Eye, ear, lung and hand protection matched to the hazard: why fifteen minutes with a loud saw can use up a whole day's noise allowance, what FFP3 and P100 really do, and why a mask is the last line of defence." },
+  { slug: "permits-codes", cat: "safety", year: null, title: "Permits, codes and inspections",
+    who: "", paper: "",
+    blurb: "What wiring and building codes are, why some jobs need a permit or a notification and an inspection, and what unpermitted work means when you claim on insurance or sell the house." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

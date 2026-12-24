@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltage drop on long runs</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="voltage-drop">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>A new circuit to a garage, shed or garden office is electrician's work. In England and Wales it is a new circuit, so it is <a href="../../01-safety-first/permits-codes/index.html">notifiable building work</a>; in the US it needs a permit and an inspection in most places; in Australia and New Zealand it is licensed work. The calculation on this page is for understanding and for talking to your electrician, not for designing the circuit yourself.</li>
+<li>Voltage drop is only one of the checks. The cable must also carry the current without overheating, the breaker must trip fast enough in a fault at the far end (a long cable slows it down), an outbuilding needs the right earthing and RCD or GFCI protection, and buried cable needs armour or conduit at a safe depth. An electrician checks all of these together.</li>
+<li>Never run an outbuilding permanently from an extension lead. Leads are not made for buried or long-term use, a coiled reel overheats, and a lead across a lawn gets cut.</li>
+<li>Before touching any fixed wiring: switch off and lock off the circuit, then prove it dead with a two-pole tester proved on a known live source before and after (see <a href="../../01-safety-first/proving-dead/index.html">proving dead</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A cable is not a perfect conductor. Each metre of copper has a tiny resistance, and the current has to push through all of it, out to the load and back again. Like water pressure lost along a long garden hose, some of the supply's voltage is used up on the way, warming the cable, and the appliance at the end gets less. A few volts don't matter to a kettle, but they do to a motor starting up, to the lights in a workshop that dim whenever the saw starts, or to an electric-car charger or heat pump that cuts back or trips out on low voltage. Double the length or the current and the loss doubles; double the copper's cross-section and it halves.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Every metre of copper has a small resistance: about 7.4 mΩ for a 2.5 mm² conductor at 20 °C, more when it is warm, more for thinner cable.</li>
+    <li>The current flows out along the line conductor, and Ohm's law takes $I \times R$ volts away on the way out.</li>
+    <li>It comes back along the neutral and loses the same again: the loop is twice the length of the run.</li>
+    <li>The load gets what is left, the supply voltage minus the drop, and the cable turns the missing volts times the current into heat.</li>
+    <li>The drop is compared with the guidance (3 % for lighting, 5 % for other uses); if it fails, the electrician picks a thicker cable or a shorter route.</li>
+  </ol>
+</div>
+<h2>How big is the drop?</h2>
+<p>Resistance grows with length and shrinks with cross-section. The current goes out on one conductor and back on the other, so the length counts twice:</p>
+$$ \Delta V = I \cdot \frac{2 \rho L}{A} $$
+<span class="fx"><b>In words:</b> the voltage lost is the current times the resistance of the whole loop, and the loop's resistance is copper's resistivity times twice the run length, divided by the conductor's cross-section. Everything on top makes it worse (more current, a longer run, warmer copper); the area underneath is the one thing you buy to make it better.<span class="sym">$\Delta V$ — voltage drop (V); $I$ — load current (A); $\rho$ — resistivity of copper, about $1.72 \times 10^{-8}$ Ω·m at 20 °C and about 20 % more at the 70 °C a loaded PVC cable can reach; $L$ — length of the run, one way (m); $A$ — cross-section of one conductor (m²; 2.5 mm² = $2.5 \times 10^{-6}$ m²)</span></span>
+<p>Electricians in the UK use the same thing in ready-made form. BS 7671's cable tables give each cable's drop in millivolts per amp per metre of run, which already includes both conductors and the warm conductor: for flat twin-and-earth cable it is 44 for 1 mm², 29 for 1.5 mm², 18 for 2.5 mm², 11 for 4 mm², 7.3 for 6 mm², 4.4 for 10 mm² and 2.8 for 16 mm².</p>
+$$ \Delta V = \frac{(\text{mV/A/m}) \times I \times L}{1000}, \qquad \text{drop} = 100 \times \frac{\Delta V}{V} \ \% $$
+<span class="fx"><b>In words:</b> multiply the table value by the current and the length, divide by a thousand to turn millivolts into volts, then compare with the supply voltage. A 25 m run of 2.5 mm² cable carrying 20 A loses $18 \times 20 \times 25 / 1000 = 9.0$ V, which is 3.9 % of 230 V.<span class="sym">mV/A/m — the cable's tabulated drop (millivolts per amp per metre); $I$ — current (A); $L$ — run length (m); $V$ — nominal supply voltage (230 V or 120 V)</span></span>
+<h2>The 3 % and 5 % guidance</h2>
+<p>For an installation fed from the public low-voltage network, BS 7671's informative guidance (in its Appendix 4) is a drop of no more than 3 % of the nominal voltage for lighting and 5 % for other uses, measured from the origin of the installation to the load: 6.9 V and 11.5 V at 230 V. The US National Electrical Code gives the same numbers as a recommendation in informational notes: 3 % on a branch circuit and 5 % for feeder and branch together. Neither is a hard legal limit for ordinary circuits, but inspectors and electricians design to them, and equipment makers often state a minimum voltage.</p>
+<p>The drop comes on top of the supply's own allowed variation. In Great Britain the declared supply is 230 V with a tolerance of +10 % and −6 %; in the US the normal service range for a 120 V supply is 114 to 126 V. A supply already at the low end plus a 5 % drop leaves an appliance noticeably short.</p>
+<p>The drop is also a clue to safety. The same cable resistance that loses volts in normal use limits the current in a fault, and a breaker needs a big fault current to trip within the required time. Long, thin runs can fail that check even when the voltage drop is fine, which is one more reason the design of an outbuilding circuit is an electrician's job.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Lights dim or flicker</b> in an outbuilding when a heater, a compressor or a saw starts: the starting current is several times the running current, so the drop is several times larger for a moment.</li>
+<li><b>Motors struggle</b>: a pump, a fridge compressor or a power tool on low voltage draws more current, runs hot and may trip its thermal cut-out.</li>
+<li><b>Chargers and heat pumps cut back or fault</b> on undervoltage.</li>
+<li><b>Warm cable or connections</b>: the lost power is real heat, $I \times \Delta V$. A 9 V drop at 20 A is 180 W spread along the cable.</li>
+<li><b>A long extension lead</b>, especially a reel left coiled, adds both drop and heat. For anything heavy, keep leads short and fully unwound.</li>
+</ul>
+<h2>Diagnose</h2>
+<p>An owner can watch the voltage safely with a plug-in energy monitor (the kind that shows volts, amps and watts): read the voltage at the outbuilding socket with nothing running, then with the heavy load on. The difference is roughly the drop in the circuit at that current (part of it may be in the supply). Do not open sockets or take live measurements on fixed wiring yourself; an electrician measures the voltage drop and the earth fault loop impedance with proper instruments.</p>
+<h2>What you can do</h2>
+<ul>
+<li>Plan with the electrician: tell them the length of the route (measured along the path the cable will really take, not as the crow flies) and everything you want to run at the far end.</li>
+<li>Ask what voltage drop and what fault loop impedance the design gives, and which cable size and type (steel-wire-armoured cable buried, or cable in conduit) they will use.</li>
+<li>Until it is done: don't run heaters or big tools on long or coiled extension leads; unwind reels fully.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>For any new circuit, and for any power supply to an outbuilding, garden lighting or a car charger.</li>
+<li>When lights dim badly, motors struggle, a charger or heat pump reports low voltage, or a cable, socket or connection feels warm.</li>
+<li>If the voltage you see at a socket is outside the supply range with nothing running (below about 216 V in Great Britain, or below about 114 V on a US 120 V supply): call your electricity network operator or utility, because the problem is in the supply.</li>
+</ul>
+<div class="callout pro"><b>Job for a licensed professional</b>Designing and installing a circuit to an outbuilding: cable selection for current, voltage drop and fault protection, earthing, RCD or GFCI protection, burial depth and the connection at the <a href="../consumer-unit-panel/index.html">consumer unit or panel</a>. The lab shows why size and length matter; it does not design a circuit.</div>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK, EU, Australia (230 V):</b> twice the voltage of North America for the same power means half the current and a quarter of the percentage drop on the same cable. UK guidance: 3 % lighting, 5 % other (BS 7671 Appendix 4); most EU countries use the same IEC-based figures. In England and Wales a new circuit is notifiable.</li>
+<li><b>USA and Canada (120/240 V):</b> 120 V circuits suffer most, which is why large or distant loads are run at 240 V. Cable sizes are in AWG (12 AWG ≈ 3.3 mm², 10 AWG ≈ 5.3 mm²); the NEC's 3 %/5 % figures are recommendations, and permits and inspections are set locally.</li>
+<li><b>Australia and New Zealand:</b> AS/NZS 3000 and AS/NZS 3008.1 set the method; fixed wiring is licensed work.</li>
+</ul>
+<p><b>About the model.</b> The load draws a steady current and the cable is the only thing between the board and the load: the supply's own drop, the meter tails and joints are left out. UK cables use BS 7671's tabulated mV/A/m for flat twin-and-earth (conductor at 70 °C); US conductors use copper's resistivity at 75 °C (the temperature of the NEC's resistance table), $2.10 \times 10^{-8}$ Ω·m, times the conductor's area. Reactance is ignored, which is fine for these small sizes. The "smallest cable" suggestion checks only the voltage drop and the current; real rules also set minimum sizes (2.5 mm² for UK socket circuits, for example). The "carries the current" check uses the cable's clipped-direct rating (UK) or its 60 °C ampacity (US); burying or bundling lowers it.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>At 230 V, choose 2.5 mm², 25 m and 20 A: the drop is 9.0 V, 3.9 %. That passes the 5 % guidance for sockets. Switch "what it feeds" to lighting: it fails 3 %, and the lab suggests 4 mm² (5.5 V, 2.4 %).</li>
+<li>Double the length to 50 m: the drop doubles to 18.0 V, 7.8 %. 4 mm² now only just passes the 5 % guidance (11.0 V, 4.8 %). Switch "what it feeds" to lighting: 6 mm² (3.2 %) still fails 3 %, and the smallest cable that passes is 10 mm² (1.9 %).</li>
+<li>Switch to 120 V with 12 AWG, 30 m and 20 A: the drop is 7.6 V, 6.3 %, over 5 %, and the lab suggests 10 AWG. The same 20 A at 240 V on the same cable is still 7.6 V but only 3.2 %.</li>
+<li>Watch the "power lost in the cable" readout: 2.5 mm², 25 m at 20 A wastes 180 W, all of it as heat along the cable.</li>
+</ul></div>
+<div class="refs">References: IET, BS 7671:2018 Requirements for Electrical Installations, Appendix 4 (voltage drop guidance) and Table 4D5 (current-carrying capacity and voltage drop of flat twin-and-earth cable, as reproduced by Eland Cables); NFPA 70, National Electrical Code (2026), informational notes on voltage drop in Articles 210 and 215, Chapter 9 Table 8 (conductor properties) and Table 310.16; The Electricity Safety, Quality and Continuity Regulations 2002 (Great Britain, supply voltage tolerance); ANSI C84.1, Electric Power Systems and Equipment, Voltage Ratings (60 Hz); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter on current and resistance (resistivity of copper and its temperature coefficient).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// UK: BS 7671 Table 4D5, flat twin-and-earth: mV/A/m and clipped-direct rating
+const UKC = { "1 mm²": [44, 16], "1.5 mm²": [29, 20], "2.5 mm²": [18, 27], "4 mm²": [11, 37], "6 mm²": [7.3, 47], "10 mm²": [4.4, 64], "16 mm²": [2.8, 85] };
+// US: AWG area (mm²) and 60 °C ampacity; loop mV/A/m from copper's resistivity at 75 °C
+const RHO75 = 2.10e-8;
+const USC = { "14 AWG": [2.08, 15], "12 AWG": [3.31, 20], "10 AWG": [5.26, 30], "8 AWG": [8.37, 40], "6 AWG": [13.3, 55], "4 AWG": [21.2, 70] };
+const UKK = Object.keys(UKC), USK = Object.keys(USC);   // thinnest first (keys are not integer-like, so the order holds)
+const usMv = (awg) => 2 * RHO75 / (USC[awg][0] * 1e-6) * 1000;   // mV per A per m of run
+const SYS = { uk: { n: "230 V (UK, EU, Australia)", V: 230 }, us120: { n: "120 V (US, Canada)", V: 120 }, us240: { n: "240 V (US two-pole circuit)", V: 240 } };
+const ui = L.controls("#ctl", {
+  sys: { type: "select", label: "supply", options: Object.fromEntries(Object.entries(SYS).map(([k, s]) => [k, s.n])), value: "uk" },
+  ukc: { type: "select", label: "cable (230 V: twin and earth)", options: Object.fromEntries(UKK.map((k) => [k, k])), value: "2.5 mm²" },
+  usc: { type: "select", label: "cable (US: copper, AWG)", options: Object.fromEntries(USK.map((k) => [k, k + " (" + USC[k][0] + " mm²)"])), value: "12 AWG" },
+  len: { label: "length of the run (one way)", min: 2, max: 100, step: 1, value: 25, fmt: (v) => v + " m (" + Math.round(v * 3.281) + " ft)" },
+  amp: { label: "load current", min: 1, max: 50, step: 1, value: 20, fmt: (v) => v + " A" },
+  use: { type: "select", label: "what it feeds", options: { 3: "lighting (3 % guidance)", 5: "sockets and other uses (5 % guidance)" }, value: "5" },
+  btns: { type: "buttons", items: [{ label: "▶ Lengthen the run", primary: true, id: "play" }] },
+}, () => draw());
+const isUS = () => ui.v.sys !== "uk";
+const sizes = () => (isUS() ? USK : UKK);
+const mvOf = (k) => (isUS() ? usMv(k) : UKC[k][0]);
+const izOf = (k) => (isUS() ? USC[k][1] : UKC[k][1]);
+const nameOf = (k) => k;
+function calc(o = {}) {
+  const V = SYS[o.sys || ui.v.sys].V, k = o.k || (isUS() ? ui.v.usc : ui.v.ukc), I = o.I ?? ui.v.amp, Lm = o.L ?? ui.v.len, lim = +(o.lim || ui.v.use);
+  const dV = mvOf(k) * I * Lm / 1000, pct = 100 * dV / V;
+  return { V, k, I, Lm, lim, dV, pct, far: V - dV, loss: I * dV, maxL: lim / 100 * V * 1000 / (mvOf(k) * I), carries: I <= izOf(k) };
+}
+function smallestPass(I, Lm, lim) {
+  for (const k of sizes()) { const c = calc({ k, I, L: Lm, lim }); if (c.pct <= lim + 1e-9 && c.carries) return k; }
+  return null;
+}
+const P = new L.Plot("#c", { height: 240, xlim: [0, 100], ylim: [200, 232], pad: { l: 56, b: 40, r: 14, t: 12 } });
+const P2 = new L.Plot("#c2", { height: 240, xlim: [0, 100], ylim: [0, 10], pad: { l: 56, b: 40, r: 14, t: 12 } });
+function draw() {
+  const c = calc(), V = c.V, lo = V * 0.88;
+  P.setLimits([0, 100], [lo, V * 1.008]);
+  P.clear().axes({ xlabel: "distance along the cable from the board (m)", ylabel: "voltage (V)" });
+  P.rect(0, lo, 100, V * (1 - c.lim / 100), { fill: L.col("s8"), alpha: 0.08 });
+  P.hline(V * 0.97, { color: L.col("s4"), dash: [5, 4] }); P.text("3 %", 100, V * 0.97, { size: 10.5, align: "right", dy: -8, dx: -4, color: L.col("s4") });
+  P.hline(V * 0.95, { color: L.col("s8"), dash: [5, 4] }); P.text("5 %", 100, V * 0.95, { size: 10.5, align: "right", dy: -8, dx: -4, color: L.col("s8") });
+  const far = Math.max(lo, c.far);
+  P.line([0, c.Lm], [V, far], { color: L.col("s1"), width: 3 });
+  P.dot(0, V, { r: 5, color: L.col("s1") }); P.dot(c.Lm, far, { r: 6, color: c.pct > c.lim ? L.col("s8") : L.col("s3") });
+  P.text(L.fmt(c.far, 1) + " V at the load", c.Lm, far, { size: 11.5, align: c.Lm < 50 ? "left" : "right", dx: c.Lm < 50 ? 10 : -10, dy: c.far < lo + (V - lo) * 0.2 ? -14 : 14, weight: 700, color: L.col("ink") });
+  P.text(V + " V at the board", 0, V, { size: 11, align: "left", dx: 8, dy: 12, color: L.col("ink2") });
+  // drop vs length for every size
+  const ks = sizes(), top = 10;
+  P2.setLimits([0, 100], [0, top]);
+  P2.clear().axes({ xlabel: "run length (m), at " + c.I + " A and " + V + " V", ylabel: "voltage drop (%)" });
+  P2.hline(3, { color: L.col("s4"), dash: [5, 4] }); P2.hline(5, { color: L.col("s8"), dash: [5, 4] });
+  ks.forEach((k, i) => { const cur = k === c.k; P2.fn((x) => calc({ k, L: x }).pct, { from: 0, to: 100, n: 60, color: L.series(i), width: cur ? 3 : 1.4, dash: cur ? null : [4, 3] }); });
+  P2.clip(true); P2.dot(c.Lm, c.pct, { r: 6, color: L.col("ink") }); P2.clip(false);
+  L.legend("#leg2", ks.map((k, i) => ({ label: nameOf(k), color: L.series(i), kind: k === c.k ? "line" : "dash" })).concat([{ label: "now", color: L.col("ink"), kind: "dot" }]));
+  const best = smallestPass(c.I, c.Lm, c.lim);
+  L.readout("#ro", {
+    "voltage drop": L.fmt(c.dV, 1) + " V = " + L.fmt(c.pct, 1) + " %",
+    "voltage at the load": L.fmt(c.far, 1) + " V",
+    "against the guidance": (c.pct <= c.lim ? "passes " : "fails ") + c.lim + " %",
+    "power lost in the cable": L.fmt(c.loss, 0) + " W",
+    "longest run for this cable": L.fmt(c.maxL, 0) + " m at " + c.I + " A",
+    "carries the current?": c.carries ? "yes (rated " + izOf(c.k) + " A)" : "no: rated only " + izOf(c.k) + " A",
+    "smallest cable that passes": best ? nameOf(best) : "none in the list: shorten the run or raise the voltage",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "voltage along the cable", color: L.col("s1"), kind: "line" }, { label: "3 % drop", color: L.col("s4"), kind: "dash" }, { label: "5 % drop", color: L.col("s8"), kind: "dash" }]);
+let sweepL = 2;
+const loop = L.loop((dt) => { sweepL = Math.min(100, sweepL + 30 * dt); ui.set("len", Math.round(sweepL), false); draw(); if (sweepL >= 100) { sweepL = 2; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Lengthen the run", "⏸ Pause"]);
+function init() { sweepL = 2; }
+
+// ---- mechanism flow: 20 A down 25 m of 2.5 mm² cable ---------------------------------
+(() => {
+  const V = 230, I = 20, Lm = 25, mv = 18, dV = mv * I * Lm / 1000, half = dV / 2, R1 = mv / 2 * Lm / 1000;   // ohms per conductor (warm)
+  const lay = (g) => { const x0 = 90, x1 = g.W - 110, yL = g.H * 0.3, yN = g.H * 0.62; return { x0, x1, yL, yN }; };
+  const scene = (g, o) => {
+    const { x0, x1, yL, yN } = lay(g);
+    g.box(14, yL - 26, 66, yN - yL + 52, { fill: "surface", stroke: "ink2", r: 6, text: "board", sub: V + " V" });
+    g.box(x1 + 14, yL - 26, 86, yN - yL + 52, { tone: o.load ? "s2" : null, text: "load", sub: o.load ? L.fmt(V - dV, 1) + " V" : "20 A", glow: o.load ? 1 : 0 });
+    g.line([[80, yL], [x1 + 14, yL]], { color: o.hl === "L" ? "s8" : "axis", lw: o.hl === "L" ? 5 : 3 });
+    g.line([[80, yN], [x1 + 14, yN]], { color: o.hl === "N" ? "s1" : "axis", lw: o.hl === "N" ? 5 : 3 });
+    g.text((x0 + x1) / 2, yL - 16, "line conductor, " + Lm + " m of 2.5 mm²", { size: 11, color: "ink2" });
+    g.text((x0 + x1) / 2, yN + 18, "neutral conductor, " + Lm + " m back", { size: 11, color: "ink2" });
+    return { x0, x1, yL, yN };
+  };
+  const steps = [
+    { how: 0, title: "Copper has resistance", dur: 3.5,
+      text: "25 m of a warm 2.5 mm² conductor has about " + (R1 * 1000).toFixed(0) + " mΩ of resistance. Small, but it is in the way of every amp.",
+      draw(g, p) { const s = scene(g, {}); for (let i = 0; i < 5; i++) { const x = g.lerp(s.x0, s.x1, (i + 0.5) / 5); g.chip(x, s.yL, Math.round(R1 * 200) + " mΩ", { tone: "s7", alpha: g.seg(p, i * 0.15, i * 0.15 + 0.2) }); } } },
+    { how: 1, title: "Out along the line: volts lost", dur: 4,
+      text: "20 A flows out. Ohm's law on the line conductor: $20 \\times " + R1.toFixed(3) + " = " + half.toFixed(1) + "$ V used up on the way.",
+      draw(g, p) { const s = scene(g, { hl: "L" }); for (let k = 0; k < 6; k++) { const u = (k / 6 + p * 0.6) % 1; g.dot(g.lerp(80, s.x1 + 14, u), s.yL, 5, { tone: "s1" }); } g.chip(g.W / 2, (s.yL + s.yN) / 2, "−" + half.toFixed(1) + " V on the way out", { tone: "s8", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 2, title: "Back along the neutral: the same again", dur: 4,
+      text: "The current returns on the neutral, another 25 m and another " + half.toFixed(1) + " V. The loop is 50 m long, so the drop is $" + dV.toFixed(1) + "$ V in all.",
+      draw(g, p) { const s = scene(g, { hl: "N" }); for (let k = 0; k < 6; k++) { const u = (k / 6 + p * 0.6) % 1; g.dot(g.lerp(s.x1 + 14, 80, u), s.yN, 5, { tone: "s1" }); } g.chip(g.W / 2, (s.yL + s.yN) / 2, "−" + half.toFixed(1) + " V more on the way back", { tone: "s8", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 3, title: "The load gets what is left", dur: 4,
+      text: "The load sees $230 - " + dV.toFixed(1) + " = " + (V - dV).toFixed(1) + "$ V. The missing volts times the current, $" + dV.toFixed(1) + " \\times 20 = " + (dV * I).toFixed(0) + "$ W, warm the cable.",
+      draw(g, p) { const s = scene(g, { load: true }); g.chip(g.W / 2, (s.yL + s.yN) / 2, (dV * I).toFixed(0) + " W of heat along the cable", { tone: "s2", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 4, title: "Check against the guidance", dur: 4.5,
+      text: dV.toFixed(1) + " V is " + (100 * dV / V).toFixed(1) + " % of 230 V: fine for sockets (5 %), too much for lighting (3 %). With 4 mm² (11 mV/A/m) it is 5.5 V, 2.4 %.",
+      draw(g, p) { const x0 = 70, w = g.W - 140, y = g.H * 0.3, h = 34, full = 6;
+        const bar = (yy, pct, lab, tone) => { g.box(x0, yy, w, h, { fill: "surface", stroke: "axis", r: 4 }); g.box(x0, yy, w * Math.min(1, pct / full) * g.seg(p, 0, 0.5), h, { tone, r: 4 }); g.text(x0 + 8, yy + h / 2, lab, { size: 11.5, align: "left", bold: true, color: "ink" }); };
+        bar(y, 100 * dV / V, "2.5 mm²: " + (100 * dV / V).toFixed(1) + " %", "s4"); if (p > 0.45) bar(y + 56, 2.39, "4 mm²: 2.4 %", "s3");
+        [3, 5].forEach((q) => { const x = x0 + w * q / full; g.line([[x, y - 10], [x, y + 100]], { color: q === 3 ? "s4" : "s8", lw: 2, dash: [5, 4] }); g.text(x, y - 18, q + " %", { size: 11, color: "ink" }); }); } },
+  ];
+  L.flow({ title: "Watch the volts disappear along a 25 m run", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

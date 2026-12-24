@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stud finders and detectors</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="stud-finders">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>A detector that shows nothing is not proof that no cable is there.</b> HSE warns that some detectors do not find a wire carrying only a small current; the makers' own instructions say that metal conduit, foil, damp or depth can hide a live wire.</li>
+<li><b>Keep out of the strips straight above, below and beside sockets and switches</b>, and out of the top and corner strips, where UK wiring rules let cables run (<a href="../../01-safety-first/hidden-cables-pipes/index.html">Hidden cables and pipes</a>).</li>
+<li><b>If you must drill near a cable's likely path, isolate first:</b> circuit off, locked off and proved dead (<a href="../../01-safety-first/isolating-power/index.html">Isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). A detector is never a test for dead.</li>
+<li>In older homes do not drill or poke textured coatings, insulating boards or other suspect materials until you know that they contain no <a href="../../01-safety-first/asbestos-awareness/index.html">asbestos</a>. Wear eye protection (<a href="../../01-safety-first/ppe/index.html">Protective gear</a>).</li>
+<li>A cable or pipe where none should be, or any damaged one: stop and call a professional.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Close your eyes and stroke a blanket with your palm: you can feel the edge of a book underneath, but not its title. A stud finder does the same with an electric field. It feels that the wall under it has become "more" than where it started, because there is wood behind the board instead of air. It does not know wood. A blob of adhesive, a damp patch, a plastic pipe or a cable feels like "more" as well. And it only compares with the spot where you switched it on: start on top of the book, and the book is what "normal" feels like.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>Calibrate.</b> Held flat on the wall and switched on, the tool measures the wall at that spot and calls it zero.</li>
+    <li><b>Slide.</b> Metal plates in its base make a weak electric field that reaches through the board. Wood behind the board raises their capacitance.</li>
+    <li><b>Beep at the edge.</b> When the rise passes a threshold, the tool reports an edge. Coming back from the other side gives the second edge, and the stud's centre lies between them.</li>
+    <li><b>It can be fooled.</b> Calibrated over a stud it finds nothing. Damp, dabs and pipes give false edges, foil hides everything.</li>
+    <li><b>Confirm.</b> Right width, right spacing, same place at three heights, a magnet on the screws, and only then a small test hole.</li>
+  </ol>
+</div>
+<h2>Three detectors in one box</h2>
+<ul>
+<li><b>Stud mode: capacitance.</b> Robert Franklin and Frank Fuller filed the patent in 1977: plates behind a plastic base sense how the wall's electrical behaviour (its dielectric constant) changes when a stud lies behind it. Zircon brought it to the shops as the StudSensor in 1980. Simple models are made for studs up to about 19 mm (¾ in) below the surface, "deep" modes for about 38 mm (1½ in).</li>
+<li><b>Metal mode: magnetism.</b> A coil feels steel at several centimetres and copper at less in many tools. In a stud wall it finds the board screws, which sit in the middle of the studs. It does not see plastic pipe.</li>
+<li><b>Live mode: the mains field.</b> It listens for the alternating voltage of a live cable, at up to about 50 mm. A cable that is switched off, wrapped in metal, or behind foil or damp plaster stays silent. Static on a dry wall can make the whole surface look live.</li>
+</ul>
+$$ C = \varepsilon_0\,\varepsilon_r\,\frac{A}{d} $$
+<span class="fx"><b>In words:</b> the plates hold more charge when the material in their field is easier to polarise. Air counts as 1, dry wood and gypsum board as roughly 2 to 3 and more, water as about 80. So wood behind the board gives a small rise, and a damp patch a big one. The real field spreads sideways out of the plates, so the formula shows the trend, not the exact number.<span class="sym">$C$ — capacitance of the plates (F); $\varepsilon_0$ — electric constant (8.85 × 10⁻¹² F/m); $\varepsilon_r$ — relative permittivity (dielectric constant) of the material (no unit); $A$ — area of the plates (m²); $d$ — length of the field's path (m)</span></span>
+<h2>What you expect behind the wall</h2>
+<ul>
+<li><b>Plasterboard on studs.</b> Studs about 38 to 50 mm wide, at regular distances: 400 or 600 mm in the UK and Europe, 16 or 24 in (406 or 610 mm) in North America, with extra ones beside doors and windows and at corners.</li>
+<li><b>Plasterboard on dabs</b> ("dot and dab", common in the UK). The board is glued to blockwork with blobs of adhesive. There are no studs at all: the tool finds blobs. A fixing has to reach the blocks (<a href="../../09-walls-surfaces/wall-anchors/index.html">Wall anchors</a>).</li>
+<li><b>Lath and plaster</b> (older homes). Thin strips of wood with plaster squeezed through the gaps, uneven in thickness. Zircon says that its stud sensors are not recommended for it. Look for the nails in the laths with a magnet instead.</li>
+<li><b>Solid masonry.</b> No studs. The stud mode has nothing to tell you.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Switched on over a stud.</b> The tool now compares everything with wood. Some models warn you, others stay silent. Start again a hand's width to the side.</li>
+<li><b>Foil.</b> Foil-backed board or foil insulation screens everything behind it, live cables too.</li>
+<li><b>Damp and fresh paint.</b> Zircon allows a week or longer for paint and several weeks for wallpaper to dry before scanning. A damp patch reads as one very wide "stud". That patch also deserves an explanation of its own (<a href="../../08-damp-mould/dew-point-condensation/index.html">Condensation</a>).</li>
+<li><b>Deep mode on a normal wall.</b> Too sensitive: studs read too wide, and small things appear.</li>
+<li><b>A cable or pipe beside the stud.</b> The tool melts them into one wide object. A stud that reads 65 mm wide in normal mode is a reason to stop, not to celebrate.</li>
+<li><b>Tilting, lifting, or a hand on the wall next to the tool.</b> All of them change the reading.</li>
+</ul>
+<h2>Diagnose: is it really a stud?</h2>
+<ol>
+<li><b>Width.</b> Mark both edges, coming from both sides. About 40 to 50 mm apart: plausible. Much wider or narrower: something else.</li>
+<li><b>Spacing.</b> Find the next two. Are the centres 400 or 600 mm (16 or 24 in) apart?</li>
+<li><b>Height.</b> Repeat at three heights. A stud is a straight vertical line; a dab or a damp patch is not.</li>
+<li><b>Metal.</b> Slide a strong small magnet along the line. It should catch on screws, one above the other. A continuous line of metal is a pipe, a conduit or a metal stud.</li>
+<li><b>Live mode</b>, with a lamp or another load on that circuit switched on. Test the tool first at a place where you know a live cable runs.</li>
+</ol>
+<h2>Fix it: confirm and drill (owner level)</h2>
+<p>You need: the detector with a fresh battery, a strong magnet, a pencil or tape, a cordless drill with a thin bit, tape to mark the depth, eye protection.</p>
+<ol>
+<li><b>Look first</b> for sockets, switches, radiators and taps on both sides of the wall, and choose a spot outside their strips.</li>
+<li><b>If there is any doubt, isolate</b> the circuits in that wall and prove the nearest accessory dead.</li>
+<li><b>Find the centre</b> with the five checks above and mark it.</li>
+<li><b>Drill a thin test hole</b> where the shelf or bracket will hide it, slowly, with tape on the bit so that it goes only a little way past the board. Wood gives steady resistance and pale dust. A sudden drop into nothing means you missed the stud; hard steel may be a plate that protects a cable, so stop there.</li>
+<li><b>Keep the screw short:</b> a cable that crosses a stud by the US rules lies at least 32 mm behind its face.</li>
+<li><b>Test the result:</b> the screw pulls tight and does not spin. Then switch the power back on and check that nothing trips.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>You hit, nicked or even suspect a cable: circuit off, and an electrician. A gas pipe: out, and the gas emergency number (<a href="../../01-safety-first/gas-leak/index.html">Smelling gas</a>).</li>
+<li>The detector shows a live line where no socket or switch explains it: an electrician can trace it.</li>
+<li>You want to hang something that could injure someone if it falls, and you cannot find anything solid to fix it to.</li>
+<li>You want to cut into or remove studs: they may carry load (<a href="../../01-safety-first/when-to-call-a-pro/index.html">When to call a professional</a>).</li>
+<li>A large damp area shows up on the scan and does not dry.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>North America:</b> stud walls nearly everywhere, 16 in centres usual, 24 in also common. Cables have no fixed zones along the wall, only a depth.</li>
+<li><b>UK and Ireland:</b> stud walls mostly inside, blockwork with dabs or wet plaster outside. Cables follow zones, if the person who wired the wall followed the rules.</li>
+<li><b>Continental Europe:</b> many inner walls have metal studs, which the metal mode finds as continuous vertical lines.</li>
+</ul>
+<p><b>About the model.</b> The lab computes how strongly each hidden object raises the signal, smears it over the width of the sensor, weakens it with the depth of the board and compares it with a threshold. The widths and distances are realistic; the signal strengths are chosen to behave like the makers' descriptions, not measured. A real tool shows only lamps or bars, not this curve, and makers tune their tools differently.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Studs at 400 mm, 12.5 mm board, tool switched on at 200 mm between two studs: it reports all five studs, each 38 mm wide, 400 mm apart.</li>
+<li>Move the starting point to 400 mm, right over a stud, and press ▶. Not one stud is reported.</li>
+<li>Set the board to 25 mm (two layers): nothing passes the normal threshold. Switch to deep mode: all five are back, but in deep mode on a single 12.5 mm board the same studs read 63 mm wide.</li>
+<li>Choose "damp patch": the tool adds one "stud" about 260 mm wide. Choose "foil behind the board": it finds nothing in either mode.</li>
+<li>Choose "cable and pipe": beside the second stud a cable makes the object 67 mm wide instead of 38, and the plastic pipe looks almost like a narrow stud (31 mm). Width and spacing give them away.</li>
+<li>Choose the wall on dabs: five objects again, but 94 to 139 mm wide and at uneven distances. There is no stud in that wall.</li>
+</ul></div>
+<div class="refs">References: R. C. Franklin and F. I. Fuller, "Electronic wall stud sensor", US patent 4,099,118 (filed 1977, granted 1978); IEEE Spectrum, "The Consumer Electronics Hall of Fame: Zircon StudSensor" (1980); Zircon, instructions for StudSensor HD55, L70, Edge and SuperScan H3 (depths, drying times, lath and plaster, hidden live wires) and "Helpful hints"; Bosch, operating instructions and data for the GMS 120-27 and "How to drill without any nasty surprises" (live cables must carry voltage and load); HSE, "Work near electricity" (limits of cable detectors, look on both sides of the wall); This Old House and Bob Vila, guides to finding studs (magnet, spacing); ITU-R P.2040 (permittivity of wood and plasterboard at radio frequencies).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz" id="found"></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const W = 2400, STUD = 38, BLUR = 15;                                 // mm: scanned length, stud width, half-width of the sensor's smear
+const WALLS = {
+  s400: { name: "plasterboard on studs at 400 mm", studs: 400 }, s16: { name: "plasterboard on studs at 16 in (406 mm)", studs: 406.4 }, s600: { name: "plasterboard on studs at 600 mm", studs: 600 },
+  dabs: { name: "plasterboard on dabs over blocks", studs: 0 }, lath: { name: "lath and plaster on studs at 400 mm", studs: 400 },
+};
+const DABS = [[330, 110], [765, 140], [1150, 95], [1640, 125], [2080, 115]];   // centre, width
+const ui = L.controls("#ctl", {
+  wall: { type: "select", label: "wall", options: Object.fromEntries(Object.entries(WALLS).map(([k, w]) => [k, w.name])), value: "s400" },
+  extra: { type: "select", label: "what else is in the wall", options: { none: "nothing else", damp: "damp patch", foil: "foil behind the board", pipes: "cable and pipe" }, value: "none" },
+  mode: { type: "select", label: "mode", options: { norm: "stud, normal", deep: "stud, deep" }, value: "norm" },
+  t: { label: "thickness of the board", min: 9.5, max: 30, step: 0.5, value: 12.5, fmt: (v) => v.toFixed(1) + " mm" },
+  x0: { label: "switched on (calibrated) at", min: 40, max: 2360, step: 10, value: 200, fmt: (v) => v + " mm" },
+  show: { type: "check", label: "X-ray: show what is hidden", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Slide along the wall", primary: true, id: "play" }] },
+}, () => { pos = null; draw(); });
+const THR = { norm: 0.5, deep: 0.12 };
+// ---- hidden truth: objects with left edge, right edge, strength of their signal at 12.5 mm board --------
+function truth() {
+  const w = WALLS[ui.v.wall], out = [];
+  if (w.studs) for (let x = w.studs; x < W - 50; x += w.studs) out.push({ kind: "stud", a: x - STUD / 2, b: x + STUD / 2, k: 1 });
+  if (ui.v.wall === "dabs") for (const [c, d] of DABS) out.push({ kind: "dab", a: c - d / 2, b: c + d / 2, k: 0.95 });
+  if (ui.v.extra === "damp") out.push({ kind: "damp", a: 1290, b: 1510, k: 1.6, soft: 60 });
+  if (ui.v.extra === "pipes") { const s = w.studs ? 2 * w.studs + STUD / 2 : 900; out.push({ kind: "cable", a: s + 8, b: s + 24, k: 1.6 }, { kind: "pipe", a: 1390, b: 1412, k: 1.5 }); }
+  return out;
+}
+const smear = (x, o) => { const s = o.soft || BLUR; return 0.5 * (L.erf((x - o.a) / s) - L.erf((x - o.b) / s)); };
+const weak = (t) => Math.exp(-(t - 12.5) / 13);                      // deeper = weaker
+const rough = (() => { const R = L.Random(4), c = L.range(14).map(() => [R.u() * 2 * Math.PI, 0.09 + 0.05 * R.u(), 40 + 170 * R.u()]); return (x) => c.reduce((s, [p, a, l]) => s + a * Math.sin(x / l * 2 * Math.PI / 2 + p), 0); })();
+function raw(x, objs) {
+  let v = 0; for (const o of objs) v += o.k * smear(x, o);
+  v *= weak(ui.v.t); if (ui.v.wall === "lath") v = 0.55 * v + rough(x);
+  return ui.v.extra === "foil" ? 3 + 0.02 * v : v;
+}
+const N = 1200, XS = L.linspace(0, W, N + 1);
+function scan() {
+  const objs = truth(), base = raw(ui.v.x0, objs), ys = XS.map((x) => raw(x, objs) - base), th = THR[ui.v.mode], found = [];
+  let a = ys[0] > th ? 0 : null;
+  const cross = (i) => XS[i - 1] + (th - ys[i - 1]) / (ys[i] - ys[i - 1]) * (XS[i] - XS[i - 1]);
+  for (let i = 1; i <= N; i++) { if (a === null && ys[i] > th) a = cross(i); else if (a !== null && ys[i] <= th) { found.push([a, cross(i)]); a = null; } }
+  if (a !== null) found.push([a, W]);
+  const rep = found.map(([p, q]) => { const c = (p + q) / 2, st = objs.find((o) => o.kind === "stud" && c > o.a - 12 && c < o.b + 12), other = objs.find((o) => o.kind !== "stud" && q > o.a && p < o.b); return { a: p, b: q, w: q - p, c, stud: !!st && !other && q - p < 75, what: st ? (other ? "stud + " + other.kind : "stud") : other ? other.kind : objs.some((o) => o.kind === "stud" && q > o.a && p < o.b) ? "stud + rough plaster" : "nothing solid" }; });
+  return { objs, ys, th, rep, base };
+}
+const P = new L.Plot("#c", { height: 330, xlim: [0, W], ylim: [-1.75, 2], pad: { l: 40, b: 36, r: 8, t: 8 } });
+let pos = null;                                                       // position of the sliding tool, null = finished
+const COL = { stud: "s2", dab: "s4", damp: "s1", cable: "s8", pipe: "s7" };
+function draw() {
+  const s = scan(), upto = pos === null ? W : pos, foil = ui.v.extra === "foil";
+  P.clear(); P.axes({ xlabel: "along the wall (mm)", grid: false, yticks: [], xticks: L.range(7).map((k) => k * 400) });
+  // the wall cut open, below the curve: board, cavity, objects
+  const top = -0.62, bT = top - 0.1 - (ui.v.t - 9.5) * 0.008, bot = -1.68;
+  P.rect(0, top, W, bT, { color: L.col("ink2"), alpha: 0.35 });
+  if (ui.v.show) {
+    if (ui.v.wall === "dabs") P.rect(0, bot + 0.32, W, bot, { color: L.col("ink2"), alpha: 0.22 });
+    if (foil) P.rect(0, bT, W, bT - 0.05, { color: L.col("ink"), alpha: 0.9 });
+    for (const o of s.objs) { const deep = o.kind === "stud" ? bot : o.kind === "dab" ? bot + 0.32 : o.kind === "damp" ? bT : bT - 0.26; if (o.kind === "damp") P.rect(o.a, top, o.b, bT, { color: L.col("s1"), alpha: 0.75 }); else P.rect(o.a, bT, o.b, deep, { color: L.col(COL[o.kind]), alpha: 0.75 }); if (o.kind !== "stud" && o.kind !== "dab") P.text(o.kind, (o.a + o.b) / 2, bT - 0.38, { size: 11, align: "center", dx: o.kind === "cable" ? 14 : 0, color: L.col("ink") }); }
+    if (ui.v.wall === "dabs") P.text("blocks", 30, bot + 0.16, { size: 11, color: L.col("ink"), baseline: "middle", halo: false });
+  } else P.text("hidden", W / 2, (bT + bot) / 2, { size: 13, align: "center", color: L.col("ink2") });
+  P.text("board", 30, top + 0.1, { size: 11, color: L.col("ink2"), halo: false });
+  // the curve
+  const iTo = Math.round(upto / W * N), clampY = (v) => L.clamp(v, -0.5, 1.95);
+  P.line([0, W], [0, 0], { color: L.col("ink2"), width: 1 });
+  P.line([0, W], [s.th, s.th], { color: L.col("s8"), width: 1.5, dash: [6, 4] }); P.text("threshold", W - 10, s.th, { size: 11, align: "right", dy: -8, color: L.col("ink") });
+  P.line(XS.slice(0, iTo + 1), s.ys.slice(0, iTo + 1).map(clampY), { color: L.col("s1"), width: 2.5 });
+  const seen = s.rep.filter((r) => r.b <= upto + 1);
+  for (const r of seen) { P.rect(r.a, -0.12, r.b, -0.28, { color: L.col("s3"), alpha: 0.95 }); P.text(r.w.toFixed(0), r.c, -0.42, { size: 11, weight: 700, align: "center", color: L.col("ink"), halo: false }); }
+  P.vline(ui.v.x0, { color: L.col("s7"), width: 2, dash: [3, 3] }); P.text("switched on here", ui.v.x0, 1.85, { size: 11, dx: ui.v.x0 > W * 0.75 ? -6 : 6, align: ui.v.x0 > W * 0.75 ? "right" : "left", color: L.col("ink") });
+  if (pos !== null) P.rect(pos - 32, top + 0.02, pos + 32, top + 0.3, { color: L.col("s4"), alpha: 0.95, stroke: L.col("ink") });
+  const studs = s.objs.filter((o) => o.kind === "stud").length, good = seen.filter((r) => r.stud).length, gaps = s.rep.slice(1).map((r, i) => r.c - s.rep[i].c), f = document.getElementById("found");
+  f.innerHTML = seen.length ? "<b>Reported by the tool:</b> " + seen.map((r) => `${r.c.toFixed(0)} mm (${r.w.toFixed(0)} wide${ui.v.show ? ", " + r.what : ""})`).join("; ") : pos === null ? "<b>Reported by the tool:</b> nothing. That is not the same as \"nothing there\"." : "Sliding …";
+  L.readout("#ro", {
+    "edges reported": seen.length * 2, "objects": seen.length,
+    "real studs found cleanly": studs ? good + " of " + studs : "no studs in this wall",
+    "false or mixed": seen.length - good,
+    "distance between centres": pos !== null || gaps.length === 0 ? "–" : Math.max(...gaps) - Math.min(...gaps) < 3 ? gaps[0].toFixed(0) + " mm, even" : Math.min(...gaps).toFixed(0) + " to " + Math.max(...gaps).toFixed(0) + " mm",
+  });
+  const leg = [{ label: "signal compared with the starting point", color: L.col("s1"), kind: "line" }, { label: "reported object (width in mm)", color: L.col("s3"), kind: "box" }];
+  if (ui.v.show) { if (studs) leg.push({ label: "stud", color: L.col("s2"), kind: "box" }); if (ui.v.wall === "dabs") leg.push({ label: "adhesive dab", color: L.col("s4"), kind: "box" }); if (foil) leg.push({ label: "foil", color: L.col("ink"), kind: "box" }); }
+  L.legend("#leg", leg);
+}
+P.ondraw = draw;
+P.interact({ down: (x) => { ui.set("x0", Math.round(L.clamp(x, 40, 2360) / 10) * 10, false); pos = null; draw(); return true; }, drag: (x) => { ui.set("x0", Math.round(L.clamp(x, 40, 2360) / 10) * 10, false); draw(); } });
+function init() { pos = null; }
+const loop = L.loop((dt) => { if (pos === null) pos = 0; pos += 480 * dt; if (pos >= W) { pos = null; draw(); return false; } draw(); });
+L.playButton(ui.els.play, loop, ["▶ Slide along the wall", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------------------------------------
+(() => {
+  const SPAN = 520, C = 260;                                            // mm shown, stud centre
+  const sig = (x, w = STUD) => 0.5 * (L.erf((x - C + w / 2) / BLUR) - L.erf((x - C - w / 2) / BLUR));
+  const lay = (g) => { const x0 = 30, w = g.W - 60, y = g.H * 0.56; return { x0, w, y, X: (mm) => x0 + mm / SPAN * w }; };
+  const wall = (g, q, o = {}) => { const { X, y, x0, w } = q, h = Math.min(74, g.H - y - 22); g.box(x0, y, w, 16, { fill: g.a("ink2", 0.3), stroke: "axis", r: 0 }); g.text(x0 + 6, y + 8, "board", { size: 10.5, align: "left" }); if (o.stud !== false) { g.box(X(C - STUD / 2), y + 16, X(C + STUD / 2) - X(C - STUD / 2), h, { fill: g.a("s2", 0.45), stroke: "s2", r: 0 }); g.text(X(C), y + 16 + h / 2, "stud", { size: 11 }); } g.text(X(90), y + 16 + h / 2, "air", { size: 11, color: "ink2" }); g.text(X(430), y + 16 + h / 2, "air", { size: 11, color: "ink2" }); return h; };
+  const tool = (g, q, mm, lit, field) => { const { X, y } = q, x = X(mm), w = 60; if (field) for (let k = 0; k < 4; k++) { const r = 10 + k * 7; g.line(L.linspace(0, Math.PI, 14).map((a) => [x + r * Math.cos(a) * 1.1, y + r * Math.sin(a) * 0.95]), { color: g.a("s7", 0.6 - k * 0.1), lw: 1.6 }); } g.box(x - w / 2, y - 30, w, 28, { fill: "surface", stroke: "ink", r: 5 }); g.line([[x - 22, y - 5], [x - 4, y - 5]], { color: "s7", lw: 4 }); g.line([[x + 4, y - 5], [x + 22, y - 5]], { color: "s7", lw: 4 }); g.dot(x, y - 19, 5, { tone: lit ? "s8" : "axis" }); };
+  const curve = (g, q, from, to, base = 0) => { const pts = []; for (let m = from; m <= to; m += 4) pts.push([q.X(m), q.y - 48 - 56 * (sig(m) - base)]); g.line([[q.x0, q.y - 48], [q.x0 + q.w, q.y - 48]], { color: "ink2", lw: 1 }); g.line([[q.x0, q.y - 76], [q.x0 + q.w, q.y - 76]], { color: "s8", lw: 1.3, dash: [5, 4] }); if (pts.length > 1) g.line(pts, { color: "s1", lw: 2.5 }); g.text(q.x0 + q.w, q.y - 85, "threshold", { size: 10.5, align: "right", color: "ink2" }); };
+  const steps = [
+    { how: 0, title: "Switch it on: this is zero", dur: 3.5, text: "The tool is pressed flat on the wall 80 mm along and switched on. It measures the board with air behind it and remembers that value as \"nothing here\". Do not move it until it has finished.",
+      draw(g, p) { const q = lay(g); wall(g, q); curve(g, q, 80, 80); tool(g, q, 80, p > 0.2 && p < 0.7, true); g.chip(q.X(80) + 40, q.y - 60, "zero", { tone: "s7", align: "left", alpha: g.seg(p, 0.6, 0.8) }); } },
+    { how: 1, title: "Slide: wood raises the signal", dur: 4.5, text: "The field of the two plates reaches a few centimetres through the board. As the stud slides into it, wood takes the place of air, the plates hold a little more charge, and the signal climbs.",
+      draw(g, p) { const q = lay(g), m = 80 + 160 * g.seg(p, 0.05, 0.95); wall(g, q); curve(g, q, 80, m); tool(g, q, m, false, true); } },
+    { how: 2, title: "Beep at both edges", dur: 5, text: "Halfway up the climb the signal crosses the threshold: beep, first edge at 241 mm. It falls back through the threshold at 279 mm. The two marks are 38 mm apart, so the middle of the stud is at 260 mm.",
+      draw(g, p) { const q = lay(g), m = 200 + 220 * g.seg(p, 0.05, 0.8), a = m >= 241, b = m >= 279; wall(g, q); curve(g, q, 80, m); tool(g, q, m, m > 241 && m < 279, true); for (const [on, mm] of [[a, 241], [b, 279]]) if (on) g.line([[q.X(mm), q.y - 92], [q.X(mm), q.y + 16]], { color: "s3", lw: 2.5 }); if (b) g.chip(q.X(260), q.y - 116, "38 mm wide", { tone: "s3", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 3, title: "Fooled: started on the stud", dur: 4.5, text: "Now the tool is switched on right over the stud. Wood is its new zero, so everything else reads less than zero. It slides across the whole wall and never beeps. Silence only means \"no more than where I started\".",
+      draw(g, p) { const q = lay(g), m = 260 + 210 * g.seg(p, 0.15, 0.85), y0 = q.y - 62, pts = []; wall(g, q); g.line([[q.x0, y0], [q.x0 + q.w, y0]], { color: "ink2", lw: 1 }); g.line([[q.x0, y0 - 28], [q.x0 + q.w, y0 - 28]], { color: "s8", lw: 1.3, dash: [5, 4] }); g.text(q.x0 + q.w, y0 - 37, "threshold", { size: 10.5, align: "right", color: "ink2" }); for (let k = 260; k <= m; k += 4) pts.push([q.X(k), y0 - 24 * (sig(k) - sig(260))]); g.line(pts, { color: "s1", lw: 2.5 }); tool(g, q, m, false, true); g.chip(q.X(260), y0 - 46, "zero set here", { tone: "s7" }); g.chip(q.X(110), y0 - 46, "no beep", { tone: "s8", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 3, title: "Fooled: a dab of adhesive", dur: 4.5, text: "Same tool, a board glued to blockwork. The blob is 110 mm wide and the tool beeps at both of its edges, just as for a stud. Only the width gives it away: 110 mm is no stud, and a wood screw would find nothing to hold.",
+      draw(g, p) { const q = lay(g), { X, y } = q, m = 80 + 380 * g.seg(p, 0.05, 0.8), h = wall(g, q, { stud: false }); g.box(q.x0, y + h - 14, q.w, 30, { fill: g.a("ink2", 0.22), stroke: "axis", r: 0 }); g.text(q.x0 + 30, y + h + 1, "blocks", { size: 10.5 }); g.box(X(C - 55), y + 16, X(C + 55) - X(C - 55), h - 30, { fill: g.a("s4", 0.55), stroke: "s4", r: 6 }); g.text(X(C), y + 16 + (h - 30) / 2, "adhesive", { size: 11 }); const pts = []; for (let k = 80; k <= m; k += 4) pts.push([X(k), y - 48 - 56 * sig(k, 110)]); g.line([[q.x0, y - 48], [q.x0 + q.w, y - 48]], { color: "ink2", lw: 1 }); g.line([[q.x0, y - 76], [q.x0 + q.w, y - 76]], { color: "s8", lw: 1.3, dash: [5, 4] }); g.line(pts, { color: "s1", lw: 2.5 }); tool(g, q, m, m > 205 && m < 315, true); for (const mm of [205, 315]) if (m >= mm) g.line([[X(mm), y - 100], [X(mm), y + 16]], { color: "s3", lw: 2.5 }); g.chip(X(C), y - 118, "110 mm wide: not a stud", { tone: "s8", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 4, title: "Confirm before you drill", dur: 5, text: "Each question on its own can be answered wrongly. A real stud passes all of them. And even then: outside the cable strips, isolated if in doubt, and a thin, shallow test hole first.",
+      draw(g, p) { const it = [["Width", "38 to 50 mm?"], ["Spacing", "400, 600 mm, 16 in?"], ["Height", "same at 3 heights?"], ["Magnet", "a row of screws?"], ["Live mode", "quiet, load on?"], ["Test hole", "steady, pale dust?"]], cw = (g.W - 64) / 3, ch = Math.min(62, (g.H - 60) / 2); it.forEach(([a, b], i) => { const x = 22 + (i % 3) * (cw + 10), y = g.H * 0.16 + Math.floor(i / 3) * (ch + 18), on = p > 0.08 + i * 0.14; g.box(x, y, cw, ch, { tone: on ? (i === 4 ? "s8" : "s3") : null, text: (i + 1) + "  " + a, sub: b, size: 12.5, alpha: on ? 1 : 0.4 }); }); } },
+  ];
+  L.flow({ title: "Watch a stud finder feel its way", steps, height: (w) => Math.max(260, Math.min(320, w * 0.46)) });
+})();
+init(); draw();
+</script>
+</body></html>

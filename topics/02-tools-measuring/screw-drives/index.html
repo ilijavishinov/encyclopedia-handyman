@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screwdrivers and cam-out</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="screw-drives" data-noterms="slot">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>A driver that slips goes where you were pushing.</b> Never hold the work in the hand behind the screw. Clamp it, or keep your other hand beside or behind the tip, never in front.</li>
+<li><b>Screws in sockets, switches and lights:</b> switch the circuit off, lock it off and prove it dead first (<a href="../../01-safety-first/isolating-power/index.html">Isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). An insulated 1000 V screwdriver is a second line of defence, not permission to work live.</li>
+<li>Before a long screw goes into a wall, floor or ceiling, check what is behind it (<a href="../../01-safety-first/hidden-cables-pipes/index.html">Hidden cables and pipes</a>).</li>
+<li>Wear eye protection when you drill out or cut a screw: hot steel chips fly (<a href="../../01-safety-first/ppe/index.html">Protective gear</a>). No gloves near a spinning bit.</li>
+<li>A chewed screw on a gas appliance, inside the consumer unit or panel, or on anything under pressure is a reason to stop and call a professional.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Push a door wedge under a door and it lifts the door. A cross-head screwdriver is a set of small wedges: the sides of the cross lean outwards towards the top. When you twist, the driver presses against these leaning walls, and like the door it wants to ride up. Your push is all that keeps it in. As soon as the lift beats your push, the tip jumps out, turns a few degrees over the edge and drops in again: that rattle is called <b>cam-out</b>, and each click shaves metal off the screw. A star or a square with upright walls has no wedge. You can twist it nearly as hard as you like and hardly need to push.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>You twist. A few millimetres from the centre, the torque becomes a large sideways force of the driver on the walls of the recess.</li>
+    <li>If the wall leans, part of that force points <b>out of the screw</b>. The steeper the lean, the bigger the part.</li>
+    <li>Friction holds the driver back, and so do you, by pushing.</li>
+    <li>When the lift is bigger than your push, the driver rides up, slips over the edge and chews it.</li>
+    <li>The right driver in the right size, or a drive with upright walls, removes the cause instead of asking you to push harder.</li>
+  </ol>
+</div>
+<h2>Five drives, and how to tell them apart</h2>
+<ul>
+<li><b>Slotted.</b> One groove. Nothing centres the blade, so it wanders out sideways, and power tools throw it out at once. The blade must fill the slot in width and in thickness.</li>
+<li><b>Phillips (PH).</b> A plain cross with a pointed bottom. Patented in the USA in 1936 for quick assembly: the driver finds the centre by itself. The tapered cross is also what makes it climb out.</li>
+<li><b>Pozidriv (PZ).</b> Patented by the British screw maker GKN in 1962 as a better Phillips. The sides of the cross are nearly parallel and the bottom is blunt. <b>Look for four thin lines on the screw head, between the arms of the cross.</b> The driver's tip has four small ribs in the same places.</li>
+<li><b>Square (Robertson).</b> A square hole with a very slight taper, from Canada in the first decade of the 1900s and still the everyday screw there.</li>
+<li><b>Torx (TX, hexalobular).</b> A six-pointed star with upright walls, developed by the US firm Camcar Textron in 1967. The pin in the middle of some versions is there to keep people out.</li>
+</ul>
+<div class="callout"><b>PH or PZ?</b>They look alike and almost fit each other, which is the whole trouble. A Phillips driver sits loosely in a Pozidriv screw and rocks. A Pozidriv driver does not go down to the bottom of a Phillips screw, because its ribs are in the way. A quick test: put the bit in the screw and hold it upright. The right one stands almost without wobble. In Britain and much of Europe most wood screws with a cross are Pozidriv; drywall screws and screws in appliances are often Phillips.</div>
+<p><b>Size matters as much as type.</b> The number on the bit is the size of the recess: PZ1 for screws of about 2 to 3 mm, PZ2 for about 3.5 to 5 mm, PZ3 for about 5.5 to 8 mm. The packet usually says. A bit that is one size too small touches only near its tip.</p>
+<h2>Why it climbs out</h2>
+$$ F_{\text{out}} = \frac{T}{r}\,\tan(\beta - \varphi), \qquad \tan\varphi = \mu $$
+<span class="fx"><b>In words:</b> the twist divided by the small distance from the centre gives the force on the walls: 1 N·m at 2 mm is 500 N, the weight of a 50 kg sack. The lean of the wall turns part of it upwards. Friction takes away a fixed angle: a wall that leans less than the friction angle cannot push the driver out at all. That is why a few degrees of lean make the difference between a drive that holds itself and one that needs your whole weight.<span class="sym">$F_{\text{out}}$ — push needed to keep the driver in (N); $T$ — torque (N·m); $r$ — distance of the contact from the centre (m); $\beta$ — lean of the contact face from the screw's axis; $\varphi$ — friction angle; $\mu$ — friction coefficient (no unit)</span></span>
+<p>Where the driver touches decides which angle counts. The <i>edges</i> of a Phillips tip slope at 26.5° to the axis, and its <i>side faces</i> only at about 5 to 7°. A patent for an improved bit (US 4,998,454) describes what happens with an ordinary one: the load sits on the outer edges of the wings, the metal there gives way, and the driver is lifted by the steep slope. By its count the lifting share of the force is 0.43 on the steep edges, but only 0.10 on the side faces. A new, snug bit that touches with its sides therefore holds; a worn one does not.</p>
+<p>Was it on purpose? You will read that Phillips screws were <i>designed</i> to cam out, so that they could not be overtightened. There is no clear evidence for it: the original application named "no tendency of the driver to cam out" as an aim. Later it did turn out to be handy on assembly lines, before screwdrivers had good clutches.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Wrong cross.</b> PH in PZ is the most common mistake in a European toolbox.</li>
+<li><b>Worn bit.</b> Rounded, shiny edges. Bits are a consumable: throw them away before they ruin ten screws.</li>
+<li><b>Leaning on it at an angle.</b> A tilted driver touches one wall only and climbs out early. Stand behind the screw.</li>
+<li><b>Too fast.</b> A drill at full speed turns one slip into twenty clicks before you let go.</li>
+<li><b>No pilot hole.</b> Hard wood needs more torque than the recess can carry. The hole, not the arm, is the answer.</li>
+</ul>
+<h2>Diagnose before you turn</h2>
+<ol>
+<li>Clean paint and filler out of the recess with a pointed tool: a clogged recess is a shallow one.</li>
+<li>Look for the four thin lines (PZ), a plain cross (PH), a star or a square.</li>
+<li>Try the largest size that goes right to the bottom. Rock it: hardly any play means it fits.</li>
+<li>Look at the tip of the bit. Compare it with a new one.</li>
+</ol>
+<h2>Fix it: a screw that is already chewed (owner level)</h2>
+<p>You need: a new bit of the right type, a hammer, locking pliers, a screw extractor, eye protection. If the screw holds an electrical fitting: circuit off, locked off, proved dead.</p>
+<ol>
+<li><b>Stop at the first click.</b> Every further slip makes the recess rounder.</li>
+<li><b>Put in a new bit, tap it lightly</b> with a hammer to seat it, push hard in line with the screw, and turn slowly by hand.</li>
+<li><b>Try to tighten a hair first.</b> That often breaks the grip of paint or rust. Then undo it.</li>
+<li><b>If the head stands proud,</b> grip it from the side with locking pliers and turn.</li>
+<li><b>Otherwise use a screw extractor</b> as its maker describes: a small hole in the head, then a reversed tapered tool that bites as you undo.</li>
+<li><b>Last resort: drill off the head</b> with a bit as thick as the screw's shank, lift the part off, and turn out the stump with pliers.</li>
+<li><b>Test the result:</b> put in a new screw of the same size, by hand for the first turns. It should pull tight without clicking. If it just spins, the hole is worn and needs a plug or a thicker screw.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The screw holds the cover of a gas appliance, a meter, the consumer unit or the panel.</li>
+<li>It holds a terminal and is stripped: a clamped wire that cannot be tightened properly heats up (<a href="../../04-electrical-repairs/replace-socket/index.html">Replacing a socket</a>). An electrician replaces the part.</li>
+<li>It carries a load that can fall on someone, such as a wall unit, a stair rail or a heavy lamp, and the hole no longer grips.</li>
+<li>Drilling it out would mean drilling into material that may contain <a href="../../01-safety-first/asbestos-awareness/index.html">asbestos</a>.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> Pozidriv and Torx for wood screws; Phillips for drywall screws and many appliances.</li>
+<li><b>USA:</b> Phillips is the usual cross, with square and star drives also common for decks and cabinets. The four thin lines of a Pozidriv screw are easily missed on imported furniture.</li>
+<li><b>Canada:</b> square (Robertson) screws are the everyday choice, also on electrical boxes.</li>
+</ul>
+<p><b>About the model.</b> The formula above treats the contact as a wedge with friction. The angles for Phillips (26.5° when the outer edges carry the load) and Pozidriv (up to about 7° on the side faces) come from the patent and the standard named below. For a mismatched cross the lab keeps 26.5° and moves the contact in from 2.1 to 1.3 mm, because it touches near the tip; the two distances come from a computer model of a Phillips bit. The slotted (10°) and square (2°) angles and the friction are assumptions. Wear, tilt and sideways slipping are left out, so use the lab to compare drives. That computer model found 30 N of lift for each N·m at a friction of 0.5, where our simple wedge already gives none.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with Phillips in Phillips at 1.5 N·m and a push of 100 N. It needs 123 N, so it slips. Press ▶: it lets go at 1.22 N·m.</li>
+<li>Put the Phillips driver into a Pozidriv screw. The same twist now needs 199 N, and with 100 N it lets go at 0.75 N·m.</li>
+<li>Use the Pozidriv driver in the Pozidriv screw, or Torx in Torx: the push needed drops to zero. The wall leans less than the friction angle, so friction alone holds the driver.</li>
+<li>Go back to Phillips and lower the friction to 0.15, an oily screw: the push needed rises from 123 to 232 N. Wipe the recess before you turn.</li>
+<li>In one study people driving Phillips screws pushed with anything from under 50 to about 175 N. Set your push to 175 N: Phillips now holds up to 2.1 N·m, and no more.</li>
+</ul></div>
+<div class="refs">References: H. F. Phillips and T. M. Fitzpatrick, "Screw driver", US patent 2,046,840 (1936); US patent 4,998,454, "Screwdriver bit for Phillips-head fasteners" (angles, share of the force that lifts the bit); ISO 8764-1:2004, "Assembly tools for screws and nuts: driver tips for cross-recessed head screws", tables 1 and 2; J. Danielsson and Z. Korobicins, "Design of screwdriver nozzle to robot for improved centering and feeding of screw", bachelor thesis, University of Skövde (2021), with its review of studies by Lowe et al. (2007, push forces) and Hickok et al. (2014); B. F. Reiland, "Coupling arrangement and tools for same", US patent 3,584,667 (Torx); Wikipedia, "Cam out", "List of screw drives" and "Robertson screw" (history, compatibility, sizes); IEC 60900, "Live working: hand tools for use up to 1000 V AC".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const NAME = { ph: "Phillips", pz: "Pozidriv", sl: "slotted", sq: "square", tx: "Torx" };
+const LEAN = { ph: 26.5, pz: 6.8, sl: 10, sq: 2, tx: 0 };           // lean of the loaded face from the axis (degrees)
+const R_OUT = 2.1e-3, R_IN = 1.3e-3;                                  // contact radius (m): full fit, or near the tip only
+const pair = (head, drv) => head === drv ? { fit: "right", b: LEAN[head], r: R_OUT } : [head, drv].every((q) => q === "ph" || q === "pz") ? { fit: "wrong cross", b: 26.5, r: R_IN } : { fit: "none" };
+const perNm = (q, mu) => q.fit === "none" ? NaN : Math.max(0, Math.tan(q.b * Math.PI / 180 - Math.atan(mu)) / q.r);   // N of push for each N·m
+const ui = L.controls("#ctl", {
+  head: { type: "select", label: "screw head", options: { ph: "Phillips (plain cross)", pz: "Pozidriv (cross with four thin lines)", sl: "slotted", sq: "square (Robertson)", tx: "Torx (star)" }, value: "ph" },
+  drv: { type: "select", label: "driver", options: { ph: "Phillips PH2", pz: "Pozidriv PZ2", sl: "flat blade", sq: "square", tx: "Torx" }, value: "ph" },
+  T: { label: "turning force (torque)", min: 0, max: 5, step: 0.1, value: 1.5, fmt: (v) => v.toFixed(1) + " N·m" },
+  F: { label: "how hard you push", min: 0, max: 300, step: 5, value: 100, fmt: (v) => v + " N (" + (v / 9.81).toFixed(0) + " kg)" },
+  mu: { label: "friction between driver and screw", min: 0.1, max: 0.6, step: 0.05, value: 0.3, fmt: (v) => v.toFixed(2) },
+  btns: { type: "buttons", items: [{ label: "▶ Tighten slowly", primary: true, id: "play" }] },
+}, () => { run = null; draw(); });
+const P = new L.Plot("#c", { height: 270, xlim: [0, 1], ylim: [0, 1], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const S = new L.Plot("#c2", { height: 210, xlim: [0, 5], ylim: [0, 300], pad: { l: 50, b: 34, r: 10, t: 10 } });
+let run = null;                                                      // null = static picture; else { T, lift, turn }
+const state = () => { const q = pair(ui.v.head, ui.v.drv), k = perNm(q, ui.v.mu), T = run ? run.T : ui.v.T, need = k * T; return { q, k, T, need, slip: q.fit !== "none" && need > ui.v.F, max: k > 0 ? ui.v.F / k : Infinity }; };
+// outline of a drive seen from above, radius s px (closed path around the centre)
+function shape(c, kind, s) {
+  c.beginPath();
+  if (kind === "sl") c.rect(-s, -s * 0.13, 2 * s, s * 0.26);
+  else if (kind === "sq") c.rect(-s * 0.52, -s * 0.52, s * 1.04, s * 1.04);
+  else if (kind === "tx") { for (let k = 0; k <= 72; k++) { const a = k / 72 * 2 * Math.PI, r = s * (0.68 + 0.13 * Math.cos(6 * a)); k ? c.lineTo(r * Math.cos(a), r * Math.sin(a)) : c.moveTo(r, 0); } c.closePath(); }
+  else { const w = s * (kind === "pz" ? 0.17 : 0.13), e = s * (kind === "pz" ? 0.17 : 0.21), n = kind === "pz" ? w : s * 0.27; for (let k = 0; k < 4; k++) { const a = k * Math.PI / 2, rot = (x, y) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)], pts = [[n, -n], [s, -e * (kind === "ph" ? 0.62 : 1)], [s, e * (kind === "ph" ? 0.62 : 1)], [n, n]]; pts.forEach((p, i) => { const [x, y] = rot(...p); k || i ? c.lineTo(x, y) : c.moveTo(x, y); }); } c.closePath(); }
+}
+function headTop(c, cx, cy, R, kind, colors) {                        // the screw head from above with its recess
+  c.save(); c.translate(cx, cy); c.beginPath(); c.arc(0, 0, R, 0, 7); c.fillStyle = colors.metal; c.fill(); c.strokeStyle = colors.line; c.lineWidth = 2; c.stroke();
+  shape(c, kind, kind === "sl" ? R * 0.96 : R * 0.68); c.fillStyle = colors.hole; c.fill(); c.lineWidth = 1.5; c.stroke();
+  if (kind === "pz") { c.lineWidth = 2; for (let k = 0; k < 4; k++) { const a = Math.PI / 4 + k * Math.PI / 2; c.beginPath(); c.moveTo(R * 0.36 * Math.cos(a), R * 0.36 * Math.sin(a)); c.lineTo(R * 0.86 * Math.cos(a), R * 0.86 * Math.sin(a)); c.stroke(); } }
+  c.restore();
+}
+function arrow(c, x0, y0, x1, y1, col, w = 4) { const a = Math.atan2(y1 - y0, x1 - x0), n = Math.hypot(x1 - x0, y1 - y0); if (n < 3) return; const h = Math.min(11, n); c.save(); c.strokeStyle = c.fillStyle = col; c.lineWidth = w; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1 - h * 0.7 * Math.cos(a), y1 - h * 0.7 * Math.sin(a)); c.stroke(); c.beginPath(); c.moveTo(x1, y1); c.lineTo(x1 - h * Math.cos(a - 0.5), y1 - h * Math.sin(a - 0.5)); c.lineTo(x1 - h * Math.cos(a + 0.5), y1 - h * Math.sin(a + 0.5)); c.fill(); c.restore(); }
+// contact face seen from the side: driver on the left presses the screw's wall on the right; the wall leans by b degrees
+function wedge(c, x, y, h, b, lift, col) {
+  const t = Math.tan(b * Math.PI / 180), w = h * 0.62; c.save(); c.lineWidth = 2;
+  c.fillStyle = col.metal; c.strokeStyle = col.line; c.beginPath(); c.moveTo(x - h / 2 * t, y + h / 2); c.lineTo(x + h / 2 * t, y - h / 2); c.lineTo(x + w + 14, y - h / 2); c.lineTo(x + w + 14, y + h / 2 + 18); c.lineTo(x - w - h * 0.2, y + h / 2 + 18); c.lineTo(x - w - h * 0.2, y + h / 2 + 4); c.lineTo(x - h / 2 * t, y + h / 2 + 4); c.closePath(); c.fill(); c.stroke();
+  const dx = lift * t; c.fillStyle = col.bit; c.beginPath(); c.moveTo(x - h / 2 * t - 1.5 + dx, y + h / 2 - lift); c.lineTo(x + h / 2 * t * 1.5 - 1.5 + dx, y - h * 0.75 - lift); c.lineTo(x - w * 0.75 + dx, y - h * 0.75 - lift); c.lineTo(x - w * 0.75 + dx, y + h / 2 - lift); c.closePath(); c.fill(); c.stroke(); c.restore();
+}
+function draw() {
+  const st = state(), { q, k, T, need, slip } = st, c = P.ctx, w = P.pr - P.pl, F = ui.v.F, none = q.fit === "none";
+  const col = { metal: L.rgba(L.col("ink2"), 0.28), line: L.col("ink2"), hole: L.rgba(L.col("ink"), 0.55), bit: L.rgba(L.col("s4"), 0.55) }, tx = (s, x, y, o = {}) => P.text(s, x, y, { px: true, size: 12, align: "center", color: L.col("ink"), ...o });
+  P.clear();
+  // left: from above
+  const R = Math.min(72, w * 0.13), cx = P.pl + R + 16, cy = P.pt + 112; headTop(c, cx, cy, R, ui.v.head, col);
+  const ang = run ? run.turn : slip ? 0.35 : none ? 0.3 : 0.05; c.save(); c.translate(cx, cy); c.rotate(ang); shape(c, ui.v.drv, ui.v.drv === "sl" ? R * 0.88 : R * (q.fit === "right" ? 0.63 : 0.58)); c.fillStyle = L.rgba(L.col("s4"), 0.5); c.fill(); c.strokeStyle = L.col("s4"); c.lineWidth = 2.5; c.stroke(); c.restore();
+  tx("seen from above", cx, P.pt + 22, { weight: 700 }); tx(NAME[ui.v.drv] + " driver in a", cx, cy + R + 20); tx(NAME[ui.v.head] + " screw", cx, cy + R + 36);
+  // right: the contact face from the side, with the forces along the axis
+  const zx = P.pl + w * 0.5, zy = P.pt + 136, h = 92;
+  tx("one contact face, seen from the side", P.pl + w * 0.64, P.pt + 22, { weight: 700 });
+  if (none) tx("this driver does not fit this screw", P.pl + w * 0.64, zy, { size: 14, weight: 700, color: L.col("s8") });
+  else {
+    const lift = run ? run.lift : slip ? 16 : 0; wedge(c, zx, zy, h, q.b, lift, col);
+    c.save(); c.setLineDash([4, 4]); c.strokeStyle = L.col("ink"); c.beginPath(); c.moveTo(zx, zy - h * 0.5 + 8); c.lineTo(zx, zy + h * 0.5); c.stroke(); c.restore();
+    tx("wall leans " + L.fmt(q.b, 1) + "°", zx + 6, zy + h / 2 + 36, { size: 12 });
+    arrow(c, zx - 70, zy + 8, zx - 70 + 20 + Math.min(44, T / q.r * 0.05), zy + 8, L.col("ink"), 3); tx(L.fmt(T / q.r, 0) + " N sideways", zx - 76, zy + 8, { size: 11, align: "right" });
+    const gx = P.pl + w * 0.8, gy = zy + 34, sc = 96 / 300, up = Math.min(330, need) * sc, dn = Math.min(330, F) * sc;
+    c.save(); c.strokeStyle = L.col("ink2"); c.lineWidth = 1.5; c.beginPath(); c.moveTo(gx - 40, gy); c.lineTo(gx + 74, gy); c.stroke(); c.restore();
+    arrow(c, gx - 16, gy, gx - 16, gy - up, L.col("s8"), 7); arrow(c, gx + 44, gy - dn, gx + 44, gy, L.col("s1"), 7);
+    tx("lift", gx - 16, gy + 14, { color: L.col("s8"), weight: 700 }); tx(L.fmt(need, 0) + " N", gx - 16, gy + 30, { weight: 700 }); tx("your push", gx + 44, gy + 14, { color: L.col("s1"), weight: 700 }); tx(F + " N", gx + 44, gy + 30, { weight: 700 });
+  }
+  tx(none ? "try another driver" : slip ? "SLIPS: the lift beats your push" : "holds", P.pl + w * 0.64, P.pb - 10, { size: 14, weight: 700, color: L.col(none || slip ? "s8" : "good") });
+  // push needed against torque
+  S.clear().axes({ xlabel: "torque (N·m)", ylabel: "push needed (N)" });
+  const lines = [["s8", pair("ph", "pz")], ["s2", pair("ph", "ph")], ["s3", pair("pz", "pz")]]; S.clip(true);
+  for (const [cc, pp] of lines) S.line([0, 5], [0, 5 * perNm(pp, ui.v.mu)], { color: L.col(cc), width: 2.5 });
+  S.hline(F, { color: L.col("s1"), dash: [6, 4], width: 2 }); S.clip(false);
+  S.text("your push", 4.95, F, { size: 11, dy: F > 270 ? 11 : -9, align: "right", color: L.col("ink") });
+  if (!none) S.dot(T, Math.min(300, need), { r: 6, color: L.col("ink") });
+  L.readout("#ro", {
+    fit: none ? "does not fit" : q.fit,
+    "push needed now": none ? "–" : L.fmt(need, 0) + " N",
+    "push per N·m": none ? "–" : L.fmt(k, 0) + " N",
+    "slips at": none ? "–" : st.max === Infinity ? "does not climb out" : st.max > 20 ? "over 20 N·m" : L.fmt(st.max, 2) + " N·m",
+    state: none ? "–" : slip ? "cam-out" : ui.v.head === "sl" ? "holds, but can slide out sideways" : "holds",
+  });
+}
+P.ondraw = draw; S.ondraw = draw;
+L.legend("#leg", [{ label: "driver", color: L.col("s4"), kind: "box" }, { label: "screw", color: L.col("ink2"), kind: "box" }, { label: "lift out of the screw", color: L.col("s8"), kind: "line" }, { label: "your push", color: L.col("s1"), kind: "line" }]);
+L.legend("#leg2", [{ label: "PH and PZ mixed", color: L.col("s8"), kind: "line" }, { label: "PH in PH", color: L.col("s2"), kind: "line" }, { label: "PZ in PZ", color: L.col("s3"), kind: "line" }, { label: "now", color: L.col("ink"), kind: "dot" }]);
+function init() { run = null; }
+const loop = L.loop((dt) => {
+  if (!run) run = { T: 0, lift: 0, turn: 0.05, slips: 0, t: 0 };
+  const st = state();
+  if (st.q.fit === "none") { run = null; draw(); return false; }
+  if (!st.slip) { run.T = Math.min(ui.v.T, run.T + 0.6 * dt); if (run.T >= ui.v.T) { run = null; draw(); return false; } }
+  else { run.t += dt; const f = (run.t % 0.5) / 0.5; run.lift = 16 * (f < 0.6 ? f / 0.6 : (1 - f) / 0.4); run.turn = 0.05 + 0.5 * f; if (run.t > 2) { ui.set("T", Math.ceil(run.T * 10) / 10, false); run = null; draw(); return false; } }
+  draw();
+});
+L.playButton(ui.els.play, loop, ["▶ Tighten slowly", "⏸ Pause"]);
+
+// ---- mechanism flow --------------------------------------------------------------------------------
+(() => {
+  const MU = 0.3, PH = pair("ph", "ph"), K = perNm(PH, MU), T = 1.5;
+  const cols = (g) => ({ metal: g.a("ink2", 0.28), line: g.c("ink2"), hole: g.a("ink", 0.55), bit: g.a("s4", 0.55) });
+  const top = (g, cx, cy, R, kind, drv, ang) => { headTop(g.ctx, cx, cy, R, kind, cols(g)); if (drv) { const c = g.ctx; c.save(); c.translate(cx, cy); c.rotate(ang); shape(c, drv, drv === "sl" ? R * 0.88 : R * 0.63); c.fillStyle = g.a("s4", 0.5); c.fill(); c.strokeStyle = g.c("s4"); c.lineWidth = 2.5; c.stroke(); c.restore(); } };
+  const steps = [
+    { how: 0, title: "Your twist becomes a big sideways force", dur: 4, text: "You turn a Phillips screw with 1.5 N·m. The wings of the bit press on the walls only 2.1 mm from the centre, so together they press with 1.5 / 0.0021 = 714 N.",
+      draw(g, p) { const cx = g.W * 0.34, cy = g.H * 0.5, R = Math.min(88, g.H * 0.36), a = 0.05 * g.seg(p, 0, 0.4), u = g.seg(p, 0.3, 0.8); top(g, cx, cy, R, "ph", "ph", a); for (let k = 0; k < 4; k++) { const q = k * Math.PI / 2 + 0.03, r = R * 0.55, x = cx + r * Math.cos(q), y = cy + r * Math.sin(q); arrow(g.ctx, x, y, x - Math.sin(q) * 44 * u, y + Math.cos(q) * 44 * u, g.c("s1"), 4); } g.text(g.W * 0.62, cy - 24, "torque 1.5 N·m", { size: 13, align: "left", alpha: 1 }); g.text(g.W * 0.62, cy, "÷ 2.1 mm", { size: 13, align: "left", alpha: g.seg(p, 0.3, 0.5) }); g.chip(g.W * 0.62, cy + 28, "714 N on the walls", { tone: "s1", align: "left", alpha: g.seg(p, 0.6, 0.8) }); } },
+    { how: 1, title: "The wall leans, so part of it points out", dur: 4.5, text: "Seen from the side, the loaded edge of the cross leans 26.5° away from the screw's axis. The driver is pressed against a ramp, and a ramp pushes back at right angles to itself: partly upwards, out of the screw.",
+      draw(g, p) { const x = g.W * 0.42, y = g.H * 0.52, h = Math.min(130, g.H * 0.5); wedge(g.ctx, x, y, h, 26.5, 0, cols(g)); const u = g.seg(p, 0.15, 0.5), v = g.seg(p, 0.55, 0.9), b = 26.5 * Math.PI / 180; arrow(g.ctx, x - 92, y, x - 92 + 70 * u, y, g.c("s1"), 5); g.text(x - 98, y, "twist", { size: 12, align: "right", alpha: u }); arrow(g.ctx, x, y, x - 74 * Math.cos(b) * v, y - 74 * Math.sin(b) * v, g.c("s7"), 4); arrow(g.ctx, x, y, x, y - 74 * Math.sin(b) * v - 26 * v, g.c("s8"), 6); g.text(x + 10, y - 66, "out", { size: 13, bold: true, color: "s8", align: "left", alpha: v }); g.text(x + h * 0.62 + 24, y - 8, "wall of the", { size: 12, align: "left" }); g.text(x + h * 0.62 + 24, y + 8, "recess", { size: 12, align: "left" }); g.text(x + h * 0.62 + 24, y + 32, "leans 26.5°", { size: 12, align: "left", bold: true }); } },
+    { how: 2, title: "Friction and your push hold it in", dur: 4, text: "Friction of 0.3 takes away 16.7° of the ramp and leaves 9.8°. The lift is 714 N × tan 9.8° = 123 N, about the weight of 12.5 kg. That is how hard you have to lean on the driver.",
+      draw(g, p) { const x = g.W * 0.36, y = g.H * 0.54, h = Math.min(120, g.H * 0.48), u = g.seg(p, 0.1, 0.5), v = g.seg(p, 0.5, 0.9); wedge(g.ctx, x, y, h, 26.5, 0, cols(g)); arrow(g.ctx, x - 14, y - 4, x - 14, y - 4 - 62 * u, g.c("s8"), 6); arrow(g.ctx, x - 40, y - h * 0.75 - 58 * v, x - 40, y - h * 0.75, g.c("s1"), 6); g.text(x - 50, y - h * 0.75 - 30, "push", { size: 12, align: "right", alpha: v }); g.chip(g.W * 0.64, y - 30, "lift 123 N", { tone: "s8", align: "left", alpha: u }); g.chip(g.W * 0.64, y + 4, "push at least 123 N", { tone: "s1", align: "left", alpha: v }); } },
+    { how: 3, title: "Push less, and it cams out", dur: 4.5, text: "You push with only 100 N. The lift wins: the driver rides up the ramp, jumps over the edge and falls into the next arm of the cross. Every click rounds the walls a little more, and rounded walls lean even further.",
+      draw(g, p) { const f = (p * 3) % 1, end = p >= 1, l = end ? 1 : f < 0.6 ? f / 0.6 : (1 - f) / 0.4, x = g.W * 0.32, y = g.H * 0.56, h = Math.min(110, g.H * 0.44); wedge(g.ctx, x, y, h, 26.5, 34 * l, cols(g)); arrow(g.ctx, x - 16, y - 8, x - 16, y - 64, g.c("s8"), 6); const R = Math.min(66, g.H * 0.27); top(g, g.W * 0.76, g.H * 0.46, R, "ph", "ph", end ? 0.6 : 0.05 + 0.6 * f); g.chip(g.W * 0.76, g.H * 0.46 + R + 22, "click " + Math.min(3, 1 + Math.floor(p * 3)), { tone: "s8" }); } },
+    { how: 4, title: "Take away the ramp", dur: 5, text: "Pozidriv sides lean at most about 7°, less than the 16.7° that friction can hold, and Torx walls are upright. No lift, so a light push is enough. But the driver has to match: look for the four thin lines before you pick the bit.",
+      draw(g, p) { const R = Math.min(56, g.H * 0.22, g.W * 0.1), y = g.H * 0.42; [["ph", "ph", "Phillips", "123 N", "s8"], ["pz", "pz", "Pozidriv", "0 N", "s3"], ["sq", "sq", "square", "0 N", "s3"], ["tx", "tx", "Torx", "0 N", "s3"]].forEach(([a, b, n, t, tone], i) => { const x = g.W * (0.14 + 0.24 * i), al = g.seg(p, i * 0.2, i * 0.2 + 0.2); if (al > 0.02) { g.ctx.save(); g.ctx.globalAlpha = al; headTop(g.ctx, x, y, R, a, cols(g)); g.ctx.restore(); } g.text(x, y + R + 18, n, { size: 12, bold: true, alpha: al }); g.chip(x, y + R + 42, "push " + t, { tone, alpha: al }); }); } },
+  ];
+  L.flow({ title: "Watch a driver climb out of a screw", steps, height: (w) => Math.max(250, Math.min(310, w * 0.44)) });
+})();
+init(); draw();
+</script>
+</body></html>

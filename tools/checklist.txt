@@ -2,7 +2,7 @@
 # Written by tools/import_curriculum.py from research/curriculum.md; tools/newpage.py fills in the slugs.
 
 ## Safety first
-Sizing up a job: hazards and controls | Before any repair, list what could hurt you (electricity, height, dust, gas, water, blades, heat) and deal with each hazard in a fixed order of preference: remove it, swap to something safer, guard it, change how you work, and only then rely on protective gear.
+Sizing up a job: hazards and controls | Before any repair, list what could hurt you (electricity, height, dust, gas, water, blades, heat) and deal with each hazard in a fixed order of preference: remove it, swap to something safer, guard it, change how you work, and only then rely on protective gear. | job-risk-assessment
 Switching off and isolating power | How to find the right fuse or breaker, switch it off, lock or tag it off and label it, and why a light switch, a smart plug or a single breaker may not isolate everything in a box. | isolating-power
 Proving dead: test before you touch | The prove–test–prove routine with a two-pole voltage indicator (prove it on a known live source, test every pair of conductors, prove it again) and why non-contact pens, plug-in lamps and multimeters on the wrong range can say "dead" when a wire is live. | proving-dead
 Before you drill: hidden cables and pipes | Where cables and pipes are allowed to run inside walls and floors (UK safe zones in line with sockets and switches and near corners and ceilings; US rules keeping cables 32 mm from stud edges or behind steel plates) and why detectors are only a second check. | hidden-cables-pipes
@@ -18,10 +18,10 @@ When to call a professional | A decision framework for any job: whether it is le
 Permits, codes and inspections | What building and wiring codes are (BS 7671 and the Building Regulations in England and Wales, the NEC, IRC and plumbing codes in the US, national rules across the EU), why permits and inspections exist, and what unpermitted work means for insurance and for selling a home. | permits-codes
 
 ## Tools & measuring
-Measuring and marking out | How to read a tape (and why its hook slides), mark with a knife or a sharp pencil, check a corner with the 3-4-5 rule or equal diagonals, and why a small angle error grows across a room.
-Levels, plumb lines and lasers | How a spirit level's bubble finds the top of its curved vial, how to check a level by turning it end for end, what plumb means, and what a laser's accuracy figure (such as ±0.3 mm per metre) means across a room.
-Screwdrivers and cam-out | Slotted, Phillips, Pozidriv, Torx and square drives, how to tell PH from PZ, and why the wrong driver rides up out of the recess and chews the screw head.
-Stud finders and detectors | How capacitive stud sensors feel a change in density behind the board, how metal and live-cable detectors differ, why plaster dabs, lath, foil-backed board and damp patches give false edges, and how to confirm a stud before drilling.
+Measuring and marking out | How to read a tape (and why its hook slides), mark with a knife or a sharp pencil, check a corner with the 3-4-5 rule or equal diagonals, and why a small angle error grows across a room. | measuring-marking
+Levels, plumb lines and lasers | How a spirit level's bubble finds the top of its curved vial, how to check a level by turning it end for end, what plumb means, and what a laser's accuracy figure (such as ±0.3 mm per metre) means across a room. | levels-lasers
+Screwdrivers and cam-out | Slotted, Phillips, Pozidriv, Torx and square drives, how to tell PH from PZ, and why the wrong driver rides up out of the recess and chews the screw head. | screw-drives
+Stud finders and detectors | How capacitive stud sensors feel a change in density behind the board, how metal and live-cable detectors differ, why plaster dabs, lath, foil-backed board and damp patches give false edges, and how to confirm a stud before drilling. | stud-finders
 Drills and bits | Choosing the bit and speed for wood, metal, masonry, tile and glass, when to use hammer action (never on tiles), why pilot holes matter, and how to stop a bit wandering or overheating.
 The multimeter | How to measure voltage across a part, current through it (in series) and resistance or continuity with the power off, what the CAT ratings mean, and the classic mistake of putting the amps range across a supply. | multimeter
 Clamp meters | How a clamp meter reads the magnetic field around one conductor, why clamping a whole cable reads almost zero, and how an earth-leakage clamp finds the few milliamps that trip an RCD.

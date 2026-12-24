@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levels, plumb lines and lasers</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="levels-lasers">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never stare into a laser line or dot, and never point it at a face, a window or a road.</b> The usual do-it-yourself lasers are Class 2: visible light of up to 1 mW for a steady beam. They count as safe only because you blink and look away within about a quarter of a second. Children, or anyone who holds the gaze on purpose, lose that protection.</li>
+<li>Buy a laser with its class on the label, and leave anything above Class 2 (3R, 3B, 4) alone. Never look at the beam through binoculars or another magnifier, and mind mirrors, tiles and glass that throw it back. Red laser glasses make the line easier to see; they do <i>not</i> protect your eyes.</li>
+<li>A long aluminium level conducts: keep it away from open electrical fittings and overhead lines.</li>
+<li>Levelling usually ends in drilling. Check for <a href="../../01-safety-first/hidden-cables-pipes/index.html">hidden cables and pipes</a> along the line first, and work from proper steps (<a href="../../01-safety-first/ladder-safety/index.html">Ladders</a>).</li>
+<li>If your level shows that a wall is leaning or a floor is sinking, do not correct it: call a structural engineer (below).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Put a marble in a shallow bowl and it rolls to the lowest point. A bubble in a level is the same marble upside down: the tube bends very slightly upwards, like a rainbow, and the bubble floats to the top of the arch. Tilt the tool and the top of the arch moves, so the bubble moves with it. Neither knows anything about your house; they only know which way is up. That is their strength, and it also shows their weak spot: if the little tube is not mounted straight in the tool, the bubble honestly reports the wrong thing. The cure costs nothing. Turn the level round and look again.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>The bubble goes to the top of the curved vial.</b> On a level surface the top is the middle, between the two lines.</li>
+    <li><b>Tilt the surface and the bubble moves to the high side</b>, by the tilt times the radius of the curve.</li>
+    <li><b>Turn the level end for end</b> on the same spot. The slope of the surface stays; the tool's own error changes sides.</li>
+    <li><b>Average and halve.</b> The average of the two readings is the true slope, half the difference is the tool's error.</li>
+    <li><b>Plumb is the same idea turned upright:</b> a hanging weight, a vertical vial or a vertical laser line shows straight down.</li>
+    <li><b>A laser carries the level across the room</b>, and its small angle error grows with every metre.</li>
+  </ol>
+</div>
+<h2>From Thévenot to the laser box</h2>
+<p>The French scholar Melchisédech Thévenot described the bubble level in letters to Christiaan Huygens before February 1661. Older tools hung a weight from a string, as masons had done since antiquity. Both are still in every toolbox, and the self-levelling laser is a grandchild of the plumb line: inside the box the optics hang freely, and gravity sets them straight.</p>
+$$ x = R\,\theta $$
+<span class="fx"><b>In words:</b> the bubble moves by the tilt times the radius of the vial's curve. A gentler curve (bigger radius) moves the bubble further for the same tilt, so it is more sensitive. In a common level the radius is about 200 mm: a slope of 10 mm per metre moves the bubble 2 mm. A slope of 1 mm per metre moves it only 0.2 mm, which is why you look straight at the vial and take your time.<span class="sym">$x$ — how far the bubble moves (mm); $R$ — radius of the vial's curve (mm); $\theta$ — tilt as a slope (mm per mm, so 1 mm per metre is 0.001)</span></span>
+<h2>Is the level itself right? Turn it round</h2>
+<p>You do not need a level surface to test a level. Put it down, read the bubble, turn it end for end on exactly the same spot and read again, looking from the same side:</p>
+$$ s = \frac{r_1 + r_2}{2}, \qquad e = \frac{r_1 - r_2}{2} $$
+<span class="fx"><b>In words:</b> the surface pushes the bubble the same way both times, the tool's fault pushes it once to the left and once to the right. Adding the readings cancels the fault, subtracting them cancels the surface. The same bubble position both times means the level is honest, even if the surface is not level.<span class="sym">$s$ — true slope of the surface (mm per m); $e$ — error of the level (mm per m); $r_1, r_2$ — readings before and after turning (mm per m, positive when the bubble goes to your right)</span></span>
+<p>New levels are good but not perfect. Stabila, for example, gives ±0.5 mm per metre in the normal position for its common models, and up to ±0.75 mm per metre upside down for some of them. A level that has been dropped can be far worse. If you must finish the job with a doubtful one, draw the line twice, once each way round, and use the middle.</p>
+<h2>Plumb: straight down</h2>
+<ul>
+<li><b>Plumb line:</b> a weight on a string. No calibration, no battery, and it works over any height. Let it stop swinging, keep it out of the draught, and measure from the string to the wall at the top and at the bottom: equal distances mean a plumb wall.</li>
+<li><b>Level held upright:</b> use the vial across the end, and check it by turning the level round as well. On a door frame check two faces, the front and the side.</li>
+<li><b>Water level:</b> two ends of a clear hose filled with water, without air bubbles. The water stands at the same height at both ends, even around a corner.</li>
+</ul>
+<h2>Laser levels and the number on the box</h2>
+<p>A self-levelling line laser hangs its optics like a plumb line. Bosch's GLL 2-50, for example, levels itself if it stands within ±4° of level, and is given as accurate to ±0.3 mm per metre. That is an angle, so the possible error grows with distance:</p>
+$$ \Delta h = a\,d $$
+<span class="fx"><b>In words:</b> multiply the figure on the box by the distance to the wall. At ±0.3 mm per metre the line may be 1.5 mm too high or too low at 5 m, and 3 mm at 10 m. If the laser stands in the middle and you mark two opposite walls, one mark can be high and the other low, so they can disagree by twice as much.<span class="sym">$\Delta h$ — largest height error of the line (mm); $a$ — accuracy figure (mm per m); $d$ — distance from the laser to the wall (m)</span></span>
+<p>The way to beat it is the same trick again: <b>equal distances</b>. If the laser stands in one place and turns, a constant tilt lifts all marks at the same distance by the same amount, so they are still level with each other. The line itself is a few millimetres wide: always mark its middle, or always the same edge.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Dirt under the level.</b> A crumb of plaster 1 mm high under one end of a 600 mm level reads as almost 1.7 mm per metre.</li>
+<li><b>Short level, long job.</b> A 300 mm level follows every bump. Lay it on a straight board to average them out.</li>
+<li><b>Laser with the lock on.</b> Locked for transport or for slanted lines, it does not level itself. Most blink or beep when they are out of range.</li>
+<li><b>Level or parallel?</b> In an old room a perfectly level shelf beside a sloping ceiling looks wrong. Decide with your eyes whether to follow gravity or the room, and do it on purpose.</li>
+</ul>
+<h2>Diagnose and fix it: check your tools (owner level)</h2>
+<p>You need: the level or laser, a pencil, a tape and masking tape for the marks.</p>
+<ol>
+<li><b>Spirit level, flat:</b> lay it on a firm, nearly level surface and draw round one end. Read the bubble, turn the level end for end into the same outline and read again. Same position: good.</li>
+<li><b>Spirit level, upright:</b> hold it against a wall and draw a line along it. Turn it over to its other edge, bring the bubble back to the middle at the same place and draw again. The lines should be parallel.</li>
+<li><b>Laser:</b> Bosch's instructions use two walls 5 m apart. Close to wall A, mark the height of the cross on A, turn the laser and mark it on wall B. Move the laser close to B, set its height so that the cross meets the mark on B, turn it back and mark A again. The light has travelled 10 m, so at ±0.3 mm per metre the two marks on A may differ by at most 3 mm.</li>
+<li><b>If a tool fails:</b> some levels have a vial you can adjust by half the difference between the two readings; most do not, and then it is time for a new one. A laser goes back to the maker's service. Do not open it.</li>
+<li><b>Test the result</b> of the job as well: check a shelf, a cabinet or a line of tiles with the level both ways round.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A wall leans or bulges, floors slope towards one side, or doors start to stick while cracks open: a structural engineer or surveyor, before you hang, level or fill anything.</li>
+<li>Drain and gutter falls that need rebuilding (<a href="../../05-plumbing-systems/drain-waste-vent/index.html">Drain, waste and vent</a>, <a href="../../13-roofs-outside/gutters/index.html">Gutters</a>): a small error in the fall over many metres means standing water.</li>
+<li>Setting out foundations, extensions or boundaries: a surveyor.</li>
+<li>Anyone who has looked into a laser and sees a spot, blur or pain afterwards: a doctor or an eye clinic, the same day.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>Units:</b> metric levels and lasers quote mm per metre; North American ones quote fractions of an inch at a distance, such as 1/8 in at 30 ft. Convert to compare: 1/8 in at 30 ft is about 0.35 mm per metre.</li>
+<li><b>Laser classes:</b> the international standard is IEC 60825-1 (Class 2). The US Food and Drug Administration writes Class II for the same group.</li>
+</ul>
+<p><b>About the model.</b> The two vials are drawn with their curve and the bubble's shift computed from $x = R\theta$, enlarged. Readings are exact; a real eye can be wrong by a few tenths of a millimetre of bubble. The laser picture shows the largest error the maker allows, not the error of a particular laser, which is one fixed angle somewhere inside the band.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens on a surface that slopes 2 mm per metre and a level that lies by 3. The first reading says +5, the turned one −1. Their average is +2, the slope; half their difference is 3, the fault.</li>
+<li>Set the slope to 0 and leave the error at 3. The bubble is off centre by the same amount both times, but to opposite sides. Now you know it is the tool.</li>
+<li>Set the error to 0 and the slope to 2: both readings agree. The level is fine, the surface is not.</li>
+<li>Choose the sensitive vial (radius 1000 mm) and see the same slope move the bubble five times as far: 5 mm instead of 1 mm for the first reading of the opening example.</li>
+<li>Take the laser from 5 m to 10 m at ±0.3 mm per metre: the band grows from ±1.5 mm to ±3 mm. Carrying the height across with the bad level, bubble in the middle, would miss by 30 mm at 10 m.</li>
+</ul></div>
+<div class="refs">References: Wikipedia, "Spirit level" (Thévenot's letters of 1661, reversal test); Hultafors, "What is a spirit level's sensitivity?" (10 mm per metre and a radius of 200 mm); Stabila, product data for types 96-2 and 196-2 (accuracy); Bosch Professional, GLL 2-50 product data and operating instructions, "Accuracy check of the measuring tool"; IEC 60825-1, "Safety of laser products"; US Food and Drug Administration, "Laser products and instruments" (class II and its hazard); Lawrence Berkeley National Laboratory, "Laser classification explanation".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const sg = (v, d = 1) => (v > 0.0001 ? "+" : v < -0.0001 ? "−" : "") + Math.abs(v).toFixed(d);
+const ui = L.controls("#ctl", {
+  s: { label: "true slope (+ = right end higher)", min: -10, max: 10, step: 0.5, value: 2, fmt: (v) => sg(v) + " mm/m" },
+  e: { label: "error built into the level", min: -5, max: 5, step: 0.5, value: 3, fmt: (v) => sg(v) + " mm/m" },
+  R: { type: "select", label: "vial", options: { 200: "common: radius 200 mm", 1000: "sensitive: radius 1000 mm" }, value: "200" },
+  a: { type: "select", label: "laser accuracy", options: { 0.2: "± 0.2 mm/m", 0.3: "± 0.3 mm/m", 0.5: "± 0.5 mm/m", 0.8: "± 0.8 mm/m" }, value: "0.3" },
+  d: { label: "distance to the far wall", min: 1, max: 20, step: 0.5, value: 5, fmt: (v) => v.toFixed(1) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Turn the level round", primary: true, id: "play" }] },
+}, () => { turn = 1; draw(); });
+const readings = (s, e) => [s + e, s - e];                          // mm/m, + = bubble to the reader's right
+const bubble = (r, R) => R * r / 1000;                              // mm along the vial
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const S = new L.Plot("#c2", { height: 200, xlim: [0, 10], ylim: [-4, 4], pad: { l: 50, b: 34, r: 10, t: 10 } });
+let turn = 1;                                                       // 0 = first position, 1 = turned
+// one level on the slope: a side view plus an enlarged vial. cx, y in px; r = reading, flip = which end is the marked one
+function level(cx, y, w, r, flip, title) {
+  const c = P.ctx, ink = L.col("ink"), R = +ui.v.R, tilt = -Math.atan(ui.v.s / 1000 * 8), tx = (s, x, yy, o = {}) => P.text(s, x, yy, { px: true, size: 12, align: "center", color: ink, ...o });
+  tx(title, cx, y - 6, { size: 12.5, weight: 700 });
+  c.save(); c.translate(cx, y + 106); c.rotate(tilt);              // slope drawn 8 times too steep
+  c.fillStyle = L.rgba(L.col("ink2"), 0.25); c.fillRect(-w / 2, 12, w, 9);
+  c.fillStyle = L.rgba(L.col("s4"), 0.55); c.strokeStyle = L.col("s4"); c.lineWidth = 1.5; const lw = w * 0.86; c.fillRect(-lw / 2, -10, lw, 22); c.strokeRect(-lw / 2, -10, lw, 22);
+  c.fillStyle = L.col("s8"); c.fillRect(flip ? lw / 2 - 12 : -lw / 2, -10, 12, 22); c.fillStyle = L.col("surface"); c.fillRect(-17, -7, 34, 12);
+  c.restore();
+  // enlarged vial: arch with the bubble at the top of the arch, the shift in the drawing is 4 px per mm of bubble
+  const vw = Math.min(w * 0.9, 210), vh = 34, x0 = cx - vw / 2, y0 = y + 14, off = L.clamp(bubble(r, R) * 9, -vw / 2 + 24, vw / 2 - 24), arc = (u) => 7 * (2 * u / vw) ** 2;
+  c.save(); c.beginPath(); for (let k = 0; k <= 30; k++) { const u = -vw / 2 + vw * k / 30; k ? c.lineTo(cx + u, y0 + arc(u)) : c.moveTo(cx + u, y0 + arc(u)); } for (let k = 30; k >= 0; k--) { const u = -vw / 2 + vw * k / 30; c.lineTo(cx + u, y0 + vh + arc(u)); } c.closePath();
+  c.fillStyle = L.rgba(L.col("s3"), 0.35); c.fill(); c.strokeStyle = L.col("ink2"); c.lineWidth = 1.5; c.stroke();
+  c.beginPath(); c.ellipse(cx + off, y0 + 13 + arc(off), 21, 9, 0, 0, 7); c.fillStyle = L.col("surface"); c.fill(); c.strokeStyle = ink; c.lineWidth = 1.5; c.stroke();
+  c.strokeStyle = ink; c.lineWidth = 2; for (const q of [-25, 25]) { c.beginPath(); c.moveTo(cx + q, y0 + 1); c.lineTo(cx + q, y0 + vh + 1); c.stroke(); }
+  c.restore();
+  tx("reads " + sg(r) + " mm/m", cx, y + 68, { size: 13, weight: 700 });
+}
+function draw() {
+  const { s, e, d } = ui.v, a = +ui.v.a, R = +ui.v.R, [r1, r2] = readings(s, e), w = P.pr - P.pl, half = w / 2;
+  P.clear();
+  level(P.pl + half / 2, P.pt + 12, half - 16, r1, false, "1  first way round"); 
+  if (turn >= 1) level(P.pl + half * 1.5, P.pt + 12, half - 16, r2, true, "2  turned end for end");
+  else P.text("turn it round …", P.pl + half * 1.5, P.pt + 80, { px: true, size: 13, align: "center", color: L.col("ink2") });
+  // number line with the two readings, the average and half the difference
+  const y = P.pb - 74, span = 15, X = (v) => P.pl + w / 2 + v / span * (w / 2 - 14), c = P.ctx, tx = (q, x, yy, o = {}) => P.text(q, x, yy, { px: true, size: 11.5, align: "center", color: L.col("ink"), ...o });
+  c.save(); c.strokeStyle = L.col("ink2"); c.lineWidth = 1.5; c.beginPath(); c.moveTo(X(-span), y); c.lineTo(X(span), y); for (let v = -15; v <= 15; v += 5) { c.moveTo(X(v), y - 4); c.lineTo(X(v), y + 4); } c.stroke(); c.restore();
+  for (let v = -15; v <= 15; v += 5) tx(String(v).replace("-", "−"), X(v), y + 14, { size: 10.5, color: L.col("ink2") });
+  const dot = (v, col) => { c.beginPath(); c.arc(X(v), y, 7, 0, 7); c.fillStyle = L.col(col); c.fill(); };
+  if (turn >= 1) { c.save(); c.strokeStyle = L.col("s8"); c.lineWidth = 3; c.beginPath(); c.moveTo(X(s), y - 16); c.lineTo(X(r1), y - 16); c.stroke(); c.restore(); if (e) tx("error " + sg(e), X(s + e / 2), y - 27, { color: L.col("s8"), weight: 700 }); dot(r2, "s7"); }
+  dot(r1, "s1");
+  if (turn >= 1) { c.save(); c.strokeStyle = L.col("s3"); c.lineWidth = 3; c.beginPath(); c.moveTo(X(s), y - 14); c.lineTo(X(s), y + 24); c.stroke(); c.restore(); tx("average = true slope " + sg(s), L.clamp(X(s), P.pl + 90, P.pr - 90), y + 34, { size: 12, weight: 700 }); }
+  tx("reading (mm per metre)", P.pl + w / 2, P.pb - 8, { size: 11, color: L.col("ink2") });
+  // the line across the room
+  const xm = Math.max(6, d * 1.15), far = a * d, lv = -e * d, ym = [5, 10, 20, 30, 50].find((q) => q >= far * 1.8) || 50;   // a level reading +e at the true zero is brought to the middle on a line that falls by e
+  S.setLimits([0, xm], [-ym, ym]); S.clear().axes({ xlabel: "distance (m)", ylabel: "height error (mm)", xAxisAt0: true });
+  S.area([0, d], [far, 0].reverse(), { base: 0, color: L.col("s2"), alpha: 0.25 }); S.area([0, d], [0, -far], { base: 0, color: L.col("s2"), alpha: 0.25 });
+  S.line([0, d], [0, far], { color: L.col("s2"), width: 2 }); S.line([0, d], [0, -far], { color: L.col("s2"), width: 2 });
+  S.clip(true); S.line([0, d], [0, lv], { color: L.col("s8"), width: 2, dash: [6, 4] }); S.clip(false);
+  S.vline(d, { color: L.col("ink"), width: 3 }); S.text("wall", d, ym, { size: 11, dx: -6, dy: 9, align: "right", color: L.col("ink") });
+  S.text("+" + far.toFixed(1), d, far, { size: 12, weight: 700, dx: 6, align: "left", color: L.col("ink") }); S.text("−" + far.toFixed(1), d, -far, { size: 12, weight: 700, dx: 6, align: "left", color: L.col("ink") });
+  L.readout("#ro", {
+    "average (true slope)": turn >= 1 ? sg((r1 + r2) / 2) + " mm/m" : "turn it first",
+    "half the difference (tool error)": turn >= 1 ? sg((r1 - r2) / 2) + " mm/m" : "turn it first",
+    "bubble moves (1 and 2)": sg(bubble(r1, R)) + (turn >= 1 ? " and " + sg(bubble(r2, R)) : "") + " mm",
+    ["laser line at " + d.toFixed(1) + " m"]: "± " + far.toFixed(1) + " mm",
+    "two opposite walls may differ by": (2 * far).toFixed(1) + " mm",
+    ["bubble centred, this level is at " + d.toFixed(1) + " m"]: lv ? Math.abs(lv).toFixed(0) + " mm too " + (lv > 0 ? "high" : "low") : "right",
+  });
+}
+P.ondraw = draw; S.ondraw = draw;
+L.legend("#leg", [{ label: "first reading", color: L.col("s1"), kind: "dot" }, { label: "turned reading", color: L.col("s7"), kind: "dot" }, { label: "true slope", color: L.col("s3"), kind: "line" }, { label: "tool error (red end = same end of the level)", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "where the laser line may be", color: L.col("s2"), kind: "box" }, { label: "line drawn with this level, bubble in the middle", color: L.col("s8"), kind: "dash" }]);
+function init() { turn = 1; }
+let t = 0;
+const loop = L.loop((dt) => { if (t === 0) turn = 0; t += dt; if (t > 1.4) { turn = 1; t = 0; draw(); return false; } draw(); });
+L.playButton(ui.els.play, loop, ["▶ Turn the level round", "⏸ Pause"]);
+
+// ---- mechanism flow ------------------------------------------------------------------------------
+(() => {
+  const EX = 12;                                                      // slopes drawn 12 times too steep
+  const vial = (g, cx, cy, w, h, tilt, off, o = {}) => {              // curved vial seen from the side, rotated by tilt (rad); off = bubble shift in px
+    const c = g.ctx, q0 = L.clamp(w / 460, 0.62, 1), bow = w * 0.05, y = (u) => bow * (2 * u / w) ** 2; c.save(); c.translate(cx, cy); c.rotate(tilt); c.beginPath();
+    for (let k = 0; k <= 40; k++) { const u = -w / 2 + w * k / 40; k ? c.lineTo(u, y(u)) : c.moveTo(u, y(u)); } for (let k = 40; k >= 0; k--) { const u = -w / 2 + w * k / 40; c.lineTo(u, y(u) + h); } c.closePath(); c.fillStyle = g.a("s3", 0.35); c.fill(); c.strokeStyle = g.c("ink2"); c.lineWidth = 2; c.stroke();
+    c.beginPath(); c.ellipse(off, y(off) + h * 0.34, 27 * q0, h * 0.27, 0, 0, 7); c.fillStyle = g.c("surface"); c.fill(); c.strokeStyle = g.c("ink"); c.stroke();
+    c.strokeStyle = g.c("ink"); c.lineWidth = 2.5; for (const q of [-32 * q0, 32 * q0]) { c.beginPath(); c.moveTo(q, y(q)); c.lineTo(q, y(q) + h); c.stroke(); } c.restore();
+  };
+  const tool = (g, cx, cy, w, s, redRight, err) => {                  // level lying on a sloping surface; err tilts the vial inside the body
+    const c = g.ctx, a = -s * EX / 1000; c.save(); c.translate(cx, cy); c.rotate(a); c.fillStyle = g.a("ink2", 0.25); c.fillRect(-w * 0.62, 18, w * 1.24, 10); c.fillStyle = g.a("s4", 0.6); c.fillRect(-w / 2, -18, w, 36); c.strokeStyle = g.c("s4"); c.lineWidth = 1.5; c.strokeRect(-w / 2, -18, w, 36); c.fillStyle = g.c("s8"); c.fillRect(redRight ? w / 2 - 16 : -w / 2, -18, 16, 36); c.restore();
+    vial(g, cx, cy - 14, 150, 24, a - err * EX / 1000, L.clamp((s + err) * 6, -46, 46));
+  };
+  const S0 = 2, E0 = 3;
+  const steps = [
+    { how: 0, title: "The bubble finds the top", dur: 3.5, text: "The vial is a tube bent like a very flat arch and filled with liquid, all but one bubble. The liquid sinks, the bubble rises to the highest point. On a level surface that is the middle.",
+      draw(g, p) { const off = 90 * (1 - g.seg(p, 0.05, 0.8)) * Math.cos(p * 9); vial(g, g.W / 2, g.H * 0.34, Math.min(460, g.W - 80), 60, 0, off); g.arrow(g.W / 2, g.H * 0.28, g.W / 2, g.H * 0.14, { p: g.seg(p, 0.5, 0.9), color: "s1", lw: 2.5 }); g.text(g.W / 2 + 12, g.H * 0.2, "highest point", { size: 12, align: "left", alpha: g.seg(p, 0.6, 0.9) }); g.text(g.W / 2, g.H * 0.82, "the curve is drawn much too strong", { size: 11, color: "ink2" }); } },
+    { how: 1, title: "Tilt it, and the top moves", dur: 4, text: "Lift the right end by 10 mm per metre. The highest point of a 200 mm arch is now 2 mm further to the right, and the bubble follows it: the bubble always goes to the high side.",
+      draw(g, p) { const u = g.seg(p, 0.1, 0.7); vial(g, g.W / 2, g.H * 0.36, Math.min(460, g.W - 80), 60, -0.09 * u, 62 * u); g.arrow(g.W / 2 + Math.min(230, g.W / 2 - 40) - 10, g.H * 0.86, g.W / 2 + Math.min(230, g.W / 2 - 40) - 10, g.H * 0.7, { p: u, color: "s2", lw: 3 }); g.text(g.W / 2 + Math.min(230, g.W / 2 - 40) - 22, g.H * 0.8, "+10 mm per metre", { size: 12, align: "right", alpha: u }); g.chip(g.W / 2 + 62, g.H * 0.16, "2 mm", { tone: "s1", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 2, title: "First reading: +5", dur: 3.5, text: "This surface slopes 2 mm per metre up to the right, and the vial sits crooked in the level, adding 3 more. The bubble says +5. On its own that number is worthless: you cannot tell slope from fault.",
+      draw(g, p) { const u = g.seg(p, 0, 0.5); tool(g, g.W / 2, g.H * 0.46, Math.min(440, g.W - 90), S0 * u, false, E0 * u); g.chip(g.W / 2, g.H * 0.15, "reads +5", { tone: "s1", alpha: g.seg(p, 0.5, 0.8) }); g.text(g.W / 2, g.H * 0.86, "red end on the left", { size: 11.5, color: "ink2" }); } },
+    { how: 2, title: "Turned round: −1", dur: 4, text: "Lift the level, turn it end for end and put it on the same spot. The slope still adds +2, but the fault now points the other way: 2 − 3 = −1.",
+      draw(g, p) { const u = p < 0.5 ? 1 - g.seg(p, 0.05, 0.5) : g.seg(p, 0.5, 0.95), done = p >= 0.5, w = Math.min(440, g.W - 90) * Math.max(0.08, u), y = g.H * 0.46 - 34 * (1 - u); if (u > 0.9) tool(g, g.W / 2, g.H * 0.46, w, S0, done, done ? -E0 : E0); else { g.box(g.W / 2 - w / 2, y - 18, w, 36, { fill: g.a("s4", 0.6), stroke: "s4", r: 1 }); g.box(done ? g.W / 2 + w / 2 - 14 * u : g.W / 2 - w / 2, y - 18, 14 * u, 36, { fill: "s8", stroke: "s8", r: 0 }); } g.chip(g.W / 2, g.H * 0.15, "reads −1", { tone: "s7", alpha: g.seg(p, 0.9, 1) }); g.text(g.W / 2, g.H * 0.86, done ? "red end on the right" : "turning …", { size: 11.5, color: "ink2" }); } },
+    { how: 3, title: "Average and half the difference", dur: 4.5, text: "Average: (5 + (−1)) / 2 = +2 mm per metre, the true slope. Half the difference: (5 − (−1)) / 2 = 3 mm per metre, the fault of the level. Two looks at the bubble gave both answers.",
+      draw(g, p) { const x0 = 50, w = g.W - 100, X = (v) => x0 + (v + 3) / 10 * w, y = g.H * 0.5; g.line([[x0, y], [x0 + w, y]], { color: "ink2", lw: 2 }); for (let v = -3; v <= 7; v++) { g.line([[X(v), y - 5], [X(v), y + 5]], { color: "ink2", lw: 1.5 }); g.text(X(v), y + 18, String(v).replace("-", "−"), { size: 11, color: "ink2" }); } g.dot(X(5), y, 8, { tone: "s1" }); g.dot(X(-1), y, 8, { tone: "s7" }); g.text(X(5), y - 20, "first", { size: 12 }); g.text(X(-1), y - 20, "turned", { size: 12 }); const a = g.seg(p, 0.2, 0.5), b = g.seg(p, 0.55, 0.9); g.line([[X(2), y - 26], [X(2), y + 30]], { color: "s3", lw: 3.5, alpha: a }); g.chip(X(2), y + 44, "true slope +2", { tone: "s3", alpha: a }); g.arrow(X(2), y - 44, X(5), y - 44, { p: b, color: "s8", lw: 3 }); g.chip(X(3.5), y - 62, "fault 3", { tone: "s8", alpha: b }); } },
+    { how: 4, title: "Plumb: a weight on a string", dur: 4, text: "Hung from a nail 50 mm from the wall, the string stops exactly vertical. At the bottom the gap is 56 mm: over 2 m this wall leans away from the string by 6 mm, or 3 mm per metre.",
+      draw(g, p) { const wx = g.W * 0.34, y0 = 26, y1 = g.H - 30, k = 1.1, sw = Math.cos(p * 16) * 26 * (1 - g.seg(p, 0, 0.65)), top = wx + 55 * k, lean = 22; g.line([[wx - 26, y0], [wx, y0], [wx - lean, y1], [wx - 26 - lean, y1]], { color: "ink2", lw: 1.5, fill: g.a("ink2", 0.25), close: true }); g.line([[wx, y0 + 6], [top, y0 + 6]], { color: "ink", lw: 3 }); g.line([[top, y0 + 6], [top + sw, y1 - 26]], { color: "s1", lw: 2 }); g.line([[top + sw - 8, y1 - 26], [top + sw + 8, y1 - 26], [top + sw, y1 - 4]], { color: "s1", fill: "s1", close: true }); const a = g.seg(p, 0.65, 0.9); g.line([[wx - 2, y0 + 34], [top, y0 + 34]], { color: "s3", lw: 2, alpha: a }); g.text(top + 12, y0 + 34, "50 mm at the top", { size: 12, align: "left", alpha: a }); g.line([[wx - lean + 3, y1 - 40], [top, y1 - 40]], { color: "s8", lw: 2, alpha: a }); g.text(top + 12, y1 - 40, "56 mm, 2 m lower", { size: 12, align: "left", alpha: a }); g.text(wx - 40, y0 + 12, "wall", { size: 12, align: "right" }); g.text(g.W - 16, y1, "lean drawn too large", { size: 10.5, color: "ink2", align: "right" }); } },
+    { how: 5, title: "A laser carries it across", dur: 4.5, text: "The laser hangs its optics like that plumb line and throws a level line. At ±0.3 mm per metre it may be 0.6 mm off at 2 m, 1.5 mm at 5 m and 3 mm at 10 m. Mark the middle of the line, never look into it.",
+      draw(g, p) { const x = 60, y = g.H * 0.46, w = g.W - 130, u = g.seg(p, 0.05, 0.8), f = 52; g.box(x - 34, y - 18, 34, 40, { tone: "s1", text: "laser", size: 10.5 }); g.line([[x, y], [x + w * u, y - f * u], [x + w * u, y + f * u]], { color: "s2", lw: 1.5, close: true, fill: g.a("s2", 0.22) }); g.line([[x, y], [x + w, y]], { color: "ink2", lw: 1.2, dash: [5, 4] }); [[2, "0.6"], [5, "1.5"], [10, "3.0"]].forEach(([m, s]) => { const xx = x + w * m / 10, a = L.clamp((u - m / 10) * 12 + 1, 0, 1), h = f * m / 10; g.line([[xx, y - h], [xx, y + h]], { color: "ink", lw: m === 10 ? 4 : 1.5, alpha: a }); g.chip(xx, y - h - 14, "± " + s + " mm", { tone: "s2", alpha: a }); g.text(xx, y + h + 16, m + " m", { size: 12, alpha: a }); }); } },
+  ];
+  L.flow({ title: "Watch a level tell the truth twice", steps, height: (w) => Math.max(250, Math.min(300, w * 0.42)) });
+})();
+init(); draw();
+</script>
+</body></html>

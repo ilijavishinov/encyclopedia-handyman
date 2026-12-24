@@ -392,7 +392,7 @@
   G("unvented cylinder|unvented hot water cylinder", "A hot-water storage cylinder fed directly from the mains at mains pressure, with an expansion vessel and safety valves; in the UK it is installed and serviced only by G3-qualified installers.", "water-supply-layout");
 
   G("safe zones|safe zone|prescribed zones|prescribed zone", "The strips of a wall where UK rules allow cables less than 50 mm deep: within 150 mm of the ceiling or a corner, or straight up, down or sideways from a socket or switch. Safe for the cable, not for a drill.", "hidden-cables-pipes");
-  G("cable detector|pipe and cable detector|stud and cable detector", "A hand-held tool that senses metal or live wires behind a surface. A clear reading does not prove that nothing is there.", "hidden-cables-pipes");
+  G("cable detector|pipe and cable detector|stud and cable detector", "A hand-held tool that senses metal or live wires behind a surface. A clear reading does not prove that nothing is there.", "stud-finders");
   G("nail plate|protective plate|steel shield plate", "A steel plate fixed to the face of a stud or joist, about 1.6 mm thick in US practice, to stop nails and screws from reaching a cable or pipe behind it.", "hidden-cables-pipes");
   G("wall chase|cable chase", "A groove cut in masonry or plaster to hide a cable or pipe, then filled and plastered over.", "hidden-cables-pipes");
 
@@ -422,6 +422,33 @@
   G("RRP rule|Renovation, Repair and Painting rule|lead-safe certified", "The US EPA rule for paid work that disturbs paint in homes built before 1978: certified firms, containment, banned methods and a set clean-up.", "lead-safety");
   G("lead service line|lead pipe|lead pipes", "An old water pipe made of lead between the main and the home, or inside it; dull grey, soft, and shiny where scraped. It can add lead to drinking water.", "lead-safety");
   G("Stokes' law|Stokes' rule", "The rule for the drag on a small slow sphere in a fluid; it makes the falling speed of a dust grain grow with the square of its diameter.", "lead-safety");
+
+  G("hierarchy of controls", "The fixed order for dealing with a hazard: remove it, swap it for something safer, guard it, change how you work, and only then rely on protective gear.", "job-risk-assessment");
+  G("risk assessment", "Listing what could hurt someone in a job, judging how likely and how serious each harm is, and deciding what to do about it before starting.", "job-risk-assessment");
+  G("residual risk", "The risk that is left after all the controls you really apply are in place.", "job-risk-assessment");
+  G("risk matrix|risk score", "A table that crosses how likely a harm is with how serious it would be, to decide which hazard to deal with first. A sorting aid, not a measurement.", "job-risk-assessment");
+  G("engineering control", "A physical barrier or device that keeps a hazard away from people without anyone having to remember it, such as a guard rail, dust extraction or an RCD.", "job-risk-assessment");
+  G("3-4-5 rule|3-4-5 check", "A way to check a right angle with a tape: measure 3 units along one side and 4 along the other; the corner is 90° when the two marks are exactly 5 units apart.", "measuring-marking");
+  G("marking knife", "A thin blade used to scribe a line that has almost no width and gives a chisel or square an edge to rest in.", "measuring-marking");
+  G("tape hook|true-zero hook", "The metal end of a tape measure. It slides by its own thickness, so that hooked over an edge or pushed against a wall the tape reads from the same zero.", "measuring-marking");
+  G("tape accuracy class|accuracy class", "A Roman numeral printed on tapes sold in the EU that sets the largest error allowed; class II allows ±(0.3 mm + 0.2 mm for each metre).", "measuring-marking");
+  G("equal diagonals", "The check that a frame with equal opposite sides is a true rectangle: both diagonals measure the same.", "measuring-marking");
+  G("spirit level|bubble level", "A straight bar with a curved, liquid-filled vial; the bubble rises to the top of the curve and shows whether the surface is level or plumb.", "levels-lasers");
+  G("level vial", "The slightly curved, liquid-filled tube in a spirit level. The bigger the radius of its curve, the further the bubble moves for the same tilt.", "levels-lasers");
+  G("plumb line|plumb bob", "A weight hanging on a string, which comes to rest exactly vertical.", "levels-lasers");
+  G("out of plumb", "Not exactly vertical, for example a wall or door frame that leans.", "levels-lasers");
+  G("self-levelling laser|line laser|laser level|self-leveling laser", "A tool that throws a level or vertical line of laser light on a wall; its optics hang freely, so that gravity levels them within a small range such as ±4°.", "levels-lasers");
+  G("Class 2 laser|Class II laser", "A visible laser of at most 1 mW (steady beam) that counts as safe only because people blink or look away within about 0.25 seconds. Never stare into it.", "levels-lasers");
+  G("cam-out", "The driver riding up and jumping out of the screw's recess when the turning force on sloping walls lifts it harder than you push. It chews the screw head.", "screw-drives");
+  G("Pozidriv|PZ screw", "A cross-shaped screw drive with nearly parallel sides, marked by four thin lines between the arms of the cross. It climbs out less than Phillips; the two should not be mixed.", "screw-drives");
+  G("Phillips screw|Phillips driver|Phillips head", "A screw drive with a plain, tapered cross that centres the driver by itself but tends to push it out under torque.", "screw-drives");
+  G("Torx|hexalobular", "A screw drive in the shape of a six-pointed star with upright walls, which carries high torque without pushing the driver out.", "screw-drives");
+  G("Robertson screw|square drive", "A screw with a slightly tapered square hole, the everyday screw in Canada.", "screw-drives");
+  G("screw extractor", "A hardened, reverse-tapered tool that bites into a hole drilled in a damaged screw and turns it out.", "screw-drives");
+  G("stud finder|stud sensor|stud detector", "A hand-held tool that slides along a wall and signals when the material behind the board changes, usually by sensing capacitance. It finds changes, not wood as such.", "stud-finders");
+  G("relative permittivity|dielectric constant", "How strongly a material is polarised by an electric field compared with empty space: about 1 for air, a few for dry wood and gypsum, about 80 for water. Stud finders sense changes in it.", "stud-finders");
+  G("plasterboard dab|dot and dab|adhesive dab", "A blob of adhesive that fixes plasterboard directly to blockwork, without studs, leaving a narrow gap behind the board.", "stud-finders");
+  G("foil-backed board|foil-backed plasterboard", "Plasterboard with a metal foil on the back as a vapour barrier. The foil screens stud finders and live-cable detectors from everything behind it.", "stud-finders");
 
   window.GLOSSARY = out;
 })();

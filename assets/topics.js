@@ -188,6 +188,21 @@ window.TOPICS = [
   { slug: "lead-safety", cat: "safety", year: null, title: "Lead paint and lead pipes",
     who: "", paper: "",
     blurb: "Why a little dust from old paint is dangerous, how it spreads through a room, and how sheets, water and a HEPA vacuum keep it under control." },
+  { slug: "job-risk-assessment", cat: "safety", year: null, title: "Sizing up a job: hazards and controls",
+    who: "", paper: "",
+    blurb: "Before you pick up a tool, list what could hurt you, score each hazard, and deal with it in a fixed order: remove, swap, guard, change the method, and only then protective gear." },
+  { slug: "measuring-marking", cat: "tools", year: null, title: "Measuring and marking out",
+    who: "", paper: "",
+    blurb: "Why a tape's hook is loose on purpose, how to mark a line you can cut to, two ways to check a square corner with only a tape, and why 1° of error becomes 52 mm across a 3 m wall." },
+  { slug: "levels-lasers", cat: "tools", year: null, title: "Levels, plumb lines and lasers",
+    who: "Melchisédech Thévenot's bubble level (1661)", paper: "",
+    blurb: "A bubble finds the top of a curved tube, turning the level end for end separates the tool's error from the wall's slope, and a laser's ±0.3 mm per metre becomes millimetres across a room." },
+  { slug: "screw-drives", cat: "tools", year: null, title: "Screwdrivers and cam-out",
+    who: "Phillips and Fitzpatrick's cross recess (US patents, 1936)", paper: "",
+    blurb: "Slotted, Phillips, Pozidriv, square and Torx: how to tell them apart, and why a sloping cross turns your twist into a push that lifts the driver out and chews the screw." },
+  { slug: "stud-finders", cat: "tools", year: null, title: "Stud finders and detectors",
+    who: "Robert Franklin and Frank Fuller's electronic wall stud sensor (patent filed 1977)", paper: "",
+    blurb: "A stud finder feels a change behind the board, not wood. How it is fooled by dabs, foil, damp and its own starting point, how metal and live-cable detectors differ, and how to confirm a stud before you drill." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

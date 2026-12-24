@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measuring and marking out</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="measuring-marking">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li>A steel tape conducts electricity. Keep it out of open sockets, switches and panels, and away from overhead lines.</li>
+<li>Let a long tape wind back slowly, with your fingers clear of the slot: the edge of the blade cuts and the hook whips.</li>
+<li>With a marking knife, cut away from your holding hand, keep the hand behind the blade, and put the cap back on. Clamp small pieces.</li>
+<li>A mark on a wall says nothing about what is behind it. Before you drill on it, check for <a href="../../01-safety-first/hidden-cables-pipes/index.html">hidden cables and pipes</a>.</li>
+<li>If your measurements show that a wall, floor or door frame has <i>moved</i>, or a crack has opened, stop measuring and call a professional (below).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Aim a torch at a wall a hand's width away and turn your wrist by a hair: the spot hardly moves. Now aim it at a house across the street and make the same tiny turn: the spot jumps by metres. An angle error works the same way. In a corner you cannot see it; at the far end of the wall it has become a gap you can put your finger in. So good marking out uses distance as a magnifying glass: instead of looking at the corner, you measure something long that depends on it, such as the diagonal of the whole frame.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><b>The hook slides by its own thickness.</b> Pulled over an edge or pushed against a wall, the tape reads from the same true zero.</li>
+    <li><b>Mark with a point, then a thin line.</b> A small V shows the exact place; a knife or a sharp pencil leaves a line with almost no width. Mark which side is waste.</li>
+    <li><b>Check a corner with 3-4-5.</b> Measure 3 units along one side and 4 along the other: if the corner is a right angle, the points are exactly 5 apart.</li>
+    <li><b>Check a whole frame with its diagonals.</b> If opposite sides are equal, the frame is square when the two diagonals are equal.</li>
+    <li><b>Know how the error grows.</b> The gap is the distance times the tangent of the angle error: 1° opens 17 mm per metre.</li>
+  </ol>
+</div>
+<h2>Reading the tape</h2>
+<p>The hook at the end of a tape is not worn out: it sits in slots so that it can move by exactly its own thickness, about 1/16 in (1.6 mm) on many US tapes. For an outside measurement the hook grips the edge and is pulled out, so zero is its inner face. For an inside measurement you push it against the wall and it slides in, so zero is its outer face. If the hook is bent, or its rivets are clogged with filler, one of the two readings is wrong. Check it now and then: measure the same board hooked over its end and pushed against a stop. The two should agree. To avoid the hook altogether, start from the 100 mm (or 1 in) mark and subtract it afterwards. Say it out loud, because forgetting to subtract is the classic mistake.</p>
+<p>How good is the tape itself? In the European Union tapes have an accuracy class printed on the blade as a Roman numeral. The law sets the largest error allowed:</p>
+$$ \text{error} \le \pm (a + b\,L)\ \text{mm} $$
+<span class="fx"><b>In words:</b> a small fixed error plus a little more for every metre. For class II, the usual good tape, $a = 0.3$ and $b = 0.2$: over 3 m it may be wrong by up to 0.9 mm and over 5 m by 1.3 mm, and 0.2 mm more when you measure from the hook. Class I allows 0.1 and 0.1, class III 0.6 and 0.4. Two tapes can therefore disagree by more than a millimetre and both be legal: use one tape for the whole job.<span class="sym">$a$ — fixed part (mm); $b$ — extra error for each metre (mm per m); $L$ — length, rounded up to the next whole metre (m)</span></span>
+<h2>Marking</h2>
+<ul>
+<li><b>Point first, then line.</b> Draw a small V (a "crow's foot") with its tip on the measurement, then draw the line through the tip against a square.</li>
+<li><b>Knife or pencil?</b> A knife leaves a line with almost no width and a groove in which a chisel or a square's edge can rest: good for joints and hinges. A sharp pencil is faster and easier to see, and is all you need for most sawing. On painted walls use a pencil or masking tape.</li>
+<li><b>Mark the waste.</b> The saw removes a strip as wide as its teeth. Put a cross on the waste side and cut there, with the line still visible.</li>
+<li><b>Measure everything from one end.</b> If you step off five shelf holes one from the next, five small errors add up. Hook the tape once and mark 200, 400, 600, 800, 1000.</li>
+<li><b>Do not measure when you can copy.</b> Hold the piece in place and mark it directly, or carry the size on a stick. No number, no misreading.</li>
+</ul>
+<h2>Is it square? Two checks with only a tape</h2>
+<p><b>3-4-5.</b> The oldest check on a building site is Pythagoras in whole numbers: 3² + 4² = 5². Take the biggest multiple that fits: 300, 400 and 500 mm for a cabinet, 900, 1200 and 1500 mm for a wall, 3, 4 and 5 m for a patio. If the long side comes out too long, the corner is wider than 90°.</p>
+<p><b>Equal diagonals.</b> For a frame with equal opposite sides, a perfect rectangle has equal diagonals. Push the frame into a parallelogram and one diagonal grows while the other shrinks:</p>
+$$ d = \sqrt{W^2 + H^2 \pm 2\,W H \sin\varepsilon} $$
+<span class="fx"><b>In words:</b> with no error the two diagonals are the same, plain Pythagoras. When the corner is off by a small angle, one gains what the other loses, so their <i>difference</i> shows the error twice. Equal diagonals prove square corners only if you have also checked that opposite sides are equal.<span class="sym">$d$ — a diagonal (mm); $W, H$ — width and height (mm); $\varepsilon$ — how far the corner is from 90°</span></span>
+<h2>Why a small angle matters</h2>
+$$ \text{gap} = L \tan\varepsilon $$
+<span class="fx"><b>In words:</b> the error grows in step with the distance. One degree opens 17.5 mm on every metre: 52 mm at the end of a 3 m wall. That is why the first row of tiles, the first cabinet and the first floorboard deserve most of your time: everything after them copies their angle.<span class="sym">gap — how far you are off the true line (mm); $L$ — distance from the corner (mm); $\varepsilon$ — angle error</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>The room is not square, and you assumed it was.</b> Cut a worktop to 90° and there is a wedge-shaped gap at one end. Measure the corner, not your hope.</li>
+<li><b>Reading from the wrong side of the mark</b>, or a 6 upside down as a 9. Read twice, and write it down.</li>
+<li><b>The tape sags, bends or is not at right angles</b> to the thing you measure. A crooked tape always reads too long.</li>
+<li><b>A square that is not square.</b> Test it: draw a line against a straight edge, flip the square over and draw again from the same point. If the lines split, half the gap is the square's own error. The same trick checks a level (<a href="../../02-tools-measuring/levels-lasers/index.html">Levels, plumb lines and lasers</a>).</li>
+</ul>
+<h2>Diagnose and fix it: square up a frame (owner level)</h2>
+<p>You need: a tape, a sharp pencil, a clamp or a strap, and the frame on a flat surface.</p>
+<ol>
+<li>Measure the four sides. Opposite sides must match first. If they do not, no pushing will make the frame square.</li>
+<li>Measure both diagonals, from the same corner points each time.</li>
+<li>Push gently on the two corners of the <b>longer</b> diagonal, or pull a strap across them, until both diagonals are equal.</li>
+<li>Fix the frame in that shape with a thin back panel, a brace or a temporary batten.</li>
+<li><b>Test the result:</b> measure both diagonals again after fixing. Then check that the frame is not twisted, by looking across it from one edge to the other.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A door or window opening that used to be square is no longer square, floors slope towards one place, or diagonal cracks keep growing. That is movement of the building: a structural engineer or surveyor (<a href="../../11-doors-windows/sticking-doors/index.html">Sticking doors</a> shows the harmless causes first).</li>
+<li>Boundaries, foundations and extensions: a surveyor sets them out, and a permit may be needed (<a href="../../01-safety-first/permits-codes/index.html">Permits and codes</a>).</li>
+<li>Expensive one-piece cuts such as stone worktops and glass: let the supplier measure, and the mistake is theirs.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>Metric:</b> trades write millimetres (1200, not 120 cm), which avoids decimal points.</li>
+<li><b>USA and UK imperial:</b> tapes are divided into 1/16 in. In North America studs are usually spaced at 16 or 24 in, and many tapes mark every 16 in.</li>
+<li><b>Do not convert twice.</b> A board bought in inches and marked in millimetres collects rounding errors. Pick one system for the whole job.</li>
+</ul>
+<p><b>About the model.</b> The lab's frame has stiff sides and hinged corners, so it leans without bending. The drawing exaggerates the lean eight times, because one degree is hard to see; all the numbers are for the real angle. The smallest error you can notice assumes that two readings can differ by 2 mm (1 mm each) through no fault of the frame.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens on a 1200 × 800 mm frame with a corner that is 1° out. The diagonals differ by 23 mm, easy to see, and a 3 m wall that follows this corner misses by 52 mm.</li>
+<li>Bring the error down to 0.1°. The diagonals now differ by 2.3 mm, about what careless reading does by itself, but the wall is still 5 mm out at 3 m.</li>
+<li>Keep 0.1° and make the frame 3000 × 2400 mm: the difference grows to 6.5 mm. A bigger check sees smaller errors.</li>
+<li>Look at the 3-4-5 row at 1°: with 750 and 1000 mm along the sides the long side is about 10 mm too long.</li>
+<li>Press ▶ to open the corner slowly, and watch one diagonal grow while the other shrinks.</li>
+</ul></div>
+<div class="refs">References: Directive 2014/32/EU on measuring instruments, Annex X (MI-008), material measures of length: maximum permissible errors for accuracy classes I, II and III; This Old House and Make: magazine, articles on why a tape's hook slides; Fine Woodworking, "What's the best tool for accurate layout?" (pencil and knife compared); Euclid, "Elements", book I, proposition 47 (Pythagoras) and its converse, proposition 48.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const rad = Math.PI / 180, EXAG = 8;
+const ui = L.controls("#ctl", {
+  W: { label: "frame width", min: 400, max: 3000, step: 50, value: 1200, fmt: (v) => v + " mm" },
+  H: { label: "frame height", min: 300, max: 2400, step: 50, value: 800, fmt: (v) => v + " mm" },
+  e: { label: "corner error (0 = exactly 90°)", min: -3, max: 3, step: 0.1, value: 1, fmt: (v) => (v > 0 ? "+" : "") + v.toFixed(1) + "°" },
+  D: { label: "length of the wall that follows the corner", min: 1, max: 6, step: 0.5, value: 3, fmt: (v) => v.toFixed(1) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Open the corner slowly", primary: true, id: "play" }, { label: "Make it square", onClick: () => { ui.set("e", 0, false); draw(); } }] },
+}, () => draw());
+// one corner is 90 + e degrees: the diagonal across it grows, the other shrinks
+const diags = (W, H, e) => [1, -1].map((s) => Math.sqrt(W * W + H * H + s * 2 * W * H * Math.sin(e * rad)));
+const unit = (W, H) => Math.floor(Math.min(Math.max(W, H) / 4, Math.min(W, H) / 3) / 25) * 25;
+const long345 = (u, e) => u * Math.sqrt(25 + 24 * Math.sin(e * rad));
+const gap = (m, e) => 1000 * m * Math.tan(e * rad);
+const smallest = (W, H) => { let a = 0.001; while (a < 5) { const d = diags(W, H, a); if (d[0] - d[1] >= 2) break; a += 0.001; } return a; };
+const P = new L.Plot("#c", { height: 290, xlim: [0, 1], ylim: [0, 1], pad: { l: 10, r: 10, t: 14, b: 10 } });
+const S = new L.Plot("#c2", { height: 190, xlim: [0, 6], ylim: [0, 160], pad: { l: 50, b: 34, r: 10, t: 10 } });
+function draw() {
+  const { W, H, e, D } = ui.v, [d1, d2] = diags(W, H, e), u = unit(W, H), sq = Math.abs(e) < 0.05;
+  // drawing in pixels: bottom edge fixed, the uprights lean by EXAG times the error, away from the bottom-left corner's far side
+  const pw = P.pr - P.pl, ph = P.pb - P.pt, a = -e * rad * EXAG, lean = Math.abs(Math.sin(a)) * H, k = Math.min((pw - 130) / (W + lean), (ph - 54) / H);
+  const x0 = P.pl + pw / 2 - (W * k) / 2 - (Math.sin(a) * H * k) / 2, y0 = P.pb - 30;
+  const A = [x0, y0], B = [x0 + W * k, y0], T = [Math.sin(a) * H * k, -Math.cos(a) * H * k], Cc = [B[0] + T[0], B[1] + T[1]], Dd = [A[0] + T[0], A[1] + T[1]];
+  const c = P.ctx; P.clear();
+  const ln = (p, q, col, w, dash) => { c.save(); c.strokeStyle = L.col(col); c.lineWidth = w; c.lineCap = "round"; if (dash) c.setLineDash(dash); c.beginPath(); c.moveTo(...p); c.lineTo(...q); c.stroke(); c.restore(); };
+  const tx = (s, x, y, o = {}) => P.text(s, x, y, { px: true, size: 12, align: "center", color: L.col("ink"), ...o });
+  ln(A, [A[0], A[1] - H * k], "ink2", 1.5, [4, 4]); ln(B, [B[0], B[1] - H * k], "ink2", 1.5, [4, 4]);
+  // the angle at the bottom right (B) between the side BA and the upright BC is 90 - e, at A it is 90 + e when the uprights lean left
+  ln(B, Dd, "s1", 3); ln(A, Cc, "s2", 3);
+  for (const [p, q] of [[A, B], [B, Cc], [Cc, Dd], [Dd, A]]) ln(p, q, "ink", 5);
+  // 3-4-5 at corner A
+  const wide = W >= H, m = wide ? 4 * u : 3 * u, n = wide ? 3 * u : 4 * u, p1 = [A[0] + m * k, A[1]], p2 = [A[0] + T[0] * n / H, A[1] + T[1] * n / H];
+  ln(p1, p2, "s3", 2.5, [7, 4]); for (const q of [p1, p2]) { c.fillStyle = L.col("s3"); c.beginPath(); c.arc(...q, 5, 0, 7); c.fill(); }
+  const at = (p, q, f) => [p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f];
+  tx(L.fmt(d1, 1) + " mm", ...at(B, Dd, 0.8), { color: L.col("s1"), weight: 700, dy: -10, dx: 26 }); tx(L.fmt(d2, 1) + " mm", ...at(A, Cc, 0.8), { color: L.col("s2"), weight: 700, dy: -10, dx: -26 });
+  tx(W + " mm", (A[0] + B[0]) / 2, y0 + 18); tx(H + " mm", Math.max(B[0], Cc[0]) + 12, y0 + T[1] / 2, { align: "left" });
+  tx((90 + e).toFixed(1) + "°", A[0] - 10, y0 - 8, { align: "right", weight: 700 });
+  S.setLimits([0, 6], [0, Math.max(20, Math.ceil(gap(6, Math.max(Math.abs(e), 0.2)) * 1.08 / 20) * 20)]);
+  S.clear().axes({ xlabel: "distance from the corner (m)", ylabel: "gap (mm)" });
+  S.fn((x) => gap(x, 0.25), { from: 0, to: 6, color: L.col("ink2"), width: 1.5, dash: [5, 4] });
+  S.text("0.25°", 5.9, gap(5.9, 0.25), { size: 11, dy: -10, align: "right", color: L.col("ink2") });
+  S.fn((x) => gap(x, Math.abs(e)), { from: 0, to: 6, color: L.col("s8"), width: 3 });
+  const G = gap(D, Math.abs(e)); S.vline(D, { color: L.col("ink2"), dash: [2, 3] }); S.dot(D, G, { r: 6, color: L.col("s8") });
+  S.text(L.fmt(G, 0) + " mm", D, G, { size: 13, weight: 700, dx: D < 1.5 ? 0 : -10, dy: D < 1.5 ? -16 : -10, align: D < 1.5 ? "center" : "right", color: L.col("ink") });
+  const c5 = long345(u, e);
+  L.readout("#ro", {
+    "difference of the diagonals": L.fmt(Math.abs(d1 - d2), 1) + " mm",
+    ["3-4-5 with " + 3 * u + ", " + 4 * u]: L.fmt(c5, 1) + " mm (should be " + 5 * u + ")",
+    ["gap after " + D.toFixed(1) + " m"]: L.fmt(G, 1) + " mm",
+    "smallest error the diagonals show": L.fmt(smallest(W, H), 2) + "°",
+    verdict: sq ? "square" : Math.abs(d1 - d2) < 2 ? "too small to see here" : e > 0 ? "corner too wide" : "corner too narrow",
+  });
+}
+P.ondraw = draw; S.ondraw = draw;
+L.legend("#leg", [{ label: "diagonal opposite the marked corner", color: L.col("s1"), kind: "line" }, { label: "other diagonal", color: L.col("s2"), kind: "line" }, { label: "3-4-5 check", color: L.col("s3"), kind: "dash" }, { label: "true upright (lean drawn 8 × too large)", color: L.col("ink2"), kind: "dash" }]);
+let run = null;
+function init() { run = null; }
+const loop = L.loop((dt) => { if (run === null) run = 0; run = Math.min(3, run + 0.6 * dt); ui.set("e", Math.round(run * 10) / 10, false); draw(); if (run >= 3) { run = null; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Open the corner slowly", "⏸ Pause"]);
+
+// ---- mechanism flow ----------------------------------------------------------------------------
+(() => {
+  const tape = (g, x, y, w, zero, o) => {                              // tape blade from x (true zero) to the right, hook at the left
+    g.box(x, y, w, 22, { fill: g.a("s4", 0.45), stroke: "s4", r: 2 });
+    for (let k = 1; k <= 8; k++) { const xx = x + k * o.mm * 10; if (xx < x + w - 4) { g.line([[xx, y + 22], [xx, y + (k % 5 ? 13 : 7)]], { color: "ink", lw: 1.2 }); if (k % 2 === 0) g.text(xx, y + 6, String(k * 10), { size: 10.5 }); } }
+  };
+  const HOOK = 1.6;                                                    // mm
+  const steps = [
+    { how: 0, title: "Hooked over an edge: the hook is pulled out", dur: 4, text: "Outside measurement, drawn much enlarged. The hook grips the end of the board and slides out by its own 1.6 mm. Its inner face touches the wood, and that face is zero.",
+      draw(g, p) { const mm = Math.min(5.2, (g.W - 150) / 92), t = HOOK * mm * 2, x = 96, y = g.H * 0.36, s = g.seg(p, 0.1, 0.6); g.box(x, y + 24, g.W - x - 30, 62, { fill: g.a("s2", 0.18), stroke: "s2", r: 2 }); g.text(x + 120, y + 58, "board", { size: 12 }); tape(g, x, y, g.W - x - 30, 0, { mm });
+        const hx = x - t * s; g.line([[hx + t / 2, y - 4], [hx + t / 2, y + 60]], { color: "ink", lw: t }); g.line([[x, y - 34], [x, y + 100]], { color: "s1", lw: 1.5, dash: [4, 3] }); g.chip(x, y - 44, "zero", { tone: "s1" }); g.arrow(x + 150, y - 22, x + 220, y - 22, { p: s, color: "s1", lw: 2.5 }); g.text(x + 228, y - 22, "pull", { size: 12, align: "left" }); g.text(hx - 6, y + 40, "hook", { size: 11, align: "right" }); } },
+    { how: 0, title: "Pushed against a wall: the hook slides in", dur: 4, text: "Inside measurement. Now the hook's outer face touches the wall and the hook slides in by its thickness. That outer face lies exactly where the scale begins, so the reading is right again.",
+      draw(g, p) { const mm = Math.min(5.2, (g.W - 150) / 92), t = HOOK * mm * 2, x = 96, y = g.H * 0.36, s = g.seg(p, 0.1, 0.6); g.box(x - 60, y - 24, 60, 124, { fill: g.a("ink2", 0.25), stroke: "ink2", r: 2 }); g.text(x - 30, y + 80, "wall", { size: 12 }); const off = t * (1 - s); tape(g, x + off, y, g.W - x - 30 - off, 0, { mm });
+        g.line([[x + t / 2, y - 4], [x + t / 2, y + 60]], { color: "ink", lw: t }); g.line([[x, y - 34], [x, y + 100]], { color: "s1", lw: 1.5, dash: [4, 3] }); g.chip(x, y - 44, "zero", { tone: "s1" }); g.arrow(x + 220, y - 22, x + 150, y - 22, { p: s, color: "s1", lw: 2.5 }); g.text(x + 228, y - 22, "push", { size: 12, align: "left" }); g.text(x + t + 8, y + 46, "hook", { size: 11, align: "left" }); } },
+    { how: 1, title: "Point, line, waste", dur: 4.5, text: "Put the tip of a small V on the measurement, draw a thin line through the tip against a square, and put a cross on the waste side. The saw then removes its strip from the waste, not from your piece.",
+      draw(g, p) { const x = 40, y = g.H * 0.28, w = g.W - 80, h = g.H * 0.42, m = x + w * 0.6; g.box(x, y, w, h, { fill: g.a("s2", 0.16), stroke: "s2", r: 3 }); const a = g.seg(p, 0.05, 0.3), b = g.seg(p, 0.35, 0.6), c = g.seg(p, 0.7, 0.95); g.line([[m - 9 * a, y + 22 - 18 * a], [m, y + 22], [m + 9 * a, y + 22 - 18 * a]], { color: "s1", lw: 2.5, alpha: a }); g.line([[m, y], [m, y + h * b]], { color: "ink", lw: 1.6, alpha: b > 0 ? 1 : 0 }); if (c > 0) { g.box(m + 1, y, 7, h, { fill: g.a("s8", 0.35), stroke: g.a("s8", 0.6), r: 0, alpha: c }); const q = m + w * 0.2, r = y + h / 2; g.line([[q - 14, r - 14], [q + 14, r + 14]], { color: "s8", lw: 2.5, alpha: c }); g.line([[q - 14, r + 14], [q + 14, r - 14]], { color: "s8", lw: 2.5, alpha: c }); g.text(q, y + h + 14, "waste", { size: 11.5, alpha: c }); g.text(m + 4, y - 12, "saw cut", { size: 11.5, alpha: c }); } g.text(x + w * 0.28, y + h / 2, "your piece", { size: 13 }); } },
+    { how: 2, title: "3-4-5 at a corner", dur: 5, text: "Mark 900 mm along one wall and 1200 mm along the other. In a true right angle the marks are 1500 mm apart. Here the tape says 1512.5 mm: this corner is 91° instead of 90°.",
+      draw(g, p) { const k = (g.H - 90) / 900, x = g.W / 2 - 600 * k, y = g.H - 40, a = g.seg(p, 0, 0.25), b = g.seg(p, 0.25, 0.5), c = g.seg(p, 0.55, 0.85); g.line([[x - 14, y - 960 * k], [x, y], [x + 1330 * k, y]], { color: "ink2", lw: 6 }); g.line([[x, y], [x - 13 * a, y - 900 * k * a]], { color: "s1", lw: 3 }); g.line([[x, y], [x + 1200 * k * b, y]], { color: "s2", lw: 3 }); g.text(x - 22, y - 450 * k, "900", { size: 12, align: "right", alpha: a, bold: true }); g.text(x + 600 * k, y + 18, "1200", { size: 12, alpha: b, bold: true }); if (c > 0) { const A = [x - 13, y - 900 * k], B = [x + 1200 * k, y]; g.line([A, [g.lerp(A[0], B[0], c), g.lerp(A[1], B[1], c)]], { color: "s3", lw: 3, dash: [7, 4] }); g.chip(x + 700 * k, y - 560 * k, "1512.5, not 1500", { tone: "s8", alpha: g.seg(p, 0.8, 1) }); } } },
+    { how: 3, title: "Compare the diagonals", dur: 5, text: "A 1200 × 800 mm frame, pushed 1° out of square. One diagonal measures 1453.8 mm, the other 1430.6 mm. Push on the corners of the longer one until both read 1442.2 mm.",
+      draw(g, p) { const f = 1 - g.seg(p, 0.55, 0.95), k = (g.H - 96) / 800, W = 1200 * k, H = 800 * k, s = 26 * f, x = g.W / 2 - W / 2 + s / 2, y = g.H - 44; const A = [x, y], B = [x + W, y], C = [x + W - s, y - H], D = [x - s, y - H], d = diags(1200, 800, f); g.line([B, D], { color: "s1", lw: 3 }); g.line([A, C], { color: "s2", lw: 3 }); g.line([A, B, C, D], { color: "ink", lw: 5, close: true }); g.chip(x + W * 0.3, y + 22, d[0].toFixed(1) + " mm", { tone: "s1" }); g.chip(x + W * 0.7, y + 22, d[1].toFixed(1) + " mm", { tone: "s2" }); if (p > 0.45 && f > 0.02) { g.arrow(B[0] + 40, B[1] - 0, B[0] + 8, B[1] - 6, { color: "s8", lw: 3 }); g.arrow(D[0] - 40, D[1] - 6, D[0] - 8, D[1] + 4, { color: "s8", lw: 3 }); } if (f < 0.02) g.chip(g.W / 2, y - H - 16, "equal: square", { tone: "s3" }); } },
+    { how: 4, title: "What 1° does across a room", dur: 5, text: "Follow the wrong corner along a wall. After 1 m you are 17 mm off, after 2 m 35 mm, and after 3 m 52 mm. The angle never changed; only the distance did.",
+      draw(g, p) { const x = 36, y = g.H * 0.36, w = g.W - 110, u = g.seg(p, 0.05, 0.85), rise = Math.min(90, g.H * 0.36); g.line([[x, y], [x + w, y]], { color: "ink2", lw: 2, dash: [6, 4] }); g.line([[x, y], [x + w, y + rise]], { color: g.a("s8", 0.25), lw: 2 }); g.line([[x, y], [x + w * u, y + rise * u]], { color: "s8", lw: 4 }); g.dot(x + w * u, y + rise * u, 6, { tone: "s8" }); [1, 2, 3].forEach((m) => { const xx = x + w * m / 3, a = L.clamp((u - m / 3) * 12 + 1, 0, 1); g.line([[xx, y], [xx, y + rise * m / 3]], { color: "ink", lw: 1.5, alpha: a }); g.text(xx, y - 12, m + " m", { size: 12, alpha: a }); g.chip(xx, y + rise * m / 3 + 18, Math.round(gap(m, 1)) + " mm", { tone: "s8", alpha: a }); }); g.text(x, y - 12, "corner", { size: 11.5, align: "left", color: "ink2" }); g.text(x, g.H - 14, "the angle is drawn much too large", { size: 10.5, align: "left", color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch a measurement from hook to wall", steps, height: (w) => Math.max(260, Math.min(320, w * 0.46)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Replacing a light switch</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="replace-light-switch" data-noterms="common">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Switch off at the board, not at the switch.</b> A light switch has a live wire in it all day long, whether the lamp is on or off. Breaker off, lock it, keep the key (<a href="../../01-safety-first/isolating-power/index.html">Isolating power</a>).</li>
+<li><b>Prove dead at the switch terminals</b> with a two-pole tester, checked before and after on a known live source: every terminal to earth, and the terminals to each other, with the switch in <i>both</i> positions (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+<li><b>Hall and landing switches may be fed from two circuits.</b> Two switches side by side, one for upstairs and one for downstairs, can need two breakers off. If in doubt, use the main switch.</li>
+<li><b>No earth wire in the box: no metal switch.</b> Fit a plastic one.</li>
+<li>Stop and call a licensed electrician if the insulation crumbles, if anything is scorched, if a wire is still live, or if the switch is in a bathroom. In Australia even a plain swap is electricians' work.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A one-way switch is a drawbridge: up or down, and only one road. For a staircase you want two people to be able to control the same light, one from below and one from above. For that you build <b>two roads side by side</b>, and at each end a railway point that sends the train onto the left or the right track. The train gets through whenever both points are set to the same track. Flip either point and the way is blocked, or open again.</p>
+  <p>A two-way switch is such a point. It has no "off". It only connects its <b>common</b> terminal with one or the other of two tracks. That is why "up" does not mean "on" with these switches, and why the common is the one screw you must not mix up.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A one-way switch opens and closes the live wire to the lamp. The neutral goes straight to the lamp and does not visit the switch.</li>
+    <li>A two-way switch has three terminals. Its common (COM) is always joined to one of the other two, L1 or L2.</li>
+    <li>Two strappers (US: travelers) run between the two switches. The lamp is on when both levers point to the same strapper.</li>
+    <li>Flick either switch, and "same" turns into "different" or back. So each one always changes the lamp.</li>
+    <li>For a third place, an intermediate (US four-way) switch sits between them and crosses the two strappers over.</li>
+    <li>Put a strapper on the common by mistake, and the lamp obeys only when the other switch happens to be in the right position.</li>
+  </ol>
+</div>
+<h2>Same thing, two languages</h2>
+<table>
+<tr><th>Britain, Ireland</th><th>USA, Canada</th><th>What is on it</th></tr>
+<tr><td>one-way switch: COM, L1</td><td>single-pole switch: two brass screws</td><td>live in, live out to the lamp</td></tr>
+<tr><td>two-way switch: COM, L1, L2</td><td>three-way switch: one <b>black</b> screw, two brass</td><td>COM = black screw; the other two take the strappers</td></tr>
+<tr><td>intermediate: four terminals in two pairs</td><td>four-way switch: two pairs, often two brass and two black</td><td>strappers in, strappers out</td></tr>
+<tr><td>strappers</td><td>travelers</td><td>the two parallel wires between the switches</td></tr>
+</table>
+<p>The American names count the terminals that switch the current, the British ones the places the lamp can be switched from. Most British switches sold as single switches are two-way switches: used for one place only, they take COM and L1, and L2 stays empty.</p>
+<h2>What you find behind the plate</h2>
+<ul>
+<li><b>One place, UK:</b> one flat cable with two insulated wires. Both belong to the live side: one brings it, the other takes it to the lamp. The blue (or old black) one should wear a brown sleeve and often does not.</li>
+<li><b>Two places, UK:</b> a cable with three insulated wires, brown, black and grey (old: red, yellow and blue), between the switches. In the usual British layout, the wire from the lamp also ends in the first switch. Then L1 and L2 there have two wires each, and <b>the two commons are joined by one wire</b>. The lab shows both layouts.</li>
+<li><b>Two places, USA:</b> a three-wire cable (black, red, white) between the boxes. The hot goes to the black screw of one switch, the wire to the lamp to the black screw of the other. A white wire used as hot should be marked with black tape.</li>
+<li><b>A bundle of white wires</b> in a US box, joined and tucked in at the back, is the neutral. Leave it alone. Newer codes want it there for smart switches.</li>
+</ul>
+<p>Colours show what somebody once meant to do. <b>Which screw a wire was on</b> is what counts. Label that.</p>
+<h2>Why never switch the neutral?</h2>
+<p>The lamp would go on and off just the same. But with the switch "off", the live wire still reaches the lampholder, and the person changing the bulb touches it. Both the American code (NEC 404.2) and the British rules (BS 7671) want the switch in the live wire, for two-way switches too. <a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a> goes through it; in the lab you can try it without risk.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Common and strapper mixed up.</b> By far the most frequent mistake. The lamp works from one switch only while the other one is in a certain position. Not dangerous, only maddening.</li>
+<li><b>Neutral joined to a switch terminal.</b> At one position of the switch, live meets neutral directly: a short circuit, and the breaker trips.</li>
+<li><b>Two circuits in one box.</b> A landing light may take its live from downstairs and its neutral from upstairs. This <a href="../../03-electricity-basics/live-neutral-earth/index.html">borrowed neutral</a> can be live although "its" breaker is off.</li>
+<li><b>A loose screw.</b> Crackling, flicker, a warm plate. See <a href="../../04-electrical-repairs/flicker-lost-neutral/index.html">flickering lights</a>.</li>
+<li><b>Wrong kind of switch.</b> A dimmer that cannot handle LED lamps, or a one-way switch where a two-way was.</li>
+</ul>
+<h2>Diagnose: is it the switch?</h2>
+<ol>
+<li>Change the lamp for one that works.</li>
+<li>Do other lamps on the circuit work? If not, look at the <a href="../../04-electrical-repairs/tripping-breaker/index.html">breaker</a> first.</li>
+<li>The lever feels slack, crackles, or the lamp comes on only when you press in a certain way: worn switch.</li>
+<li>With the power off and proved dead, and the switch disconnected, a <a href="../../02-tools-measuring/multimeter/index.html">multimeter</a> on resistance shows close to 0 Ω between COM and L1 in one position and "OL" in the other. On a two-way switch COM–L2 does the opposite.</li>
+</ol>
+<h2>Fix it: change a switch like for like (owner level, where local rules allow it)</h2>
+<p>You need: a switch of the same type (same number of ways, same size), two-pole tester, small screwdriver, tape and pen, a phone camera, sleeving in brown and in green-and-yellow (UK).</p>
+<ol>
+<li>Turn the light on. Switch the circuit off at the board: the light goes out. <b>Lock off.</b> If several switches share the plate, switch off the circuits of the others too.</li>
+<li>Unscrew the plate and pull it out gently. <b>Prove dead</b> on every terminal, in both lever positions.</li>
+<li><b>Photograph</b> the back, close enough to read the terminal names.</li>
+<li><b>Mark the wire on COM</b> (US: on the black screw) with tape before you loosen anything. If two wires sit in it, mark both. Then mark L1 and L2 as well. Read the names on the switch; do not go by position, because makers arrange them differently.</li>
+<li>Move the wires over <b>one at a time</b>, from the old switch straight to the same name on the new one. Copper fully in, no bare wire outside, screws tight, a tug at each. On an American side screw the loop goes clockwise; Leviton gives 14 to 18 in-lb (1.6 to 2.0 N·m) for its household switches.</li>
+<li><b>Earth:</b> to the earth terminal of a metal box or metal plate, sleeved green-and-yellow; in the US to the green screw. A plastic UK switch has none; there the earth wire stays in the box terminal.</li>
+<li>Fold the wires in, screw the plate on without trapping one, take off the lock, switch on.</li>
+<li><b>Test all positions.</b> For two switches there are four: each flick, at either end, must change the lamp. If only some of them do, isolate again and compare the commons with your photo.</li>
+</ol>
+<div class="callout pro"><b>Job for a licensed electrician</b>Adding a second switching place, moving a switch, new cables, switches in bathrooms, an old lighting circuit without earth where you want metal fittings, and any box in which two circuits meet and you cannot tell which is which.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>A wire is live after you switched off, or the neutral shows a voltage.</li>
+<li>The old switch is scorched, the box smells burnt, or the insulation breaks when you bend it.</li>
+<li>The breaker trips when you switch on, or the light does not work as before and your photo does not help.</li>
+<li>Aluminium wires (some North American homes of the 1960s and 70s) or cloth-covered ones.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> a like-for-like swap needs no notice to building control. Bathrooms are special, and Scotland and Northern Ireland have their own rules.</li>
+<li><b>USA, Canada:</b> 120 V, green ground screw. If an old box has no ground, a switch without a ground connection may be fitted as a replacement only; within reach of grounded metal or a conducting floor it needs a plastic cover plate or GFCI protection. <a href="../../01-safety-first/permits-codes/index.html">Permit rules</a> are local.</li>
+<li><b>Australia:</b> licensed electricians only. New Zealand and many European countries have rules of their own, so ask first.</li>
+<li><b>Continental Europe:</b> two-way switches usually mark the common with P, L or an arrow.</li>
+</ul>
+<p><b>About the model.</b> The lab knows only "joined" and "not joined". It follows every wire and both levers and asks whether the lamp hangs between live and neutral. It does not know real currents, and it leaves out the earth wires for clarity. "COM and L1 mixed up" means that whatever belongs on these two terminals has changed places on that switch.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Press "Flick them in turn". Every flick changes the lamp: 4 of 4. In the table the frame moves from square to square, and light and dark always alternate.</li>
+<li>Set switch A to "COM and L1 mixed up". Only 2 of 4 flicks still work, and the lamp is on in just one of the four positions. Put switch B on L2 and flick A: nothing happens at all.</li>
+<li>Keep the mistake and choose the UK layout. The same slip now gives a lamp that is on in three positions out of four.</li>
+<li>Mix up L1 and L2 instead: still 4 of 4. Only the common matters.</li>
+<li>Put everything right and tick "switches put in the neutral instead". The lamp behaves perfectly. Now flick it off and look at the wire that reaches the lamp from the other side.</li>
+</ul></div>
+<div class="refs">References: Leviton, "Single pole and 3-way switch" instruction sheet (5601, 5603: black screw = common, brass = travelers, torque); SparkyFacts, "Two-way lighting circuit wiring" (UK three-core layout); NFPA 70, National Electrical Code, 404.2 (switching the hot conductor, neutral at switches) and 404.9(B) (grounding of switches and plates), as summarised by EC&amp;M; BS 7671 Requirements for Electrical Installations; Electrical Safety First, Best Practice Guide 2 (safe isolation, borrowed neutrals); Planning Portal, "Electrics: building regulations" (England and Wales); HomeServe, "How to replace a light switch" (no metal switch without an earth); Energy Safe Victoria, "Electrical work isn't a DIY job".</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <p id="why" style="margin:6px 2px"></p>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+// terminals: 0 = COM, 1 = L1, 2 = L2. `mix` lists which home wire group sits on each terminal
+const MIX = { ok: [0, 1, 2], c1: [1, 0, 2], c2: [2, 1, 0], l12: [0, 2, 1] };
+// home wire groups per layout: F = feed, S = wire to the lamp, a, b, c = wires between the switches
+const LAY = { strap: { A: [["F"], ["a"], ["b"]], B: [["S"], ["a"], ["b"]] }, uk: { A: [["c"], ["F", "a"], ["S", "b"]], B: [["c"], ["a"], ["b"]] } };
+const OPT = { ok: "correct", c1: "COM and L1 mixed up", c2: "COM and L2 mixed up", l12: "L1 and L2 mixed up" };
+let pos = [1, 1], ph = 0;                                                    // lever of switch A and B: joins COM to terminal 1 or 2
+const ui = L.controls("#ctl", {
+  lay: { type: "select", label: "layout", options: { strap: "live at one switch, lamp at the other (USA)", uk: "live and lamp wire both at switch A (UK)" }, value: "strap" },
+  A: { type: "select", label: "wires on switch A", options: OPT, value: "ok" },
+  B: { type: "select", label: "wires on switch B", options: OPT, value: "ok" },
+  neu: { type: "check", label: "switches put in the neutral instead", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Flick them in turn", primary: true, id: "play" }, { label: "Flick A", onClick: () => { pos[0] = 3 - pos[0]; draw(); } }, { label: "Flick B", onClick: () => { pos[1] = 3 - pos[1]; draw(); } }] },
+}, () => draw());
+function connect(lay, mA, mB, p, cross = false) {                            // set of wires joined to the feed
+  const g = {}, find = (x) => (g[x] === undefined ? x : (g[x] = find(g[x]))), join = (x, y) => { x = find(x); y = find(y); if (x !== y) g[x] = y; };
+  [["A", mA, p[0]], ["B", mB, p[1]]].forEach(([sw, mix, q]) => { const nm = (w) => (sw === "B" && cross && (w === "a" || w === "b") ? (w === "a" ? "b" : "a") : w), at = MIX[mix].map((h) => LAY[lay][sw][h].map(nm)); at.forEach((ws) => ws.forEach((w) => join(ws[0], w))); join(at[0][0], at[q][0]); });
+  return (w, to = "F") => find(w) === find(to);
+}
+const lampOn = (lay, mA, mB, p, x) => connect(lay, mA, mB, p, x)("S");
+function check(lay, mA, mB) { const t = [1, 2].map((a) => [1, 2].map((b) => lampOn(lay, mA, mB, [a, b]))); const flips = [t[0][0] !== t[0][1], t[1][0] !== t[1][1], t[0][0] !== t[1][0], t[0][1] !== t[1][1]]; return { t, ok: flips.every(Boolean), n: L.sum(flips.map(Number)) }; }
+
+// ---- picture of the two switches, the wires and the lamp (used by the lab and the flow) ----
+function board(g, s) {
+  const W = g.W, H = g.H, on = connect(s.lay, s.A, s.B, s.pos, s.cross), lit = on("S"), bw = Math.min(150, W * 0.27), bh = 74, by = H - bh - 8, ax = W * 0.06, bx = W * 0.94 - bw, lx = W * 0.5, ly = 32, ty = by + 2, hy = by - 34;
+  const tx = { A: [0.18, 0.5, 0.82].map((u) => ax + bw * u), B: [0.82, 0.5, 0.18].map((u) => bx + bw * u) }, run = { c: hy - 54, a: hy - 36, b: hy - 16 };
+  const LIVE = "s2", NEU = "s1", state = (w) => on(w) ? (s.neu ? NEU : LIVE) : s.neu && on(w, "S") ? LIVE : "ink2";   // switched neutral: live comes through the lamp
+  const wire = (pts, c) => { g.line(pts, { color: "surface", lw: 9 }); g.line(pts, { color: c, lw: 4.5 }); };
+  // vertical from the home position down to whichever terminal it was put on
+  const drop = (sw, mix, w) => { const home = LAY[s.lay][sw].findIndex((q) => q.includes(w)), term = MIX[mix].indexOf(home), two = LAY[s.lay][sw][home].length > 1 ? (w === "F" || w === "S" ? -4 : 4) : 0; return { hx: tx[sw][home] + two, end: [[tx[sw][home] + two, hy], [tx[sw][term] + two, ty]] }; };
+  const dA = (w) => drop("A", s.A, w), dB = (w) => drop("B", s.B, w), used = s.lay === "uk" ? ["c", "a", "b"] : ["a", "b"];
+  used.forEach((w) => { const p = dA(w), q = dB(w), y = run[w], c = state(w); if (s.inter && w !== "c") { const m = lx; wire([p.end[1], p.end[0], [p.hx, y], [m - 30, y]], c); const o = s.cross ? (w === "a" ? "b" : "a") : w, cc = state(w), q2 = dB(o); wire([[m + 30, run[o]], [q2.hx, run[o]], q2.end[0], q2.end[1]], cc); } else wire([p.end[1], p.end[0], [p.hx, y], [q.hx, y], q.end[0], q.end[1]], c); });
+  const F = dA("F"), fy = s.lay === "uk" ? hy - 74 : hy - 24, cF = s.neu ? NEU : LIVE, cL = s.neu ? LIVE : NEU, cS = state("S");
+  wire([[4, fy], [F.hx, fy], F.end[0], F.end[1]], cF); g.text(6, fy - 11, s.neu ? "neutral" : "live", { size: 12, bold: true, align: "left" });
+  if (s.lay === "uk") { const S = dA("S"); wire([S.end[1], S.end[0], [S.hx, ly + 22], [lx, ly + 22], [lx, ly + 12]], cS); } else { const S = dB("S"); wire([S.end[1], S.end[0], [S.hx, ly], [lx + 14, ly]], cS); }
+  wire([[4, ly], [lx - 14, ly]], cL); g.text(6, ly - 11, s.neu ? "live" : "neutral", { size: 12, bold: true, align: "left" });
+  if (s.inter) { const y0 = run.a - 13, h = run.b - run.a + 26; g.box(lx - 30, y0, 60, h, { fill: "surface", stroke: "ink", r: 6, lw: 2 }); [["a", s.cross ? "b" : "a"], ["b", s.cross ? "a" : "b"]].forEach(([i, o]) => g.line([[lx - 27, run[i]], [lx - 12, run[i]], [lx + 12, run[o]], [lx + 27, run[o]]], { color: state(i), lw: 4 })); g.text(lx, y0 + h + 11, "intermediate", { size: 12, bold: true }); }
+  g.ctx.save(); if (lit) { g.ctx.shadowColor = L.col("s4"); g.ctx.shadowBlur = 26; } g.dot(lx, ly, 15, { fill: lit ? "s4" : "surface", stroke: "ink", lw: 2.2 }); g.ctx.restore(); g.line([[lx - 9, ly - 9], [lx + 9, ly + 9]], { color: "ink", lw: 1.5 }); g.line([[lx - 9, ly + 9], [lx + 9, ly - 9]], { color: "ink", lw: 1.5 });
+  g.text(lx + 24, ly - 17, lit ? "on" : s.neu ? "off, but live inside!" : "off", { size: 12.5, bold: true, align: "left", color: !lit && s.neu ? "s8" : "ink" });
+  [["A", ax, s.pos[0]], ["B", bx, s.pos[1]]].forEach(([n, x, q], k) => { g.box(x, by, bw, bh, { fill: "surface", stroke: s.hl === k ? "accent" : "ink", r: 9, lw: s.hl === k ? 3.5 : 2 }); const X = tx[n], mix = s[n], comW = LAY[s.lay][n][MIX[mix][0]][0];
+    const yb = by + 34; g.line([[X[0], by + 12], [X[0], yb], [X[q], yb], [X[q], by + 12]], { color: state(comW), lw: 5 });
+    ["COM", "L1", "L2"].forEach((t, i) => { g.dot(X[i], by + 10, 6.5, { fill: "surface", stroke: "ink", lw: 2 }); g.text(X[i], by + 47, t, { size: 12, bold: i === 0, color: "ink" }); }); g.text(x + bw / 2, by + bh - 11, "switch " + n, { size: 12, color: "ink2" }); });
+  if (lit) { const y = ly; for (let k = 0; k < 4; k++) g.dot(4 + (lx - 22) * ((ph * 0.35 + k / 4) % 1), y, 3, { fill: "surface", stroke: "ink", lw: 1 }); }
+  return { ax, bx, bw, bh, by, lit, tx, lx, ly };
+}
+const Q = new L.Plot("#c2", { height: 280, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } }), K = L.flow.kit(Q.ctx);
+const T = new L.Plot("#c", { height: 175, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } }), KT = L.flow.kit(T.ctx);
+let geo = null;
+function draw() {
+  const v = ui.v; Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H; geo = board(K, { lay: v.lay, A: v.A, B: v.B, pos, neu: v.neu });
+  const r = check(v.lay, v.A, v.B), g = KT; T.clear(); g.colors = {}; g.W = T.W; g.H = T.H;
+  const cw = Math.min(130, g.W * 0.22), ch = 58, x0 = g.W * 0.2, y0 = 42; g.text(x0 + cw, 14, "all four positions of the two levers", { size: 13, bold: true });
+  ["B on L1", "B on L2"].forEach((s, k) => g.text(x0 + cw * (k + 0.5), 32, s, { size: 12, color: "ink2" })); ["A on L1", "A on L2"].forEach((s, k) => g.text(x0 - 10, y0 + ch * (k + 0.5), s, { size: 12, color: "ink2", align: "right" }));
+  r.t.forEach((row, a) => row.forEach((lit, b) => { const x = x0 + cw * b, y = y0 + ch * a, cur = pos[0] === a + 1 && pos[1] === b + 1; g.box(x + 3, y + 3, cw - 6, ch - 6, { fill: "surface", stroke: cur ? "accent" : "axis", lw: cur ? 3.5 : 1.2 }); g.ctx.save(); if (lit) { g.ctx.shadowColor = L.col("s4"); g.ctx.shadowBlur = 14; } g.dot(x + cw * 0.3, y + ch / 2, 11, { fill: lit ? "s4" : "grid", stroke: "ink", lw: 1.6 }); g.ctx.restore(); g.text(x + cw * 0.3 + 20, y + ch / 2, lit ? "on" : "off", { size: 13, bold: true, align: "left" }); }));
+  g.wrap(x0 + 2 * cw + 18, y0 + 6, r.ok ? "Right: a chessboard. One step in any direction always changes the lamp." : `Wrong: only ${r.n} of 4 steps between neighbours change the lamp.`, g.W - x0 - 2 * cw - 28, { size: 13, bold: true, color: r.ok ? "ink" : "s8" });
+  L.readout("#ro", { "lamp now": geo.lit ? "on" : "off", "flicks that work": r.n + " of 4", "live at the lamp when off": v.neu ? "YES" : "no" });
+  const bad = (m) => m === "c1" || m === "c2"; document.getElementById("why").textContent = v.neu ? "The light behaves " + (r.ok ? "perfectly" : "oddly") + ", and that is the danger: with the lamp off, the live wire still reaches the lampholder." : r.ok ? (v.A === "l12" || v.B === "l12" ? "L1 and L2 changed places, and it does not matter: only COM is special." : "Correct. Flick either switch: the lamp always changes.") : bad(v.A) && bad(v.B) ? "Both commons are in the wrong place." : "The common of switch " + (bad(v.A) ? "A" : "B") + " is in the wrong place. The lamp only obeys while the other switch is in one certain position.";
+}
+Q.ondraw = draw; T.ondraw = draw;
+Q.interact({ click: (x, y) => { const k = x < 0.42 ? 0 : x > 0.58 ? 1 : -1; if (k >= 0) { pos[k] = 3 - pos[k]; draw(); } } });
+function init() { pos = [1, 1]; }
+let tm = 0, step = 0;
+const loop = L.loop((dt) => { ph += dt; tm += dt; if (tm > 1) { tm = 0; const k = step % 2; pos[k] = 3 - pos[k]; step++; } draw(); if (step >= 8) { step = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Flick them in turn", "⏸ Pause"]);
+
+// ---- mechanism flow ----
+(() => {
+  const S = (o) => ({ lay: "strap", A: "ok", B: "ok", pos: [1, 1], neu: false, ...o });
+  const steps = [
+    { how: 0, title: "One switch: a gap in the live wire", dur: 4.5, text: "The live wire runs to the switch and from there back up to the lamp. The neutral goes directly to the lamp. Even when the lamp is off, live waits at one screw of the switch.",
+      draw(g, p) { const on = p > 0.55, W = g.W, H = g.H, y = H * 0.62, x1 = W * 0.42, x2 = W * 0.6, lx = W * 0.8, ly = 46; g.text(8, y - 14, "live", { size: 12.5, bold: true, align: "left" }); g.line([[6, y], [x1, y]], { color: "s2", lw: 5 }); g.line([[x2, y], [lx, y], [lx, ly + 15]], { color: on ? "s2" : "ink2", lw: 5 }); g.text(8, ly - 14, "neutral", { size: 12.5, bold: true, align: "left" }); g.line([[6, ly], [lx - 15, ly]], { color: "s1", lw: 5 }); g.box(x1 - 26, y - 44, x2 - x1 + 52, 78, { stroke: "ink", fill: "surface", lw: 2 }); g.line([[x1 - 26, y], [x1, y]], { color: "s2", lw: 5 }); g.line([[x2, y], [x2 + 26, y]], { color: on ? "s2" : "ink2", lw: 5 }); g.line(on ? [[x1, y], [x2, y]] : [[x1, y], [x2 - 8, y - 28]], { color: "s2", lw: 5 }); g.dot(x1, y, 6, { fill: "surface", stroke: "ink", lw: 2 }); g.dot(x2, y, 6, { fill: "surface", stroke: "ink", lw: 2 }); g.text(x1, y + 20, "COM", { size: 12, bold: true }); g.text(x2, y + 20, "L1", { size: 12 }); g.ctx.save(); if (on) { g.ctx.shadowColor = L.col("s4"); g.ctx.shadowBlur = 26; } g.dot(lx, ly, 16, { fill: on ? "s4" : "surface", stroke: "ink", lw: 2.2 }); g.ctx.restore(); if (!on) g.chip(x1 - 60, y + 24, "live even now", { tone: "s8", size: 12 }); } },
+    { how: 1, title: "A two-way switch has no off", dur: 4.5, text: "Look at switch A. Its common is joined to L1, then to L2, then to L1 again. It is never joined to nothing. It only chooses a track.",
+      draw(g, p) { const q = Math.floor(p * 2.99) % 2 ? 2 : 1; board(g, S({ pos: [q, 1], hl: 0 })); } },
+    { how: 2, title: "Same track: the lamp is on", dur: 4, text: "Both levers point to L1. Live goes through switch A, along the first strapper, through switch B and up to the lamp.",
+      draw(g, p) { const o = board(g, S({})); g.chip(o.lx, g.H * 0.42 - 26, "same strapper", { tone: "s3", alpha: g.seg(p, 0.3, 0.6), size: 12 }); } },
+    { how: 3, title: "Either switch changes it", dur: 6, text: "B to L2: different tracks, dark. A to L2: same track again, light. B back to L1: dark. Whoever flicks, the lamp changes.",
+      draw(g, p) { const seq = [[1, 1], [1, 2], [2, 2], [2, 1]], k = Math.min(3, Math.floor(p * 4)); board(g, S({ pos: seq[k], hl: [null, 1, 0, 1][k] })); } },
+    { how: 4, title: "A third place in the middle", dur: 5, text: "The intermediate switch passes the two strappers straight on, or crosses them over. Crossing turns \"different\" into \"same\". So it changes the lamp as well. You can put in as many of these as you like.",
+      draw(g, p) { board(g, S({ pos: [1, 2], inter: true, cross: p > 0.5 })); } },
+    { how: 5, title: "The common in the wrong place", dur: 6, text: "On switch A the live wire and a strapper have changed places. Now the lamp is on in only one of the four positions. With B on L2, you can flick A as often as you like.",
+      draw(g, p) { const seq = [[1, 1], [1, 2], [2, 2], [2, 1]], k = Math.min(3, Math.floor(p * 4)); board(g, S({ A: "c1", pos: seq[k], hl: 0 })); } },
+  ];
+  L.flow({ title: "Watch the two tracks", steps, height: (w) => Math.max(270, Math.min(290, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

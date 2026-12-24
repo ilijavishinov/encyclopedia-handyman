@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Socket testers and what they miss</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="socket-testers">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>"Correct" is not the same as "safe".</b> A plug-in tester checks where the wires go. It does not check whether the earth is good enough to protect you.</li>
+<li><b>It is not a tool for proving dead.</b> No lights can also mean a broken wire with live parts behind the plate. Before anyone opens a socket: <a href="../../01-safety-first/isolating-power/index.html">switch off, lock off</a> and <a href="../../01-safety-first/proving-dead/index.html">prove dead</a> with a two-pole tester.</li>
+<li><b>Any fault pattern: stop using the socket.</b> Unplug everything from it, switch its circuit off and call a licensed electrician. Finding and repairing the fault means testing inside the wiring.</li>
+<li>Do not use a tester with a cracked case or bent pins, and never push probes or bare wires into a socket.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A socket tester is like someone at a party who checks name badges. Three guests should stand at three places: live, neutral and earth. The tester looks at the badges and nods. It notices when two guests have swapped places, or when one is missing. But two of the guests are twins. <b>Neutral and earth are joined together back at the supply</b>, so at the socket they look exactly alike, and if they have swapped places nobody notices.</p>
+  <p>And the badge says nothing about what the guest can do. The earth wire has one job: to carry hundreds of amps for a moment when something goes wrong. A tiny lamp needs a few thousandths of an amp at most. A wire hanging by one rusty strand is good enough for the lamp, and useless in an emergency.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The simplest tester is three lamps, one between each pair of pins: live and neutral, live and earth, neutral and earth.</li>
+    <li>A lamp lights if there is a voltage between its two pins. At a correct socket two light up and the one between neutral and earth stays dark.</li>
+    <li>If a wire is missing or in the wrong place, the pattern changes. Each fault that the tester knows has its own pattern.</li>
+    <li>Swap neutral and earth and nothing changes: both are at about 0 V. The tester says "correct".</li>
+    <li>Put a bad joint in the earth wire and nothing changes either. The lamp needs a trickle, a fault needs a flood.</li>
+    <li>An electrician's loop tester draws a real current for a moment and works out the resistance of the whole path. Only this tells whether the breaker would trip.</li>
+  </ol>
+</div>
+<h2>Reading the lamps</h2>
+<p>The American tester usually has two amber lamps and a red one. The key is printed on the case:</p>
+<table>
+<tr><th>What is wrong</th><th>live–neutral</th><th>live–earth</th><th>neutral–earth</th></tr>
+<tr><td>correct</td><td>on</td><td>on</td><td>off</td></tr>
+<tr><td>no earth ("open ground")</td><td>on</td><td>off</td><td>off</td></tr>
+<tr><td>broken neutral</td><td>off</td><td>on</td><td>off</td></tr>
+<tr><td>broken live, or switched off</td><td>off</td><td>off</td><td>off</td></tr>
+<tr><td>live and neutral swapped</td><td>on</td><td>off</td><td>on</td></tr>
+<tr><td>live and earth swapped</td><td>off</td><td>on</td><td>on</td></tr>
+</table>
+<p>British testers often have three green LEDs with a little electronics behind them. There, <b>three greens</b> mean correct, and one or two dark ones mean a fault. The patterns are not standard, so always read the key on your own tester.</p>
+<h2>What "correct" leaves out</h2>
+<p>The charity Electrical Safety First wrote its guide on socket testers because the British safety authority HSE had found people relying on them. At two sockets that a simple tester had passed, the earth path measured 22 Ω and 218 Ω, where about 1 Ω was needed. In HSE's own tests, simple testers gave no warning until the earth had very high values, sometimes more than 20,000 Ω. The American maker Klein prints the same limits in its manual: no information on the quality of the ground, on two hot wires, on several faults at once, or on ground and neutral swapped.</p>
+$$ I_{\text{fault}} = \frac{U_0}{Z_{\text{s}}} $$
+<span class="fx"><b>In words:</b> when a live wire touches the metal case of a washing machine, the current that flows is the supply voltage divided by the resistance of the whole path out and back. With 0.8 Ω it is 288 A and the <a href="../../03-electricity-basics/fuses-breakers/index.html">breaker</a> snaps off at once. With 22 Ω it is 10 A, less than a heater draws. The breaker does nothing, and the case stays live.<span class="sym">$I_{\text{fault}}$ — current in a fault from live to earth (A); $U_0$ — voltage between live and earth, 230 or 120 V; $Z_{\text{s}}$ — earth fault loop impedance, the resistance of the whole loop (Ω)</span></span>
+<p>An <a href="../../03-electricity-basics/rcd-gfci/index.html">RCD</a> saves the day here, because it trips at 0.03 A. That works with any earth path below about 7,700 Ω, which is why a poor earth is far less deadly behind an RCD. Above that there is a range where the lamp still says "correct" and nothing at all would switch off.</p>
+<table>
+<tr><th>Fault</th><th>Simple tester</th><th>Advanced plug-in</th><th>Electrician's instruments</th></tr>
+<tr><td>live and neutral swapped</td><td>yes</td><td>yes</td><td>yes</td></tr>
+<tr><td>earth missing</td><td>yes</td><td>yes</td><td>yes</td></tr>
+<tr><td>earth too weak</td><td><b>no</b></td><td>yes, roughly</td><td>yes, in ohms</td></tr>
+<tr><td>neutral and earth swapped</td><td><b>no</b></td><td><b>no</b></td><td>yes, with the power off</td></tr>
+<tr><td>earth "borrowed" from the neutral by a wire link</td><td><b>no</b></td><td><b>no</b></td><td>yes, by looking inside</td></tr>
+<tr><td>loose screw, broken ring, damaged insulation</td><td><b>no</b></td><td><b>no</b></td><td>yes</td></tr>
+<tr><td>does the RCD trip, and fast enough?</td><td><b>no</b></td><td>some: trips or not</td><td>yes, in milliseconds</td></tr>
+</table>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Live and neutral swapped.</b> Everything works. But switches and plug fuses now sit in the wrong wire, and a lamp or toaster that is "off" is still live inside (<a href="../../03-electricity-basics/live-neutral-earth/index.html">Live, neutral and earth</a>).</li>
+<li><b>No earth.</b> Everything works, until something in a metal case fails.</li>
+<li><b>Live and earth swapped.</b> The worst one: the metal case of whatever you plug in is live at once.</li>
+<li><b>Neutral and earth swapped.</b> The working current now returns along the earth wire. An RCD notices as soon as something is switched on, and trips. Without one, it can go unnoticed for years.</li>
+<li><b>Bootleg ground.</b> An American bodge: a three-hole receptacle on an old two-wire cable, with a bit of wire from the ground screw to the neutral, so that the tester is happy. If the neutral ever breaks, the case of everything plugged in goes live.</li>
+</ul>
+<h2>Diagnose: use the tester properly</h2>
+<ol>
+<li>Try the tester in a socket that you know is good. Do the lamps light as they should?</li>
+<li>Unplug other things on the same circuit. They can confuse the lamps.</li>
+<li>Plug it into the socket, switch the socket on, and compare the lamps with the key. Do it in both halves of a double socket.</li>
+<li>If the tester has an RCD or GFCI button, warn the household and press it. The power should go off. The button sends its test current into the earth wire, so on an old two-wire circuit it does nothing, even if the GFCI is healthy. There, use the TEST button on the <a href="../../04-electrical-repairs/gfci-receptacle/index.html">GFCI</a> itself.</li>
+<li>Test again in the first socket. Write down each socket and its result.</li>
+</ol>
+<h2>What you can do (owner level)</h2>
+<ul>
+<li>Test after you move in, after any work on sockets, and when you buy an extension lead.</li>
+<li>Any fault: unplug, switch the circuit off, put tape over the socket, call.</li>
+<li>All correct, but the house is old? Good, and still have the installation inspected. In Britain the report is called an EICR.</li>
+<li>After <a href="../../04-electrical-repairs/replace-socket/index.html">replacing a socket</a>, use the tester as a last look. In Britain the wiring rules also ask for measurements that a plug-in tester cannot make.</li>
+</ul>
+<div class="callout pro"><b>Job for a licensed electrician</b>Finding and repairing any fault the tester shows, measuring the earth loop and the trip time of the RCD, and tracing swapped or borrowed conductors. These tests work on live parts or need the circuit taken apart at the board.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>The tester shows anything other than "correct", even in one socket only.</li>
+<li>You feel a tingle from an appliance or a tap: today, not next week.</li>
+<li>An advanced tester shows an amber or red earth.</li>
+<li>The RCD trips as soon as something is plugged into one particular socket.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> testers are for 13 A sockets at 230 V. The better plug-in ones sort the earth into bands, for example below 1.8 Ω, up to 92 Ω, and above. A home with its own earth rod (<a href="../../03-electricity-basics/earthing-grounding/index.html">TT</a>) can land in a higher band without being faulty, as long as it has an RCD.</li>
+<li><b>USA and Canada:</b> three-lamp testers, with a GFCI button for a little more money. Many older homes have two-wire circuits without any ground.</li>
+<li><b>Continental Europe:</b> a Schuko plug fits both ways round, so a tester cannot call live and neutral "swapped". The earth is what matters.</li>
+</ul>
+<p><b>About the model.</b> The three-lamp tester is computed: a lamp lights when there is a voltage between its pins and the wires can feed it. The LED tester follows the table in Martindale's manual, which also gives the 50,000 Ω at which it reports a missing earth; we use the same figure for the lamps. The advanced tester uses the bands of a Kewtech model. The healthy circuit has a loop of 0.8 Ω at 230 V (behind a 32 A type B breaker, which needs 160 A) or 0.4 Ω at 120 V (behind a 20 A breaker, about 180 A), as on the page about <a href="../../03-electricity-basics/fuses-breakers/index.html">breakers</a>. Half of that loop is taken to lie in the earth wire. A breaker that would open after minutes on a smaller current is ignored. The lab gives the voltage on the metal case and what switches it off; it does not say what a person would survive.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with a joint of 219 Ω in the earth wire. The tester shows three greens. Press "Fault in the washing machine": only 1.0 A flows, nothing trips, and the metal case sits at 230 V.</li>
+<li>Tick the RCD and repeat: now it switches off. Drag the joint up to 10 kΩ. Only 23 mA flow, too little even for the RCD, and the tester still says "correct".</li>
+<li>Choose the advanced tester: it reports a poor earth from a joint of 1 Ω upwards.</li>
+<li>Choose "neutral and earth swapped" or "linked to neutral": no plug-in tester sees it. Only with the advanced one and an RCD in the circuit does the swap betray itself, because the test current makes the RCD trip.</li>
+<li>Press "Surprise me" a few times and read the lamps. How often do they say "correct" at a socket that is not?</li>
+</ul></div>
+<div class="refs">References: Electrical Safety First, "Best Practice Guide 8: Selection and use of plug-in socket-outlet test devices" (with the HSE measurements of 22 Ω, 218 Ω and over 20,000 Ω); Martindale Electric, CP501 socket tester instructions (LED patterns); Kewtech, Loopcheck 107 instructions (earth bands, neutral–earth swap); Klein Tools, RT105 receptacle tester instructions (conditions not indicated); BS 7671 Requirements for Electrical Installations; BS EN 60898-1 (type B breakers); BS EN 61557-3, loop impedance instruments.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <p id="why" style="margin:6px 2px"></p>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+// which supply wire (or nothing) sits on each socket contact: [live slot, neutral slot, earth slot]
+const FAULTS = {
+  ok: { name: "correct", w: ["L", "N", "E"] }, weak: { name: "earth with a bad joint", w: ["L", "N", "E"] }, ne: { name: "neutral and earth swapped", w: ["L", "E", "N"] },
+  boot: { name: "no earth wire, linked to neutral", w: ["L", "N", "N"] }, noe: { name: "no earth", w: ["L", "N", "-"] }, ln: { name: "live and neutral swapped", w: ["N", "L", "E"] },
+  le: { name: "live and earth swapped", w: ["E", "N", "L"] }, non: { name: "broken neutral", w: ["L", "-", "E"] },
+};
+const REG = { us: { V: 120, Z0: 0.4, need: 180, rcd: 0.005, rname: "GFCI", br: "breaker" }, uk: { V: 230, Z0: 0.8, need: 160, rcd: 0.03, rname: "RCD", br: "breaker" } };
+const RLAMP = 5e4, CLR = { L: "s2", N: "s1", E: "s3", "-": "axis" };
+const ohm = (r) => r >= 1000 ? (r / 1000).toFixed(r < 1e4 ? 1 : 0) + " kΩ" : r.toFixed(r < 10 ? 1 : 0) + " Ω";
+const ui = L.controls("#ctl", {
+  fault: { type: "select", label: "behind the plate", options: { ok: "correctly wired", weak: "earth with a bad joint", ne: "neutral and earth swapped", boot: "no earth, linked to neutral", noe: "no earth", ln: "live and neutral swapped", le: "live and earth swapped", non: "broken neutral" }, value: "weak" },
+  tester: { type: "select", label: "tester", options: { us: "three lamps (USA, 120 V)", uk: "three LEDs (UK, 230 V)", adv: "advanced with loop test (UK, 230 V)" }, value: "uk" },
+  R: { label: "bad joint in the earth wire", min: 0, max: 5, step: 0.01, value: 2.34, fmt: (v) => ohm(Math.pow(10, v)) },
+  rcd: { type: "check", label: "circuit has an RCD or GFCI", value: false },
+  hide: { type: "check", label: "hide the wires (guess the fault!)", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Fault in the washing machine", primary: true, id: "play" }, { label: "Surprise me", onClick: () => { const k = Object.keys(FAULTS); ui.set("fault", k[Math.floor(Math.random() * k.length)], false); ui.set("hide", true, false); init(); draw(); } }] },
+}, () => { init(); draw(); });
+let M = null, u = 0;                                                        // u: progress of the fault animation, 0 = just the tester
+function analyse(fault, tester, Rj, rcd) {
+  const g = REG[tester === "us" ? "us" : "uk"], w = FAULTS[fault].w, Rx = fault === "weak" ? Rj : 0;
+  const volt = (x) => x === "L" ? g.V : x === "-" ? null : 0, feeds = (x) => x === "E" ? Rx < RLAMP : x !== "-";
+  const lamp = (a, b) => feeds(a) && feeds(b) && Math.abs(volt(a) - volt(b)) > 1, lamps = [lamp(w[0], w[1]), lamp(w[0], w[2]), lamp(w[1], w[2])];
+  const seen = { "110": "ok", "100": "noe", "010": "non", "000": "dead", "101": "ln", "011": "le" }[lamps.map(Number).join("")];
+  const LED = { ok: [1, 1, 1], noe: [1, 1, 0], non: [0, 1, 1], ln: [1, 0, 0], le: [0, 0, 1], dead: [0, 0, 0] }[seen];
+  const says = { ok: "correct", noe: "no earth", non: "broken neutral", ln: "live and neutral swapped", le: "live and earth swapped", dead: "nothing" }[seen];
+  // a live wire touches the metal case, which is joined to the earth slot
+  const Zs = w[2] === "-" ? Infinity : g.Z0 + Rx, If = w[2] === "L" ? 0 : g.V / Zs, by = w[2] === "L" ? "" : If >= g.need ? g.br : rcd && If >= g.rcd ? g.rname : "";
+  const Vcase = w[2] === "L" || w[2] === "-" ? g.V : If * (Rx + g.Z0 / 2);
+  let loop = null, trip = false; if (tester === "adv" && seen === "ok") { if (fault === "ne" && rcd) trip = true; loop = Zs < 1.8 ? "s3" : Zs <= 92 ? "s4" : "s8"; }
+  const good = fault === "ok" || (fault === "weak" && Zs * g.need <= g.V), caught = seen !== "ok" || trip || (loop && loop !== "s3");
+  return { g, w, Rx, lamps, LED, seen, says, Zs, If, by, Vcase, loop, trip, good, caught, fault, tester, rcd };
+}
+function init() { M = analyse(ui.v.fault, ui.v.tester, Math.pow(10, ui.v.R), ui.v.rcd); u = 0; }
+
+// ---- picture: supply wires on the left, socket in the middle, tester (or washing machine) on the right ----
+function wires(g, m, box, o = {}) {
+  const [x, y, w, h] = box, sx = x + w * 0.52, sw = w * 0.2, ys = [0.2, 0.5, 0.8].map((k) => y + h * k), names = ["live", "neutral", "earth"], src = { L: ys[0], N: ys[1], E: ys[2] }, mid = x + w * 0.36;
+  g.box(sx - 4, y + 4, sw + 8, h - 8, { fill: "surface", stroke: "ink", r: 10, lw: 2 });
+  [["L", "live"], ["N", "neutral"], ["E", "earth"]].forEach(([k, n], i) => g.text(x + 2, src[k] - 11, n, { size: 12, align: "left", color: "ink2", bold: true }));
+  if (o.hide) { ["L", "N", "E"].forEach((k) => g.line([[x, src[k]], [x + w * 0.17, src[k]]], { color: CLR[k], lw: 5 })); g.box(x + w * 0.17, y + 6, sx - 8 - x - w * 0.17, h - 12, { tone: "ink2", text: "wall", sub: "what is behind?", size: 14 }); }
+  else {
+    ["L", "N", "E"].forEach((k) => g.line([[x, src[k]], [x + w * 0.2, src[k]]], { color: CLR[k], lw: 5 }));
+    m.w.forEach((k, i) => { if (k === "-") { const own = ["L", "N", "E"][i]; g.line([[x + w * 0.2, ys[i]], [x + w * 0.27, ys[i]]], { color: CLR[own], lw: 5 }); g.text(x + w * 0.35, ys[i] - 12, "broken", { size: 12, bold: true, color: "s8" }); g.line([[sx - 26, ys[i]], [sx + 6, ys[i]]], { color: "axis", lw: 5 }); return; }
+      if (i === 2 && k === "N" && m.fault === "boot") { g.line([[sx - 22, ys[1]], [sx - 22, ys[2]], [sx + 6, ys[2]]], { color: "s8", lw: 4 }); g.text(sx - 30, ys[2] - 16, "link", { size: 12, bold: true, color: "s8", align: "right" }); g.text(x + w * 0.22, ys[2], "no wire", { size: 12, color: "ink2", align: "left" }); return; }
+      g.line([[x + w * 0.2, src[k]], [mid - 10, src[k]], [mid + 22, ys[i]], [sx + 6, ys[i]]], { color: CLR[k], lw: 5 }); });
+    if (m.fault === "weak") { const jx = x + w * 0.29; g.dot(jx, ys[2], 8, { fill: "surface", stroke: "s8", lw: 3 }); g.text(jx, ys[2] + 19, ohm(m.Rx), { size: 12.5, bold: true, color: m.good ? "ink" : "s8" }); }
+  }
+  ys.forEach((yy, i) => g.box(sx + 8, yy - 14, sw - 16, 28, { fill: "surface", stroke: "ink2", r: 5, text: names[i], size: 12 }));
+  return { ys, sx, sw, src, end: sx + sw + 4 };
+}
+function tester(g, m, x, y, w, h) {
+  g.box(x, y, w, h, { fill: "surface", stroke: "ink", r: 12, lw: 2 }); const us = m.tester === "us", n = us ? m.lamps : m.LED, cy = y + h * 0.26, lab = us ? ["L–N", "L–E", "N–E"] : ["1", "2", "3"];
+  n.forEach((v, i) => { const cx = x + w * (0.2 + 0.3 * i), t = us ? (i === 2 ? "s8" : "s4") : "s3"; g.ctx.save(); if (v) { g.ctx.shadowColor = L.col(t); g.ctx.shadowBlur = 14; } g.dot(cx, cy, Math.min(13, w * 0.09), { fill: v ? t : "grid", stroke: "ink", lw: 1.6 }); g.ctx.restore(); g.text(cx, cy + 24, lab[i], { size: 11.5, color: "ink2" }); });
+  g.wrap(x + 10, cy + 42, "“" + m.says + "”", w - 16, { size: 13.5, bold: true, color: m.seen === "ok" ? "ink" : "s8", maxLines: 3 });
+  if (m.tester === "adv") { const s = m.trip ? "RCD tripped!" : m.loop === "s3" ? "earth: good" : m.loop === "s4" ? "earth: check" : m.loop === "s8" ? "earth: urgent" : "no loop test"; g.chip(x + w / 2, y + h - 18, s, { tone: m.trip ? "s8" : m.loop || "ink2", size: 12 }); }
+}
+function machine(g, m, x, y, w, h, o, p) { // live wire touches the metal case
+  const hot = m.Vcase > 50 && !m.by; g.box(x, y, w, h, { fill: "surface", stroke: hot || p < 0.5 ? "s8" : "s3", r: 8, lw: 3 }); g.ring(x + w * 0.5, y + h * 0.38, Math.min(w, h) * 0.18, { tone: "ink2", lw: 3 }); g.text(x + w / 2, y + 14, "metal case", { size: 12, bold: true });
+  if (p > 0.5) { g.text(x + w / 2, y + h * 0.66, m.by ? "switched off" : Math.round(m.Vcase) + " V on it", { size: 13.5, bold: true, color: m.by ? "ink" : "s8" }); g.text(x + w / 2, y + h * 0.66 + 18, m.by ? "by the " + m.by : "nothing trips", { size: 12, color: "ink2" }); }
+  g.line([[o.end, o.ys[2]], [x, o.ys[2]]], { color: "s3", lw: 4 }); g.line([[o.end, o.ys[0]], [x, o.ys[0]]], { color: "s2", lw: 4 });
+  if (m.If > 0.001 && !(m.by && p > 0.7)) { const n = m.If > 50 ? 9 : m.If > 1 ? 5 : 2; for (let k = 0; k < n; k++) { const v = (p * 3 + k / n) % 1; g.dot(...g.along([[x + 6, o.ys[0]], [x + 6, o.ys[2]], [o.sx - 40, o.ys[2]]], v), 3.5, { fill: "s8" }); } }
+}
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } }), K = L.flow.kit(Q.ctx);
+const X0 = Math.log10(0.2), X1 = 5, P = new L.Plot("#c", { height: 255, xlim: [X0, X1], ylim: [-2.7, 3.4], pad: { l: 62, b: 40, r: 12, t: 10 } });
+const amps = (I) => I < 1 ? (I * 1000).toFixed(0) + " mA" : I.toFixed(I < 10 ? 1 : 0) + " A";
+const consequence = (m) => m.w[2] === "L" ? "The case of every appliance is live as soon as you plug it in." : m.by ? "In a fault the " + m.by + " switches off." : m.w[2] === "-" ? "In a fault the case stays at " + m.g.V + " V. No current flows, so nothing switches off" + (m.rcd ? " until somebody touches it." : ".") : `In a fault only ${amps(m.If)} would flow. Nothing switches off, and the case stays at ${Math.round(m.Vcase)} V.`;
+function draw() {
+  const m = M; Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H; const o = wires(K, m, [12, 6, Q.W - 24, Q.H - 12], { hide: ui.v.hide && u === 0 }), tx = o.end + 26, tw = Q.W - tx - 10;
+  if (u > 0) machine(K, m, tx, 14, tw, Q.H - 28, o, u); else { K.box(o.end - 2, Q.H * 0.36, 30, Q.H * 0.28, { fill: "ink2", stroke: "ink2", r: 3 }); tester(K, m, tx, 18, tw, Q.H - 36); }
+  const dec = (v) => { const p = Math.pow(10, v); return p >= 1000 ? p / 1000 + "k" : String(+p.toPrecision(1)); }, g = m.g, lg = Math.log10;
+  P.clear().axes({ xlabel: "earth path (Ω)", ylabel: "fault current (A)", xticks: [0, 1, 2, 3, 4], yticks: [-2, -1, 0, 1, 2, 3], xfmt: dec, yfmt: (v) => String(+Math.pow(10, v).toPrecision(1)) });
+  const zb = lg(g.V / g.need), zr = lg(g.V / g.rcd), zl = lg(RLAMP); P.clip(true);
+  P.rect(X0, -2.7, zb, 3.4, { fill: L.col("s3"), alpha: 0.2 }); P.rect(zb, -2.7, zr, 3.4, { fill: L.col(m.rcd ? "s4" : "s8"), alpha: 0.14 }); P.rect(zr, -2.7, X1, 3.4, { fill: L.col("s8"), alpha: 0.24 });
+  const xs = L.linspace(X0, X1, 60); P.line(xs, xs.map((x) => lg(g.V) - x), { color: L.col("s1"), width: 3 }); P.vline(zl, { color: L.col("ink2"), dash: [4, 4], width: 1.5 });
+  const tsz = { size: 12, weight: 700, align: "center" }; P.text("breaker", (X0 + zb) / 2, 0.1, tsz); P.text("trips", (X0 + zb) / 2, 0.1, { ...tsz, dy: 15 });
+  P.text(m.rcd ? "only the " + g.rname + " trips" : "nothing trips", (zb + zr) / 2 + 0.35, 2.75, { ...tsz, color: L.col(m.rcd ? "ink" : "s8") }); P.text("nothing", (zr + zl) / 2, 1.5, { ...tsz, color: L.col("s8") }); P.text("trips", (zr + zl) / 2, 1.5, { ...tsz, color: L.col("s8"), dy: 15 });
+  P.arrow(zl - 0.05, -2.3, X0 + 0.12, -2.3, { color: L.col("ink2"), width: 1.5, head: 9 }); P.text("a simple tester says “correct” everywhere here", (X0 + zl) / 2 - 0.35, -2.3, { size: 12, align: "center", dy: -10 });
+  if (isFinite(m.Zs) && m.If > 0 && !(ui.v.hide && u === 0)) P.dot(lg(m.Zs), lg(m.If), { r: 7, color: L.col(m.by ? "s3" : "s8") }); P.clip(false);
+  const show = !ui.v.hide || u > 0;
+  L.readout("#ro", { "the tester reports": m.trip ? "RCD trips" : m.says + (m.loop && m.loop !== "s3" ? ", poor earth" : ""), "wiring really is": show ? FAULTS[m.fault].name : "?", "fault noticed?": !show ? "?" : m.good ? "no fault here" : m.caught ? "yes" : "NO", "earth path": !show ? "?" : m.w[2] === "L" ? "it is live" : isFinite(m.Zs) ? ohm(m.Zs) : "none" });
+  document.getElementById("why").textContent = !show ? "Read the lamps, make your guess, then untick “hide the wires”." : (m.good ? "Good socket. " : m.caught ? "Caught. " : "Missed: the tester is happy. ") + consequence(m) + (m.fault === "ne" ? " But the working current returns through the earth wire" + (m.rcd ? ", so the " + m.g.rname + " trips as soon as something is switched on." : ", and nobody notices.") : m.fault === "boot" ? " But if the neutral breaks, every case goes live through the link." : m.fault === "ln" ? " Switches and plug fuses now sit in the neutral, so things stay live when off." : m.fault === "non" ? " Nothing works, but the live slot is live." : "");
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "current when a live wire touches the case", color: L.col("s1"), kind: "line" }, { label: "from here on the tester reports a missing earth", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { u = Math.min(1, u + dt / 3); draw(); if (u >= 1) return false; });
+ui.els.play.addEventListener("click", () => { if (u >= 1) u = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Fault in the washing machine", "⏸ Pause"]);
+
+// ---- mechanism flow: three lamps at an American receptacle, then the earth they cannot judge ----
+(() => {
+  const A = (f, r = 0) => analyse(f, "us", r, false), box = (g) => [12, 10, g.W - 24, g.H - 20];
+  const pic = (g, m, lit = 3, note) => { const o = wires(g, m, box(g)), x = o.end + 14, w = g.W - x - 8, ys = o.ys, V = m.w.map((k) => k === "L" ? "120 V" : "0 V"), pairs = [[0, 1], [0, 2], [1, 2]];
+    ys.forEach((y, i) => { g.line([[o.end, y], [x + w - 44, y]], { color: CLR[m.w[i]], lw: 3 }); });
+    pairs.forEach(([a, b], k) => { const cx = x + w * [0.12, 0.36, 0.12][k], cy = (ys[a] + ys[b]) / 2, on = m.lamps[k] && lit > k, t = k === 2 ? "s8" : "s4"; g.line([[cx, ys[a]], [cx, ys[b]]], { color: "ink2", lw: 2 }); g.dot(cx, ys[a], 3.5, { fill: "ink2" }); g.dot(cx, ys[b], 3.5, { fill: "ink2" }); g.ctx.save(); if (on) { g.ctx.shadowColor = L.col(t); g.ctx.shadowBlur = 16; } g.dot(cx, k === 1 ? cy + 24 : cy, 13, { fill: on ? t : "surface", stroke: "ink", lw: 2 }); g.ctx.restore(); });
+    if (lit > 0) V.forEach((v, i) => g.chip(x + w - 24, ys[i], v, { tone: v === "120 V" ? "s2" : "ink2", size: 11.5 })); if (note) g.chip(12 + (g.W - 24) * 0.33, 20, note, { tone: "s8", size: 12 }); return o; };
+  const steps = [
+    { how: 0, title: "Three lamps, three pairs", dur: 4, text: "Inside the tester: one lamp between live and neutral, one between live and earth, one between neutral and earth. Nothing else.", draw(g, p) { pic(g, A("ok"), 0); } },
+    { how: 1, title: "A correct socket", dur: 4, text: "Live is at 120 V, neutral and earth both at 0 V. The first two lamps see 120 V and light up. The third sees no difference and stays dark.", draw(g, p) { pic(g, A("ok"), Math.floor(p * 4)); } },
+    { how: 2, title: "Live and neutral swapped", dur: 4, text: "Now the neutral slot is at 120 V. The lamp between the live slot and earth goes dark, and the red one between neutral and earth lights up. A known pattern: caught.", draw(g, p) { pic(g, A("ln"), Math.floor(p * 4), p > 0.6 ? "caught" : null); } },
+    { how: 3, title: "Neutral and earth swapped", dur: 4.5, text: "The two wires cross, but both are at 0 V. Every lamp sees exactly what it saw at the correct socket.", draw(g, p) { pic(g, A("ne"), Math.floor(p * 4), p > 0.6 ? "looks correct!" : null); } },
+    { how: 4, title: "A bad joint in the earth", dur: 5.5, text: "A corroded joint of 218 Ω, a value that inspectors really measured. The lamp needs a few milliamps at most, so it lights. A fault in a washing machine gets only about 0.5 A through the joint, and the breaker does not move.", draw(g, p) { const m = A("weak", 218), o = pic(g, m, 3, p > 0.55 ? "looks correct!" : null), jx = 12 + (g.W - 24) * 0.29; g.ring(jx, o.ys[2], 10 + 6 * Math.abs(Math.sin(p * 9)), { tone: "s8", lw: 2 }); } },
+    { how: 5, title: "The loop test", dur: 5.5, text: "The electrician's instrument lets a real current run from live through the earth wire and back, and sees how far the voltage sags. From this it calculates the ohms of the whole loop. 218 Ω: this earth would not trip any breaker.",
+      draw(g, p) { const m = A("weak", 218), o = wires(g, m, box(g)), x = o.end + 20, w = g.W - x - 10, h = g.H - 40; g.box(x, 20, w, h, { fill: "surface", stroke: "ink", r: 12, lw: 2 }); g.box(x + 24, 34, w - 36, 40, { tone: "s1", text: p > 0.75 ? "218 Ω" : "testing", size: 16 }); g.line([[o.end, o.ys[0]], [x, o.ys[0]]], { color: "s2", lw: 4 }); g.line([[o.end, o.ys[2]], [x, o.ys[2]]], { color: "s3", lw: 4 }); const path = [[14, o.ys[0]], [x + 12, o.ys[0]], [x + 12, o.ys[2]], [14, o.ys[2]]]; for (let k = 0; k < 9; k++) { const [a, b] = g.along(path, (p * 1.6 + k / 9) % 1); g.dot(a, b, 4, { fill: "s8" }); } g.wrap(x + 26, 88, p > 0.75 ? "needed: under 0.7 Ω" : "a real current, only for a moment", w - 34, { size: 12.5, bold: true, color: p > 0.75 ? "s8" : "ink" }); } },
+  ];
+  L.flow({ title: "Watch what the three lamps see", steps, height: (w) => Math.max(240, Math.min(280, w * 0.42)) });
+})();
+init(); draw();
+</script>
+</body></html>

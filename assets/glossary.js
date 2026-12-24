@@ -76,7 +76,7 @@
   G("protective conductor|earth conductor|equipment grounding conductor|CPC", "The wire that bonds exposed metalwork to the supply's earth. It carries no current in normal use; its job is to turn a fault to metal into a large current that trips the protection.", "live-neutral-earth");
   G("reversed polarity", "A wiring fault where line and neutral have been swapped. Everything still works, but switches and fuses now sit in the neutral, so appliances stay live when switched off.", "live-neutral-earth");
   G("earth fault loop impedance|Zs", "The total resistance of the path a line-to-earth fault current takes: out along the line, through the fault and back through the protective conductor and the supply. It must be low enough for the breaker or fuse to operate quickly.", "earthing-grounding");
-  G("switch wire|switch line", "In a lighting circuit, the conductor that runs from the switch back up to the lamp. It is a line conductor and should be sleeved brown, even though the cable core is often blue or black.", "live-neutral-earth");
+  G("switch wire|switch line", "In a lighting circuit, the conductor that runs from the switch back up to the lamp. It is a line conductor and should be sleeved brown, even though the cable core is often blue or black.", "replace-light-switch");
   G("double insulated|class II", "An appliance or fitting built with two layers of insulation instead of an earth connection, marked with a square-inside-a-square symbol. It needs no protective conductor.", "live-neutral-earth");
 
   G("notifiable work", "Building work you must tell building control about before you start, or have certified by an installer registered with a competent person scheme. In England that includes new electrical circuits and a replacement consumer unit.", "permits-codes");
@@ -478,6 +478,22 @@
   G("BS 1362|plug fuse", "The standard for the small cartridge fuse in a British plug: 25 mm long, red for 3 A, brown for 13 A, other ratings black.", "plug-fuse");
   G("adiabatic rule|adiabatic equation", "The check that a short fault cannot overheat a cable: current squared times time must stay below k² times the cross-section squared. \"Adiabatic\" means that no heat escapes meanwhile.", "plug-fuse");
   G("let-through energy", "Current squared times time, in A²s: a measure of how much a fuse or breaker lets pass before a fault is cut off.", "plug-fuse");
+
+  G("thermal cut-out", "A heat-sensitive switch that disconnects when a device, such as a cable reel, gets too hot. Unlike a fuse it reacts to temperature, not directly to current.", "extension-leads");
+  G("cable reel|extension reel", "An extension lead wound on a drum. Wound up, it cannot get rid of its heat and may carry only a fraction of the power it can carry unwound.", "extension-leads");
+  G("daisy chain|daisy-chaining", "Plugging one extension lead or power strip into another. All the current runs through the first plug, and each extra contact adds resistance.", "extension-leads");
+  G("power strip|relocatable power tap", "A short lead with several outlets in a row. More outlets do not mean more power: the plug and the cable still set the limit.", "extension-leads");
+  G("socket tester|receptacle tester|plug-in tester", "A plug with three lamps that shows common wiring mistakes at a socket. It compares voltages only: it does not see a poor earth or swapped neutral and earth, and it is no proof that a circuit is dead.", "socket-testers");
+  G("loop tester|loop impedance tester", "An electrician's instrument that briefly draws a known current through the earth path and measures its resistance, which a socket tester with lamps cannot do.", "socket-testers");
+  G("bootleg ground|bootleg earth", "A jumper from neutral to the ground terminal of a receptacle that has no ground wire. A tester shows \"correct\", but a broken neutral then makes metal cases live.", "socket-testers");
+  G("LINE and LOAD terminals|LOAD terminals|LINE terminals", "The two pairs of terminals on a GFCI receptacle. The supply goes on LINE; whatever hangs on LOAD is protected as well.", "gfci-receptacle");
+  G("downstream outlet|downstream receptacle", "An outlet fed through another one and therefore further from the panel. A GFCI protects those connected to its LOAD terminals.", "gfci-receptacle");
+  G("common terminal|COM terminal", "The terminal of a two-way switch that is always connected to one of the other two. In North America it is the black or dark screw.", "replace-light-switch");
+  G("strapper|strappers|travelers|traveler wires", "The two wires that run between two-way switches. One of them carries the live, depending on the position of the first switch.", "replace-light-switch");
+  G("two-way switch|three-way switch", "A switch with a common terminal and two others, used in pairs to control a light from two places. Two-way in Britain, three-way in North America.", "replace-light-switch");
+  G("intermediate switch|four-way switch", "A switch with four terminals, placed between a pair of two-way switches. It passes the two strappers straight on or crosses them, so a light can be controlled from three or more places.", "replace-light-switch");
+  G("lost neutral|open neutral|floating neutral|loose neutral", "A break or bad joint in a neutral shared by several circuits or homes. Voltages shift: some lights get too bright and others too dim, appliances burn out, and metal may become live.", "flicker-lost-neutral");
+  G("minimum load", "The smallest number of watts a dimmer needs to work properly. A few LED lamps often draw less, and then they flicker or glow.", "flicker-lost-neutral");
 
   window.GLOSSARY = out;
 })();

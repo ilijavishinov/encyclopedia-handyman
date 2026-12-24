@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flickering lights and the lost neutral</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="flicker-lost-neutral">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Some lights too bright, others too dim?</b> Switch off at the main switch if you can reach it safely, and call the electricity network operator (the utility) at once, day or night. Tell them "I think the neutral is broken". It can start a fire.</li>
+<li><b>Tingle from a tap, a sink, the washing machine or the metal panel?</b> Then do not touch the panel or any other metal. Get everyone away from it, and call from outside. A main switch does not always make this fault safe.</li>
+<li><b>Buzzing, crackling, a burning smell, a warm switch or socket:</b> switch that circuit off and leave it off.</li>
+<li>Before you touch a bulb: light off, let it cool. A fitting is opened only with its circuit <a href="../../01-safety-first/isolating-power/index.html">isolated</a> and <a href="../../01-safety-first/proving-dead/index.html">proved dead</a>.</li>
+<li>Everything in the panel, at the meter and in the supply cable is for a licensed electrician or the utility, never for you.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Two families share a tug-of-war rope across a stream. In the middle the rope is tied to a post. However hard one side pulls, the post keeps the middle where it is, and each family has its own fair half. Now the knot on the post comes loose. The middle of the rope slides to the stronger side. One family gets nearly all of the rope, and the other almost nothing.</p>
+  <p>The post is the <b>neutral</b>. In a North American home two groups of appliances hang on it, one on each side, with 120 V each. As long as the neutral holds, neither side notices the other. When it fails, they start pulling against each other over the full 240 V.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The transformer has two hot legs, 240 V apart, and the neutral exactly in the middle. Each lamp and each socket sits between one leg and the neutral.</li>
+    <li>The two legs pull in opposite directions, so the neutral carries only the difference of their currents.</li>
+    <li>A joint in the neutral corrodes or works loose. The difference has to squeeze through it. The middle shifts, and the joint gets hot.</li>
+    <li>If it breaks completely, the two groups are in <a href="../../03-electricity-basics/series-parallel/index.html">series</a> across 240 V. The group with few watts gets the most volts.</li>
+    <li>From now on, every appliance you switch on or off changes the voltage of all the others.</li>
+    <li>Harmless flicker looks different: a motor starts, lights dip together for a moment, and all is well again.</li>
+  </ol>
+</div>
+<h2>First sort it: which lights, and when?</h2>
+<table>
+<tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr>
+<tr><td>One lamp flickers</td><td>lamp worn out or not screwed in, bad contact in the holder</td><td>switch off, let it cool, screw it in; try another lamp</td></tr>
+<tr><td>LED lamps on a dimmer shimmer or buzz</td><td>dimmer and lamp do not match, or too few watts for the dimmer</td><td>lamps and dimmer from each other's list of tested types</td></tr>
+<tr><td>LED glows faintly when "off"</td><td>a little current leaks past a lighted or electronic switch</td><td>harmless; another lamp or switch type</td></tr>
+<tr><td>All lights dip for a blink when the fridge, pump or air conditioner starts</td><td>starting current of the motor</td><td>normal if slight; if it is strong or getting worse, call an electrician</td></tr>
+<tr><td>One room or circuit flickers, crackles, comes and goes</td><td><b>loose connection</b></td><td>switch that circuit off, call an electrician</td></tr>
+<tr><td>The whole house dips and recovers, neighbours too</td><td>the network</td><td>call the utility</td></tr>
+<tr><td><b>Some brighter, others dimmer at the same time</b></td><td><b>loose or lost neutral</b></td><td><b>main switch off, call now</b></td></tr>
+</table>
+<p>The word to listen for is <b>brighter</b>. A loose wire, a thin cable or an overloaded circuit can only take voltage away. If a lamp gets brighter than normal when something else is switched on, voltage comes from the other leg, and that means the neutral.</p>
+<h2>The arithmetic of a lost neutral</h2>
+$$ V_1 = 240 \cdot \frac{R_1}{R_1 + R_2} = 240 \cdot \frac{P_2}{P_1 + P_2} $$
+<span class="fx"><b>In words:</b> without a neutral, the two groups share the 240 V in proportion to their <a href="../../03-electricity-basics/ohms-law/index.html">resistance</a>. Many watts mean little resistance, so the busy leg gets the small share. With a 1,200 W heater on leg 1 and 120 W of lamps on leg 2, the heater is left with 22 V and the lamps get 218 V, not 120.<span class="sym">$V_1$ — voltage left on leg 1 (V); $R_1, R_2$ — resistance of everything switched on at each leg (Ω); $P_1, P_2$ — its power on the rating plates, at 120 V (W)</span></span>
+<p>At 218 V a filament lamp burns dazzlingly bright and soon dies. LED lamps, televisions, chargers and boiler controls contain parts that are made for a certain peak voltage. They go up with a bang or, worse, with smoke. A fridge on the starved leg cannot start its motor, hums and overheats.</p>
+<p>A neutral that is only <i>half</i> bad has its own trick. All of the missing volts drop in one spot:</p>
+$$ P = I_{\text{N}}^{2} \, R_{\text{joint}} $$
+<span class="fx"><b>In words:</b> the heat in the joint is the neutral current squared times the resistance of the joint. A joint of 3 Ω in the example above turns 150 W into heat, like a big soldering iron inside a meter box. In a loose joint the current also jumps in tiny <a href="../../03-electricity-basics/afci-afdd/index.html">arcs</a>, which you hear as crackling and see as flicker.<span class="sym">$P$ — heat in the bad joint (W); $I_{\text{N}}$ — current in the neutral (A); $R_{\text{joint}}$ — resistance of the bad joint (Ω)</span></span>
+<h2>Where does it break?</h2>
+<ul>
+<li><b>On the utility's side:</b> the clamp at the pole, the splice in the ground, the meter socket. Wind, rain and years of corrosion do it, and sometimes a digger.</li>
+<li><b>In the panel:</b> a neutral screw that nobody ever tightened properly.</li>
+<li><b>In one circuit:</b> a <a href="../../01-safety-first/isolating-power/index.html">multiwire branch circuit</a> has two hots and one shared neutral. If someone pulls the shared neutral apart while working on one receptacle, only the outlets on that cable go wild.</li>
+</ul>
+<h2>Diagnose without opening anything</h2>
+<ol>
+<li>Go through the table above. Write down which lights, which rooms, and what had just been switched on.</li>
+<li>Ask a neighbour whether theirs flicker too.</li>
+<li>One lamp only: change it, with the light off and cold.</li>
+<li>Feel switches and sockets of that circuit from the outside, and listen. Warm or crackling means off.</li>
+<li>A plug-in energy meter shows the voltage at a socket. On a 120 V supply, 114 to 126 V is normal (Great Britain: 216 to 253 V). Two outlets on different legs that move in <b>opposite directions</b> when a heater goes on: stop testing, switch off, call.</li>
+</ol>
+<h2>What you can do (owner level)</h2>
+<ul>
+<li>Replace lamps, and pair LED lamps with a dimmer made for them. Old dimmers often need more watts than a few LEDs draw.</li>
+<li>Move heavy motors and heaters to another circuit than the lights.</li>
+<li>In a suspected neutral fault: main switch off, unplug electronics, wait for the utility. Do not switch on "just the fridge".</li>
+<li>Afterwards: have everything that was plugged in checked before you trust it, and ask for a written note of the fault for the insurance.</li>
+</ul>
+<div class="callout pro"><b>Job for a licensed electrician or the utility</b>Finding and remaking a loose neutral, everything in the panel or at the meter, and every loose connection behind a wall, a switch or a ceiling. The neutral of a live service is as dangerous as a hot wire: whoever opens it stands between it and the full voltage.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li><b>The utility, now:</b> bright and dim together, half the house dead, the whole house flickers, tingles from metal.</li>
+<li><b>The fire service:</b> smoke, a smell of burning that does not stop, a hot or roaring panel.</li>
+<li><b>An electrician, this week, circuit off until then:</b> one circuit flickers, crackles, or has a warm switch.</li>
+<li><b>An electrician, some time:</b> lights dip clearly whenever a big appliance starts. The circuit or the supply may be too weak (<a href="../../03-electricity-basics/voltage-drop/index.html">Voltage drop</a>).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>USA, Canada:</b> 120/240 V split phase, as in the lab.</li>
+<li><b>Homes with three phases</b> (much of Europe): the same thing with three groups. Without the neutral, a lightly loaded phase can climb from 230 V towards 400 V.</li>
+<li><b>Homes with one phase</b> (UK, Ireland and others): if only your own neutral breaks, your appliances go dead, but everything behind the break is live. If the shared neutral of the street breaks, voltages in the houses move apart as in the lab. Where earth and neutral share one wire in the street (<a href="../../03-electricity-basics/earthing-grounding/index.html">PME</a>), taps and metal cases can become live. In Great Britain the number for the network operator is <b>105</b>.</li>
+<li><b>Australia:</b> the authorities in Western Australia ask people to report every tingle and every unexplained brightening or dimming at once. An RCD does not protect against a broken supply neutral.</li>
+</ul>
+<p><b>About the model.</b> Two ideal 120 V sources, 0.02 Ω of healthy wire in each conductor, and appliances that behave like fixed resistances. Electronics, motors and filament lamps do not: real voltages will differ somewhat, and motors make them jump about. In a real home some current also finds a way back through the ground rods, which hides the fault a little and puts voltage on metal. The brightness is that of a filament lamp (voltage to the power 3.4). 240 V appliances are left out, for they do not use the neutral.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with a 3 Ω joint in the neutral. Leg 1 has sunk to 98 V, leg 2 has risen to 141 V, and the joint gives off 149 W.</li>
+<li>Press "Let the joint fail" and watch the heat. At 1 Ω the lights still look almost normal (111 and 128 V), but the joint already makes almost 70 W. It is hottest near 11 Ω, with 220 W. Fully broken it is cold, and the legs are at 22 and 218 V.</li>
+<li>Leave it broken and set both legs to 1,200 W. Both get 120 V, and the fault hides. Now press "Heater on leg 1 on/off": leg 1 leaps to 229 V, leg 2 drops to 11 V.</li>
+<li>Go back to 1,200 W and 120 W with 3 Ω, and move the fault into the hot wire of leg 1. Leg 1 sinks to 96 V, leg 2 stays at 120 V. Nothing gets brighter, and that is how you tell the two apart.</li>
+</ul></div>
+<div class="refs">References: C. Novak, "Open neutrals: the signs and symptoms" (fire investigation poster); Power Monitors Inc., "Identifying loose neutrals" (opposite movement of the two legs, where neutrals fail); Government of Western Australia, Building and Energy, "Electric shocks: a guide to prevention, common warning signs and what action to take"; Oulun Energia (Finland), "Identify an open neutral"; WorkSafe New Zealand, "How to identify loose connections"; Mississippi State University Extension, publication P3510 (LED lamps, dimmers and minimum load); Leviton and Niko, support pages on LED lamps that glow when off; ANSI C84.1 (114 to 126 V); The Electricity Safety, Quality and Continuity Regulations 2002 (Great Britain); Energy Networks Association, the 105 power cut number; Wikipedia, "Lamp rerating".</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <p id="why" style="margin:6px 2px"></p>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const V0 = 120, RW = 0.02, OPEN = 3;                                       // volts per leg, ohm of healthy wire, slider end = open circuit
+const ohms = (x) => x >= OPEN - 0.001 ? 1e9 : Math.pow(10, x), rtxt = (x) => x >= OPEN - 0.001 ? "broken" : x < -1.95 ? "good" : (() => { const r = Math.pow(10, x); return r.toFixed(r < 1 ? 2 : r < 10 ? 1 : 0) + " Ω"; })();
+const ui = L.controls("#ctl", {
+  x: { label: "bad joint", min: -2, max: OPEN, step: 0.01, value: Math.round(Math.log10(3) * 100) / 100, fmt: rtxt },
+  where: { type: "select", label: "where is it?", options: { n: "in the shared neutral", h: "in the hot wire of leg 1", s: "in both hot wires (weak supply)" }, value: "n" },
+  P1: { label: "switched on at leg 1", min: 20, max: 3000, step: 20, value: 1200, fmt: (v) => v + " W" },
+  P2: { label: "switched on at leg 2", min: 20, max: 3000, step: 20, value: 120, fmt: (v) => v + " W" },
+  btns: { type: "buttons", items: [{ label: "▶ Let the joint fail", primary: true, id: "play" }, { label: "Heater on leg 1 on/off", onClick: () => { ui.set("P1", ui.v.P1 > 600 ? 60 : 1200, false); draw(); } }] },
+}, () => draw());
+function solve(R, where, P1, P2) {                                          // node voltage of the neutral bar between the two groups
+  const R1 = V0 * V0 / P1, R2 = V0 * V0 / P2, a = RW + (where !== "n" ? R : 0), b = RW + (where === "s" ? R : 0), n = RW + (where === "n" ? R : 0);
+  const G1 = 1 / (R1 + a), G2 = 1 / (R2 + b), Vm = V0 * (G1 - G2) / (G1 + G2 + 1 / n), I1 = (V0 - Vm) * G1, I2 = (V0 + Vm) * G2, In = I1 - I2;
+  return { V1: I1 * R1, V2: I2 * R2, I1, I2, In, Vm, heat: where === "n" ? In * In * R : where === "h" ? I1 * I1 * R : (I1 * I1 + I2 * I2) * R };
+}
+const lum = (V) => Math.pow(V / V0, 3.4);
+
+// ---- picture: transformer, three wires, two groups (used by the lab and the flow) ----
+function house(g, s) {
+  const W = g.W, H = g.H, m = s.m, y = [34, H / 2, H - 34], x0 = W * 0.13, x1 = W * 0.9, jx = W * 0.33, c = g.ctx, open = s.R > 1e6;
+  g.box(10, y[0] - 16, x0 - 18, y[2] - y[0] + 32, { fill: "surface", stroke: "ink", r: 8, lw: 2 }); g.text(10 + (x0 - 18) / 2, y[1] - 30, "240 V", { size: 12, bold: true }); g.text(10 + (x0 - 18) / 2, y[1] + 30, "trans-", { size: 11.5, color: "ink2" }); g.text(10 + (x0 - 18) / 2, y[1] + 44, "former", { size: 11.5, color: "ink2" });
+  const bad = (k) => s.where === "n" ? k === 1 : s.where === "h" ? k === 0 : k !== 1, cols = ["s2", "s1", "s7"], names = ["hot, leg 1", "neutral", "hot, leg 2"];
+  y.forEach((yy, k) => { g.line([[x0 - 8, yy], [x1, yy]], { color: cols[k], lw: 5 }); g.text(x0 + 2, yy - 12, names[k], { size: 12, bold: true, align: "left" });
+    if (bad(k) && s.R > 0.0101) { g.line([[jx - 12, yy], [jx + 12, yy]], { color: "surface", lw: 9 }); const h = L.clamp(m.heat / 60, 0, 1); if (open) { g.line([[jx - 12, yy], [jx - 3, yy - 6]], { color: cols[k], lw: 4 }); g.line([[jx + 12, yy], [jx + 4, yy + 6]], { color: cols[k], lw: 4 }); } else { c.save(); c.shadowColor = L.col("s8"); c.shadowBlur = 26 * h; const z = []; for (let i = 0; i <= 8; i++) z.push([jx - 12 + 3 * i, yy + (i % 2 ? -5 : i === 0 || i === 8 ? 0 : 5)]); g.line(z, { color: h > 0.1 ? "s8" : "ink", lw: 3 }); c.restore(); } g.text(jx, yy + 21, open ? "broken" : m.heat >= 1 ? Math.round(m.heat) + " W of heat" : "bad joint", { size: 12, bold: true, color: "s8" }); } });
+  const grp = (k, V, P, up) => { const a = up ? y[0] : y[1], b = up ? y[1] : y[2], mid = (a + b) / 2, lx = W * 0.56, bx = W * 0.74, bw = Math.min(110, W * 0.16), l = lum(V); 
+    [[lx, 0], [bx, 1]].forEach(([x]) => { g.line([[x, a], [x, b]], { color: "ink2", lw: 3 }); g.dot(x, a, 4, { fill: "ink" }); g.dot(x, b, 4, { fill: "ink" }); });
+    c.save(); c.shadowColor = L.col("s4"); c.shadowBlur = L.clamp(l, 0, 3) * 16; if (l > 0.02) { g.dot(lx, mid, 15 + Math.min(9, 5 * Math.max(0, l - 1)), { fill: "surface" }); g.dot(lx, mid, 15 + Math.min(9, 5 * Math.max(0, l - 1)), { fill: "s4", alpha: L.clamp(l, 0.06, 1) }); } c.restore(); g.ring(lx, mid, 15, { tone: "ink", lw: 2 });
+    g.box(bx - bw / 2, mid - 17, bw, 34, { fill: "surface", stroke: "ink", text: P + " W", size: 13 });
+    g.text(lx - 27, mid, Math.round(V) + " V", { size: 17, bold: true, align: "right", color: V > 132 || V < 108 ? "s8" : "ink" }); const w = V > 170 ? "burning out" : V > 132 ? "too bright" : V < 60 ? "nearly dark" : V < 108 ? "too dim" : "normal"; g.text(lx - 27, mid + 18, w, { size: 12, color: w === "normal" ? "ink2" : "s8", bold: w !== "normal", align: "right" }); };
+  grp(0, m.V1, s.P1, true); grp(1, m.V2, s.P2, false);
+  if (s.flow != null) { [[0, m.I1, 1, s.P1], [2, m.I2, -1], [1, m.In, -1]].forEach(([k, I, dir]) => { if (Math.abs(I) < 0.05) return; const n = Math.max(1, Math.min(9, Math.round(Math.abs(I) * 0.8))); for (let i = 0; i < n; i++) { let u = (s.flow * 0.3 + i / n) % 1; if (dir * Math.sign(I) < 0) u = 1 - u; g.dot(g.lerp(x0, W * 0.74, u), y[k], 3.5, { fill: "surface", stroke: "ink", lw: 1 }); } }); }
+  if (s.amps) [[0, m.I1], [1, m.In], [2, m.I2]].forEach(([k, I]) => g.text(W - 6, y[k], Math.abs(I).toFixed(Math.abs(I) < 10 ? 1 : 0) + " A", { size: 13, bold: true, align: "right" }));
+  return { y, x0, x1, jx };
+}
+const Q = new L.Plot("#c2", { height: 265, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } }), K = L.flow.kit(Q.ctx);
+const P = new L.Plot("#c", { height: 250, xlim: [-2, OPEN], ylim: [0, 240], pad: { l: 50, b: 40, r: 12, t: 10 } });
+let ph = 0;
+function draw() {
+  const v = ui.v, R = ohms(v.x), m = solve(R, v.where, v.P1, v.P2); Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H; house(K, { m, R, where: v.where, P1: v.P1, P2: v.P2, flow: ph, amps: true });
+  P.clear().axes({ xlabel: "resistance of the bad joint (Ω)", ylabel: "voltage at the appliances (V)", xticks: [-2, -1, 0, 1, 2, 3], xfmt: (x) => x >= OPEN ? "open" : String(+Math.pow(10, x).toPrecision(1)), yticks: [0, 60, 120, 180, 240] });
+  P.rect(-2, 114, OPEN, 126, { fill: L.col("s3"), alpha: 0.25 }); P.text("normal: 114 to 126 V", -1.95, 120, { size: 12, align: "left", dy: -16, color: L.col("ink2") });
+  const xs = L.linspace(-2, OPEN, 140), ys = xs.map((x) => solve(Math.pow(10, x), v.where, v.P1, v.P2)); P.clip(true); P.line(xs, ys.map((q) => q.V1), { color: L.col("s2"), width: 3 }); P.line(xs, ys.map((q) => q.V2), { color: L.col("s7"), width: 3 }); P.vline(v.x, { color: L.col("ink2"), dash: [3, 3], width: 1.2 }); P.clip(false);
+  P.dot(v.x, m.V1, { r: 7, color: L.col("s2") }); P.dot(v.x, m.V2, { r: 7, color: L.col("s7") });
+  L.readout("#ro", { "leg 1 gets": Math.round(m.V1) + " V", "leg 2 gets": Math.round(m.V2) + " V", "current in the neutral": L.fmt(Math.abs(m.In), 1) + " A", "heat in the bad joint": (m.heat < 1 ? "under 1" : Math.round(m.heat)) + " W" });
+  const hi = Math.max(m.V1, m.V2), lo = Math.min(m.V1, m.V2); document.getElementById("why").textContent = hi > 126 ? "One leg is too high while the other sags: only a bad neutral does this. Main switch off, call the utility." : lo < 114 ? (v.where === "h" ? "Only leg 1 sags. Nothing gets brighter: a bad joint in a hot wire, still a fire risk where it glows." : v.where === "s" ? "Both legs sag, and nothing gets brighter: the supply is weak or a hot joint is bad." : "The neutral is beginning to drift.") : m.heat > 5 ? "The voltages still look normal, but the joint is already making " + Math.round(m.heat) + " W of heat." : v.where === "n" && R > 1 ? "The two legs happen to be balanced, so the fault hides. Switch something on or off." : "All normal: each leg keeps its 120 V, whatever the other one does.";
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "leg 1", color: L.col("s2"), kind: "line" }, { label: "leg 2", color: L.col("s7"), kind: "line" }]);
+P.interact({ down: () => true, drag: (x) => { ui.set("x", L.clamp(x, -2, OPEN), false); draw(); } });
+function init() { ph = 0; }
+let sweep = -2;
+const loop = L.loop((dt) => { ph += dt; sweep = Math.min(OPEN, sweep + dt * 0.8); ui.set("x", Math.round(sweep * 100) / 100, false); draw(); if (sweep >= OPEN) { sweep = -2; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Let the joint fail", "⏸ Pause"]);
+
+// ---- mechanism flow: 1,200 W on leg 1, 120 W of lamps on leg 2 ----
+(() => {
+  const st = (R, P1, P2, o = {}) => ({ m: solve(R, "n", P1, P2), R, where: "n", P1, P2, ...o });
+  const a = solve(0.01, "n", 1200, 120), b = solve(3, "n", 1200, 120), c = solve(1e9, "n", 1200, 120), d = solve(1e9, "n", 60, 120);
+  const steps = [
+    { how: 0, title: "Two legs, one middle", dur: 4, text: "A 1,200 W heater runs on leg 1, 120 W of lamps on leg 2. The neutral holds the middle, so both groups get their 120 V. They do not know about each other.",
+      draw(g, p) { house(g, st(0.01, 1200, 120, { flow: p * 5 })); } },
+    { how: 1, title: "The neutral carries the difference", dur: 4, text: "10 A on leg 1, 1 A on leg 2. They push in opposite directions, so " + Math.abs(a.In).toFixed(0) + " A are left for the neutral.",
+      draw(g, p) { house(g, st(0.01, 1200, 120, { flow: p * 5, amps: p > 0.25 })); } },
+    { how: 2, title: "A joint goes bad", dur: 5, text: "Corrosion raises the joint to 3 Ω. The middle slides: the heater gets " + Math.round(b.V1) + " V, the lamps " + Math.round(b.V2) + " V. And the joint itself turns " + Math.round(b.heat) + " W into heat.",
+      draw(g, p) { const R = Math.pow(10, g.lerp(-1.9, Math.log10(3), g.seg(p, 0.1, 0.8))); house(g, st(R, 1200, 120, { flow: p * 5 })); } },
+    { how: 3, title: "It breaks", dur: 5, text: "No current can return through the neutral any more. Heater and lamps are now one chain across 240 V. The heater keeps " + Math.round(c.V1) + " V, the lamps get " + Math.round(c.V2) + " V and burn out.",
+      draw(g, p) { const R = p > 0.6 ? 1e9 : Math.pow(10, g.lerp(Math.log10(3), 2.5, p / 0.6)); house(g, st(R, 1200, 120, { flow: p * 5 })); } },
+    { how: 4, title: "Every switch changes everything", dur: 5, text: "The heater goes off, and only a 60 W lamp is left on leg 1. Now that lamp is the weak side: it jumps to " + Math.round(d.V1) + " V, and the lamps on leg 2 sink to " + Math.round(d.V2) + " V. Bright and dim change places.",
+      draw(g, p) { const off = p > 0.45; house(g, st(1e9, off ? 60 : 1200, 120, { flow: p * 4 })); } },
+    { how: 5, title: "Harmless: the fridge starts", dur: 5.5, text: "For comparison, a healthy supply. The motor on leg 1 draws many times its running current for a moment. The lights on this leg lose about 3 V and come back. Nothing gets noticeably brighter.",
+      draw(g, p) { const x0 = 60, x1 = g.W - 20, Y = (v) => g.lerp(g.H - 40, 34, (v - 100) / 40), pts = []; const f = (u) => 120 - (u > 0.35 ? 3.2 * Math.exp(-Math.max(0, u - 0.4) * 16) * Math.min(1, (u - 0.35) * 40) : 0) - (u > 0.35 ? 0.4 : 0); for (let k = 0; k <= 160 * p; k++) pts.push([g.lerp(x0, x1, k / 160), Y(f(k / 160))]); g.box(x0, Y(126), x1 - x0, Y(114) - Y(126), { fill: "grid", stroke: "grid", r: 0 }); g.text(x1 - 6, Y(126) + 12, "normal range: 114 to 126 V", { size: 12, align: "right", color: "ink2" }); [100, 120, 140].forEach((v) => { g.text(x0 - 8, Y(v), v + " V", { size: 12, align: "right", color: "ink2" }); g.line([[x0, Y(v)], [x1, Y(v)]], { color: "axis", lw: 1 }); }); g.line(pts, { color: "s2", lw: 3 }); if (p > 0.45) g.text(g.lerp(x0, x1, 0.37), Y(110), "the fridge starts: a short dip", { size: 13, bold: true, align: "left" }); g.text((x0 + x1) / 2, g.H - 16, "about two seconds", { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch the neutral let go", steps, height: (w) => Math.max(260, Math.min(285, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

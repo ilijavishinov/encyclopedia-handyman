@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extension leads, adaptors and hot plugs</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="extension-leads" data-noterms="contact resistance">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>One lead, straight into a wall socket.</b> Never plug one extension lead or power strip into another.</li>
+<li><b>No heaters on a wound-up reel.</b> Unwind it to the last turn first. Better still, plug a heater, a tumble dryer or a kettle straight into the wall.</li>
+<li><b>Brown, melted, crackling, too hot to hold, or smelling of fish or burnt plastic?</b> Switch off at the wall or at the breaker. Do not pull out a melted plug while it is live. Throw the lead away; do not tape it.</li>
+<li>Keep leads out from under rugs, and out of the rain unless they are made for outdoors.</li>
+<li>A scorched wall socket is a job for a licensed electrician unless you are allowed to replace it yourself and the wires behind it are undamaged. <a href="../../01-safety-first/isolating-power/index.html">Isolate</a> and <a href="../../01-safety-first/proving-dead/index.html">prove dead</a> before anyone opens it.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>An extension lead is a garden hose with four taps at the end. The taps suggest there is plenty for everybody, but all the water still squeezes through one hose and one connection at the wall. With electricity, the squeezing makes heat. There are three places where this heat collects: <b>the plug</b>, where two pieces of metal only touch at a few points; <b>the wound-up cable</b>, where the inner turns are wrapped in the warm outer ones; and <b>any spot that is covered</b>.</p>
+  <p>The fuse or breaker does not feel any of this. It only counts amps, and a hot plug can have perfectly normal amps.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Everything plugged into the lead adds up. The whole current passes through one plug and one cable.</li>
+    <li>Where metal touches metal there is a little resistance. In a tight contact the heat is hardly noticeable. In a worn one it is several times larger, all in one spot.</li>
+    <li>The cable makes heat too, along its whole length. Lying loose on the floor, it gives that heat to the air.</li>
+    <li>On a reel, only the outside can cool. Layer lies on layer, and the inside gets hotter and hotter.</li>
+    <li>Heat makes things worse: springs in the socket go slack, metal tarnishes, resistance rises, and that means still more heat. The fuse sees nothing unusual.</li>
+  </ol>
+</div>
+<h2>How much may a lead carry?</h2>
+$$ I = \frac{P_1 + P_2 + P_3 + P_4}{V} $$
+<span class="fx"><b>In words:</b> add the watts of everything that runs at the same time and <a href="../../03-electricity-basics/power-energy/index.html">divide by the voltage</a>. The answer must stay below the number printed on the lead. That number is for the lead as a whole, not for each socket.<span class="sym">$I$ — current through the plug and the cable (A); $P_1 \dots P_4$ — power of each appliance (W); $V$ — supply voltage (V)</span></span>
+<table>
+<tr><th>Lead</th><th>Limit</th><th>That is</th></tr>
+<tr><td>British lead, 13 A fuse</td><td>13 A (some old ones 10 A)</td><td>about 3,000 W in all</td></tr>
+<tr><td>British 25 m reel, <b>wound up</b></td><td>3 to 5 A, printed on the reel</td><td>720 to 1,200 W, depending on the maker</td></tr>
+<tr><td>US strip or cord, 15 A</td><td>15 A; 12 A for hours of use</td><td>1,800 W; 1,440 W</td></tr>
+</table>
+<p>One big heater fills a lead completely. A television, a router, a games console and two lamps together hardly tickle it. So the number of plugs is not the problem. Two <i>heating</i> appliances are.</p>
+<h2>Why the plug gets hot first</h2>
+$$ P = I^{2} R_{\text{c}} $$
+<span class="fx"><b>In words:</b> the heat in a contact is the current squared times the resistance of that contact. A good contact of about 2 thousandths of an ohm makes a third of a watt at 13 A. A worn one with 15 thousandths makes 2.5 watts, as much as a small LED lamp, in a piece of brass the size of a fingernail.<span class="sym">$P$ — heat in one contact (W); $I$ — current (A); $R_{\text{c}}$ — contact resistance (Ω)</span></span>
+<p>How hot is too hot? The American test for receptacles (UL 498) allows the contacts to become 30 °C warmer than the room at full current. So a plug that feels warm on a heater is within the rules. One you cannot keep your hand on is not. The US consumer safety commission (CPSC) names the usual cause of hot plugs and sockets: worn-out connections to the wires.</p>
+<p>What the marks tell you:</p>
+<ul>
+<li><b>One pin brown, the others bright:</b> a bad contact at that pin, either a slack spring in the socket or a loose screw in the plug. A British plug can also scorch at the live pin because the fuse clips are loose.</li>
+<li><b>Brown patch on the wall socket around one hole:</b> the socket's own spring or its <a href="../../04-electrical-repairs/replace-socket/index.html">terminal screw</a>. A new plug will scorch in it as well.</li>
+<li><b>Whole cable soft or warm along its length:</b> too much current for the wire, or it cannot cool.</li>
+<li><b>Yellowed white plastic, smell of fish:</b> plastic that has been too hot for a long time.</li>
+</ul>
+<h2>Why a reel must be unwound</h2>
+<p>A cable needs air around it to cool, as the page on <a href="../../03-electricity-basics/cable-heating/index.html">cable heating</a> shows. German rules for cables (VDE 0298-4) say how much is left when it is wound on a drum:</p>
+<table>
+<tr><th>Layers on the drum</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>
+<tr><td>Allowed share of the current</td><td>100 %</td><td>80 %</td><td>61 %</td><td>49 %</td><td>42 %</td><td>38 %</td></tr>
+</table>
+<p>With five layers, 13 A shrink to 5 A, which is what the more generous makers print on the reel. The Irish safety authority HSA describes what happens to people who ignore it: the insulation inside the reel melts, the damage stays hidden under the outer turns, and the earth wire can end up touching the live one. Then the metal of your tool is live. Electrical Safety First advises not to use a reel that has no <b>thermal cut-out</b>, a small switch that opens when the drum gets hot.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Two heaters on one lead.</b> 5,000 W on a British lead are nearly 22 A. The standard only promises that a 13 A fuse blows within half an hour at 1.9 times its rating, about 25 A. Below that, do not count on it.</li>
+<li><b>Daisy chains.</b> The first lead carries the current of all the others, every extra plug adds two more contacts, and each metre adds resistance, so a <a href="../../03-electricity-basics/fuses-breakers/index.html">breaker</a> also reacts later in a short circuit.</li>
+<li><b>Block adaptors.</b> Heavy plugs hang on one socket and their weight pulls its contacts open. The limit for the block is still that of one socket.</li>
+<li><b>Thin cords.</b> The CPSC wants at least 16 AWG (1.3 mm²) for household cords, or 18 AWG if the plug has a fuse. A flat brown lamp cord is not for a heater.</li>
+<li><b>For ever temporary.</b> A lead behind the sofa gets pinched, stepped on and forgotten.</li>
+</ul>
+<h2>Diagnose: a five-minute check</h2>
+<ol>
+<li>Write down what is plugged into each lead, in watts. Mark everything that heats.</li>
+<li>Let the heaviest appliance run for half an hour. Switch it off, unplug, and touch the pins, the plug, and then the cable: slightly warm is fine, hot is not.</li>
+<li>Look at the pins and at the holes of the socket with a torch. Bright metal, clean plastic?</li>
+<li>Wiggle the plug gently. It should sit firmly. If it droops or crackles, the socket is worn out.</li>
+<li>Look for leads plugged into leads, and for leads under rugs or behind furniture.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Move the heaters</b> to the wall, each to its own socket. The US Fire Administration's rule is one heating appliance per outlet, and never on an extension cord.</li>
+<li><b>Replace the lead</b> if anything is brown, cracked or loose. Buy one with a mark from a testing body (BS 1363 and a 13 A fuse in Britain; UL, ETL or CSA in North America), just long enough, and with enough sockets to make the chain unnecessary.</li>
+<li><b>Scorched British plug, healthy cable?</b> Cut back to bright copper and fit a new plug: <a href="../../04-electrical-repairs/plug-fuse/index.html">Wiring a plug and choosing its fuse</a>. Never put the new plug into the socket that burned the old one until that socket has been replaced.</li>
+<li><b>Unwind the reel</b> completely, in loose curves and not in a neat tight pile.</li>
+<li><b>Test:</b> half an hour at full load, then the hand test from above.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A wall socket is scorched, loose in the wall or crackles, or a new plug gets hot in it too.</li>
+<li>You saw melted insulation, or the breaker or RCD trips when the lead is used in a certain socket.</li>
+<li>You cannot do without extension leads. Ask an electrician for more sockets.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK, Ireland:</b> fused plugs. The 13 A fuse protects the lead, slowly.</li>
+<li><b>Continental Europe, Australia:</b> no fuse in the plug. The lead relies on the 16 or 20 A breaker, unless the strip has its own overload switch.</li>
+<li><b>USA and Canada:</b> strips usually have a small 15 A breaker in the switch; plain cords have nothing. A 1,500 W heater already draws 12.5 A. Power strips are listed to be plugged directly into a wall receptacle, and extension cords carry the label "do not plug one cord into another".</li>
+</ul>
+<p><b>About the model.</b> The British reel has 25 m of 1.25 mm² cable in five layers, the American one 15 m (50 ft) of 14 AWG in three. How well the loose cable cools comes from the same simple model as on the page about <a href="../../04-electrical-repairs/plug-fuse/index.html">plugs and fuses</a>; for the wound part the VDE factors are turned into a poorer cooling. Contacts: 2 mΩ (good), 15 mΩ (worn, the figure a US laboratory measured for finger-tight screws) and 40 mΩ (burnt, our guess), and 18 °C of warming per watt, as on the page about <a href="../../04-electrical-repairs/replace-socket/index.html">sockets</a>. The plug warms with a time constant of ten minutes, also a guess. The heat of the fuse (up to 1 W) and the slow worsening of a bad contact are left out. The cut-out opens at 70 °C, and the fuse is a slow one, as on the fuse page. Real leads will differ, so read these temperatures as "cool, too hot, melting", not as exact degrees.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>The lab opens with a 3,000 W heater on a British reel that nobody unwound. The current is 13 A, exactly what the lead is made for. The coil passes 70 °C after 14 minutes, and after 47 the plastic goes soft. The fuse never blows.</li>
+<li>Pull "still wound" down to 0: nothing gets warm any more. At 40 %, only two layers, it is still 89 °C.</li>
+<li>Go back to 100 % and tick the thermal cut-out. It opens after 14 minutes. Then press "TV corner": 1.2 A, and even the full coil stays at 21 °C.</li>
+<li>Unwind the reel, choose one heater and "worn, slack contacts": 66 °C at the plug with a perfectly normal current. With the burnt contact it is 142 °C.</li>
+<li>Press "Two heaters": 21.7 A, and the slow fuse lets it go on for the whole two hours. Now choose the American lead and press "Two heaters" again: two 1,500 W heaters draw 25 A, and its breaker opens after 110 seconds.</li>
+</ul></div>
+<div class="refs">References: Electrical Safety First, "Extensions and leads"; Health and Safety Authority (Ireland), "Danger associated with electrical cable reels" (safety alert, 2014); US Consumer Product Safety Commission, "Household extension cords can cause fires" (Publication 5032); US Fire Administration, "Be fire smart with electricity in your home"; DIN VDE 0298-4, reduction factors for cables on drums, as tabulated by Lapp; Sealey BCR25 and other makers' data for 25 m reels (rating wound and unwound); IAEI Magazine, "A journey back to basics with receptacles" (UL 498, 30 °C rise); G. W. Burns and others, NBSIR 77-1380 (National Bureau of Standards, 1978); Bussmann, TDC180 data sheet (BS 1362 fuse); Brookhaven National Laboratory, electrical safety fact sheet on power strips and extension cords.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <p id="why" style="margin:6px 2px"></p>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+// cable: r = ohm per metre at 20 °C, d = outside diameter (mm), S = copper cross-section (mm²)
+const REG = {
+  uk: { V: 230, S: 1.25, d: 7.6, r: 0.0156, metres: 25, rate: 13, name: "13 A", items: [["empty", 0], ["laptop", 65], ["TV and box", 150], ["fan heater", 2000], ["big heater", 3000]] },
+  us: { V: 120, S: 2.08, d: 9.4, r: 0.0083, metres: 15, rate: 15, name: "15 A", items: [["empty", 0], ["laptop", 65], ["TV and box", 150], ["coffee maker", 1000], ["heater", 1500]] },
+};
+const RC = { good: 2e-3, worn: 15e-3, burnt: 40e-3 }, RTH = 18, TAUP = 600, TA = 20, AL = 0.00393, TMAX = 7200, DT = 5;
+const VDE = [1, 0.8, 0.61, 0.49, 0.42, 0.38];                               // allowed share of the current for 0..5 layers on a drum
+const share = (layers) => { const k = Math.min(4, Math.floor(layers)); return L.lerp(VDE[k], VDE[k + 1], Math.min(1, layers - k)); };
+function trips(I, reg) {                                                    // seconds until the fuse (UK) or the strip's breaker (US) opens
+  if (reg === "us") { const x = I / 15; return x >= 9 ? 0.01 : x <= 1.2 ? Infinity : 150 * Math.log((x * x) / (x * x - 1.44)); }
+  if (I <= 24.7) return Infinity; if (I >= 60) return 5 * (60 / I) ** 2;
+  const w = (i) => Math.log((i * i) / (i * i - 24.7 * 24.7)); return Math.min(1800, 5 * w(I) / w(60));
+}
+let plugs = [4, 0, 0, 0], now = TMAX, phase = 0, M = null;
+const ui = L.controls("#ctl", {
+  reg: { type: "select", label: "lead", options: { uk: "British 4-way reel, 13 A fuse", us: "American 4-way reel, 15 A breaker" }, value: "uk" },
+  coil: { label: "still wound on the reel", min: 0, max: 100, step: 5, value: 100, fmt: (v) => v + " %" },
+  con: { type: "select", label: "plug and wall socket", options: { good: "good, tight contacts", worn: "worn, slack contacts", burnt: "already burnt" }, value: "good" },
+  cut: { type: "check", label: "reel has a thermal cut-out", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Run two hours", primary: true, id: "play" }, { label: "TV corner", onClick: () => { plugs = [1, 2, 1, 0]; init(); draw(); } }, { label: "One heater", onClick: () => { plugs = [4, 0, 0, 0]; init(); draw(); } }, { label: "Two heaters", onClick: () => { plugs = ui.v.reg === "us" ? [4, 4, 0, 0] : [3, 4, 0, 0]; init(); draw(); } }] },
+}, () => { init(); draw(); });
+function simulate(reg, I, coil, con, cut) {
+  const q = REG[reg], layers = coil * q.metres / 5, f = share(layers), Ro = 1 + 1 / (15 * Math.PI * q.d / 1000), C = 2 * q.S * 3.45 + (Math.PI * q.d * q.d / 4 - 3 * q.S) * 1.7;
+  const tF = trips(I, reg), out = { t: [], p: [], c: [], o: [] }; let Tp = TA, Tc = TA, To = TA, off = Infinity, why = "";
+  for (let t = 0; t <= TMAX; t += DT) {
+    out.t.push(t / 60); out.p.push(Tp); out.c.push(Tc); out.o.push(To);
+    if (t >= tF && off === Infinity) { off = t; why = reg === "uk" ? "fuse" : "breaker"; }
+    if (cut && layers > 0 && Tc >= 70 && off === Infinity) { off = t; why = "cut-out"; }
+    const i2 = off === Infinity ? I * I : 0, heat = (T) => 2 * i2 * q.r * (1 + AL * (T - 20));
+    Tp += DT / TAUP * (TA + i2 * RC[con] * RTH - Tp);
+    To += DT / C * (heat(To) - (To - TA) / Ro); Tc += DT / C * (heat(Tc) - (Tc - TA) * f * f / Ro);
+    Tc = Math.min(Tc, 600);
+  }
+  return { ...out, off, why, layers, f, I, Pc: I * I * RC[con] };
+}
+function init() { const q = REG[ui.v.reg], W = L.sum(plugs.map((k) => q.items[k][1])); M = simulate(ui.v.reg, W / q.V, ui.v.coil / 100, ui.v.con, ui.v.cut); M.W = W; now = TMAX; }
+const at = (a, t) => a[Math.min(a.length - 1, Math.round(t / DT))];
+const col = (T) => { const h = (c) => L.hex2rgb(L.col(c)), m = T < 70 ? L.mix(h("axis"), h("s4"), L.clamp((T - 30) / 40, 0, 1)) : L.mix(h("s4"), h("s8"), L.clamp((T - 70) / 90, 0, 1)); return `rgb(${m.map(Math.round).join(",")})`; };
+
+// ---- the picture: wall socket, plug, reel, four sockets (used by the lab and the flow) ----
+const cells = (W, H) => { const x0 = W * 0.64, w = (W - x0 - 12) / 2, h = (H - 34) / 2; return [0, 1, 2, 3].map((k) => [x0 + (k % 2) * w, 24 + (k >> 1) * h, w - 6, h - 6]); };
+function scene(g, s) {
+  const W = g.W, H = g.H, cy = H * 0.52, rx = W * 0.44, R = Math.min(H * 0.36, W * 0.15), px = 62;
+  // loose cable: a wave that grows with the unwound share
+  const pts = [], a = 26 * (1 - s.coil); for (let k = 0; k <= 60; k++) { const u = k / 60; pts.push([g.lerp(px + 14, rx - R * 0.2, u), cy + H * 0.33 * Math.sin(Math.PI * Math.min(1, u * 1.05)) * (0.5 + 0.5 * (1 - s.coil)) + a * Math.sin(u * 22) * Math.sin(Math.PI * u)]); }
+  g.box(10, cy - 46, 46, 92, { fill: "surface", stroke: "ink2", r: 6 }); g.text(33, cy - 58, "wall", { size: 12, color: "ink2" });
+  g.line(pts, { color: "ink2", lw: 9 }); g.line(pts, { color: col(s.To), lw: 6 });
+  g.ctx.save(); if (s.Tp > 70) { g.ctx.shadowColor = L.col("s8"); g.ctx.shadowBlur = 16; } g.rrect(34, cy - 20, 42, 40, 8); g.ctx.fillStyle = col(s.Tp); g.ctx.fill(); g.ctx.restore(); g.rrect(34, cy - 20, 42, 40, 8); g.ctx.lineWidth = 2; g.ctx.strokeStyle = L.col("ink"); g.ctx.stroke();
+  if (s.Tp > 160) for (let k = 0; k < 4; k++) { const v = (s.phase * 0.7 + k * 0.27) % 1; g.ring(55 + 6 * Math.sin(k * 2 + v * 5), cy - 24 - v * 34, 3 + v * 7, { tone: "ink2", lw: 1.5, alpha: 1 - v }); }
+  // reel
+  g.dot(rx, cy, R + 5, { fill: "surface", stroke: "ink", lw: 2 });
+  const n = s.layers; for (let k = 0; k < Math.ceil(n); k++) { const part = Math.min(1, n - k), r = R * (0.36 + 0.125 * k); g.ctx.save(); g.ctx.beginPath(); g.ctx.arc(rx, cy, r, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * part); g.ctx.lineWidth = R * 0.125 - 0.5; g.ctx.strokeStyle = L.col("ink2"); g.ctx.stroke(); g.ctx.lineWidth = R * 0.125 - 3; g.ctx.strokeStyle = col(s.Tc); g.ctx.stroke(); g.ctx.restore(); }
+  g.dot(rx, cy, R * 0.26, { fill: "surface", stroke: "ink2", lw: 1.5 });
+  if (s.layers > 0 && s.Tc > 160) for (let k = 0; k < 5; k++) { const v = (s.phase * 0.6 + k * 0.21) % 1; g.ring(rx + 8 * Math.sin(k * 2 + v * 5), cy - R * 0.5 - v * R * 0.8, 4 + v * 8, { tone: "ink2", lw: 1.5, alpha: 1 - v }); }
+  const cs = cells(W, H); g.line([[rx + R * 0.26, cy], [cs[0][0] - 5, cy]], { color: "ink2", lw: 9 }); g.line([[rx + R * 0.26, cy], [cs[0][0] - 5, cy]], { color: col(s.To), lw: 6 });
+  g.box(cs[0][0] - 5, 18, W - cs[0][0] - 3, H - 30, { fill: "surface", stroke: "ink", r: 10, lw: 2 });
+  cs.forEach(([x, y, w, h], k) => { const it = s.items[s.plugs[k]], heavy = it[1] >= 1000; g.box(x + 2, y, w - 2, h, { tone: it[1] ? (heavy ? "s2" : "s3") : null, dash: it[1] ? null : [4, 4], text: it[0], sub: it[1] ? it[1] + " W" : s.click ? "click" : null, size: 12.5, r: 7 }); });
+  if (s.I > 0.05 && !s.off) { const all = pts.concat([[rx + R, cy], [cs[0][0] - 5, cy]]), m = 9; for (let k = 0; k < m; k++) { const [x, y] = g.along(all, (s.phase * 0.5 + k / m) % 1); if (Math.hypot(x - rx, y - cy) > R + 6) g.dot(x, y, L.clamp(1.6 + s.I * 0.12, 2, 4), { fill: "surface", stroke: "ink", lw: 1 }); } }
+  return { rx, cy, R, pts, px };
+}
+const Q = new L.Plot("#c2", { height: 235, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } }), K = L.flow.kit(Q.ctx);
+const P = new L.Plot("#c", { height: 250, xlim: [0, 120], ylim: [0, 200], pad: { l: 50, b: 38, r: 12, t: 10 } });
+const mins = (t) => t < 120 ? Math.round(t) + " s" : Math.round(t / 60) + " min";
+function draw() {
+  const q = REG[ui.v.reg], off = now >= M.off, Tp = at(M.p, now), Tc = at(M.c, now), To = at(M.o, now); Q.clear(); K.colors = {}; K.W = Q.W; K.H = Q.H;
+  const o = scene(K, { coil: ui.v.coil / 100, layers: M.layers, Tp, Tc, To, items: q.items, plugs, I: M.I, off, phase, click: true });
+  K.text(38, o.cy + 60, Tp.toFixed(0) + " °C", { size: 13, bold: true }); if (M.layers > 0) K.text(o.rx, o.cy - o.R - 16, "wound: " + (Tc > 300 ? "over 300" : Tc.toFixed(0)) + " °C", { size: 13, bold: true, color: Tc > 160 ? "s8" : "ink" });
+  if (off) K.chip(o.rx, 12, M.why + " has opened", { tone: "s3" });
+  P.clear().axes({ xlabel: "time (minutes)", ylabel: "temperature (°C)", xticks: [0, 20, 40, 60, 80, 100, 120], yticks: [0, 20, 70, 160, 200] });
+  P.rect(0, 160, 120, 200, { fill: L.col("s8"), alpha: 0.12 }); P.hline(160, { color: L.col("s8"), width: 1.5 }); P.hline(70, { color: L.col("s4"), width: 1.5, dash: [5, 4] });
+  P.text("160 °C: plastic goes soft", 119, 160, { size: 11.5, align: "right", dy: -9, color: L.col("s8"), weight: 700 }); P.text("70 °C: limit in long use", 119, 70, { size: 11.5, align: "right", dy: -9, color: L.col("ink2") });
+  const n = Math.round(now / DT) + 1, x = M.t.slice(0, n); P.clip(true);
+  P.line(x, M.o.slice(0, n), { color: L.col("s3"), width: 2.5 }); if (M.layers > 0) P.line(x, M.c.slice(0, n), { color: L.col("s7"), width: 3 }); P.line(x, M.p.slice(0, n), { color: L.col("s1"), width: 3 }); P.clip(false);
+  const mp = Math.max(...M.p), mc = Math.max(...M.c), mo = Math.max(...M.o), k160 = M.c.findIndex((v) => v >= 160);
+  L.readout("#ro", { "current in the lead": L.fmt(M.I, M.I < 2 ? 2 : 1) + " A of " + q.rate, "plug contact, hottest": mp.toFixed(0) + " °C", "wound cable, hottest": M.layers > 0 ? (mc > 300 ? "over 300" : mc.toFixed(0)) + " °C" : "none wound", "switched off by": M.why ? M.why + " after " + mins(M.off) : "nothing" });
+  document.getElementById("why").textContent = M.I > q.rate * 1.02 ? `Overloaded: ${M.I.toFixed(1)} A on a ${q.rate} A lead. ${M.why ? "The " + M.why + " ends it after " + mins(M.off) + "." : "The fuse is too slow to notice."}`
+    : k160 >= 0 ? `The plastic inside the reel goes soft after ${Math.round(M.t[k160])} minutes, with a current the lead is made for.` : mp > 50 ? "Normal current, but the plug gets more than 30 °C warmer than the room: the contact is the fault, and no fuse can see it."
+    : mc > 70 ? "The coil passes 70 °C: unwind it." : M.why ? "The cut-out opened in time. Unwind the reel and it will not need to." : mc > 50 ? "Below the limit, but the coil is clearly warm. Unwind it for anything that heats." : "All cool enough. This use is fine.";
+}
+P.ondraw = draw; Q.ondraw = draw;
+Q.interact({ click: (x, y) => { const mx = x * Q.W, my = (1 - y) * Q.H, k = cells(Q.W, Q.H).findIndex(([a, c, w, h]) => mx >= a && mx <= a + w && my >= c && my <= c + h); if (k >= 0) { plugs[k] = (plugs[k] + 1) % 5; init(); draw(); } } });
+L.legend("#leg", [{ label: "plug contact", color: L.col("s1"), kind: "line" }, { label: "cable still on the reel", color: L.col("s7"), kind: "line" }, { label: "loose cable", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => { phase += dt; now = Math.min(TMAX, now + dt * TMAX / 7); draw(); if (now >= TMAX) return false; });
+ui.els.play.addEventListener("click", () => { if (now >= TMAX) now = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Run two hours", "⏸ Pause"]);
+
+// ---- mechanism flow: a 3 kW heater on a British reel ----
+(() => {
+  const q = REG.uk, I = 3000 / 230, loose = simulate("uk", I, 0, "good", false), wound = simulate("uk", I, 1, "good", false), worn = simulate("uk", I, 0, "worn", false), it = q.items, one = [4, 0, 0, 0];
+  const base = (o) => ({ coil: 0, layers: 0, Tp: 25, Tc: 20, To: 25, items: it, plugs: one, I, off: false, ...o });
+  // close-up of a contact: two rough metal faces touching at a few points
+  const contact = (g, x, y, w, h, pts, tone, title, sub, p) => {
+    g.text(x + w / 2, y - 14, title, { size: 13.5, bold: true }); const m = y + h / 2; g.box(x, y, w, h / 2 - 5, { fill: "grid", stroke: "ink2", r: 4 }); g.box(x, m + 5, w, h / 2 - 5, { fill: "grid", stroke: "ink2", r: 4 });
+    g.text(x + 8, y + 14, "socket spring", { size: 11.5, align: "left", color: "ink2" }); g.text(x + 8, y + h - 14, "plug pin", { size: 11.5, align: "left", color: "ink2" });
+    for (let k = 0; k < pts; k++) { const cx = x + w * (k + 0.7) / (pts + 0.4), r = pts > 3 ? 7 : 7 + 12 * p; g.ctx.save(); const gr = g.ctx.createRadialGradient(cx, m, 1, cx, m, r * 1.7); gr.addColorStop(0, L.col(tone)); gr.addColorStop(1, "rgba(0,0,0,0)"); g.ctx.fillStyle = gr; g.ctx.beginPath(); g.ctx.arc(cx, m, r * 1.7, 0, 7); g.ctx.fill(); g.ctx.restore(); g.box(cx - 5, m - 6, 10, 12, { fill: "ink2", stroke: "ink2", r: 2 }); }
+    for (let k = 0; k < 8; k++) { const j = k % pts, cx = x + w * (j + 0.7) / (pts + 0.4), v = (p * 2 + k / 8) % 1, sx = x + w * (k + 0.5) / 8, ex = g.lerp(sx, cx, Math.min(1, v * 2)), yy = v < 0.5 ? y + 26 + (m - y - 30) * v * 2 : m + (h / 2 - 26) * (v - 0.5) * 2; g.dot(v < 0.5 ? ex : g.lerp(cx, sx, (v - 0.5) * 2), yy, 3, { fill: "s1" }); }
+    g.text(x + w / 2, y + h + 16, sub, { size: 13, bold: true, color: tone === "s8" ? "s8" : "ink" });
+  };
+  const steps = [
+    { how: 0, title: "One plug carries everything", dur: 4, text: "A 3,000 W heater is plugged into one of the four sockets. 13 A flow through that socket, through the cable, and through the single plug at the wall. The lead is now full.",
+      draw(g, p) { const o = scene(g, base({ phase: p * 4 })); g.chip(o.rx, 14, "13 A everywhere", { tone: "s1", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 1, title: "Inside the contact", dur: 5, text: "Metal surfaces look smooth but touch only at a few points. A strong spring presses many points together: 0.3 W. A slack one leaves a few, and all of the current has to squeeze through them: 2.5 W in one spot.",
+      draw(g, p) { const w = g.W * 0.42, h = g.H * 0.56; contact(g, g.W * 0.04, 40, w, h, 6, "s4", "strong spring", "0.3 W: barely warm", p); contact(g, g.W * 0.54, 40, w, h, 2, "s8", "slack spring", "2.5 W: hot", p); } },
+    { how: 2, title: "A loose cable cools itself", dur: 4, text: "The cable makes about 6 W of heat in every metre. Spread out on the floor, it settles at around " + loose.o[loose.o.length - 1].toFixed(0) + " °C. That is warm, and harmless.",
+      draw(g, p) { const T = at(loose.o, p * TMAX), o = scene(g, base({ phase: p * 4, To: T, Tp: at(loose.p, p * TMAX) })); for (let k = 1; k < 7; k++) { const [x, y] = g.along(o.pts, k / 7.5); g.arrow(x, y - 8, x, y - 30, { color: "s2", lw: 2, head: 7, p: g.seg((p * 2 + k * 0.13) % 1, 0, 0.8) }); } g.text(o.rx, 14, "loose cable: " + T.toFixed(0) + " °C", { size: 13.5, bold: true }); } },
+    { how: 3, title: "On the reel it cannot", dur: 5.5, text: "The same heater, the same 13 A, but the cable is still wound up. The outer layers keep the inner ones warm. After " + Math.round(wound.t[wound.c.findIndex((v) => v >= 160)]) + " minutes the inside passes 160 °C and the plastic goes soft.",
+      draw(g, p) { const t = 3600 * p, T = at(wound.c, t), o = scene(g, base({ phase: p * 4, coil: 1, layers: 5, Tc: T, To: at(wound.o, t), Tp: at(wound.p, t) })); g.text(o.rx, 14, Math.round(t / 60) + " min: " + T.toFixed(0) + " °C", { size: 13.5, bold: true, color: T > 160 ? "s8" : "ink" }); } },
+    { how: 4, title: "The vicious circle", dur: 6, text: "In a hot contact the spring loses its strength and the metal tarnishes. Resistance goes up, so the contact gets hotter still. All this time the current is a normal 13 A, and the fuse has no reason to blow.",
+      draw(g, p) { const cx = g.W * 0.36, cy = g.H * 0.52, r = Math.min(g.H * 0.34, g.W * 0.2), nm = ["hot contact", "slack spring, tarnish", "more resistance", "more heat"], n = Math.floor(p * 7.99) % 4; nm.forEach((s, k) => { const a = -Math.PI / 2 + k * Math.PI / 2, x = cx + r * 1.35 * Math.cos(a), y = cy + r * Math.sin(a); g.arrow(cx + r * 1.0 * Math.cos(a + 0.55), cy + r * 0.95 * Math.sin(a + 0.55), cx + r * 1.0 * Math.cos(a + 1.02), cy + r * 0.95 * Math.sin(a + 1.02), { color: k === n ? "s8" : "axis", lw: 3, head: 10 }); g.box(x - 72, y - 17, 144, 34, { tone: "s8", text: s, size: 12, glow: k === n ? 1 : 0, alpha: k === n ? 1 : 0.55 }); }); const x = g.W * 0.74; g.box(x, cy - 34, g.W * 0.23, 68, { tone: "s3", text: "13 A fuse", sub: "13 A: all fine", size: 13.5 }); } },
+  ];
+  L.flow({ title: "Watch a lead heat up", steps, height: (w) => Math.max(260, Math.min(300, w * 0.46)) });
+})();
+init(); draw();
+</script>
+</body></html>

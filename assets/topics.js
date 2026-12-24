@@ -173,6 +173,21 @@ window.TOPICS = [
   { slug: "water-supply-layout", cat: "plumb", year: null, title: "How water gets into your home",
     who: "", paper: "",
     blurb: "From the main under the street to your taps: the stop taps, the meter, the main stopcock, and the difference between a mains-fed home and a British one with a cold-water tank in the loft." },
+  { slug: "hidden-cables-pipes", cat: "safety", year: null, title: "Before you drill: hidden cables and pipes",
+    who: "", paper: "",
+    blurb: "Where cables and pipes hide in walls: the UK safe zones, the US rule that protects by depth, and why a detector is only a second check." },
+  { slug: "smoke-alarms-fire", cat: "safety", year: null, title: "Smoke alarms and fire safety",
+    who: "", paper: "",
+    blurb: "How ionisation, optical and heat alarms sense a fire, where to fit them, why to link them, and which extinguisher suits which fire." },
+  { slug: "power-energy", cat: "elec", year: null, title: "Power, energy and kilowatt-hours",
+    who: "", paper: "",
+    blurb: "Watts say how fast energy is used, kilowatt-hours how much; divide watts by volts and you know what the plug, fuse and cable must carry." },
+  { slug: "drain-waste-vent", cat: "plumb", year: null, title: "Drains and vents",
+    who: "", paper: "",
+    blurb: "Waste water runs downhill in part-full pipes, and a vent lets air in behind it so that the traps keep their water." },
+  { slug: "lead-safety", cat: "safety", year: null, title: "Lead paint and lead pipes",
+    who: "", paper: "",
+    blurb: "Why a little dust from old paint is dangerous, how it spreads through a room, and how sheets, water and a HEPA vacuum keep it under control." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

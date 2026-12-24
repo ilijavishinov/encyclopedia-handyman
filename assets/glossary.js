@@ -69,7 +69,7 @@
   G("voltage drop", "The voltage lost along a cable or through a joint because of its own resistance, so that less than the supply voltage arrives at the appliance. It grows with the current and with the length and thinness of the cable.", "voltage-drop");
   G("short circuit", "A fault where live and neutral (or live and earth) touch directly, with almost no resistance in between, so a very large current flows until the fuse or breaker opens the circuit.", "ohms-law");
   G("open circuit", "A break in the path, so no current can flow at all. A meter on the resistance range shows \"OL\" across an open circuit.", "ohms-law");
-  G("watt", "The unit of power: one joule of energy per second. An appliance's rating in watts, divided by the supply voltage, gives the current it draws.", "ohms-law");
+  G("watt", "The unit of power: one joule of energy per second. An appliance's rating in watts, divided by the supply voltage, gives the current it draws.", "power-energy");
   G("ampere|amp", "The unit of electric current: how much charge passes a point each second.", "ohms-law");
 
   G("line conductor|live conductor|hot conductor", "The conductor held at mains voltage above earth: brown in the UK and Europe, black (or red or blue) in North America. Switches, fuses and single-pole breakers belong in this one.", "live-neutral-earth");
@@ -134,7 +134,7 @@
   G("P-trap|U-bend|bottle trap|sink trap", "The water-filled bend under a sink, bath or shower that stops drain smells coming back; a common place for blockages, made to be unscrewed by hand.", "traps");
   G("cup plunger|flange plunger|sink plunger", "A rubber cup on a handle; pushed over a plughole it turns your push into pressure in the water of the drain.", "blocked-drain");
   G("drain snake|drain auger|hand auger", "A long flexible steel cable turned by a handle and fed into a waste pipe to bore into or hook out a blockage.", "blocked-drain");
-  G("soil stack|soil and vent pipe", "The vertical pipe that collects waste from toilets, sinks and baths and carries it down to the drain; its top is open to the air as a vent.", "blocked-drain");
+  G("soil stack|soil and vent pipe", "The vertical pipe that collects waste from toilets, sinks and baths and carries it down to the drain; its top is open to the air as a vent.", "drain-waste-vent");
   G("lateral drain", "The pipe that carries waste from one property to the public sewer outside the boundary; in England and Wales it has belonged to the sewerage company since 2011.", "blocked-drain");
   G("sodium hydroxide|caustic soda|lye", "A strongly alkaline chemical found in many drain cleaners; it dissolves grease and hair and burns skin and eyes.", "blocked-drain");
   G("fatberg", "A large mass of fat, grease and wet wipes that sets in sewers and blocks them.", "blocked-drain");
@@ -255,14 +255,14 @@
   G("crown weir|trap weir", "The lip on the outlet side of a trap where the water spills over into the drain; it sets the trap's water level.", "traps");
   G("induced siphonage", "Loss of water from a trap caused by suction in the drain when another fixture or a toilet discharges into a shared pipe.", "traps");
   G("self-siphonage", "A trap sucked empty by its own discharge, when the water leaving a basin fills a long or steep branch pipe like a piston.", "traps");
-  G("air admittance valve|AAV", "A one-way valve on a drain that opens to let air in when the pipe is under suction and closes so that sewer air cannot get out; used instead of a vent pipe to the open air where rules allow.", "traps");
-  G("vent stack|stack vent|vent pipe", "A pipe that connects a drainage system to the open air (usually above the roof), so that air can flow in and out and the pressure swings in the drains stay small.", "traps");
+  G("air admittance valve|AAV", "A one-way valve on a drain that opens to let air in when the pipe is under suction and closes so that sewer air cannot get out; used instead of a vent pipe to the open air where rules allow.", "drain-waste-vent");
+  G("vent stack|stack vent|vent pipe", "A pipe that connects a drainage system to the open air (usually above the roof), so that air can flow in and out and the pressure swings in the drains stay small.", "drain-waste-vent");
   G("sewer gas|sewer air", "The air in drains and sewers: damp, smelly and containing hydrogen sulphide, methane and other gases; traps keep it out of the home.", "traps");
   G("hydrogen sulphide|hydrogen sulfide", "A poisonous gas with a smell of rotten eggs, formed when sewage decays; at high concentrations it dulls the sense of smell, so a fading smell is no sign of safety.", "traps");
   G("trap primer", "A device that adds a little water to a trap that is rarely used, such as a floor drain, so that its seal does not dry out.", "traps");
   G("S-trap", "A trap whose outlet turns straight down, forming an S; it siphons itself easily, and US plumbing codes do not allow it on fixtures.", "traps");
   G("water gauge|mm of water|inches of water|water column", "A way of stating a small pressure as the height of water it would hold up: 1 mm of water is 9.81 Pa, 1 inch of water about 249 Pa.", "traps");
-  G("branch discharge pipe|branch pipe", "The pipe that carries waste water from one fixture's trap to the stack or the drain.", "traps");
+  G("branch discharge pipe|branch pipe", "The pipe that carries waste water from one fixture's trap to the stack or the drain.", "drain-waste-vent");
 
   G("negative pressure|negative air pressure", "Air pressure inside an enclosure kept slightly below the pressure around it, so that air leaks in through every gap and dust cannot drift out.", "mould-remediation");
   G("limited containment", "The EPA's enclosure for mould jobs of about 10 to 100 sq ft: one layer of fire-retardant plastic sheeting, a slit entry with a flap, sealed vents, and negative pressure from a HEPA-filtered fan.", "mould-remediation");
@@ -302,7 +302,7 @@
 
   G("sealed refrigerant circuit|sealed refrigerant system", "The closed refrigerant circuit of a fridge, freezer, air conditioner or heat pump (compressor, condenser, evaporator and pipes); only certified technicians may open it.", "fridge-not-cooling");
 
-  G("kilowatt-hour|kWh", "The unit of energy on bills: one kilowatt used for one hour (3.6 MJ), such as a 2 kW heater running for half an hour.", "home-energy-use");
+  G("kilowatt-hour|kWh", "The unit of energy on bills: one kilowatt used for one hour (3.6 MJ), such as a 2 kW heater running for half an hour.", "power-energy");
   G("heating degree-day|heating degree-days|HDD", "A measure of how cold a climate is for heating: each day adds how far its mean temperature is below a base temperature (Eurostat uses 18 °C); a house's heating need grows in proportion.", "home-energy-use");
   G("cooling degree-day|cooling degree-days|CDD", "A measure of how hot a climate is for air-conditioning: each hot day adds how far its mean temperature is above a base (Eurostat counts days above 24 °C, measured from 21 °C).", "home-energy-use");
   G("heat-loss coefficient|heat transfer coefficient", "How many watts a whole house loses for each kelvin of difference between inside and outside (W/K), through its fabric and by ventilation and draughts.", "home-energy-use");
@@ -390,6 +390,38 @@
   G("static head|head of water|metres of head", "Water pressure expressed as the height of a water column that would produce it: 10 m of head is about 1 bar.", "water-supply-layout");
   G("pressure-reducing valve|pressure reducing valve|PRV", "A valve on the incoming water supply that lowers and steadies a high street pressure; the International Plumbing Code asks for one above 80 psi.", "water-supply-layout");
   G("unvented cylinder|unvented hot water cylinder", "A hot-water storage cylinder fed directly from the mains at mains pressure, with an expansion vessel and safety valves; in the UK it is installed and serviced only by G3-qualified installers.", "water-supply-layout");
+
+  G("safe zones|safe zone|prescribed zones|prescribed zone", "The strips of a wall where UK rules allow cables less than 50 mm deep: within 150 mm of the ceiling or a corner, or straight up, down or sideways from a socket or switch. Safe for the cable, not for a drill.", "hidden-cables-pipes");
+  G("cable detector|pipe and cable detector|stud and cable detector", "A hand-held tool that senses metal or live wires behind a surface. A clear reading does not prove that nothing is there.", "hidden-cables-pipes");
+  G("nail plate|protective plate|steel shield plate", "A steel plate fixed to the face of a stud or joist, about 1.6 mm thick in US practice, to stop nails and screws from reaching a cable or pipe behind it.", "hidden-cables-pipes");
+  G("wall chase|cable chase", "A groove cut in masonry or plaster to hide a cable or pipe, then filled and plastered over.", "hidden-cables-pipes");
+
+  G("ionisation alarm|ionisation smoke alarm|ionization alarm|ionization smoke alarm", "A smoke alarm in which a tiny sealed radioactive source keeps a small current flowing through air; smoke makes the current drop. Quickest with fast, flaming fires.", "smoke-alarms-fire");
+  G("optical alarm|optical smoke alarm|photoelectric alarm|photoelectric smoke alarm", "A smoke alarm that detects light scattered by smoke particles in a dark chamber. Quickest with slow, smouldering fires.", "smoke-alarms-fire");
+  G("heat alarm|heat detector", "An alarm that sounds when the air reaches a set temperature, often about 58 °C. It ignores fumes and steam, so it suits kitchens, but it warns later than a smoke alarm.", "smoke-alarms-fire");
+  G("interlinked alarms|interconnected alarms", "Alarms joined by wire or radio so that when one detects a fire, all of them sound.", "smoke-alarms-fire");
+  G("fire triangle", "The three things a fire needs: fuel, oxygen and heat. Take any one away and the fire goes out.", "smoke-alarms-fire");
+  G("fire blanket", "A sheet of fire-resistant cloth used to smother a small fire, for example a pan, by keeping the air out.", "smoke-alarms-fire");
+  G("optical density", "A measure of how strongly smoke dims light over each metre of path. NIST's home fire tests treated 0.25 per metre as the limit for a safe escape.", "smoke-alarms-fire");
+
+  G("electric power|power rating|wattage", "How fast an appliance uses energy, in watts (W): volts times amps for heaters and other simple loads. The number on the label.", "power-energy");
+  G("joule", "The basic unit of energy. One watt for one second is one joule; one kilowatt-hour is 3.6 million joules.", "power-energy");
+  G("plug-in energy meter|plug-in energy monitor|energy monitor", "A meter that sits between a plug and its socket and shows the watts being drawn now and the kilowatt-hours used over time.", "power-energy");
+  G("continuous load", "In US electrical rules, a load expected to run for three hours or more; it may use only 80 % of the breaker's rating.", "power-energy");
+  G("smart meter", "An electricity or gas meter that sends its readings to the supplier; its display can also show how much power the home is using now.", "power-energy");
+
+  G("drain-waste-vent system|DWV system|DWV", "The pipes that carry waste water out of a building by gravity (drain and waste pipes) together with the vents that let air in behind the water.", "drain-waste-vent");
+  G("Manning's formula|Manning formula|Manning's equation", "A formula for the speed of water in a sloping channel or part-full pipe: faster with a steeper slope and a deeper stream, slower on a rougher wall.", "drain-waste-vent");
+  G("hydraulic radius", "The cross-section of a stream divided by the length of wall it wets; a large value means less rubbing for each litre of water.", "drain-waste-vent");
+  G("self-cleaning velocity|self-cleaning speed", "The lowest water speed that keeps solids moving in a drain, about 0.6 m/s (2 ft/s).", "drain-waste-vent");
+  G("inspection chamber|manhole", "A covered access point into an underground drain, used to look at it and clear blockages; its air can be dangerous to breathe.", "drain-waste-vent");
+
+  G("lead paint|lead-based paint|lead pigment", "Paint with lead compounds as pigment or drier, common until the 1960s to 1970s; harmless while sound, poisonous as dust or fumes. US rules count paint with at least 1 mg of lead per cm².", "lead-safety");
+  G("lead dust|dust-lead", "Fine dust with lead from old paint, often too small to see; it settles on floors, sills and toys and gets into the body from hands to mouth.", "lead-safety");
+  G("dust-lead action level", "The amount of lead in settled dust that calls for action in US housing; a rule of 2024 sets 5 µg per square foot on floors, 40 on window sills and 100 in window troughs.", "lead-safety");
+  G("RRP rule|Renovation, Repair and Painting rule|lead-safe certified", "The US EPA rule for paid work that disturbs paint in homes built before 1978: certified firms, containment, banned methods and a set clean-up.", "lead-safety");
+  G("lead service line|lead pipe|lead pipes", "An old water pipe made of lead between the main and the home, or inside it; dull grey, soft, and shiny where scraped. It can add lead to drinking water.", "lead-safety");
+  G("Stokes' law|Stokes' rule", "The rule for the drag on a small slow sphere in a fluid; it makes the falling speed of a dust grain grow with the square of its diameter.", "lead-safety");
 
   window.GLOSSARY = out;
 })();

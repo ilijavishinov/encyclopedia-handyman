@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before you drill: hidden cables and pipes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="hidden-cables-pipes">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Treat the strips straight above, below and beside every socket and switch as live.</b> Choose another spot. If you cannot, switch the circuits in that wall off at the consumer unit or panel, lock them off and prove them dead (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>) before you drill.</li>
+<li><b>A detector that shows nothing is not proof.</b> The UK's Health and Safety Executive warns that some cable detectors do not find a wire carrying only a small current.</li>
+<li>Look at <b>both sides</b> of the wall, and up and down: a socket in the next room can send its cable through your side.</li>
+<li>In older buildings do not drill textured coatings, insulating boards or other suspect materials until you know they contain no asbestos (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>). Wear eye protection, and a dust mask for masonry (<a href="../../01-safety-first/ppe/index.html">Protective gear</a>).</li>
+<li>If you hit or nick a cable, keep the circuit off and call an electrician. If you smell gas after drilling: no switches, no flames, open windows, get out and call the gas emergency number from outside (<a href="../../01-safety-first/gas-leak/index.html">Gas leak</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A plastered wall is like a map with the roads rubbed out. The towns are still visible: every socket, switch, radiator and tap is a place where a cable or pipe comes to the surface. Wiring rules make sure that you can guess the roads from the towns, or that the roads are too deep to reach. The UK uses the first idea: a cable near the surface has to run in a straight line up, down or sideways from something you can see, or along the top or the corner of the wall. The US uses the second: a cable passing through the timber frame has to sit far enough back from the face of the stud that an ordinary screw cannot reach it, or behind a steel plate. Both ideas only work if whoever wired the wall followed them, so you look, then use a detector, then isolate, and only then drill, no deeper than you need.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Cables and pipes travel under floors and above ceilings, and run inside the wall to reach each socket, switch and radiator.</li>
+    <li>UK idea, protection by <b>place</b>: a cable less than 50 mm deep runs in a zone you can work out from what you see: level with or straight above or below an accessory, or within 150 mm of the ceiling or a corner.</li>
+    <li>US idea, protection by <b>depth</b>: a cable through a stud stays at least 1¼ in (32 mm) behind the stud's face, or a steel plate covers it. There are no zones along the wall.</li>
+    <li>A bit or screw that reaches a cable cuts through its insulation. The breaker or RCD may trip at once, or nothing happens and the damage stays hidden.</li>
+    <li>So work in order: look for accessories, scan with a detector, isolate if there is any doubt, and drill only as deep as the fixing needs.</li>
+  </ol>
+</div>
+<h2>UK: the safe zones</h2>
+<p>The wiring rules BS 7671 deal with cables hidden in a wall or partition less than 50 mm from its surface. Such a cable must have an earthed metal covering, run in earthed metal conduit or trunking, be protected well enough to stop nails and screws, or, by far the most common way in homes, run in one of the zones:</p>
+<ul>
+<li>within 150 mm of the <b>top of the wall</b>;</li>
+<li>within 150 mm of the <b>angle between two adjoining walls</b> (a corner);</li>
+<li>straight up, down or sideways, <b>horizontally or vertically</b>, from the socket, switch or other point the cable is connected to.</li>
+</ul>
+<p>A zone can also come through from the <b>other side</b>. If the wall is 100 mm thick or less, and the position of the accessory can be worked out from your side, its zone counts on your side too. The name "safe zone" is confusing: it is safe for the cable, not for you. For someone with a drill these strips are the danger zones.</p>
+<p>The rules also ask for a 30 mA RCD on many hidden cables, since the 2008 edition of BS 7671. It is there because people do drill into cables. An older home may have no RCD at all (<a href="../../03-electricity-basics/rcd-gfci/index.html">RCDs and GFCIs</a>).</p>
+<h2>US: depth instead of zones</h2>
+<p>Most American homes have timber frame walls covered with drywall, and cables run through holes bored in the studs. The National Electrical Code asks for at least 1¼ in (32 mm) between the edge of the hole and the nearest edge of the stud. Where that is not possible, a steel plate at least 1/16 in (1.6 mm) thick, or a listed plate that protects as well, must cover the place. The plumbing codes have a similar rule for pipes. The result is a limit on how far a fixing into a stud may go:</p>
+$$ L_{\max} = t + 32\ \text{mm} $$
+<span class="fx"><b>In words:</b> a screw driven into a stud passes through the board first, and then has 32 mm of wood before it can reach a cable that was installed by the rules. With ½ in (13 mm) drywall that makes 45 mm. A longer screw can reach a correctly installed cable. If the bit suddenly meets hard steel where you expected wood, stop: it is probably a protective plate, and something runs behind it.<span class="sym">$L_{\max}$ — how far a fixing can go in from the wall's surface before it can reach a cable installed by the rules (mm); $t$ — thickness of the board covering the stud (mm)</span></span>
+<p>The rule says nothing about <i>where</i> along the wall a cable runs. Cables drop beside studs above and below boxes, but they also cross walls sideways at any height. In the hollow space between two studs a cable is held by nothing but its next staple, so the 32 mm rule does not help you there: drill just through the board, not deep into the cavity.</p>
+<h2>Pipes follow no zones</h2>
+<ul>
+<li>Pipes usually rise from the floor or drop from the ceiling next to the radiator, tap, basin, toilet or boiler they serve. Read a radiator the way you read a socket: suspect the strips above and below its valves.</li>
+<li>Plastic pipe is invisible to a metal detector. In the UK the warranty provider NHBC asks builders to put metallic tape behind plastic pipes hidden in walls, so that a detector can find them; older or do-it-yourself pipework may have none.</li>
+<li>Floors hide just as much. Pipes and cables cross joists in notches and holes just below the boards, so a long screw or nail through a floorboard can reach them (<a href="../../12-floors-stairs/squeaky-floors/index.html">Squeaky floors</a>).</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>The fixing goes straight above a socket or switch.</b> It looks like a free piece of wall and is the likeliest place for a cable.</li>
+<li><b>The wall was wired before the rules or outside them:</b> diagonal runs, a cable to a light that was removed, a blanked-off socket under the plaster.</li>
+<li><b>The fixing is too long.</b> A 100 mm screw where 40 mm would do reaches things that depth was protecting.</li>
+<li><b>The detector is trusted too much:</b> used without testing it first, with a flat battery, over foil-backed board, damp plaster or metal lath, or without reading its instructions.</li>
+<li><b>The damage goes unnoticed.</b> A screw that only nicks the insulation may trip nothing for months, until damp or movement brings a shock, a trip or an arc (<a href="../../03-electricity-basics/afci-afdd/index.html">Arc faults</a>).</li>
+</ul>
+<h2>Diagnose: read the wall before drilling</h2>
+<ol>
+<li><b>List every accessory</b> on this wall and on its other side: sockets, switches, wall lights, thermostats, cooker or shower switches, blank plates. Imagine a vertical and a horizontal strip through each.</li>
+<li><b>List the pipes:</b> radiators, taps, toilets, boilers and meters on either side, in the room below and in the room above.</li>
+<li><b>Look for clues:</b> a line of filled plaster, a row of nail heads, a warm strip on a heated wall.</li>
+<li><b>Test the detector</b> on a place where you know a cable or pipe runs, such as just above a socket. Then scan the area slowly in both directions, in each mode it has (metal, live cable, stud). Switching on a load on the circuit may help it to find a live cable.</li>
+<li><b>Any signal, or any doubt:</b> move the fixing or isolate.</li>
+</ol>
+<h2>Fix it: drill with the least risk (owner level)</h2>
+<p>You need: a detector, a pencil, a drill and the right bit, tape or a depth stop, eye protection, a dust mask, and a fixing no longer than the job needs (<a href="../../09-walls-surfaces/wall-anchors/index.html">Wall anchors</a>).</p>
+<ol>
+<li><b>Choose a spot outside every strip</b> from your list, away from the top 150 mm and the corners.</li>
+<li><b>If you must work near a strip, isolate</b> every circuit that could run there, lock it off and prove the nearest accessory dead. A dead socket does not prove that every cable in the wall is dead: with any doubt, use the main switch and a cordless drill.</li>
+<li><b>Mark the depth</b> on the bit with tape: board or plaster plus the length of the plug, no more.</li>
+<li><b>Drill slowly</b> with light pressure, and without hammer action until you are through the plaster. Stop if you feel metal, a sudden change, or see coloured plastic, copper or damp dust.</li>
+<li><b>Test the result:</b> look into the hole with a torch before you put in the plug. Then switch the power back on, check that no breaker or RCD trips, and test the RCD with its button. If anything trips now or in the next days, isolate the circuit and call an electrician.</li>
+</ol>
+<h2>If you hit something</h2>
+<ul>
+<li><b>A cable</b> (a bang, a flash, a trip, or copper in the hole): let go of the drill, touch nothing metal, switch the circuit off at the consumer unit or panel and leave it off. An electrician repairs or replaces the cable and tests it. Never fill the hole and carry on, even if the power still works.</li>
+<li><b>A water or heating pipe:</b> close the stopcock and follow <a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>. Keep the water away from sockets, and switch off circuits it could reach.</li>
+<li><b>A gas pipe:</b> leave the drill and do not use any switch. Open windows, get everyone out and call the emergency number from outside.</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any cable that has been drilled, nailed or nicked, however small the mark: an electrician.</li>
+<li>Any damaged gas pipe: the gas emergency service, then a registered gas engineer.</li>
+<li>You must drill or cut into a wall with the cooker, shower or supply cable in it, or near the consumer unit, the panel or the meter.</li>
+<li>The detector shows cables where no accessory explains them, or runs at an angle: an electrician can trace them.</li>
+<li>You want to cut chases or bore studs or joists for new cables: that is new wiring, often notifiable or permitted work (<a href="../../01-safety-first/permits-codes/index.html">Permits and codes</a>).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> the BS 7671 zones above, for cables less than 50 mm deep.</li>
+<li><b>USA:</b> no zones; 1¼ in (32 mm) from the stud's edge or a steel plate. States and cities adopt different editions of the codes and change them.</li>
+<li><b>Germany:</b> DIN 18015-3 sets installation zones that are not tied to the accessories alone. A trade summary of its 2007 edition gives horizontal bands from 15 to 45 cm below the ceiling and 15 to 45 cm above the floor, and vertical bands from 10 to 30 cm beside doors and windows. The standard was revised in 2016.</li>
+<li><b>Elsewhere:</b> look up the national wiring rules. Do not carry one country's zones to another.</li>
+</ul>
+<p><b>About the model.</b> The lab draws 3,000 imaginary versions of one wall and counts how many have a cable or pipe where a 6 mm hole would go. How often a cable comes from above, from below or from the side, its depth (10 to 30 mm behind the plaster surface in the UK wall, at least 45 mm behind the drywall surface in the US wall) and the share of runs that break the rules (0, 30 or 60 %) are round numbers chosen for illustration, not statistics about real homes. The detector is assumed to miss one hidden cable or pipe in five, and to see nothing deeper than 50 mm. Use the lab to compare spots, never to decide that a real wall is safe.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start straight above the socket in the UK wall, all runs by the rules, 40 mm deep: about 13 % of the imaginary walls have the cable exactly where the 6 mm bit goes. Choose "open wall above the radiator": none of the 3,000 do.</li>
+<li>Now set "60 % do not follow the rules". Above the socket the chance falls to about 6 %, because more cables have wandered off, and the open wall is no longer clean (about 0.6 %). The zones tell you less, so isolating matters more.</li>
+<li>Switch to the US wall, all runs by the rules, above a radiator valve: at 40 mm nothing is hit. At 60 mm the bit passes the depth the rule protects, and the chance jumps to about 10 %.</li>
+<li>Back in the UK wall above the socket, compare the two chances: a clear detector scan lowers 13 % to about 4 %, but not to zero, because this detector misses one hidden run in five.</li>
+<li>Tick the X-ray, press "Another hidden wall" a few times and drill: the same spot is harmless in one wall and hits a cable in the next.</li>
+</ul></div>
+<div class="refs">References: NICEIC, "Cables concealed in walls or partitions: protection against penetration", Connections, winter 2007&ndash;08 (text and drawings of the BS 7671:2008 rules on cables less than 50 mm deep, the zones, walls up to 100 mm thick, RCD protection); HSE, "Work near electricity" (look on both sides of walls, plans, limits of cable detectors); NFPA 70, National Electrical Code, Article 300 (1¼ in from the edge of the stud, 1/16 in steel plate), as explained by Electrical Contractor Magazine and IAEI Magazine; International Code Council, change summary of the 2018 International Plumbing Code (pipe protection at 1¼ in); NHBC, technical guidance note 8.1/24, "Tracer tapes to plastic water pipes"; DIN 18015-3:2007, zones as summarised in the German trade press.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- the wall (metres) ---------------------------------------------------------------
+const W = 4, H = 2.4;
+const ACC = [{ id: "s1", name: "socket", x: 1.0, y: 0.45, w: 0.146, h: 0.086 }, { id: "s2", name: "second socket", x: 3.0, y: 0.45, w: 0.146, h: 0.086 }, { id: "sw", name: "switch", x: 3.5, y: 1.2, w: 0.086, h: 0.086 }];
+const RAD = { x0: 1.6, x1: 2.4, y0: 0.15, y1: 0.75 };
+const STUDS = L.range(10).map((k) => 0.166 + 0.406 * k);     // 16 in centres, 38 mm wide
+const STUD_HALF = 0.019, BOARD = 13, STUD_DEEP = 89, HOLE_R = 0.003, CAB = 0.0055, PIPE = 0.0075, MISS = 0.2;
+const BREAK = { good: 0, old: 0.3, diy: 0.6 };
+const SPOTS = { above: [1.0, 1.5], middle: [2.0, 1.7], sideways: [1.4, 0.45], swabove: [3.5, 1.9], radabove: [1.55, 1.5], corner: [0.08, 1.2] };
+
+const ui = L.controls("#ctl", {
+  rules: { type: "select", label: "wall and rules", options: { uk: "UK: plastered masonry, zones", us: "US: drywall on studs, depth" }, value: "uk" },
+  fid: { type: "select", label: "how the wall was wired", options: { good: "all runs follow the rules", old: "older home: 30 % of runs do not", diy: "unknown past: 60 % do not" }, value: "good" },
+  spot: { type: "select", label: "drill point (or drag it on the wall)", options: { above: "straight above the socket", middle: "open wall above the radiator", sideways: "level with the socket", swabove: "straight above the switch", radabove: "above a radiator valve", corner: "8 cm from the corner", custom: "where I dragged it" }, value: "above" },
+  depth: { label: "hole depth", min: 10, max: 100, step: 5, value: 40, fmt: (v) => v + " mm" },
+  reveal: { type: "check", label: "X-ray: show what this wall hides", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Drill", primary: true, id: "play" }, { label: "Another hidden wall", onClick: () => { k = (k + 1) % N; tip = null; draw(); } }] },
+}, (key, v) => { if (key === "spot" && SPOTS[v]) pt = SPOTS[v].slice(); tip = null; draw(); });
+
+// ---- imaginary walls ------------------------------------------------------------------
+const N = 3000;
+function makeWall(rules, fid, R) {
+  const runs = [], bad = () => R.u() < BREAK[fid], uk = rules === "uk", u = (a, b) => a + (b - a) * R.u();
+  const okDepth = () => uk ? u(10, 30) : u(45, 70), badDepth = () => u(10, 30);
+  const add = (kind, pts, depth) => runs.push({ kind, pts, depth, hw: kind === "pipe" ? PIPE : CAB });
+  const [s1, s2, sw] = ACC;
+  const vert = (a) => {                                      // one accessory fed from above or below
+    if (bad()) { add("cable", [[a.x, a.y], [u(0.1, 3.9), H]], badDepth()); return; }
+    const x = uk ? a.x + u(-0.05, 0.05) : a.x + u(0.02, 0.035);
+    add("cable", R.u() < 0.75 || a === sw ? [[x, a.y], [x, H]] : [[x, a.y], [x, 0]], okDepth());
+  };
+  vert(s1); vert(sw);
+  if (R.u() < 0.5) {                                         // second socket fed from the first
+    if (bad()) { const yh = u(0.7, 1.2); add("cable", [[s1.x, s1.y], [2, yh], [s2.x, s2.y]], badDepth()); }
+    else if (uk) { const y = s1.y + u(-0.03, 0.03); add("cable", [[s1.x, y], [s2.x, y]], okDepth()); }
+    else { const yh = u(0.5, 1.1); add("cable", [[s1.x + 0.03, s1.y], [s1.x + 0.03, yh], [s2.x + 0.03, yh], [s2.x + 0.03, s2.y]], okDepth()); }
+  } else vert(s2);
+  if (uk) {
+    if (R.u() < 0.2) { const x = u(0.03, 0.14); add("cable", [[x, 0], [x, H]], okDepth()); }
+    if (R.u() < 0.25) { const y = H - u(0.03, 0.14); add("cable", [[0, y], [W, y]], okDepth()); }
+  } else if (R.u() < 0.3) { const y = u(0.3, 2.3); add("cable", [[0, y], [W, y]], okDepth()); }
+  const up = R.u() < 0.3;                                    // radiator pipes: from the ceiling or the floor
+  for (const x of [RAD.x0 - 0.05 + u(-0.02, 0.02), RAD.x1 + 0.05 + u(-0.02, 0.02)]) add("pipe", up ? [[x, 0.2], [x, H]] : [[x, 0], [x, 0.2]], okDepth());
+  return runs;
+}
+const cache = {};
+function walls() {
+  const key = ui.v.rules + ui.v.fid;
+  if (!cache[key]) { const R = L.Random(11); cache[key] = { list: L.range(N).map(() => makeWall(ui.v.rules, ui.v.fid, R)), heat: {} }; }
+  return cache[key];
+}
+function segDist(p, a, b) { const dx = b[0] - a[0], dy = b[1] - a[1], t = L.clamp(((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / (dx * dx + dy * dy || 1), 0, 1); return Math.hypot(p[0] - a[0] - t * dx, p[1] - a[1] - t * dy); }
+const runDist = (p, r) => { let d = 9; for (let i = 1; i < r.pts.length; i++) d = Math.min(d, segDist(p, r.pts[i - 1], r.pts[i])); return d; };
+const hitRun = (p, r, depth) => r.depth <= depth && runDist(p, r) < HOLE_R + r.hw;
+function firstHit(wall, p, depth) { let best = null; for (const r of wall) if (hitRun(p, r, depth) && (!best || r.depth < best.depth)) best = r; return best; }
+function chances(p, depth) {
+  let hit = 0, clean = 0, cleanHit = 0;
+  for (const w of walls().list) {
+    const h = !!firstHit(w, p, depth);
+    const near = w.some((r) => r.depth < 50 && runDist(p, r) < 0.03);
+    const pc = near ? MISS : 1; clean += pc;
+    if (h) { hit++; cleanHit += pc; }
+  }
+  return { hit: hit / N, after: cleanHit / clean };
+}
+// chance per 4 cm cell that a hole placed at random in the cell hits something
+const CX = 100, CY = 60, CELL = 0.04;
+function heat(depth) {
+  const c = walls(); if (c.heat[depth]) return c.heat[depth];
+  const g = new Float64Array(CX * CY), stamp = new Int32Array(CX * CY).fill(-1), M = N;
+  for (let i = 0; i < M; i++) for (const r of c.list[i]) {
+    if (r.depth > depth) continue;
+    const share = Math.min(1, 2 * (HOLE_R + r.hw) / CELL);
+    for (let j = 1; j < r.pts.length; j++) {
+      const a = r.pts[j - 1], b = r.pts[j], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / 0.02));
+      for (let q = 0; q <= n; q++) { const cx = Math.floor(L.lerp(a[0], b[0], q / n) / CELL), cy = Math.floor(L.lerp(a[1], b[1], q / n) / CELL), id = cy * CX + cx; if (cx >= 0 && cx < CX && cy >= 0 && cy < CY && stamp[id] !== i) { stamp[id] = i; g[id] += share / M; } }
+    }
+  }
+  return (c.heat[depth] = g);
+}
+function zoneAt(p) {
+  const out = [];
+  if (p[1] > H - 0.15) out.push("within 150 mm of the ceiling");
+  if (p[0] < 0.15 || p[0] > W - 0.15) out.push("within 150 mm of a corner");
+  for (const a of ACC) { if (Math.abs(p[0] - a.x) < a.w / 2) out.push("in line above or below the " + a.name); else if (Math.abs(p[1] - a.y) < a.h / 2) out.push("level with the " + a.name); }
+  return out;
+}
+
+// ---- state and drawing -------------------------------------------------------------------
+let pt = SPOTS.above.slice(), k = 0, tip = null;               // tip: bit depth while drilling (mm), null = finished
+const P = new L.Plot("#c", { height: 290, xlim: [0, W], ylim: [0, H], pad: { l: 42, b: 36, r: 8, t: 8 } });
+const S = new L.Plot("#c2", { height: 190, xlim: [-120, 120], ylim: [105, -8], pad: { l: 46, b: 36, r: 8, t: 8 } });
+function init() { tip = null; }
+function goal() { const h = firstHit(walls().list[k], pt, ui.v.depth); return { h, end: h ? h.depth : ui.v.depth }; }
+function step(dt) { const g = goal(); if (tip === null) tip = 0; tip = Math.min(g.end, tip + 28 * dt); return tip < g.end; }
+function draw() {
+  const uk = ui.v.rules === "uk", wall = walls().list[k], g = goal(), t = tip === null ? g.end : tip, done = t >= g.end;
+  P.clear();
+  const hm = heat(ui.v.depth), red = L.col("s8");
+  if (uk) {                                                    // the zones
+    const z = { color: L.col("s4"), alpha: 0.16 };
+    P.rect(0, H - 0.15, W, H, z); P.rect(0, 0, 0.15, H - 0.15, z); P.rect(W - 0.15, 0, W, H - 0.15, z);
+    for (const a of ACC) { P.rect(a.x - a.w / 2, 0, a.x + a.w / 2, H - 0.15, z); P.rect(0.15, a.y - a.h / 2, W - 0.15, a.y + a.h / 2, a.id === "s2" ? { color: L.col("s4"), alpha: 0 } : z); }
+  } else for (const x of STUDS) P.rect(x - STUD_HALF, 0, x + STUD_HALF, H, { color: L.col("ink2"), alpha: 0.18 });
+  for (let i = 0; i < CX * CY; i++) if (hm[i] > 0.0008) { const x = (i % CX) * CELL, y = Math.floor(i / CX) * CELL; P.rect(x, y, x + CELL, y + CELL, { color: red, alpha: Math.min(0.85, 0.05 + hm[i] * 2.4) }); }
+  P.axes({ xlabel: "along the wall (m)", ylabel: "height (m)", grid: false });
+  P.rect(RAD.x0, RAD.y0, RAD.x1, RAD.y1, { color: L.col("ink2"), alpha: 0.25, stroke: L.col("ink2"), width: 1.5 });
+  P.text("radiator", 2.0, 0.6, { size: 11, align: "center", color: L.col("ink") });
+  if (ui.v.reveal) for (const r of wall) P.polyline(r.pts, { color: L.col(r.kind === "pipe" ? "s1" : "s3"), width: r.kind === "pipe" ? 3.5 : 2.5 });
+  for (const a of ACC) { P.rect(a.x - a.w / 2, a.y - a.h / 2, a.x + a.w / 2, a.y + a.h / 2, { color: L.col("surface"), alpha: 1, stroke: L.col("ink"), width: 1.5 }); P.text(a.id === "sw" ? "switch" : "socket", a.x, a.y, { size: 10.5, dy: 17, align: "center", color: L.col("ink") }); }
+  P.dot(pt[0], pt[1], { r: 5, color: L.col("ink") }); P.marker(pt[0], pt[1], { r: 10 });
+  P.text("drill here", pt[0], pt[1], { size: 11, weight: 700, dx: pt[0] > 3.2 ? -14 : 14, align: pt[0] > 3.2 ? "right" : "left", color: L.col("ink") });
+  // horizontal slice through the wall at the height of the hole
+  S.clear();
+  S.rect(-120, 0, 120, BOARD, { color: L.col("ink2"), alpha: 0.28 });
+  if (uk) S.rect(-120, BOARD, 120, 105, { color: L.col("s2"), alpha: 0.13 });
+  else for (const x of STUDS) { const a = (x - STUD_HALF - pt[0]) * 1000, b = (x + STUD_HALF - pt[0]) * 1000; if (b > -120 && a < 120) S.rect(Math.max(-120, a), BOARD, Math.min(120, b), BOARD + STUD_DEEP, { color: L.col("s2"), alpha: 0.25 }); }
+  S.axes({ xlabel: "sideways from the hole (mm)", ylabel: "depth (mm)", grid: false, yticks: [0, 20, 40, 60, 80, 100], xticks: [-100, -50, 0, 50, 100] });
+  S.hline(uk ? 50 : BOARD + 32, { color: L.col("s4"), dash: [6, 4], width: 2 });
+  S.text(uk ? "50 mm: zone rule applies above this line" : "32 mm behind the stud's face", -116, uk ? 50 : BOARD + 32, { size: 11, dy: 12, color: L.col("ink") });
+  S.text(uk ? "plaster" : "drywall", -116, 6.5, { size: 10.5, color: L.col("ink") });
+  if (ui.v.reveal || (done && g.h)) for (const r of wall) {
+    const col = L.col(r.kind === "pipe" ? "s1" : "s3"), hw = r.hw * 1000;
+    for (let i = 1; i < r.pts.length; i++) {
+      const a = r.pts[i - 1], b = r.pts[i];
+      if (Math.abs(b[1] - a[1]) < 1e-6) { const x0 = (Math.min(a[0], b[0]) - pt[0]) * 1000, x1 = (Math.max(a[0], b[0]) - pt[0]) * 1000; if (Math.abs(a[1] - pt[1]) < HOLE_R + r.hw && x1 > -120 && x0 < 120) S.rect(Math.max(-120, x0), r.depth, Math.min(120, x1), r.depth + 6, { color: col, alpha: 0.9 }); }
+      else { const u = (pt[1] - a[1]) / (b[1] - a[1]); if (u >= 0 && u <= 1) { const x = (L.lerp(a[0], b[0], u) - pt[0]) * 1000; if (Math.abs(x) < 114) S.rect(x - hw, r.depth, x + hw, r.depth + (r.kind === "pipe" ? 15 : 6), { color: col, alpha: 0.9 }); } }
+    }
+  }
+  S.rect(-3, -8, 3, Math.max(-7, t), { color: L.col("ink"), alpha: 0.85 });
+  if (done && g.h) S.text("hit a " + g.h.kind, 10, g.h.depth, { size: 13, weight: 700, dy: -8, color: red });
+  const c = chances(pt, ui.v.depth), z = zoneAt(pt), pc = (v) => v === 0 ? "none of 3,000" : v < 0.001 ? "under 0.1 %" : L.pct(v, 1);
+  L.readout("#ro", {
+    [uk ? "zones at this spot" : "US rule"]: uk ? (z.length ? z.join("; ") : "outside every zone") : (ui.v.depth <= BOARD + 32 ? "not past 32 mm of wood" : "deeper than the rule protects"),
+    "chance of a hit": pc(c.hit),
+    "after a clear detector scan": pc(c.after),
+    "this wall": !done ? "drilling, " + L.fmt(t, 0) + " mm" : g.h ? "hit a " + g.h.kind + " at " + L.fmt(g.h.depth, 0) + " mm" : "missed at " + ui.v.depth + " mm",
+  });
+  L.legend("#leg", [uk ? { label: "UK zone", color: L.col("s4"), kind: "box" } : { label: "stud", color: L.col("ink2"), kind: "box" }, { label: "chance of a hit (darker = higher)", color: red, kind: "box" }].concat(ui.v.reveal || g.h ? [{ label: "cable", color: L.col("s3"), kind: "line" }, { label: "pipe", color: L.col("s1"), kind: "line" }] : []));
+}
+P.ondraw = draw; S.ondraw = draw;
+const move = (x, y) => { pt = [L.clamp(x, 0.01, W - 0.01), L.clamp(y, 0.02, H - 0.02)]; tip = null; ui.set("spot", "custom", false); draw(); };
+P.interact({ down: (x, y) => { move(x, y); return true; }, drag: move });
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) return false; });
+L.playButton(ui.els.play, loop, ["▶ Drill", "⏸ Pause"]);
+
+// ---- mechanism flow -------------------------------------------------------------------------
+(() => {
+  const room = (g, o) => {                                      // a wall seen from the front
+    const x0 = 24, y0 = 34, w = g.W - 48, h = g.H - 66, X = (v) => x0 + v * w, Y = (v) => y0 + v * h;
+    g.box(x0, y0, w, h, { fill: g.a("ink2", 0.06), stroke: "axis" });
+    if (o.zones) { const a = 0.28 * o.zones, f = (x, y, ww, hh) => g.box(x, y, ww, hh, { fill: g.a("s4", a), stroke: g.a("s4", a) }); f(X(0), Y(0), w, h * 0.09); f(X(0), Y(0.09), w * 0.05, h * 0.91); f(X(0.95), Y(0.09), w * 0.05, h * 0.91); f(X(0.25) - 17, Y(0.09), 34, h * 0.91); f(X(0.75) - 11, Y(0.09), 22, h * 0.91); f(X(0.05), Y(0.78) - 10, w * 0.9, 20); f(X(0.05), Y(0.45) - 11, w * 0.9, 22); }
+    const cab = [[[X(0.05), Y(-0.05)], [X(0.25), Y(-0.05)], [X(0.25), Y(0.78)]], [[X(0.05), Y(-0.05)], [X(0.75), Y(-0.05)], [X(0.75), Y(0.45)]]];
+    if (o.cables) for (const c of cab) { g.line(c, { color: "s3", lw: 3 }); if (o.p != null) for (let q = 0; q < 4; q++) { const [a, b] = g.along(c, (q / 4 + o.p) % 1); g.dot(a, b, 4, { tone: "s3" }); } }
+    const pipe = [[X(0.45), Y(1.05)], [X(0.45), Y(0.86)]]; if (o.cables) g.line(pipe, { color: "s1", lw: 5 });
+    g.box(X(0.45), Y(0.66), w * 0.16, h * 0.24, { text: "radiator", size: 10.5, fill: "surface" });
+    g.box(X(0.25) - 17, Y(0.78) - 10, 34, 20, { fill: "surface", stroke: "ink" }); g.box(X(0.75) - 11, Y(0.45) - 11, 22, 22, { fill: "surface", stroke: "ink" });
+    g.text(X(0.25) + 22, Y(0.78) + 18, "socket", { size: 10.5, align: "left" }); g.text(X(0.75) + 16, Y(0.45) + 20, "switch", { size: 10.5, align: "left" });
+    return { X, Y, w, h };
+  };
+  const slice = (g, x, y, w, h, o) => {                          // a slice through a wall, room on the left
+    const mm = (v) => x + v / 110 * w;
+    g.box(mm(0), y, mm(13) - mm(0), h, { fill: g.a("ink2", 0.3), stroke: "axis" }); g.text(mm(0), y - 10, o.skin, { size: 10.5, align: "left" });
+    g.box(mm(13), y, mm(102) - mm(13), h, { fill: g.a("s2", 0.16), stroke: "axis" }); g.text(mm(62), y + h + 13, o.body, { size: 10.5 });
+    return mm;
+  };
+  const steps = [
+    { how: 0, title: "The hidden roads", dur: 4, text: "Cables run above the ceiling and drop inside the wall to the socket and the switch. A pipe comes up from the floor to the radiator. Once the wall is painted you see only the end points.",
+      draw(g, p) { room(g, { cables: true, p }); } },
+    { how: 1, title: "UK: work out the zones", dur: 4.5, text: "From each end point draw a strip up and down and one to each side, and add the top 150 mm and the corners. A cable less than 50 mm deep that follows the rules lies somewhere in the yellow strips.",
+      draw(g, p) { const r = room(g, { zones: g.seg(p, 0, 0.6), cables: p > 0.7 }); g.chip(r.X(0.52), r.Y(0.27), "outside the strips: the better place", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "US: depth protects", dur: 4.5, text: "Here the cable passes through the middle of a stud, at least 32 mm behind the stud's face. A 40 mm screw through 13 mm of drywall goes 27 mm into the wood and stops short of it. Nothing on the wall shows where the cable crosses.",
+      draw(g, p) { const w = g.W * 0.62, x = g.W * 0.2, y = g.H * 0.28, h = g.H * 0.42, mm = slice(g, x, y, w, h, { skin: "drywall 13 mm", body: "stud, 89 mm deep" });
+        g.dot(mm(57), y + h * 0.5, 9, { tone: "s3" }); g.text(mm(57), y + h * 0.5 + 20, "cable", { size: 11 });
+        g.line([[mm(45), y], [mm(45), y + h]], { color: "s4", lw: 2, dash: [5, 4] }); g.text(mm(45), y - 10, "32 mm into the stud", { size: 10.5, align: "left" });
+        const d = 40 * g.seg(p, 0.15, 0.75); g.line([[mm(-14), y + h * 0.5], [mm(d), y + h * 0.5]], { color: "ink", lw: 5 }); g.text(mm(-14) - 4, y + h * 0.5, "screw", { size: 11, align: "right" }); } },
+    { how: 3, title: "The bit reaches a cable", dur: 4.5, text: "In a plastered wall the cable may lie only 20 mm deep. The bit cuts the sheath and bridges live to neutral or earth: the breaker or RCD trips. If it only nicks the insulation, nothing happens today and the fault stays in the wall.",
+      draw(g, p) { const w = g.W * 0.62, x = g.W * 0.2, y = g.H * 0.28, h = g.H * 0.42, mm = slice(g, x, y, w, h, { skin: "plaster", body: "masonry" });
+        g.line([[mm(22), y], [mm(22), y + h]], { color: "s3", lw: 7 }); g.text(mm(28), y + 14, "cable 20 mm deep", { size: 11, align: "left" });
+        const d = 20 * g.seg(p, 0.1, 0.6), hit = p > 0.6; g.line([[mm(-14), y + h * 0.55], [mm(d), y + h * 0.55]], { color: "ink", lw: 6 }); g.text(mm(-14) - 4, y + h * 0.55, "bit", { size: 11, align: "right" });
+        if (hit) { g.ring(mm(20), y + h * 0.55, 10 + 10 * g.seg(p, 0.6, 1), { tone: "s8", lw: 3 }); g.chip(mm(66), y + h * 0.55, "trip, or hidden damage", { tone: "s8" }); } } },
+    { how: 4, title: "The safe order", dur: 5, text: "Look at both sides of the wall, scan with a detector you have just tested, isolate if there is any doubt, then drill slowly and only as deep as the plug. No single step is enough on its own.",
+      draw(g, p) { const s = ["1  Look", "2  Scan", "3  Isolate", "4  Drill shallow"], sub = ["both sides", "tested detector", "prove dead", "tape on the bit"], w = (g.W - 60) / 4 - 10; s.forEach((t, i) => { const x = 30 + i * (w + 13), on = p > i * 0.22; g.box(x, g.H * 0.34, w, 62, { tone: on ? ["s1", "s7", "s8", "s3"][i] : null, text: t, sub: sub[i], size: 12, alpha: on ? 1 : 0.35 }); if (i) g.arrow(x - 13, g.H * 0.34 + 31, x - 2, g.H * 0.34 + 31, { p: on ? 1 : 0, color: "ink2" }); }); } },
+  ];
+  L.flow({ title: "Watch what hides in a wall", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

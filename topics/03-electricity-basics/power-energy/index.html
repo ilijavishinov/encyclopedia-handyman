@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power, energy and kilowatt-hours</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="power-energy">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Add up the watts before you plug in.</b> A UK 13 A plug or extension lead carries about 3,000 W in total. A US 15 A circuit carries 1,800 W, and only 1,440 W for loads that run for hours. Heaters, kettles, dryers and ovens use up that limit on their own.</li>
+<li><b>A warm plug, a brown mark or a smell of hot plastic means stop.</b> Switch off, unplug if you can do it without touching damaged parts, and do not use that socket until it has been checked.</li>
+<li>Never fit a larger fuse or breaker to stop it from blowing: it protects the cable (<a href="../../03-electricity-basics/fuses-breakers/index.html">Fuses and circuit breakers</a>).</li>
+<li>Do not use an appliance made for 120 V on a 230 V supply. It tries to take almost four times its normal power and can catch fire.</li>
+<li>Working out power needs a label and a calculator, not an open socket. Measuring current in fixed wiring or adding a circuit is a job to call an electrician for.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Think of filling a bath. The tap's flow, in litres per minute, tells you how <i>fast</i> water comes; the litres in the bath tell you how <i>much</i> has come. Electric power, in watts, is the flow; energy, in kilowatt-hours, is the bath. A kettle is a tap turned full on for two minutes. A small heater left on all evening is a gentler tap that fills a far bigger bath. The two numbers answer different questions. Power decides whether the plug, the fuse and the cable can cope <i>right now</i>. Energy decides what you pay at the end of the month. Mix them up and you worry about the kettle when the heater is emptying your wallet, or you worry about the bill when the real problem is a glowing extension lead.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The label gives the appliance's power $P$, for example 3,000 W for a fast kettle.</li>
+    <li>The supply's voltage $V$ is fixed, so the appliance must draw a current $I = P/V$: at 230 V, 3,000 W needs about 13 A.</li>
+    <li>At 120 V the same 3,000 W would need 25 A, more than an ordinary US socket circuit can give, so kettles there have about half the power.</li>
+    <li>The current heats every plug, fuse and cable on its way. Each has a limit, and appliances sharing a lead or circuit add up.</li>
+    <li>The meter multiplies power by time, $E = P\,t$, and adds up kilowatt-hours. The bill multiplies those by a price.</li>
+  </ol>
+</div>
+<h2>Watts: how fast</h2>
+<p>One watt is one joule of energy each second. The unit carries the name of James Watt, whose engines were sold by the horsepower; the engineer Carl Wilhelm Siemens proposed it for electrical power in 1882. A kilowatt (kW) is 1,000 W. For heaters, kettles, irons and other appliances that turn electricity into heat, one short formula links the label to the wiring:</p>
+$$ I = \frac{P}{V} $$
+<span class="fx"><b>In words:</b> the current is the power divided by the voltage. More watts need more amps; a higher voltage delivers the same watts with fewer amps. A 2,000 W heater draws 8.7 A at 230 V and 16.7 A at 120 V. Motors, and some electronics, draw somewhat more current than this, because their current and voltage peaks do not line up; for them, trust the amps on the label.<span class="sym">$I$ — current (A); $P$ — power (W); $V$ — supply voltage (V)</span></span>
+<p>This is why plugs, fuses and circuits are rated in amps. The voltage is given, so amps and watts are two ways of saying the same limit:</p>
+<table>
+<tr><th>What carries it</th><th>Limit</th><th>Power at that limit</th></tr>
+<tr><td>UK plug with a 3 A fuse (230 V)</td><td>3 A</td><td>690 W</td></tr>
+<tr><td>UK plug, socket or extension lead with a 13 A fuse</td><td>13 A</td><td>2,990 W</td></tr>
+<tr><td>Continental European socket (230 V)</td><td>16 A</td><td>3,680 W</td></tr>
+<tr><td>US 15 A circuit (120 V)</td><td>15 A; 12 A for loads of three hours or more</td><td>1,800 W; 1,440 W</td></tr>
+<tr><td>US 20 A circuit (120 V)</td><td>20 A; 16 A for loads of three hours or more</td><td>2,400 W; 1,920 W</td></tr>
+</table>
+<p>In the UK, Electrical Safety First's rule of thumb follows from the first two rows: a 13 A fuse for appliances from about 700 W to 3,000 W, and a 3 A fuse for smaller ones, unless the maker says otherwise. Bigger loads do not get a plug at all. Electric showers, most ovens and, in the US, dryers and ranges have a circuit of their own (<a href="../../03-electricity-basics/ring-radial-circuits/index.html">Ring and radial circuits</a>), and US ones use 240 V to halve the current.</p>
+<h2>Kilowatt-hours: how much</h2>
+$$ E = P \times t $$
+<span class="fx"><b>In words:</b> energy is power multiplied by how long it runs. One kilowatt for one hour is one kilowatt-hour (kWh), the unit on your bill; it equals 3.6 million joules. A 10 W lamp takes 100 hours to use 1 kWh, a 2 kW heater half an hour. Multiply the kWh by the price of one kWh and you have the running cost.<span class="sym">$E$ — energy (kWh); $P$ — average power while it runs (kW, so divide watts by 1,000); $t$ — running time (h)</span></span>
+<p>Boiling a litre of water shows the difference. Heating it from 15 to 100 °C takes 0.099 kWh, whatever the kettle. If about 15 % is lost along the way, you pay for about 0.12 kWh. A 3,000 W kettle does it in a little over two minutes, a 1,500 W one in nearly five. The faster kettle does not cost more: it has twice the power for half the time. What saves energy is boiling less water.</p>
+<p>Many appliances do not run at their label power all the time. A fridge's compressor switches on and off, an oven and a heater with a thermostat cycle, a washing machine heats for only part of its programme. For those, use the kWh on the energy label or measure it.</p>
+<div class="callout"><b>Common mistakes</b>"Kilowatts per hour" is not a unit of energy use: a heater <i>has</i> 2 kW, and <i>uses</i> 2 kWh in an hour. A battery's size is in kWh, its strength in kW. And a "2,000 W" label does not tell you the cost until you know the hours.</div>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Overload:</b> two heaters on one four-way lead, or a kettle and a toaster on one US kitchen circuit. The breaker or fuse should act, but a moderate overload can take minutes or longer to trip it, and the plug or lead heats up meanwhile.</li>
+<li><b>A bad contact:</b> the current is normal, but a loose terminal or worn socket turns part of the power into heat in one spot (<a href="../../03-electricity-basics/ohms-law/index.html">Ohm's law</a>).</li>
+<li><b>Travel mistakes:</b> heat output follows the voltage squared. A 1,500 W, 120 V kettle on 230 V would take about 5,500 W for the short time it survives. A 3,000 W, 230 V kettle on 120 V gives about 820 W and takes almost four times as long.</li>
+<li><b>Bill surprises:</b> a heater, a dehumidifier or an old fridge that runs all day beats any number of short, powerful jobs.</li>
+</ul>
+<h2>Diagnose: find the power and the energy</h2>
+<ol>
+<li><b>Read the label</b> on the back or base. It gives watts (W), or volts and amps: multiply them.</li>
+<li><b>Use a plug-in energy meter</b> for anything with a plug. It shows watts now and kWh over days. Check that the meter itself is rated for the load.</li>
+<li><b>Use the home's meter.</b> A smart meter's display shows the power now: switch one thing on and see how far it jumps. Many electricity meters have a light marked, for example, "1000 imp/kWh". Each flash is then 1 Wh, so ten flashes in 36 seconds mean 1,000 W.</li>
+<li><b>Add up what shares a lead or a circuit,</b> in watts, and compare with the table above.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Spread heavy loads.</b> One heating appliance per outlet, straight into the wall socket, not through a multi-way lead or a coiled reel.</li>
+<li><b>Do not run them together</b> if the breaker trips when you do: that is a correct answer from the breaker, not a fault to defeat (<a href="../../04-electrical-repairs/tripping-breaker/index.html">A breaker that keeps tripping</a>).</li>
+<li><b>Replace a blown UK plug fuse</b> with one of the same rating, with the plug out of the socket, after asking why it blew. If the new one blows too, stop using the appliance.</li>
+<li><b>Cut energy where the hours are:</b> heating, hot water and things that never switch off (<a href="../../15-energy-efficiency/home-energy-use/index.html">Where home energy goes</a>).</li>
+<li><b>Test the result:</b> after half an hour of use, switch off, unplug and feel the plug pins and the socket front. Slightly warm is normal at high load; hot is not.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>A socket, plug or switch that is hot, discoloured, buzzing or smells: switch the circuit off and call an electrician.</li>
+<li>A breaker that trips with a load it should carry, or a fuse that blows again.</li>
+<li>You want to add a shower, an oven, a hot tub, a heat pump or a car charger: the circuit and the whole supply must be checked, and a new circuit is an electrician's job.</li>
+<li>You depend on extension leads in daily life: ask for more sockets or another circuit.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> 230 V; fused plugs of 13 A at most; 3 kW kettles are common.</li>
+<li><b>EU and most of the world:</b> 230 V, usually with 16 A socket circuits and no fuse in the plug. Denmark, Italy, Switzerland and others have smaller plugs with lower limits.</li>
+<li><b>USA and Canada:</b> 120 V on ordinary outlets, 240 V for large appliances. The National Electrical Code limits loads that run three hours or more to 80 % of the breaker's rating. A 1,500 W heater draws 12.5 A, already above that for a 15 A circuit, so give it a circuit with nothing else on.</li>
+<li><b>Japan:</b> 100 V: 1,500 W already needs 15 A.</li>
+</ul>
+<p><b>About the model.</b> The lab shows one invented day. A fridge and a router run around the clock at a steady 50 W on average, and the lights take 60 W from 17:00 to 23:00. Each kettle boil heats one litre from 15 to 100 °C with 15 % lost. The heater starts at 17:00 and runs at full power without a thermostat. Both appliances are assumed to be made for the chosen voltage and to act as pure resistances. The price is one flat rate with no standing charge, in any currency you like; 0.33 is close to the British price cap in pounds in early 2027, and the US average is about 0.18 dollars.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>At the start, six litres boiled in a 3,000 W kettle use 0.7 kWh, while the 2,000 W heater uses 8 kWh in four hours: 78 % of the day's 10.26 kWh. Set the kettle to 1,500 W: each litre takes 4.7 minutes instead of 2.3, and the energy does not change at all.</li>
+<li>Look at the currents. The kettle just fits a 13 A plug, and so does the heater with its 8.7 A. Together they draw 21.7 A: never on one lead.</li>
+<li>Switch the supply to 120 V with the kettle back at 3,000 W: 25 A and 16.7 A, both too big for a 15 A circuit. The day's energy and cost are exactly the same as at 230 V.</li>
+<li>Stay at 120 V and set both to 1,500 W: each draws 12.5 A. The kettle fits. The heater is marked as too big for hours of use, because it runs more than three hours above 12 A. Cut it to two hours and it fits.</li>
+<li>Which saves more: halving the litres you boil, or one hour less heater? Try both: 0.35 kWh against 1.5 to 2 kWh.</li>
+</ul></div>
+<div class="refs">References: BIPM, "The International System of Units (SI Brochure)" (watt, joule); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics" (power, resistive heating, specific heat of water); Electrical Safety First, "Plugs and fuses" (3 A and 13 A fuses, about 700 W); BS 1363 (13 A plugs); NFPA 70, National Electrical Code, Article 210 (branch circuits, continuous loads); Ofgem, energy price cap for January to March 2027; US Energy Information Administration, "Short-Term Energy Outlook" (average residential electricity price, 2026).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- one day of electricity use ------------------------------------------------------------
+const BASE = 50, LIGHTS = 60, BOIL_KWH = 4186 * 85 / 3.6e6 / 0.85;       // W, W, kWh to boil 1 L (15 % lost)
+const BOIL_AT = [7, 8.5, 10.5, 13, 15.5, 19, 21, 6.4, 11.8, 16.6, 20, 22];
+const ui = L.controls("#ctl", {
+  V: { type: "select", label: "supply", options: { 230: "230 V (UK, EU, most of the world)", 120: "120 V (US, Canada)" }, value: "230" },
+  kp: { label: "kettle power", min: 1000, max: 3000, step: 100, value: 3000, fmt: (v) => L.fmt(v, 0) + " W" },
+  boils: { label: "litres boiled per day", min: 0, max: 12, step: 1, value: 6, fmt: (v) => v + " L" },
+  hp: { label: "heater power", min: 500, max: 3000, step: 100, value: 2000, fmt: (v) => L.fmt(v, 0) + " W" },
+  hh: { label: "heater on from 17:00 for", min: 0, max: 7, step: 0.5, value: 4, fmt: (v) => v + " h" },
+  price: { label: "price per kWh", min: 0.05, max: 0.6, step: 0.01, value: 0.33, fmt: (v) => v.toFixed(2) },
+  btns: { type: "buttons", items: [{ label: "▶ Run one day", primary: true, id: "play" }] },
+}, () => { now = 24; draw(); });
+let now = 24;                                                   // hour shown
+const DT = 1 / 60, NMIN = 1440;
+function day() {
+  const v = ui.v, boil = BOIL_KWH / (v.kp / 1000), out = [], e = { base: 0, lights: 0, kettle: 0, heater: 0 }, cum = [];
+  const starts = BOIL_AT.slice(0, v.boils);
+  for (let i = 0; i < NMIN; i++) {
+    const t = i * DT, ov = (a, b) => Math.max(0, Math.min(t + DT, b) - Math.max(t, a)) / DT;   // share of this minute
+    const p = { base: BASE, lights: LIGHTS * ov(17, 23), heater: v.hp * ov(17, 17 + v.hh), kettle: v.kp * L.sum(starts.map((s) => ov(s, s + boil))) };
+    out.push(p); for (const k in e) e[k] += p[k] * DT / 1000;
+    cum.push(e.base + e.lights + e.kettle + e.heater);
+  }
+  return { out, e, cum, boil };
+}
+const PARTS = [["base", "fridge and router", "s3"], ["lights", "lights", "s4"], ["heater", "heater", "s2"], ["kettle", "kettle", "s1"]];
+const P = new L.Plot("#c", { height: 260, xlim: [0, 24], ylim: [0, 6.5], pad: { l: 46, b: 38, r: 46, t: 14 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [0, 30], ylim: [0, 3], pad: { l: 104, b: 38, r: 14, t: 22 } });
+function draw() {
+  const v = ui.v, d = day(), V = +v.V, n = Math.min(NMIN, Math.round(now / DT)), top = Math.max(1, (v.boils ? v.kp : 0) + (v.hh ? v.hp : 0) + 300) / 1000 * 1.08;
+  P.setLimits([0, 24], [0, top]); P.clear().axes({ xlabel: "time of day (h)", ylabel: "power (kW)", xticks: [0, 4, 8, 12, 16, 20] });
+  // stacked areas, minute by minute, drawn per part as runs of equal height
+  const low = new Float64Array(NMIN);
+  for (const [k, , col] of PARTS) {
+    let i = k === "kettle" ? n : 0;
+    while (i < n) { const p = d.out[i][k], b = low[i]; let j = i + 1; while (j < n && d.out[j][k] === p && low[j] === b) j++; if (p > 0) { const x0 = i * DT, x1 = Math.max(j * DT, x0 + 24 * 1.5 / P.W); P.rect(x0, b, x1, b + p / 1000, { color: L.col(col), alpha: 0.85 }); } i = j; }
+    for (let q = 0; q < n; q++) low[q] += d.out[q][k] / 1000;
+  }
+  for (const a of BOIL_AT.slice(0, v.boils)) if (a <= now) { const b = low[Math.min(n - 1, Math.round(a / DT) - 1)] || 0, w = Math.max(d.boil, 24 * 2 / P.W); P.rect(a, b, a + w, b + v.kp / 1000, { color: L.col("s1"), alpha: 0.9 }); }
+  const total = d.cum[NMIN - 1], s = top / Math.max(0.5, total) * 0.9, xs = [], ys = [];
+  for (let i = 0; i < n; i += 5) { xs.push(i * DT); ys.push(d.cum[i] * s); }
+  if (n) { xs.push(n * DT); ys.push(d.cum[n - 1] * s); }
+  P.line(xs, ys, { color: L.col("ink"), width: 2.5 });
+  if (n) P.text(L.fmt(d.cum[n - 1], 2) + " kWh", xs[xs.length - 1], ys[ys.length - 1], { size: 12, weight: 700, align: "right", dx: -8, dy: -9, color: L.col("ink") });
+  // currents
+  const Ik = v.kp / V, Ih = v.hp / V, lim = V === 230 ? 13 : 15, mx = Math.max(20, (Ik + Ih) * 1.12), rows = [["kettle", Ik, "s1"], ["heater", Ih, "s2"], ["both together", Ik + Ih, "s7"]];
+  Q.setLimits([0, mx], [0, 3]); Q.clear().axes({ xlabel: "current (A)", yticks: [], grid: false });
+  rows.forEach(([nm, I, col], i) => { const y = 2.5 - i; Q.rect(0, y - 0.3, I, y + 0.3, { color: L.col(col), alpha: 0.85 }); Q.text(nm, 0, y, { size: 12, align: "right", baseline: "middle", dx: -8, color: L.col("ink"), halo: false }); const right = I < mx * 0.78; Q.text(L.fmt(I, 1) + " A" + (I > lim + 0.05 ? "  over the limit" : ""), I, y, { size: 12, weight: 700, align: right ? "left" : "right", baseline: "middle", dx: right ? 6 : -6, color: L.col("ink") }); });
+  Q.vline(lim, { color: L.col("s8"), width: 2.5 }); Q.text(V === 230 ? "13 A plug or lead" : "15 A circuit", lim, 3, { size: 11, align: "left", dx: 5, dy: -5, color: L.col("ink"), halo: false });
+  if (V === 120) { Q.vline(12, { color: L.col("s8"), width: 1.5, dash: [4, 4] }); Q.text("12 A: 3 h or more", 12, 3, { size: 11, align: "right", dx: -5, dy: -5, color: L.col("ink"), halo: false }); }
+  const okH = V === 230 ? Ih <= 13.05 : v.hh >= 3 ? Ih <= 12.001 : Ih <= 15.001;
+  L.readout("#ro", {
+    "energy today": L.fmt(total, 2) + " kWh", "cost today": (total * v.price).toFixed(2),
+    "kettle": L.fmt(d.e.kettle, 2) + " kWh, " + L.fmt(d.boil * 60, 1) + " min per litre",
+    "heater": L.fmt(d.e.heater, 2) + " kWh (" + L.pct(d.e.heater / total, 0) + ")",
+    "kettle on one outlet": Ik <= lim + 0.05 ? "fits" : "too big for it",
+    "heater on one outlet": okH ? "fits" : Ih > lim + 0.05 ? "too big for it" : "too big for hours of use",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", PARTS.map(([, nm, col]) => ({ label: nm + " (power)", color: L.col(col), kind: "box" })).concat([{ label: "energy used so far (kWh, own scale)", color: L.col("ink"), kind: "line" }]));
+function init() { now = 24; }
+function step(dt) { if (now >= 24) now = 0; now = Math.min(24, now + dt * 2.6); return now < 24; }
+const loop = L.loop((dt) => { const go = step(dt); draw(); if (!go) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run one day", "⏸ Pause"]);
+
+// ---- mechanism flow ----------------------------------------------------------------------------
+(() => {
+  const boil = BOIL_KWH / 3 * 60;                              // minutes at 3 kW
+  const circuit = (g, V, I, o) => {
+    const y0 = g.H * 0.3, y1 = g.H * 0.72, xs = g.W * 0.16, xk = g.W * 0.8, pts = [[xs, y1], [xs, y0], [xk, y0], [xk, y1], [xs, y1]];
+    g.line(pts, { color: o.hot ? "s8" : "ink2", lw: o.lw || 3 });
+    if (o.p != null) { const n = o.n || 8; for (let k = 0; k < n; k++) { const [x, y] = g.along(pts, (k / n + o.p) % 1); g.dot(x, y, 4, { tone: "s1" }); } }
+    g.box(xs - 42, (y0 + y1) / 2 - 24, 84, 48, { tone: "s4", fill: "surface", text: "supply", sub: V + " V" });
+    g.box(xk - 46, (y0 + y1) / 2 - 24, 92, 48, { tone: "s2", fill: "surface", text: "kettle", sub: "3,000 W" });
+    g.box(g.W * 0.48 - 48, y0 - 15, 96, 30, { tone: o.hot ? "s8" : null, fill: "surface", text: o.fuse, size: 11 });
+    if (I) g.chip(g.W * 0.48, (y0 + y1) / 2, "I = " + I + " A", { tone: o.hot ? "s8" : "s1" });
+  };
+  const steps = [
+    { how: 0, title: "Read the label", dur: 3, text: "This kettle's label says 3,000 W at 230 V. That is how fast it turns electricity into heat: 3,000 joules every second.",
+      draw(g, p) { circuit(g, 230, null, { fuse: "13 A fuse" }); g.ring(g.W * 0.8, g.H * 0.51, 58 + 4 * Math.sin(p * 12), { tone: "s2", lw: 2 }); } },
+    { how: 1, title: "Watts divided by volts", dur: 4, text: "The supply holds 230 V, so the current must be $3000/230 \\approx 13$ A. That is as much as a UK plug may carry.",
+      draw(g, p) { circuit(g, 230, "13.0", { p: p * 0.5, fuse: "13 A fuse" }); } },
+    { how: 2, title: "The same kettle power at 120 V", dur: 4, text: "At 120 V, 3,000 W would need $3000/120 = 25$ A: far too much for a 15 A circuit. North American kettles stay near 1,500 W and take about twice as long.",
+      draw(g, p) { circuit(g, 120, "25", { p: p * 0.9, n: 15, hot: true, lw: 5, fuse: "15 A breaker" }); } },
+    { how: 3, title: "Loads on one lead add up", dur: 4.5, text: "A 3,000 W kettle and a 2,000 W heater on one UK extension lead draw $13.0 + 8.7 = 21.7$ A through a plug made for 13 A. The plug and the lead heat up until the fuse blows, and that can take a long time.",
+      draw(g, p) { const x = g.W * 0.22, w = g.W * 0.66, X = (a) => x + a / 24 * w, y = g.H * 0.42, a = 13.04 * g.seg(p, 0, 0.4), b = 8.7 * g.seg(p, 0.45, 0.8); g.text(x - 10, y + 18, "through the plug", { size: 11, align: "right" }); g.box(X(0), y, Math.max(1, X(a) - X(0)), 36, { tone: "s1", text: a > 9 ? "kettle 13.0 A" : "" }); if (b > 0.1) g.box(X(a), y, X(a + b) - X(a), 36, { tone: "s2", text: b > 7 ? "heater 8.7 A" : "" }); g.line([[X(13), y - 22], [X(13), y + 58]], { color: "s8", lw: 3 }); g.text(X(13), y - 32, "limit 13 A", { size: 11.5 }); if (p > 0.8) g.chip(X(18), y + 62, "8.7 A too much", { tone: "s8" }); } },
+    { how: 4, title: "Power times time", dur: 5, text: "One litre in the kettle: 3 kW for " + boil.toFixed(1) + " minutes is " + BOIL_KWH.toFixed(2) + " kWh. The 2 kW heater for four hours is 8 kWh, nearly 70 times as much. Less power, far more energy.",
+      draw(g, p) { const x0 = 60, y0 = g.H * 0.82, w = g.W - 100, h = g.H * 0.62, X = (t) => x0 + w * t / 4.4, Y = (k) => y0 - h * k / 3.3; g.line([[x0, y0 - h], [x0, y0], [x0 + w, y0]], { color: "axis", lw: 2 }); for (const k of [1, 2, 3]) g.text(x0 - 6, Y(k), k + " kW", { size: 10.5, align: "right" }); for (const t of [1, 2, 3, 4]) g.text(X(t), y0 + 14, t + " h", { size: 10.5 });
+        g.line([[X(0), y0], [X(0), Y(2)], [X(4 * g.seg(p, 0.25, 0.9)), Y(2)], [X(4 * g.seg(p, 0.25, 0.9)), y0]], { color: "s2", lw: 1.5, close: true, fill: g.a("s2", 0.45) });
+        g.box(X(0), Y(3), Math.max(3, X(boil / 60) - X(0)), y0 - Y(3), { fill: "s1", stroke: "s1" }); g.text(X(boil / 60) + 8, Y(3) + 6, "kettle: " + BOIL_KWH.toFixed(2) + " kWh", { size: 11.5, align: "left", bold: true }); if (p > 0.6) g.text(X(2), Y(1), "heater: 8 kWh", { size: 13, bold: true }); } },
+  ];
+  L.flow({ title: "Watch watts become amps and kilowatt-hours", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

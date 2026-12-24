@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dew point and condensation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="dew-point-condensation">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never block air vents or flues to stop draughts.</b> Rooms with a gas, oil or solid-fuel appliance that takes its air from the room need their vents to burn safely; blocking them can cause carbon-monoxide poisoning (<a href="../../01-safety-first/carbon-monoxide/index.html">Carbon monoxide</a>). Fit a carbon-monoxide alarm near every fuel-burning appliance.</li>
+<li><b>Portable paraffin (kerosene) and bottled-gas heaters</b> release the water from burning their fuel straight into the room, along with combustion gases: they make condensation worse and need ventilation.</li>
+<li><b>Dehumidifiers and water:</b> empty the tank with the unit unplugged, keep the cable away from water, and do not run it in a bathroom unless it is rated for it.</li>
+<li><b>Mould is a health hazard</b>, especially for children, older people, pregnant women and anyone with asthma, another lung condition or a weak immune system (UK government guidance). Small patches can be cleaned with care (<a href="../../08-damp-mould/mould-cleanup/index.html">Cleaning small mould patches</a>); larger areas are a job for professionals.</li>
+<li><b>When to call a professional:</b> if damp patches appear after rain or are not where the walls are coldest (that points to a leak, penetrating or rising damp, not condensation), if mould covers about 1 m² (10 sq ft) or more, if it keeps coming back after you have reduced the humidity, or before insulating walls (internal insulation done badly moves the condensation into the wall). Tenants: tell your landlord in writing; in England, landlords are legally responsible for dealing with damp and mould.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Air always carries some invisible water vapour, and warm air can carry far more than cold air: at 20 °C it can hold about twice as much as at 10 °C. Relative humidity says how full the air is compared with the most it could hold at its temperature. Now cool a parcel of room air without adding or removing any water. The amount of vapour stays the same, but the most it could hold shrinks, so its relative humidity climbs. At one particular temperature, the dew point, the air is full, and any further cooling squeezes water out as droplets. Indoors in winter, the coldest surfaces are the ones that lose heat fastest to the outside: single-glazed windows, the corners of outside walls, and wall behind a wardrobe that keeps the room's warmth away. Air touching them cools down. If the surface is below the dew point, water condenses on it; if it is only a little above, the air at the surface is still very humid, and mould can grow on it without any visible water. That is why the same room can have dry walls, a mouldy corner and a streaming window all at once.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Room air at its temperature and relative humidity holds a fixed amount of vapour, with a dew point: the temperature at which that vapour would saturate the air.</li>
+    <li>Heat leaking out through a wall or window makes its inside surface colder than the room: the worse the U-value and the colder it is outside, the colder the surface.</li>
+    <li>Air touching the surface cools to its temperature, and its relative humidity rises, though the amount of water in it is the same.</li>
+    <li>If the surface's relative humidity stays above about 80 % for days, mould can start to grow, even with no visible water.</li>
+    <li>Where the surface is below the dew point (a single-glazed window, a cold corner, behind a wardrobe), water condenses as droplets.</li>
+  </ol>
+</div>
+<h2>The dew point</h2>
+<p>How much vapour air can hold before it saturates is described by the saturation vapour pressure, which rises steeply with temperature. Meteorologists use the Magnus formula for it; the coefficients below are those recommended by Alduchov and Eskridge (1996), accurate to better than half a percent between −40 °C and 50 °C.</p>
+$$ e_{\mathrm{s}}(T) = 6.1094 \exp\!\left(\frac{17.625\, T}{T + 243.04}\right), \qquad e = \phi\, e_{\mathrm{s}}(T_{\mathrm{i}}) $$
+<span class="fx"><b>In words:</b> the most water vapour air can hold, measured as a pressure, grows roughly exponentially with temperature: it about doubles for every 10–11 degrees. At 20 °C it is 23.3 hPa, at 10 °C 12.3 hPa. The vapour actually in the room air is the relative humidity times that maximum: at 20 °C and 60 %, 14.0 hPa.<span class="sym">$e_{\mathrm{s}}$ — saturation vapour pressure (hPa); $T$ — temperature (°C); $e$ — vapour pressure of the room air (hPa); $\phi$ — relative humidity (a fraction, 0.6 for 60 %); $T_{\mathrm{i}}$ — room air temperature (°C)</span></span>
+$$ T_{\mathrm{d}} = \frac{243.04\, \gamma}{17.625 - \gamma}, \qquad \gamma = \ln \phi + \frac{17.625\, T_{\mathrm{i}}}{243.04 + T_{\mathrm{i}}} $$
+<span class="fx"><b>In words:</b> the dew point is the temperature at which the room air's vapour would just saturate: the Magnus formula turned inside out. Room air at 20 °C and 60 % has a dew point of 12.0 °C; at 20 °C and 50 %, 9.3 °C; at 20 °C and 70 %, 14.4 °C. Every surface in the room that is colder than the dew point gets wet.<span class="sym">$T_{\mathrm{d}}$ — dew point (°C); $\gamma$ — a helper quantity (no unit)</span></span>
+<h2>How cold is the wall's surface?</h2>
+<p>Heat flows from the room to the outside through the wall's layers in series (see <a href="../../07-heating-cooling/u-values-heat-loss/index.html">Heat loss and U-values</a>). The thin film of still air on the inside face is one of those layers, and the temperature drops across it in proportion to its share of the total resistance:</p>
+$$ T_{\mathrm{si}} = T_{\mathrm{i}} - \frac{R_{\mathrm{si}}}{R_{\mathrm{si}} + R_{\mathrm{wall}} + R_{\mathrm{se}}} \,(T_{\mathrm{i}} - T_{\mathrm{e}}), \qquad \phi_{\mathrm{s}} = \frac{e}{e_{\mathrm{s}}(T_{\mathrm{si}})} $$
+<span class="fx"><b>In words:</b> the inside surface sits below room temperature by a fraction of the indoor–outdoor difference, and that fraction is the inside air film's share of the total resistance. A badly insulated wall has little resistance of its own, so the film's share is large and the surface is cold; a well-insulated wall keeps its surface within a degree or so of the room. Where the air film is thicker and stiller, in a corner or behind furniture, its resistance is larger and the surface colder still. The relative humidity right at the surface is the room's vapour pressure divided by the saturation pressure at the surface temperature.<span class="sym">$T_{\mathrm{si}}$ — inside surface temperature (°C); $T_{\mathrm{e}}$ — outside temperature (°C); $R_{\mathrm{si}}$ — inside surface resistance: 0.13 m²K/W on an open wall, 0.25 m²K/W as used in mould checks for corners and poorly ventilated spots (m²K/W); $R_{\mathrm{wall}}$ — resistance of the wall's own layers (m²K/W); $R_{\mathrm{se}}$ — outside surface resistance, 0.04 m²K/W; $\phi_{\mathrm{s}}$ — relative humidity at the surface</span></span>
+<p>Building scientists judge a wall by its temperature factor, $f_{R\mathrm{si}} = (T_{\mathrm{si}} - T_{\mathrm{e}})/(T_{\mathrm{i}} - T_{\mathrm{e}})$: the fraction of the indoor–outdoor difference that the surface keeps. BRE's guidance for UK dwellings (IP1/06, cited in the Approved Documents) asks for at least 0.75 at junctions and corners; the German standard DIN 4108-2 uses 0.70 with $R_{\mathrm{si}} = 0.25$ m²K/W. The surface-humidity limit of 80 % for mould comes from ISO 13788, the international standard for surface condensation and mould risk.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Streaming windows</b> on cold mornings: the glass, especially single glazing and the edges of old double glazing, is the coldest surface in the room. Water runs down, soaks the sill and rots timber frames.</li>
+<li><b>Black mould in the top corners of outside walls</b>, along the skirting, around window reveals and behind furniture: places where the wall is coldest and the air moves least.</li>
+<li><b>Mould on the back of a wardrobe</b> or on clothes inside it, against an outside wall.</li>
+<li><b>Condensation in unheated rooms</b>: warm moist air from the kitchen or bathroom drifts into a cold bedroom and condenses there.</li>
+<li><b>Too much moisture made indoors</b>: drying washing on radiators, cooking without lids or a fan, long showers with no extraction, an unflued heater, many people in a small flat.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Is it condensation?</b> Condensation is worst in cold weather, on cold surfaces (glass, outside-wall corners, behind furniture, north-facing rooms), and in the mornings; it comes and goes with how the home is used. Damp that appears after rain, high up near a gutter or low down near the ground, or on an inside wall, is more likely a leak, penetrating damp or rising damp.</li>
+<li><b>Measure the humidity.</b> A cheap digital hygrometer in each room. The US EPA recommends keeping indoor humidity below 60 %, ideally between 30 and 50 %. Readings that stay above about 60–65 % in winter mean too much moisture or too little ventilation.</li>
+<li><b>Measure the surfaces</b> (optional): an infrared thermometer pointed at the glass, a corner and the open wall, compared with the dew point from the lab.</li>
+</ol>
+<h2>Fix it: less moisture, warmer surfaces (owner level)</h2>
+<ol>
+<li><b>Extract moisture where it is made.</b> Use the kitchen and bathroom extractor fans while cooking and showering and for a while afterwards, with the door closed; cover pans.</li>
+<li><b>Keep trickle vents open</b> and air vents clear, and open a window briefly after a shower or cooking.</li>
+<li><b>Dry washing outside,</b> or in a tumble dryer that is vented outside or condenses into a tank; not on radiators.</li>
+<li><b>Keep rooms evenly warm.</b> A cold room with the door open gathers the whole home's moisture; low steady heating keeps surfaces above the dew point better than short bursts.</li>
+<li><b>Move furniture away from outside walls</b>, leaving a gap for air, and do not overfill wardrobes on outside walls.</li>
+<li><b>Wipe windows and sills dry</b> in the morning, and use a dehumidifier in problem rooms.</li>
+<li><b>Clean small patches of mould</b> as described in <a href="../../08-damp-mould/mould-cleanup/index.html">Cleaning small mould patches</a>.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The damp follows rain, or is not on the coldest surfaces: a surveyor or builder should look for leaks, penetrating damp or rising damp.</li>
+<li>Mould covers about 1 m² (10 sq ft) or more, keeps coming back, or is in a home with someone vulnerable to it.</li>
+<li>Insulating or upgrading walls and windows, ventilation systems (continuous extract or heat-recovery ventilation), and new extractor fans that need wiring: an installer or electrician.</li>
+<li>Tenants: report it to the landlord in writing. In England, the government's guidance is clear that landlords are responsible for damp and mould and that it must not be blamed on "lifestyle"; social landlords must investigate significant damp and mould within set times under Awaab's Law (in force from 27 October 2025).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li>The physics is the same everywhere; climates and buildings differ. Cold, damp climates with solid masonry walls (the UK, Ireland, much of northern and central Europe) see the most winter condensation; hot humid climates can see condensation the other way round, on the cold surfaces of air-conditioned rooms and ducts.</li>
+<li><b>England:</b> Approved Document F sets minimum ventilation (extract fans in kitchens and bathrooms, background ventilation) for new work. Social housing falls under Awaab's Law.</li>
+<li><b>USA and Canada:</b> the EPA's guidance on mould and moisture (keep humidity below 60 %, ideally 30–50 %); building codes set kitchen and bathroom exhaust; in very cold climates, guidance recommends lower winter indoor humidity to protect windows and walls.</li>
+<li><b>Germany:</b> DIN 4108-2 sets the minimum thermal protection against mould (a temperature factor of 0.70); ventilation concepts for new and renovated homes follow DIN 1946-6.</li>
+</ul>
+<p><b>About the model.</b> Steady heat flow through flat layers. The wall's own resistance is taken from its U-value with the standard surface resistances (0.13 inside, 0.04 outside). The open wall and the window use 0.13 m²K/W inside; the corner uses 0.25 m²K/W, the value used in mould checks to stand for corners and places where the air moves little; behind the wardrobe the lab adds a further 0.5 m²K/W of trapped still air, a model assumption (real values depend on the gap and the furniture). The window is the centre of the pane; its edges and frame are often colder. Real corners are colder still because heat leaves through two walls at once (a two-dimensional effect the lab leaves out), and the room's humidity is not the same everywhere. Typical U-values: solid brick 2.1, unfilled cavity wall 1.5, filled cavity 0.5, insulated wall 0.3 W/m²K; single glazing 5.7, old double glazing 2.8, modern double glazing 1.4 (the most a replacement window may have in England under Approved Document L).</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Defaults: 20 °C and 60 % inside, 0 °C outside, a solid brick wall and old double glazing. The dew point is 12.0 °C. The open wall is at 14.5 °C with 85 % humidity at its surface (mould risk), the corner at 11.6 °C and behind the wardrobe 6.3 °C are below the dew point (wet), and the glass at 12.7 °C is just above it, at 95 % surface humidity: on a colder night it mists over.</li>
+<li>Switch to single glazing: the glass drops to about 5.2 °C and streams with water. Now drop the indoor humidity to 45 %: the dew point falls to 7.7 °C, the open wall is dry and the corner is out of the condensation zone, but behind the wardrobe and on the glass it is still wet.</li>
+<li>Back to 60 %, choose the insulated wall (0.3 W/m²K): every wall surface rises above 16 °C and all three wall spots are safe, even behind the wardrobe. Insulation warms the surface.</li>
+<li>Look at the lower chart: on the solid brick wall at 60 %, the corner gets wet below about 1 °C outside, and the open wall stays above the dew point down to about −9 °C.</li>
+</ul></div>
+<div class="refs">References: O. A. Alduchov and R. E. Eskridge, "Improved Magnus form approximation of saturation vapor pressure", Journal of Applied Meteorology 35 (1996) 601–609; ISO 13788, "Hygrothermal performance of building components and building elements: internal surface temperature to avoid critical surface humidity and interstitial condensation" (80 % surface humidity criterion); ISO 6946 (surface resistances 0.13 and 0.04 m²K/W); BRE Information Paper IP1/06, "Assessing the effects of thermal bridging at junctions and around openings" (temperature factor 0.75 for dwellings); DIN 4108-2, "Thermal protection and energy economy in buildings: minimum requirements to thermal insulation"; US EPA, "A Brief Guide to Mold, Moisture and Your Home" (humidity below 60 %, ideally 30–50 %); UK Government (DLUHC and UKHSA), "Understanding and addressing the health risks of damp and mould in the home" (2023); UK Government, "Awaab's Law" guidance for social landlords (2025); HM Government, Approved Document F (ventilation) and Approved Document L (2021).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model ---------------------------------------------------------------------------------------
+const A_M = 17.625, B_M = 243.04, RSI = 0.13, RSE = 0.04, RCORNER = 0.25, RFURN = 0.5;
+const es = (T) => 6.1094 * Math.exp(A_M * T / (T + B_M));
+function dewPoint(T, rh) { const g = Math.log(rh) + A_M * T / (B_M + T); return B_M * g / (A_M - g); }
+function T80(e) { const g = Math.log(e / 0.8 / 6.1094); return B_M * g / (A_M - g); } // surface temperature at which the surface humidity reaches 80 %
+function surface(Ti, Te, U, rsi) { const Rw = Math.max(0.001, 1 / U - RSI - RSE); return Ti - rsi / (rsi + Rw + RSE) * (Ti - Te); }
+const WALLS = { solid: { U: 2.1, name: "solid brick (U 2.1)" }, cavity: { U: 1.5, name: "unfilled cavity (U 1.5)" }, filled: { U: 0.5, name: "filled cavity (U 0.5)" }, ins: { U: 0.3, name: "insulated wall (U 0.3)" } };
+const GLASS = { single: { U: 5.7, name: "single glazing (U 5.7)" }, old: { U: 2.8, name: "old double glazing (U 2.8)" }, modern: { U: 1.4, name: "modern double glazing (U 1.4)" } };
+const ui = L.controls("#ctl", {
+  ti: { label: "indoor temperature", min: 14, max: 25, step: 0.5, value: 20, fmt: (v) => v + " °C" },
+  rh: { label: "indoor relative humidity", min: 30, max: 90, step: 1, value: 60, fmt: (v) => v + " %" },
+  te: { label: "outdoor temperature", min: -15, max: 15, step: 0.5, value: 0, fmt: (v) => v + " °C" },
+  wall: { type: "select", label: "outside wall", options: Object.fromEntries(Object.entries(WALLS).map(([k, w]) => [k, w.name])), value: "solid" },
+  glass: { type: "select", label: "window", options: Object.fromEntries(Object.entries(GLASS).map(([k, w]) => [k, w.name])), value: "old" },
+}, () => draw());
+function spots(Ti, rh, Te, wall, glass) {
+  const e = rh / 100 * es(Ti), Uw = WALLS[wall].U, Ug = GLASS[glass].U;
+  const mk = (name, T) => ({ name, T, rh: Math.min(1, e / es(T)), f: (T - Te) / Math.max(1e-6, Ti - Te) });
+  return { e, Td: dewPoint(Ti, rh / 100), T80: T80(e),
+    list: [mk("open wall", surface(Ti, Te, Uw, RSI)), mk("corner", surface(Ti, Te, Uw, RCORNER)), mk("behind the wardrobe", surface(Ti, Te, Uw, RCORNER + RFURN)), mk("window glass", surface(Ti, Te, Ug, RSI))] };
+}
+const state = (s, S) => (s.T < S.Td ? "wet" : s.rh >= 0.8 ? "mould" : "dry");
+const TONE = { wet: "s1", mould: "s4", dry: "s3" };
+// ---- canvas 1: the wall seen from inside the room ------------------------------------------------
+const P = new L.Plot("#c", { height: 290, xlim: [0, 100], ylim: [0, 61], pad: { l: 4, r: 4, t: 4, b: 4 } });
+function drops(x0, y0, x1, y1, n, seed) { const R = L.Random(seed); for (let k = 0; k < n; k++) P.dot(L.lerp(x0, x1, R.u()), L.lerp(y0, y1, R.u()), { r: 1.8 + 1.6 * R.u(), color: L.col("s1"), ring: false, alpha: 0.9 }); }
+function draw() {
+  const v = ui.v, S = spots(v.ti, v.rh, v.te, v.wall, v.glass), [open, corner, furn, glass] = S.list;
+  P.clear();
+  const fill = (x0, y0, x1, y1, s, a = 0.35) => P.rect(x0, y0, x1, y1, { fill: L.col(TONE[state(s, S)]), alpha: a });
+  fill(4, 6, 92, 56, open, 0.22);                     // the open wall
+  fill(88, 6, 92, 56, corner, 0.6); fill(4, 52, 92, 56, corner, 0.6); // corner strips: the outside corner and the ceiling edge
+  fill(40, 20, 66, 46, glass, 0.55);                  // window
+  P.rect(40, 20, 66, 46, { fill: L.col("surface"), alpha: 0, stroke: L.col("ink2"), width: 2 }); P.line([53, 53], [20, 46], { color: L.col("ink2"), width: 1.5 });
+  P.rect(38, 17, 68, 20, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2"), width: 1 });
+  fill(8, 6, 24, 44, furn, 0.6);                      // wall behind the wardrobe (shown through a cut-away)
+  P.rect(8, 6, 24, 44, { fill: L.col("surface"), alpha: 0, stroke: L.col("ink2"), width: 1.5, dash: [4, 3] });
+  P.rect(24, 6, 30, 44, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2"), width: 1 });
+  P.text("wardrobe (cut away)", 19, 47, { size: 10.5, color: L.col("ink2") });
+  if (state(glass, S) === "wet") drops(41, 21, 65, 45, 40, 3);
+  if (state(corner, S) === "wet") { drops(88.5, 8, 91.5, 55, 14, 5); drops(5, 52.5, 91, 55.5, 16, 7); }
+  if (state(furn, S) === "wet") drops(9, 8, 23, 43, 18, 9);
+  if (state(open, S) === "wet") drops(31, 8, 86, 50, 30, 11);
+  const lab = (s, x, y, al = "center") => { P.text(s.name, x, y + 2.4, { size: 10.5, align: al, color: L.col("ink") }); P.text(s.T.toFixed(1) + " °C · " + Math.round(100 * s.rh) + " %", x, y - 1.6, { size: 10.5, align: al, weight: "bold", color: L.col("ink") }); };
+  lab(open, 77, 12); lab(corner, 86, 47, "right"); lab(furn, 16, 30); lab(glass, 53, 33);
+  P.line([4, 92], [6, 6], { color: L.col("ink2"), width: 2 }); P.text("floor", 50, 3, { size: 10.5, color: L.col("ink2") });
+  P.text("outside corner ↓", 92, 58.3, { size: 10.5, color: L.col("ink2"), align: "right" });
+  // ---- canvas 2: surface temperatures against the outdoor temperature
+  const xs = L.linspace(-15, 15, 61), cols = ["s3", "s7", "s2", "s1"];
+  const curves = [0, 1, 2, 3].map((k) => xs.map((te) => spots(v.ti, v.rh, te, v.wall, v.glass).list[k].T));
+  const ylo = Math.min(-2, Math.floor(Math.min(...curves[3]) - 1)), yhi = v.ti + 1;
+  P2.setLimits([-15, 15], [ylo, yhi]);
+  P2.clear().axes({ xlabel: "outdoor temperature (°C)", ylabel: "surface temperature (°C)", grid: true });
+  P2.rect(-15, ylo, 15, S.Td, { fill: L.col("s1"), alpha: 0.1 }); P2.rect(-15, S.Td, 15, Math.min(yhi, S.T80), { fill: L.col("s4"), alpha: 0.12 });
+  P2.hline(S.Td, { color: L.col("s1"), dash: [5, 4] }); P2.text("dew point " + S.Td.toFixed(1) + " °C: below, water condenses", 14.6, S.Td, { size: 10.5, align: "right", dy: 11, color: L.col("s1") });
+  if (S.T80 < yhi - 0.5) { P2.hline(S.T80, { color: L.col("s4"), dash: [5, 4] }); P2.text("80 % at the surface: " + S.T80.toFixed(1) + " °C", -14.6, S.T80, { size: 10.5, align: "left", dy: -7, color: L.col("s4") }); }
+  curves.forEach((c, k) => P2.line(xs, c, { color: L.col(cols[k]), width: 2.2 }));
+  P2.vline(v.te, { color: L.col("ink2"), dash: [3, 3] });
+  S.list.forEach((s, k) => P2.dot(v.te, s.T, { r: 5, color: L.col(cols[k]) }));
+  const word = { wet: "condensation", mould: "mould risk", dry: "dry" };
+  L.readout("#ro", {
+    "dew point": S.Td.toFixed(1) + " °C",
+    "80 % surface humidity at": S.T80.toFixed(1) + " °C",
+    "open wall": open.T.toFixed(1) + " °C, " + word[state(open, S)],
+    "corner": corner.T.toFixed(1) + " °C, " + word[state(corner, S)] + " (f = " + corner.f.toFixed(2) + ")",
+    "behind the wardrobe": furn.T.toFixed(1) + " °C, " + word[state(furn, S)],
+    "window glass": glass.T.toFixed(1) + " °C, " + word[state(glass, S)],
+  });
+}
+const P2 = new L.Plot("#c2", { height: 240, xlim: [-15, 15], ylim: [-2, 21], pad: { l: 48, b: 40, r: 14, t: 12 } });
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "dry", color: L.col("s3"), kind: "box" }, { label: "mould risk (surface 80 % or more)", color: L.col("s4"), kind: "box" }, { label: "below the dew point: wet", color: L.col("s1"), kind: "box" }]);
+L.legend("#leg2", [{ label: "open wall", color: L.col("s3"), kind: "line" }, { label: "corner", color: L.col("s7"), kind: "line" }, { label: "behind the wardrobe", color: L.col("s2"), kind: "line" }, { label: "window glass", color: L.col("s1"), kind: "line" }]);
+function init() {}
+
+// ---- mechanism flow: 20 °C / 60 % room, 0 °C outside, solid brick wall ------------------------------
+(() => {
+  const S = spots(20, 60, 0, "solid", "single"), [open, corner, furn, glass] = S.list, e = S.e;
+  const col = (t) => L.rgbStr(L.div(L.clamp((t - 12) / 9, -1, 1)));
+  const scene = (g, o) => {
+    const W = g.W, H = g.H, wx = W * 0.62, ww = W * 0.1, y0 = H * 0.1, y1 = H * 0.82;
+    g.box(wx, y0, ww, y1 - y0, { fill: g.a("s2", 0.25), stroke: g.c("ink2"), text: "", r: 0 });
+    g.text(wx + ww / 2, y1 + 14, "wall", { size: 10.5, color: "ink2" });
+    g.text(W * 0.3, y1 + 14, "room 20 °C", { size: 10.5, color: "ink2" }); g.text(wx + ww + W * 0.1, y1 + 14, "outside 0 °C", { size: 10.5, color: "ink2" });
+    if (o.film) { g.box(wx - W * 0.045, y0, W * 0.045, y1 - y0, { fill: g.a("s1", 0.12 * o.film), stroke: g.a("s1", 0.3 * o.film), r: 0 }); }
+    return { wx, y0, y1 };
+  };
+  const parcel = (g, x, y, T, rh, label) => { g.dot(x, y, 22, { tone: rh >= 0.999 ? "s1" : rh >= 0.8 ? "s4" : "s3", alpha: 0.85 }); g.text(x, y - 4, T.toFixed(1) + " °C", { size: 11, bold: true }); g.text(x, y + 9, Math.round(rh * 100) + " %", { size: 10.5 }); if (label) g.text(x, y + 36, label, { size: 10.5, color: "ink2" }); };
+  const steps = [
+    { how: 0, title: "Room air and its dew point", dur: 4, text: `Room air at 20 °C and 60 % holds water vapour at ${e.toFixed(1)} hPa. Cooled to ${S.Td.toFixed(1)} °C, that vapour would saturate it: the dew point.`,
+      draw(g, p) { scene(g, {}); parcel(g, g.W * 0.25, g.H * 0.45, 20, 0.6, "a parcel of room air"); g.chip(g.W * 0.25, g.H * 0.15, "dew point " + S.Td.toFixed(1) + " °C", { tone: "s1", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "The wall's surface is colder", dur: 4, text: `Heat leaks out through the solid brick wall (U 2.1). The still air film on the inside face takes part of the 20 K drop, so the surface is at ${open.T.toFixed(1)} °C.`,
+      draw(g, p) { const s = scene(g, { film: g.seg(p, 0, 0.5) }); for (let k = 0; k < 4; k++) { const u = (p + k / 4) % 1; g.arrow(g.W * 0.4 + u * g.W * 0.4, s.y0 + (k + 1) * (s.y1 - s.y0) / 5, g.W * 0.44 + u * g.W * 0.4, s.y0 + (k + 1) * (s.y1 - s.y0) / 5, { color: "s8", lw: 2 }); }
+        g.chip(s.wx - 4, s.y0 + 14, "surface " + open.T.toFixed(1) + " °C", { tone: "s2", align: "right" }); } },
+    { how: 2, title: "Air at the surface cools, humidity rises", dur: 4.5, text: `The parcel drifts to the wall and cools to ${open.T.toFixed(1)} °C. It holds the same water, but now it is ${Math.round(open.rh * 100)} % full.`,
+      draw(g, p) { const s = scene(g, { film: 1 }), t = g.seg(p, 0, 0.8), T = 20 + (open.T - 20) * t, rh = Math.min(1, e / es(T)); parcel(g, L.lerp(g.W * 0.25, s.wx - 26, t), g.H * 0.45, T, rh, "same water, colder"); } },
+    { how: 3, title: "Above 80 %: mould risk", dur: 4, text: `At ${Math.round(open.rh * 100)} % the open wall's surface is above the 80 % mould threshold of ISO 13788. Day after day, mould can grow here with no visible water.`,
+      draw(g, p) { const s = scene(g, { film: 1 }); parcel(g, s.wx - 26, g.H * 0.45, open.T, open.rh, ""); g.chip(g.W * 0.3, g.H * 0.2, "80 % reached at " + S.T80.toFixed(1) + " °C", { tone: "s4", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 4, title: "Below the dew point: water", dur: 5, text: `In the corner the surface is ${corner.T.toFixed(1)} °C, behind the wardrobe ${furn.T.toFixed(1)} °C, on single glazing ${glass.T.toFixed(1)} °C: all below the ${S.Td.toFixed(1)} °C dew point, so water condenses as droplets.`,
+      draw(g, p) { const W = g.W, H = g.H, items = [open, corner, furn, glass], bw = W * 0.17;
+        items.forEach((s, k) => { const x = W * 0.08 + k * W * 0.22, a = k === 0 ? 1 : g.seg(p, 0.1 + 0.2 * k, 0.3 + 0.2 * k), wet = s.T < S.Td;
+          g.box(x, H * 0.25, bw, H * 0.4, { fill: col(s.T), alpha: a, text: s.T.toFixed(1) + " °C", sub: wet ? "wet" : "mould risk", stroke: g.c("ink2") });
+          g.text(x + bw / 2, H * 0.72, s.name, { size: 10.5, max: bw + 10, alpha: a });
+          if (wet) { const R = L.Random(k + 1); for (let d = 0; d < 10; d++) g.dot(x + 6 + R.u() * (bw - 12), H * 0.27 + R.u() * H * 0.08, 2.5, { tone: "s1", alpha: a }); } });
+        g.chip(W * 0.5, H * 0.12, "dew point " + S.Td.toFixed(1) + " °C", { tone: "s1" }); } },
+  ];
+  L.flow({ title: "Watch room air reach a cold wall", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bleeding radiators</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="bleeding-radiators">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Turn the heating off and let the radiators cool before you bleed them.</b> The water inside can be at 70–80 °C and spits out of the bleed valve under pressure: it scalds. Cool water also means the pump is not pushing air around while you work.</li>
+<li>Hold a folded cloth under the valve and open it slowly, only a little: the small bleed screw can come right out if you unscrew it too far, and then water keeps pouring out until you get it back in.</li>
+<li><b>Never put a flame near the bleed valve.</b> Gas that has to be let out again and again can be hydrogen made by corrosion inside the system, and hydrogen burns.</li>
+<li><b>On a sealed system (a pressure gauge on the boiler), check the pressure afterwards</b> and top it up through the filling loop if it has fallen below about 1 bar (<a href="../../07-heating-cooling/boiler-pressure/index.html">Boiler pressure</a>). Never open the boiler casing.</li>
+<li><b>When to call a professional:</b> if radiators stay cold at the bottom (sludge), if you have to bleed the same radiator every few weeks, if the water from the valve is black or rusty, if a valve leaks or is seized, or if the system keeps losing pressure. A heating engineer (Gas Safe registered in the UK if the boiler must be worked on) can flush the system, add inhibitor and find leaks.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A radiator is a flat steel tank that hot water flows through. The water gives up its heat to the steel, and the steel warms the room. Air or gas that gets into the system is far lighter than water, so it floats up and collects at the highest point it can reach: the top of a radiator, especially an upstairs one. Where there is gas inside, there is no hot water touching the steel, so the top of the radiator stays cold while the bottom is hot. The radiator gives out less heat, and the boiler runs longer to make up for it. Bleeding is simply opening a tiny valve at the top corner to let the gas out, until water arrives behind it. On a sealed system, the water that fills the space comes from the expansion vessel, so the pressure gauge falls a little. Air is not the only reason a radiator is cold: sludge settles at the bottom, and a stuck valve stops the flow altogether. Where the cold part is tells you which.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Air dissolved in fresh water comes out as the water heats, and corrosion of the steel makes gas; both bubbles rise to the top of the radiator.</li>
+    <li>Where the gas sits, no hot water touches the steel: the top is cold, and the radiator's heat output drops.</li>
+    <li>With the heating off and cool, opening the bleed valve lets the system pressure push the gas out with a hiss.</li>
+    <li>When water spits out, all the gas is gone: close the valve.</li>
+    <li>On a sealed system, water from the expansion vessel fills the space, so the pressure falls; top it up if it is below about 1 bar.</li>
+  </ol>
+</div>
+<h2>Where does the air come from?</h2>
+<p>Fresh mains water holds dissolved air, and warm water holds less of it than cold, so after a system is filled or topped up the air comes out of solution as the boiler heats the water, and the bubbles drift to the radiators' tops. The other source is the system itself: steel radiators and iron fittings slowly corrode in water, and the corrosion gives off hydrogen and leaves black iron oxide (magnetite), the sludge that settles at the bottom. A system with the right dose of corrosion inhibitor, a magnetic filter and no leaks makes very little gas; one that needs frequent bleeding is telling you that something is corroding, leaking or letting air in. Baxi notes that air at the tops of radiators collects over time and is normal, and that radiators needing bleeding more often than usual may mean a leak.</p>
+<h2>How much heat does a cold patch cost?</h2>
+$$ Q = Q_{50} \left( \frac{\Delta T}{50\ \mathrm{K}} \right)^{n} $$
+<span class="fx"><b>In words:</b> a radiator's makers test it at a standard temperature difference of 50 K between the average water temperature and the room (75 °C flow, 65 °C return, 20 °C room) and print that output, $Q_{50}$. At any other temperature difference, the output scales with the ratio raised to the power $n$, about 1.3, because warm air rises faster past a hotter surface. A single-panel radiator 600 mm high and 1 metre long gives about 980 W at 50 K. Only the part that hot water reaches does this work: a cold band at the top a quarter of the height deep takes away about a quarter of the output.<span class="sym">$Q$ — heat output (W); $Q_{50}$ — rated output at 50 K (W); $\Delta T$ — average water temperature minus room temperature (K); $n$ — the radiator's exponent, 1.29 for this radiator</span></span>
+<p>The pressure drop on a sealed system after bleeding follows from Boyle's law in the expansion vessel. The gas you let out was squeezed at the system's pressure; the same volume of water now leaves the vessel to fill its place, the vessel's gas cushion grows by that volume, and its pressure falls in proportion. With an 8-litre vessel pre-charged to 0.75 bar and the system at 1.2 bar, each litre of gas bled out costs about 0.3 bar (the lab and <a href="../../07-heating-cooling/boiler-pressure/index.html">Boiler pressure</a> show the calculation). A litre is a cold band about 18 cm deep in the lab's radiator, which holds 3.25 litres of water.</p>
+<h2>What goes wrong: reading the cold patch</h2>
+<ul>
+<li><b>Cold at the top, hot at the bottom:</b> trapped air or gas. Bleed it.</li>
+<li><b>Hot at the top, cold along the bottom, often worst in the middle:</b> sludge (magnetite and debris) blocking the lower channels. Bleeding will not help; the system needs cleaning. Dark or black water from the bleed valve is a sign of it.</li>
+<li><b>Cold all over while the others are hot:</b> no water is flowing through it. Usually a thermostatic radiator valve (TRV) whose pin has stuck down after the summer, or a lockshield valve (the one with a plain cap on the other end) that has been closed. If it is cold all over and only warm near the inlet, the valve is barely open or the system is unbalanced.</li>
+<li><b>All radiators cold, or only the ones far from the boiler:</b> a boiler, pump or pressure problem, or a system that needs balancing, not air in one radiator.</li>
+<li><b>A gurgling, trickling noise</b> in pipes and radiators: air moving around in the system.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li>Run the heating for 15–20 minutes, then carefully feel each radiator at the top, the bottom and the middle (they can be hot enough to hurt: use the back of your hand briefly).</li>
+<li>Note the pattern for each one, as in the list above. Check the TRV: turn it to maximum, and if the radiator stays cold, take its head off (it unscrews or unclips) and see if the pin underneath springs up and down when you press it gently.</li>
+<li>Look at the boiler's pressure gauge before you start, so you know what it was.</li>
+</ol>
+<h2>Fix it: bleed a radiator (owner level)</h2>
+<p>You need: a radiator key (a small square socket, sold everywhere; some valves take a flat screwdriver instead), a folded cloth or old towel, and a small container.</p>
+<ol>
+<li><b>Turn the heating off and let the radiators cool</b> (Baxi, British Gas). Note the boiler pressure.</li>
+<li><b>Find the bleed valve</b>: a small square spindle or slot in a round fitting at one top corner of the radiator.</li>
+<li><b>Hold the cloth under it,</b> fit the key, and <b>turn it slowly anticlockwise</b>, a small amount. You will hear a hiss as the gas escapes.</li>
+<li><b>Close it as soon as water appears</b> (a steady dribble, not spitting bubbles), turning clockwise until it is just firm. Do not overtighten: the spindle is small.</li>
+<li><b>Repeat for each radiator that was cold at the top.</b> Air collects most in the highest radiators, upstairs and towel rails, so Baxi suggests checking those first.</li>
+<li><b>Check the boiler's pressure gauge</b> on a sealed system. If it is below about 1 bar, top it up to 1–1.5 bar through the filling loop as the boiler's manual describes (<a href="../../07-heating-cooling/boiler-pressure/index.html">Boiler pressure</a>). An open-vented system refills itself from its loft tank.</li>
+<li><b>Turn the heating back on</b> and feel the radiators again after 20 minutes: the top should now be as warm as the rest.</li>
+</ol>
+<div class="callout"><b>Pitfall</b>Bleeding a radiator with the pump running and the system hot gives scalding water and can draw more air in elsewhere. And if a radiator is still cold at the bottom after bleeding, more bleeding only lowers the pressure: it is sludge.</div>
+<h2>When to call a professional</h2>
+<ul>
+<li>Radiators cold at the bottom, black water from the bleed valve, or a system that heats slowly overall: an engineer can flush it (chemical clean or power-flush), fit a magnetic filter and dose it with inhibitor. Baxi recommends a Gas Safe registered installer for this.</li>
+<li>You have to bleed radiators again within weeks, or top up the pressure often: a leak or corrosion (see <a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a> if you find water).</li>
+<li>A bleed valve, TRV or lockshield valve leaks, is seized or snaps. Do not force it: removing valves means draining the system.</li>
+<li>The boiler shows a fault code, or the pressure will not stay between 1 and 2 bar.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> steel panel radiators with a bleed valve at a top corner, a TRV on one end and a lockshield on the other. Most newer systems are sealed (a gauge and a filling loop on the boiler); older UK homes may be open-vented, with a small feed-and-expansion tank in the loft that refills the system automatically.</li>
+<li><b>USA and Canada:</b> hot-water (hydronic) systems use baseboard convectors or radiators, often with an automatic air vent near the boiler and manual bleed valves (a key or a coin slot) at the high points; an automatic fill valve tops the system up, so the pressure (about 12 psi, 0.8 bar, cold) recovers by itself.</li>
+<li><b>Steam radiators</b> (older buildings in North America and elsewhere) are different: they have an automatic air vent on the side, often a small chrome "bullet", that lets air out as steam arrives. They are not bled like hot-water radiators; a vent that spits water or hisses steam needs replacing, ideally by a heating professional, and never with the system hot.</li>
+</ul>
+<p><b>About the model.</b> The lab's radiator is a single-panel steel radiator 600 mm high and 1 m long, holding 3.25 litres of water and rated 980 W at 50 K with an exponent of 1.29 (Stelrad's data for its Compact K1). The water temperature across the panel is a smooth made-up pattern, hottest at the top on the inlet side, from 70 °C flow to 60 °C return. Gas fills a band at the top, and sludge a dome along the bottom; neither passes any heat. Each part of the panel gives out heat by the rating formula, and blocked parts give none. A shut valve stops the flow and the panel cools to near room temperature (20 °C). On a sealed system the pressure comes from an 8-litre vessel pre-charged to 0.75 bar, as on <a href="../../07-heating-cooling/boiler-pressure/index.html">Boiler pressure</a>. The speed at which the gas escapes in the animation is for show.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Set 10 cm of trapped air and no sludge: the top sixth of the radiator is blue, the output falls from about 890 W to about 730 W, and the lab says "air". Press ▶ Open the bleed valve: the gas (0.54 litres) hisses out, water spits, and the pressure falls from 1.20 to about 1.03 bar.</li>
+<li>Try 25 cm of air (1.35 litres): the output drops to about 510 W, and after bleeding the gauge falls to about 0.81 bar: top it up.</li>
+<li>Set the air to 0 and the sludge to 15 cm: now the bottom middle is cold and the top is hot, and the output is about 760 W. The lab says "sludge", and the bleed valve gives only water.</li>
+<li>Choose "TRV pin stuck shut": the whole radiator goes cold and gives out almost nothing, though there is no air in it. Choose "open-vented", bleed 20 cm of air, and watch the pressure stay put: the loft tank refills the system.</li>
+</ul></div>
+<div class="refs">References: Baxi, "How to bleed a radiator in 8 simple steps" (heating off and cool; highest radiators first; check the pressure, about 1.5 bar; sludge and frequent bleeding mean call an engineer); British Gas, "How to bleed a radiator" and "What pressure should my boiler be?" (1–1.5 bar with the heating off; bleeding lowers the pressure); Homebase, "How to bleed a radiator"; Stelrad, Compact K1 product data (980 W/m at 75/65/20 °C, n = 1.29, 3.25 L/m for a 600 mm panel); BS EN 442, the European standard for radiator ratings (the 50 K rating point); BS 7593, "Code of practice for the preparation, commissioning and maintenance of domestic central heating and cooling water systems" (cleaning, inhibitors and filters); Deppmann on cold fill pressure in North American hydronic systems (12 psi).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model --------------------------------------------------------------------------------------
+const HMM = 600, LITRES = 3.25, Q50 = 980, NEXP = 1.29, TROOM = 20, TF = 70, TR = 60, NX = 50, NY = 30;
+const PATM = 1.013, VV = 8, PRE = 0.75, KR = 1.5;
+function pFromU(u) { const A = PRE + PATM; if (u <= 0) return Math.max(0, PRE + KR * u); return A * VV / Math.max(1e-3, VV - u) - PATM; }
+function uFromP(p) { const A = PRE + PATM; return p <= PRE ? (p - PRE) / KR : VV * (1 - A / (p + PATM)); }
+const ui = L.controls("#ctl", {
+  air: { label: "trapped air at the top", min: 0, max: 25, step: 1, value: 10, fmt: (v) => v + " cm (" + (LITRES * v * 10 / HMM).toFixed(2) + " L)" },
+  sludge: { label: "sludge along the bottom", min: 0, max: 25, step: 1, value: 0, fmt: (v) => v + " cm" },
+  valve: { type: "select", label: "valves", options: { open: "both valves open", stuck: "TRV pin stuck shut", lock: "lockshield valve closed", low: "TRV turned right down" }, value: "open" },
+  sys: { type: "select", label: "system", options: { sealed: "sealed (pressure gauge, filling loop)", open: "open-vented (feed tank in the loft)" }, value: "sealed" },
+  p0: { label: "boiler pressure before bleeding (cold)", min: 0.8, max: 2, step: 0.05, value: 1.2, fmt: (v) => v.toFixed(2) + " bar" },
+  btns: { type: "buttons", items: [{ label: "▶ Open the bleed valve", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let airL = 0, bled = 0, spit = 0, bleeding = false;
+function init() { airL = LITRES * ui.v.air * 10 / HMM; bled = 0; spit = 0; bleeding = false; }
+function pressure() { if (ui.v.sys === "open") return null; return pFromU(uFromP(ui.v.p0) - bled); }
+function field(airMM, sludgeMM, valve) { // temperature of each cell; flags cold kinds
+  const T = [], kind = [];
+  for (let j = 0; j < NY; j++) { T.push([]); kind.push([]);
+    for (let i = 0; i < NX; i++) {
+      const x = (i + 0.5) / NX, y = (j + 0.5) / NY, ymm = y * HMM; // y from the bottom
+      const sl = sludgeMM * Math.max(0, 1 - Math.pow((x - 0.5) / 0.46, 2));
+      let t, k = "water";
+      if (valve === "stuck" || valve === "lock") t = TROOM + 2.5 * Math.max(0, 1 - x * 6) * y;
+      else if (valve === "low") t = TROOM + (TF - TROOM) * Math.exp(-(x * 2.2 + (1 - y) * 1.6));
+      else t = TR + (TF - TR) * L.clamp(0.25 + 0.6 * y + 0.15 * (1 - x), 0, 1);
+      if (ymm > HMM - airMM) { t = TROOM + 2; k = "air"; }
+      else if (ymm < sl) { t = TROOM + 0.12 * (t - TROOM); k = "sludge"; }
+      T[j].push(t); kind[j].push(k);
+    } }
+  return { T, kind };
+}
+function output(F) { let q = 0; F.T.forEach((row, j) => row.forEach((t, i) => { if (F.kind[j][i] === "water") q += Math.pow(Math.max(0, t - TROOM) / 50, NEXP); })); return Q50 * q / (NX * NY); }
+const HEALTHY = output(field(0, 0, "open"));
+function diagnose(airMM, sludgeMM, valve) {
+  if (valve === "stuck" || valve === "lock") return "cold all over: no flow. Check the TRV pin and the lockshield valve";
+  if (valve === "low") return "warm only near the inlet: valve barely open (or the system needs balancing)";
+  if (airMM > 0 && sludgeMM > 0) return "cold top and cold bottom: air and sludge";
+  if (airMM > 0) return "cold top, warm bottom: trapped air. Bleed it";
+  if (sludgeMM > 0) return "warm top, cold bottom middle: sludge. Bleeding won't help";
+  return "evenly hot: nothing wrong";
+}
+// ---- drawing --------------------------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 330, xlim: [0, 100], ylim: [0, 60], pad: { l: 4, r: 4, t: 4, b: 4 } });
+function tcol(t) { return L.rgbStr(L.div(L.clamp((t - 45) / 25, -1, 1))); }
+let lastF = null, lastKey = "";
+function draw() {
+  const airMM = HMM * airL / LITRES, key = airMM.toFixed(1) + "|" + ui.v.sludge + "|" + ui.v.valve;
+  if (key !== lastKey) { lastF = field(airMM, ui.v.sludge * 10, ui.v.valve); lastKey = key; }
+  const F = lastF, x0 = 6, x1 = 66, y0 = 14, y1 = 50, dx = (x1 - x0) / NX, dy = (y1 - y0) / NY;
+  P.clear();
+  { const c = P.ctx, px0 = P.X(x0), pw = (P.X(x1) - px0) / NX, py1 = P.Y(y0), ph = (py1 - P.Y(y1)) / NY;
+    for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { c.fillStyle = tcol(F.T[j][i]); c.fillRect(Math.floor(px0 + i * pw), Math.floor(py1 - (j + 1) * ph), Math.ceil(pw) + 1, Math.ceil(ph) + 1); } }
+  for (let i = 1; i < 12; i++) P.line([x0 + i * 5, x0 + i * 5], [y0, y1], { color: L.col("surface"), width: 1, alpha: 0.25 });
+  P.rect(x0, y0, x1, y1, { fill: L.col("surface"), alpha: 0, stroke: L.col("ink2"), width: 2 });
+  if (airMM > 0.5) P.text("gas", (x0 + x1) / 2, y1 - (airMM / HMM) * (y1 - y0) / 2, { size: 11, color: L.col("ink") });
+  if (ui.v.sludge > 0) P.text("sludge", (x0 + x1) / 2, y0 + 1.6, { size: 10.5, color: L.col("ink"), baseline: "bottom" });
+  // valves and pipes
+  P.line([x0 - 1, x0 - 1], [y0 + 2, 7], { color: tcol(ui.v.valve === "open" ? TF : TROOM + 5), width: 5 });
+  P.line([x1 + 1, x1 + 1], [y0 + 2, 7], { color: tcol(ui.v.valve === "open" ? TR : TROOM + 3), width: 5 });
+  P.text(ui.v.valve === "stuck" || ui.v.valve === "low" ? "TRV (" + (ui.v.valve === "stuck" ? "stuck" : "low") + ")" : "TRV", x0 + 1.5, 10.5, { size: 10.5, align: "left", color: L.col(ui.v.valve === "stuck" ? "s8" : "ink2") });
+  P.text(ui.v.valve === "lock" ? "lockshield (closed)" : "lockshield", x1 - 1.5, 10.5, { size: 10.5, align: "right", color: L.col(ui.v.valve === "lock" ? "s8" : "ink2") });
+  // bleed valve, escaping air, spitting water
+  P.dot(x1 - 1.5, y1 - 1.5, { r: 5, color: L.col(bleeding ? "s2" : "ink2") }); P.text("bleed valve", x1 - 1, y1 + 3, { size: 10.5, align: "right", color: L.col("ink2") });
+  if (bleeding && airL > 0) for (let k = 0; k < 5; k++) { const t = (performance.now() / 600 + k / 5) % 1; P.dot(x1 + 1 + t * 10, y1 + 1 + t * 8, { r: 3 + 3 * t, color: L.col("ink2"), alpha: 0.6 * (1 - t) }); }
+  if (spit > 0) for (let k = 0; k < 6; k++) P.dot(x1 + 1 + k * 1.2, y1 - 2 - k * 1.6, { r: 2.5, color: L.col("s1") });
+  // temperature scale
+  for (let k = 0; k <= 19; k++) { const t = 20 + 50 * k / 19; P.rect(16 + k * 2, 1.5, 16 + (k + 1) * 2 + 0.05, 4, { fill: tcol(t), alpha: 1 }); }
+  P.text("20 °C", 15, 2.75, { size: 10.5, align: "right", color: L.col("ink2") }); P.text("70 °C  water temperature", 57, 2.75, { size: 10.5, align: "left", color: L.col("ink2") });
+  // gauge / readouts at right
+  const p = pressure(), q = output(F), cx = 84, cy = 38;
+  if (p !== null) {
+    const c = P.ctx, X = P.X(cx), Y = P.Y(cy), R = Math.min(P.sx(11), 62), a0 = Math.PI * 0.75, span = Math.PI * 1.5, ang = (v) => a0 + span * L.clamp(v, 0, 4) / 4;
+    c.save(); c.lineWidth = 2; c.strokeStyle = L.col("ink2"); c.fillStyle = L.col("surface"); c.beginPath(); c.arc(X, Y, R, 0, 2 * Math.PI); c.fill(); c.stroke();
+    c.beginPath(); c.lineWidth = 6; c.strokeStyle = L.rgba(L.col("s3"), 0.8); c.arc(X, Y, R - 6, ang(1), ang(2)); c.stroke();
+    c.beginPath(); c.strokeStyle = L.rgba(L.col("s8"), 0.8); c.arc(X, Y, R - 6, ang(0), ang(0.8)); c.stroke();
+    c.fillStyle = L.col("ink"); c.font = "10.5px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle";
+    for (let v = 0; v <= 4; v++) { const a = ang(v); c.fillText(String(v), X + Math.cos(a) * (R - 17), Y + Math.sin(a) * (R - 17)); }
+    const a = ang(p); c.strokeStyle = L.col("s8"); c.lineWidth = 3; c.beginPath(); c.moveTo(X, Y); c.lineTo(X + Math.cos(a) * (R - 8), Y + Math.sin(a) * (R - 8)); c.stroke();
+    c.font = "bold 12px sans-serif"; c.fillText(p.toFixed(2) + " bar", X, Y + R * 0.6); c.restore();
+    P.text("boiler gauge", cx, cy + 15, { size: 10.5, color: L.col("ink2") });
+  } else { P.text("open-vented:", cx, cy + 3, { size: 11, color: L.col("ink") }); P.text("the loft tank", cx, cy - 1, { size: 10.5, color: L.col("ink2") }); P.text("refills the system", cx, cy - 4.5, { size: 10.5, color: L.col("ink2") }); }
+  P.text(Math.round(q) + " W", cx, 18, { size: 15, weight: "bold", color: L.col("s2") });
+  P.text("healthy: " + Math.round(HEALTHY) + " W", cx, 13, { size: 10.5, color: L.col("ink2") });
+  const coldPct = 100 * (1 - q / HEALTHY);
+  L.readout("#ro", {
+    "heat output": Math.round(q) + " W (" + Math.round(100 - coldPct) + " %)",
+    "gas still trapped": L.fmt(airL, 2) + " L",
+    "gas let out": L.fmt(bled, 2) + " L",
+    "boiler pressure": p === null ? "set by the loft tank" : p.toFixed(2) + " bar" + (p < 1 ? ": top it up to 1–1.5 bar" : ""),
+    "the pattern says": spit > 0 && airL <= 0 && bled > 0 ? "water spits: close the valve" : (bleeding && airL <= 0 ? "nothing comes out: no air at the top" : diagnose(HMM * airL / LITRES, ui.v.sludge, ui.v.valve)),
+  });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "hot water (70 °C)", color: tcol(70), kind: "box" }, { label: "cold (20 °C)", color: tcol(20), kind: "box" }, { label: "bleed valve", color: L.col("ink2"), kind: "dot" }, { label: "water spitting out", color: L.col("s1"), kind: "dot" }]);
+const loop = L.loop((dt) => {
+  bleeding = true;
+  if (airL > 0) { const d = Math.min(airL, 0.12 * dt); airL -= d; if (ui.v.sys === "sealed") bled += d; else bled += d; }
+  else { spit += dt; }
+  draw();
+  if (airL <= 0 && spit > 1.2) { bleeding = false; draw(); return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Open the bleed valve", "⏸ Close it"]);
+
+// ---- mechanism flow: 10 cm of air in the lab's radiator, sealed system at 1.2 bar ----------------------
+(() => {
+  const air = 100, Lair = LITRES * air / HMM, F0 = field(air, 0, "open"), F1 = field(0, 0, "open"), q0 = output(F0);
+  const pAfter = pFromU(uFromP(1.2) - Lair);
+  const rad = (g, F, o = {}) => {
+    const W = g.W, H = g.H, x0 = W * 0.1, w = W * 0.5, y0 = H * 0.16, h = H * 0.62, cw = w / NX, ch = h / NY, c = g.ctx;
+    for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) { c.fillStyle = o.cool ? (F.kind[j][i] === "air" ? g.a("ink2", 0.55) : tcol(27)) : tcol(F.T[j][i]); c.fillRect(x0 + i * cw, y0 + h - (j + 1) * ch, cw + 0.6, ch + 0.6); }
+    g.box(x0, y0, w, h, { fill: g.a("surface", 0), stroke: g.c("ink2") });
+    g.dot(x0 + w - 8, y0 + 8, 5, { tone: o.bleed ? "s2" : "ink2" });
+    if (o.label) g.text(x0 + w / 2, y0 + 14, o.label, { size: 11, bold: true });
+    return { x0, y0, w, h };
+  };
+  const side = (g, lines, tone) => { lines.forEach((s, k) => g.text(g.W * 0.8, g.H * 0.3 + k * 22, s, { size: k === 0 ? 13 : 11, bold: k === 0, color: k === 0 ? tone : "ink2" })); };
+  const steps = [
+    { how: 0, title: "Gas rises to the top", dur: 4, text: "Bubbles of air that came out of the heated water, and gas from corrosion, drift upwards and gather under the top of the radiator.",
+      draw(g, p) { const r = rad(g, F1); for (let k = 0; k < 9; k++) { const u = (k / 9 * 0.7 + p) % 1, x = r.x0 + r.w * (0.1 + 0.09 * k), y = r.y0 + r.h * (1 - u); g.dot(x, Math.max(r.y0 + 6, y), 3.5, { tone: "ink2", alpha: 0.7 }); }
+        side(g, ["gas is lighter", "than water: it", "floats to the top"], "ink"); } },
+    { how: 1, title: "A cold top, less heat", dur: 4, text: `Here 10 cm of the 60 cm panel holds ${Lair.toFixed(2)} litres of gas. No hot water touches that steel, so the top is cold and the output falls from ${Math.round(HEALTHY)} W to ${Math.round(q0)} W.`,
+      draw(g, p) { rad(g, p > 0.3 ? F0 : F1, { label: p > 0.3 ? "gas" : "" }); side(g, [Math.round(p > 0.3 ? q0 : HEALTHY) + " W", "heat output", "(" + Math.round(HEALTHY) + " W healthy)"], "s2"); } },
+    { how: 2, title: "Open the bleed valve", dur: 4.5, text: "With the heating off and the radiator cool, the key turns the bleed screw a little anticlockwise. The system pressure pushes the gas out with a hiss, and water rises to take its place.",
+      draw(g, p) { const left = Lair * (1 - 0.85 * g.seg(p, 0.15, 0.95)), r = rad(g, field(HMM * left / LITRES, 0, "open"), { bleed: 1, cool: 1, label: left > 0.05 ? "gas" : "" });
+        for (let k = 0; k < 5; k++) { const t = (p * 3 + k / 5) % 1; g.dot(r.x0 + r.w + t * 40, r.y0 + 8 - t * 30, 3 + 4 * t, { tone: "ink2", alpha: 0.6 * (1 - t) }); }
+        side(g, [left.toFixed(2) + " L", "gas still inside", "(heating off, cool)"], "ink"); } },
+    { how: 3, title: "Water spits: close it", dur: 3.5, text: "When the last gas is out, water spits from the valve. Turn the key back clockwise until it is just firm, and wipe up.",
+      draw(g, p) { const r = rad(g, F1, { bleed: 1, cool: 1 }); for (let k = 0; k < 6; k++) g.dot(r.x0 + r.w + 6 + k * 6, r.y0 + 8 + k * 7 * g.seg(p, 0, 0.5), 3, { tone: "s1" }); side(g, ["closed", "the panel is", "full of water"], "s3"); } },
+    { how: 4, title: "The pressure falls", dur: 4, text: `The ${Lair.toFixed(2)} litres of space are filled by water from the 8-litre expansion vessel, so the gauge falls from 1.20 to ${pAfter.toFixed(2)} bar. Above 1 bar it is fine; below, top up through the filling loop.`,
+      draw(g, p) { rad(g, F1, { cool: 1 }); const v = 1.2 + (pAfter - 1.2) * g.seg(p, 0.1, 0.8), gx = g.W * 0.8, gy = g.H * 0.45, r = Math.min(46, g.W * 0.08);
+        g.ring(gx, gy, r, { tone: "ink2", lw: 2.5 }); const a = Math.PI * 0.75 + Math.PI * 1.5 * v / 4; g.line([[gx, gy], [gx + Math.cos(a) * (r - 6), gy + Math.sin(a) * (r - 6)]], { color: "s8", lw: 3 });
+        g.text(gx, gy + r + 18, v.toFixed(2) + " bar", { size: 12, bold: true }); } },
+  ];
+  L.flow({ title: "Watch the air come out", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

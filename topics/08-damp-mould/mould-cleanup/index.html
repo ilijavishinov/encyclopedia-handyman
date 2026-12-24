@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleaning small mould patches</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="mould-cleanup">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Protect your lungs, eyes and skin:</b> an N95 (US) or FFP2 (Europe) respirator mask, goggles without ventilation holes, and gloves. For detergent and water, household rubber gloves are fine; for stronger cleaners, the US EPA advises gloves of natural rubber, neoprene, nitrile, polyurethane or PVC.</li>
+<li><b>Never mix bleach with ammonia, acids (some descalers and toilet cleaners) or other cleaning products:</b> the mixtures release toxic gases. Detergent and water is enough on hard surfaces.</li>
+<li><b>Fix the moisture first,</b> or the mould comes back within weeks. Do not paint or caulk over mould.</li>
+<li>Keep children, anyone with asthma, allergies or a weak immune system, and pets out of the room. If you have such a condition yourself, ask a health professional before you start, and let someone else do it.</li>
+<li><b>When to call a professional:</b> an area of about 1 m² (10 sq ft, a 3 ft × 3 ft patch) or more; mould after sewage or flood water; mould in heating, ventilation or air-conditioning ducts (do not run the system); mould inside walls or under floors; or mould that keeps coming back. In older buildings, do not scrape or sand textured coatings, old boards or flooring that might contain asbestos (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Mould is a fungus. Its spores are everywhere, in every home's air, all the time, and they do nothing until they land on a surface that stays damp: then they germinate, grow threads into the surface and feed on dust, paper, paint, wood or soap scum, and make new spores. So mould is not the problem itself, it is the sign of one: something keeps that surface wet. That gives the order of the work. First stop the water (a leak, or condensation on a cold wall). Then decide whether it is a job you can do: a small patch on a hard surface, yes; a big area, sewage, or mould in ducts or inside walls, no. Then remove the mould, not just its colour: on glass, tile or gloss paint it sits on the surface and wipes away; in plasterboard paper, carpet or ceiling tiles its threads go deep, and the material has to go. Throughout, the danger is breathing it in: cleaning stirs up spores, which is why you wear a mask and keep others away. And afterwards you watch: if it comes back, the water was not fixed.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Find and fix the moisture (a leak, or condensation): without water, mould cannot grow back.</li>
+    <li>Decide by size, material and water: under about 1 m² (10 sq ft) on a hard surface you can do it; larger, after sewage, or in ducts, call a professional.</li>
+    <li>Protect yourself: N95 or FFP2 mask, goggles, gloves; window open, door closed, others out.</li>
+    <li>Scrub hard surfaces with detergent and water; bag and throw away porous materials that are mouldy.</li>
+    <li>Dry everything completely, and watch the spot for the next weeks: regrowth means the damp is still there.</li>
+  </ol>
+</div>
+<h2>The 10 square feet rule</h2>
+<p>The US Environmental Protection Agency's "A Brief Guide to Mold, Moisture, and Your Home" draws the line at about 10 square feet: if the mouldy area is less than about that, roughly a 3 ft × 3 ft patch, in most cases you can handle the job yourself; with a lot of water damage, or mould over more than 10 square feet, it points to its professional remediation guide. Ten square feet is 0.93 m², so "about 1 m²" in metric countries. UK government guidance for housing providers says the same in words: mould can be removed from hard surfaces with a suitable cleaning product and left to dry completely, while larger areas should only be dealt with by qualified professionals. Other limits are not about size: the EPA says to call in a professional if the water or mould damage was caused by sewage or other contaminated water, not to run a heating or air-conditioning system you suspect is contaminated, and to consult a health professional first if you have health concerns.</p>
+<h2>Why it comes back: a regrowth model</h2>
+<p>After cleaning, some mould is always left: in the grout of tiles, in the pores of painted plaster, deep in the paper of plasterboard. What it does next depends on the water. On a surface that stays dry, it cannot grow; on a surface that stays damp, the survivors grow back, and growth like this starts slowly and then speeds up until it covers what it can. The simplest model with that shape is the logistic curve:</p>
+$$ \frac{dc}{dt} = r\, c \left(1 - \frac{c}{K}\right) $$
+<span class="fx"><b>In words:</b> the patch grows in proportion to how much is already there (more mould makes more mould), and slows down as it fills the damp area it can reach. While the damp is fixed, the growth rate $r$ is zero and the patch stays at what the cleaning left. Leave the damp, and in the lab even a 1 % remnant on glass is back to half the original patch in about two months, and a 5 % remnant on painted plaster in under four weeks; a remnant in plasterboard paper, much larger and on food it likes, comes back far faster. The numbers in the lab are illustrative, not measurements: real growth depends on the species, the temperature and how many hours a day the surface stays damp.<span class="sym">$c$ — mould cover as a fraction of the original patch; $t$ — time (weeks); $r$ — growth rate while the surface stays damp (per week; zero when dry); $K$ — the most cover the damp area allows (here 1.2 times the original patch)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Cleaning without fixing the damp:</b> the mould is back in a few weeks, in the same place.</li>
+<li><b>Bleach on painted walls or plasterboard:</b> it bleaches the colour, but the porous material stays damp and the threads stay inside. The EPA's remediation guide does not recommend biocides such as bleach as a routine part of mould clean-up; removing the mould matters, because dead mould can still cause allergic reactions.</li>
+<li><b>Dry brushing, sanding or vacuuming with an ordinary vacuum cleaner</b> throws spores into the air of the whole home.</li>
+<li><b>Painting or caulking over mould</b>: it grows through, and the new paint peels (the EPA: do not paint or caulk mouldy surfaces).</li>
+<li><b>Keeping a mouldy carpet, mattress, ceiling tile or cardboard box:</b> porous items rarely come clean.</li>
+</ul>
+<h2>Diagnose: is it a small job?</h2>
+<ol>
+<li><b>Measure the area.</b> Add up all the patches in the room; compare with a 1 m × 1 m (3 ft × 3 ft) square. About that or more: a professional.</li>
+<li><b>Where did the water come from?</b> Condensation (cold walls, windows, behind furniture: see <a href="../../08-damp-mould/dew-point-condensation/index.html">Dew point and condensation</a>), a clean-water leak you have fixed, or sewage, flood or other contaminated water (a professional, always).</li>
+<li><b>What is it growing on?</b> Hard and non-porous (glass, tile, metal, plastic, gloss paint) or sealed: clean it. Porous (plasterboard, carpet, ceiling tiles, wallpaper, mattresses, fabric that cannot be washed): remove it.</li>
+<li><b>Who lives here?</b> Babies and children, older people, pregnant women, and people with asthma or other lung conditions, allergies, or a weak immune system are the most at risk (UK government guidance).</li>
+<li><b>A musty smell with no visible mould</b>, or mould coming from behind skirting boards or inside a wall: there may be hidden growth; a professional can investigate.</li>
+</ol>
+<h2>Fix it: cleaning a small patch (owner level)</h2>
+<p>You need: an N95 or FFP2 respirator, goggles without ventilation holes, gloves, a bucket of warm water with washing-up liquid or another detergent, cloths or a soft brush you can throw away, a heavy plastic bag, old clothes, and a dry cloth or fan for drying.</p>
+<ol>
+<li><b>Fix the cause</b> first: repair the leak, or reduce the condensation (ventilate, extract, heat evenly, move furniture off outside walls). Dry water-damaged areas within 24–48 hours (EPA).</li>
+<li><b>Prepare the room:</b> open the window, close the door to the rest of the home, take out what can be moved, and lay plastic sheet or newspaper under the patch.</li>
+<li><b>Put on the mask, goggles, gloves and old clothes.</b></li>
+<li><b>Wipe or gently scrub</b> the mould off with the detergent solution. Do not brush it dry. Rinse the cloth often in the bucket, and use fresh cloths as they get dirty.</li>
+<li><b>Dry the surface completely</b> with a dry cloth and moving air.</li>
+<li><b>Porous material:</b> a small piece of mouldy plasterboard can be cut out and replaced (check for cables and pipes first); carpet, ceiling tiles, cardboard and soft furnishings that are mouldy go into the bag and out of the home.</li>
+<li><b>Clean up:</b> seal the bag with the cloths, wash your clothes, wash your hands and face. Paint only once the surface is clean and dry.</li>
+<li><b>Watch the spot</b> over the next weeks. If mould comes back, the damp is not fixed: find out why before cleaning again.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>About 1 m² (10 sq ft) or more in total, or a lot of water damage (the EPA points to its professional remediation guide, which uses containment, protective equipment and HEPA filtration).</li>
+<li>Anything after sewage, flood or other contaminated water.</li>
+<li>Mould in the heating, ventilation or air-conditioning system, inside walls, under floors or in a loft.</li>
+<li>Mould that returns after cleaning and after you have dealt with condensation: a damp survey can find leaks, penetrating or rising damp.</li>
+<li>Someone in the home is vulnerable, or you have health concerns: ask a health professional, and let someone else do the work.</li>
+<li>Tenants: report it to your landlord in writing. In England, landlords are legally responsible for addressing damp and mould, and social landlords must investigate significant damp and mould within 10 working days under Awaab's Law (from 27 October 2025).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>USA:</b> the EPA's guidance (the 10 sq ft rule, detergent and water, N95). There are no federal limits for mould in homes; some states license mould assessors and remediators.</li>
+<li><b>UK:</b> government guidance on damp and mould for housing providers (2023), Awaab's Law for social housing in England, and the Housing Health and Safety Rating System, under which councils can require landlords to deal with damp and mould.</li>
+<li><b>Masks:</b> N95 is the US certification (at least 95 % of test particles filtered); FFP2 is the European standard EN 149 (at least 94 %). Both are fine for small mould jobs; a loose paper dust mask or a surgical mask is not.</li>
+<li>Elsewhere, national health and housing agencies give similar advice; the 10 sq ft (1 m²) figure is the EPA's and is widely used as a rule of thumb.</li>
+</ul>
+<p><b>About the model.</b> The advice follows the EPA's "Brief Guide" (about 10 sq ft, contaminated water, health concerns, porous materials) and UK government guidance. The regrowth curve is a toy: cleaning leaves a remnant (1 % on glass, 3 % on tile with grout, 5 % on painted plaster, 30 % in plasterboard paper and 60 % in carpet if they are only surface-cleaned), and while the surface stays damp it grows logistically at 0.5 to 1.1 per week, faster on materials mould feeds on well; while the surface stays dry it does not grow at all. These rates are illustrative, chosen so that the shapes are right; for a published growth model, see the planned page on how mould grows.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>A 0.3 m² patch on a painted wall, damp fixed, nobody vulnerable: the lab says you can clean it yourself, and the regrowth curve stays flat at 5 % of the original patch.</li>
+<li>Untick "moisture source fixed": the advice changes to "fix the moisture first", and the model has the patch back to half its original size in about 3.5 weeks.</li>
+<li>Choose plasterboard: the advice is to cut it out and replace it, and if it were only wiped, with the damp unfixed, it would be back to half within about a week.</li>
+<li>Drag the area past 0.93 m² (10 sq ft): the patch outgrows the dashed 10 sq ft square and the advice becomes "call a professional". Choose "sewage or flood water" with a small patch: a professional too.</li>
+</ul></div>
+<div class="refs">References: US EPA, "A Brief Guide to Mold, Moisture, and Your Home" (EPA 402-K-02-003; the 10 sq ft rule, contaminated water, HVAC, health concerns, detergent and water, porous materials, never mix bleach with ammonia, do not paint or caulk mouldy surfaces, N95, gloves, goggles without ventilation holes, dry within 24–48 hours, humidity below 60 %); US EPA, "Mold Remediation in Schools and Commercial Buildings" (containment, biocides not recommended as routine); UK Government (DLUHC and UKHSA), "Understanding and addressing the health risks of damp and mould in the home" (2023; people most at risk, landlord responsibility, cleaning hard surfaces, larger areas for professionals); UK Government, Awaab's Law guidance (2025); NIOSH 42 CFR Part 84 (N95) and EN 149 (FFP2) for respirators.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- advice and regrowth model --------------------------------------------------------------------
+const SQFT = 0.092903, LIMIT = 10 * SQFT, KCAP = 1.2;
+const MAT = {
+  glass: { name: "glass or metal", porous: false, r0: 0.01, rate: 0.5 },
+  tile: { name: "tile and grout", porous: false, r0: 0.03, rate: 0.6 },
+  paint: { name: "painted plaster", porous: false, r0: 0.05, rate: 0.8 },
+  board: { name: "plasterboard (paper-faced)", porous: true, r0: 0.3, rate: 1.1 },
+  carpet: { name: "carpet", porous: true, r0: 0.6, rate: 1.1 },
+};
+const ui = L.controls("#ctl", {
+  area: { label: "mouldy area", min: 0.05, max: 3, step: 0.05, value: 0.3, fmt: (v) => v.toFixed(2) + " m² (" + (v / SQFT).toFixed(1) + " sq ft)" },
+  mat: { type: "select", label: "what it grows on", options: Object.fromEntries(Object.entries(MAT).map(([k, m]) => [k, m.name])), value: "paint" },
+  water: { type: "select", label: "where the water came from", options: { cond: "condensation", leak: "a clean-water leak", sewage: "sewage or flood water" }, value: "cond" },
+  fixed: { type: "check", label: "moisture source fixed", value: true },
+  vuln: { type: "check", label: "someone vulnerable lives here (asthma, allergies, weak immune system, baby, older person)", value: false },
+}, () => draw());
+function advice(v) {
+  const m = MAT[v.mat], out = [];
+  let who = "you", head;
+  if (v.water === "sewage") { who = "pro"; head = "Call a professional: sewage or flood water"; }
+  else if (v.area >= LIMIT) { who = "pro"; head = "Call a professional: about 10 sq ft (1 m²) or more"; }
+  else if (!v.fixed) { who = "wait"; head = "Fix the moisture first: cleaning now only buys a few weeks"; }
+  else if (m.porous) { who = "remove"; head = v.mat === "carpet" ? "Throw it away: carpet does not come clean" : "Cut it out and replace it: porous board"; }
+  else head = "You can clean this yourself: detergent and water, then dry";
+  if (who !== "pro") out.push("N95 or FFP2 mask, goggles, gloves; window open, others out");
+  if (v.vuln) out.push("ask a health professional first; better someone else does it");
+  return { who, head, notes: out };
+}
+function regrow(mat, damp, weeks) { const m = MAT[mat], dt = 0.05, pts = []; let c = m.r0;
+  for (let t = 0; t <= weeks + 1e-9; t += dt) { pts.push([t, c]); if (damp) c += dt * m.rate * c * (1 - c / KCAP); }
+  return pts; }
+const halfTime = (mat) => { const p = regrow(mat, true, 30).find((q) => q[1] >= 0.5); return p ? p[0] : null; };
+// ---- canvas 1: the patch on the wall, to scale ----------------------------------------------------------
+const P = new L.Plot("#c", { height: 270, xlim: [0, 3.2], ylim: [0, 1.6], pad: { l: 40, b: 30, r: 10, t: 10 }, equal: true });
+const R0 = L.Random(7), WOB = L.range(48).map(() => 0.85 + 0.3 * R0.u());
+function draw() {
+  const v = ui.v, m = MAT[v.mat], A = advice(v), cx = 1.0, cy = 0.8, rad = Math.sqrt(v.area / Math.PI);
+  P.clear().axes({ xlabel: "wall width (m)", ylabel: "height (m)", grid: true });
+  const side = Math.sqrt(LIMIT);
+  P.rect(cx - side / 2, cy - side / 2, cx + side / 2, cy + side / 2, { fill: L.col("ink2"), alpha: 0.04, stroke: L.col("ink2"), width: 1.5, dash: [6, 4] });
+  P.text("10 sq ft (0.93 m²)", cx, cy + side / 2 + 0.07, { size: 10.5, color: L.col("ink2") });
+  // irregular blob with the chosen area: scale radius so the polygon's area matches
+  const ang = L.range(48).map((k) => 2 * Math.PI * k / 48); let a0 = 0;
+  ang.forEach((t, k) => { const r1 = WOB[k], r2 = WOB[(k + 1) % 48]; a0 += 0.5 * r1 * r2 * Math.sin(2 * Math.PI / 48); });
+  const s = Math.sqrt(v.area / a0), pts = ang.map((t, k) => [cx + s * WOB[k] * Math.cos(t), cy + s * WOB[k] * Math.sin(t)]);
+  const c = P.ctx; c.save(); c.beginPath(); pts.forEach(([x, y], k) => (k ? c.lineTo(P.X(x), P.Y(y)) : c.moveTo(P.X(x), P.Y(y)))); c.closePath();
+  c.fillStyle = L.rgba(L.col("s6"), 0.55); c.fill(); c.strokeStyle = L.col("s6"); c.lineWidth = 1.5; c.stroke(); c.restore();
+  const R = L.Random(3); for (let k = 0; k < 60; k++) { const t = R.u() * 2 * Math.PI, rr = Math.sqrt(R.u()) * s * 0.85; P.dot(cx + rr * Math.cos(t), cy + rr * Math.sin(t), { r: 1.5 + 2 * R.u(), color: L.col("ink"), ring: false, alpha: 0.35 }); }
+  const tone = { you: "s3", remove: "s4", wait: "s4", pro: "s8" }[A.who];
+  P.text(A.who === "pro" ? "professional" : A.who === "you" ? "DIY: clean it" : A.who === "remove" ? "DIY: remove it" : "not yet", 2.45, 1.25, { size: 14, weight: "bold", color: L.col(tone) });
+  P.text(v.area.toFixed(2) + " m² = " + (v.area / SQFT).toFixed(1) + " sq ft", 2.45, 1.05, { size: 11, color: L.col("ink") });
+  P.text("on " + m.name, 2.45, 0.9, { size: 10.5, color: L.col("ink2") });
+  P.text(v.area >= LIMIT ? "over the EPA's 10 sq ft" : Math.round(100 * v.area / LIMIT) + " % of the EPA's 10 sq ft", 2.45, 0.75, { size: 10.5, color: L.col(v.area >= LIMIT ? "s8" : "ink2") });
+  // ---- canvas 2: regrowth over 12 weeks
+  const W = 12, wet = regrow(v.mat, true, W), dry = regrow(v.mat, false, W);
+  P2.clear().axes({ xlabel: "weeks after cleaning", ylabel: "mould, % of the original patch", grid: true, yfmt: (y) => Math.round(y * 100) });
+  P2.hline(1, { color: L.col("ink2"), dash: [4, 4] }); P2.text("original patch", 11.8, 1, { size: 10.5, align: "right", dy: -8, color: L.col("ink2") });
+  P2.polyline(wet, { color: L.col("s8"), width: v.fixed ? 1.6 : 3, alpha: v.fixed ? 0.5 : 1 });
+  P2.polyline(dry, { color: L.col("s3"), width: v.fixed ? 3 : 1.6, alpha: v.fixed ? 1 : 0.5 });
+  const h = halfTime(v.mat);
+  if (h !== null && h <= W) { P2.vline(h, { color: L.col("s8"), dash: [3, 3], alpha: 0.6 }); P2.text("half the patch back: " + h.toFixed(1) + " wk", h, 0.12, { size: 10.5, align: h > 6 ? "right" : "left", dx: h > 6 ? -4 : 4, color: L.col("s8") }); }
+  const lab = m.porous ? " (if only wiped)" : "";
+  L.readout("#ro", {
+    "advice": A.head,
+    "also": A.notes.join("; ") || "–",
+    "left after cleaning": Math.round(100 * m.r0) + " %" + lab,
+    "if the damp stays": h === null ? "–" : "half the patch back in about " + h.toFixed(1) + " weeks" + lab,
+    "if the damp is fixed": "no regrowth: stays at " + Math.round(100 * m.r0) + " %",
+  });
+}
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, 12], ylim: [0, 1.3], pad: { l: 52, b: 40, r: 14, t: 12 } });
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "mould patch (to scale)", color: L.col("s6"), kind: "box" }, { label: "EPA limit, about 10 sq ft", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "damp not fixed", color: L.col("s8"), kind: "line" }, { label: "damp fixed (surface dry)", color: L.col("s3"), kind: "line" }]);
+function init() {}
+
+// ---- mechanism flow: a 0.3 m² patch on a painted wall from condensation ---------------------------------
+(() => {
+  const wet = regrow("paint", true, 12), dry = regrow("paint", false, 12), h = halfTime("paint");
+  const wall = (g, cover, o = {}) => {
+    const W = g.W, H = g.H, x = W * 0.08, y = H * 0.12, w = W * 0.4, hh = H * 0.62, cx = x + w * 0.5, cy = y + hh * 0.5, r = Math.min(w, hh) * 0.32 * Math.sqrt(Math.max(0, cover));
+    g.box(x, y, w, hh, { fill: g.a("s4", 0.08), stroke: g.c("ink2"), r: 2 });
+    const R = L.Random(5); for (let k = 0; k < 70; k++) { const t = R.u() * 6.283, rr = Math.sqrt(R.u()) * r; g.dot(cx + rr * Math.cos(t), cy + rr * Math.sin(t), 2 + 2.5 * R.u(), { tone: "s6", alpha: 0.75 }); }
+    if (o.drip !== undefined) for (let k = 0; k < 4; k++) g.dot(x + w * 0.85, y + hh * (0.1 + ((o.drip + k / 4) % 1) * 0.8), 3, { tone: "s1", alpha: o.dripA ?? 1 });
+    return { x, y, w, hh, cx, cy };
+  };
+  const right = (g, items) => items.forEach((s, k) => g.chip(g.W * 0.74, g.H * (0.22 + k * 0.16), s[0], { tone: s[1] }));
+  const steps = [
+    { how: 0, title: "Fix the water first", dur: 4, text: "The patch grew where condensation kept a cold outside-wall corner damp. Ventilate, heat evenly and move the furniture away, until the wall stays dry.",
+      draw(g, p) { wall(g, 1, { drip: p * 2, dripA: 1 - g.seg(p, 0.5, 0.95) }); right(g, [["moisture source", "s1"], [p > 0.6 ? "fixed: wall stays dry" : "still damp", p > 0.6 ? "s3" : "s4"]]); } },
+    { how: 1, title: "Is it a small job?", dur: 4, text: "0.3 m² (3.2 sq ft) on painted plaster, condensation, nobody vulnerable: well under the EPA's 10 sq ft on a hard surface. You can do it yourself.",
+      draw(g, p) { const k = 0.45, r = wall(g, k);
+        const sd = Math.min(r.w, r.hh) * 0.32 * Math.sqrt(k) * Math.sqrt(Math.PI * LIMIT / 0.3) / 2;
+        g.box(r.cx - sd, r.cy - sd, 2 * sd, 2 * sd, { fill: g.a("ink2", 0.02), stroke: g.c("ink2"), dash: [5, 4], alpha: g.seg(p, 0, 0.4) });
+        g.text(r.cx, r.cy - sd - 9, "10 sq ft (0.93 m²) to the same scale", { size: 10.5, color: "ink2", alpha: g.seg(p, 0, 0.4) });
+        right(g, [["0.3 m² < 0.93 m²", "s3"], ["hard surface", "s3"], ["clean water", "s3"]]); } },
+    { how: 2, title: "Protect yourself", dur: 3.5, text: "N95 or FFP2 mask, goggles without vent holes, gloves. Window open, door shut, children and pets elsewhere.",
+      draw(g, p) { wall(g, 1); right(g, [["N95 / FFP2 mask", "s7"], ["goggles", "s7"], ["gloves", "s7"], ["window open, door shut", "s1"]].slice(0, 1 + Math.floor(p * 4.2))); } },
+    { how: 3, title: "Scrub with detergent and water", dur: 4.5, text: "Wipe the mould off with a cloth and warm soapy water, rinsing the cloth often. No dry brushing. On painted plaster about 5 % of it stays in the pores.",
+      draw(g, p) { const t = g.seg(p, 0.05, 0.9), r = wall(g, 1 - 0.95 * t); const wx = r.cx - r.w * 0.3 + (Math.sin(p * 18) * 0.5 + 0.5) * r.w * 0.6; g.box(wx - 14, r.cy - 10 + t * 20, 28, 20, { fill: g.a("s1", 0.35), stroke: g.c("s1") }); right(g, [["left: " + Math.round(100 * (1 - 0.95 * t)) + " %", "s6"]]); } },
+    { how: 4, title: "Dry it and watch", dur: 5, text: `Dry the surface completely. If the wall stays dry, the 5 % remnant does not grow; if the damp comes back, the model has half the patch back in about ${h.toFixed(1)} weeks.`,
+      draw(g, p) { const W = g.W, H = g.H, x0 = W * 0.1, x1 = W * 0.9, y0 = H * 0.15, y1 = H * 0.8, X = (t) => x0 + (x1 - x0) * t / 12, Y = (c) => y1 - (y1 - y0) * c / 1.25, n = Math.max(2, Math.floor(wet.length * g.seg(p, 0, 0.9)));
+        g.line([[x0, y1], [x1, y1]], { color: "axis", lw: 1.5 }); g.line([[x0, y0], [x0, y1]], { color: "axis", lw: 1.5 });
+        g.line([[x0, Y(1)], [x1, Y(1)]], { color: "ink2", lw: 1, dash: [4, 4] }); g.text(x1, Y(1) - 8, "original patch", { size: 10.5, align: "right", color: "ink2" });
+        g.line(wet.slice(0, n).map((q) => [X(q[0]), Y(q[1])]), { color: "s8", lw: 2.5 }); g.line(dry.slice(0, n).map((q) => [X(q[0]), Y(q[1])]), { color: "s3", lw: 2.5 });
+        g.text(X(6), y1 + 16, "weeks after cleaning (0 to 12)", { size: 10.5, color: "ink2" });
+        g.chip(X(9), Y(0.55), "damp back", { tone: "s8", alpha: g.seg(p, 0.5, 0.8) }); g.chip(X(9), Y(0.05) - 14, "stays dry", { tone: "s3", alpha: g.seg(p, 0.5, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch a small patch being dealt with", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

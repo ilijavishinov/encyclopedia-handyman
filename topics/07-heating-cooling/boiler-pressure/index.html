@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boiler pressure and the expansion vessel</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="boiler-pressure">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never open the boiler casing.</b> The expansion vessel, the pressure relief valve and the gauge's sensor sit inside a gas appliance on most combination boilers; anything inside the casing is for a Gas Safe registered engineer (UK) or a licensed heating engineer or gas fitter elsewhere. Your part is the gauge, the filling loop and the radiators.</li>
+<li><b>Hot water can scald.</b> Heating water runs at up to about 80 °C. Read and adjust the pressure with the heating off and the system cold, and never loosen pipe fittings or the relief valve to "let some pressure out".</li>
+<li><b>The relief valve's pipe</b> (usually a copper pipe that ends outside the wall near the boiler) can discharge hot water and steam. Keep clear of its end, and do not block or cap it.</li>
+<li>If you smell gas, stop: no switches, no flames, open windows, leave and call the gas emergency number from outside (<a href="../../01-safety-first/gas-leak/index.html">If you smell gas</a>). A boiler needs a working carbon-monoxide alarm nearby (<a href="../../01-safety-first/carbon-monoxide/index.html">Carbon monoxide</a>).</li>
+<li><b>When to call a professional:</b> if the pressure keeps falling and you have to top it up much more than once or twice a year, if it climbs above about 2.5 bar when hot, if water drips from the relief pipe, or if the boiler shows a fault after you have topped up once. These point to a leak, a failed expansion vessel or a faulty valve, which an engineer must find and fix.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Most modern heating systems in Europe are sealed: the water in the boiler, pipes and radiators is a closed loop, filled to a little above atmospheric pressure and then shut off from the mains. Water barely compresses, but it expands when it warms up: about 2–3 % between a cold system and a hot one. In a perfectly rigid loop that would push the pressure up by hundreds of bar. So every sealed system has an expansion vessel: a steel tank split in two by a rubber diaphragm, with system water on one side and a cushion of compressed air or nitrogen on the other. As the water grows, it pushes into the vessel and squeezes the gas, and the pressure rises only gently, like pushing on a bicycle pump with your finger over the end. If the gas cushion is lost (a "flat" vessel), the water has nowhere to go: the pressure shoots up as the system heats, the relief valve opens at 3 bar and dumps water, and when the system cools the pressure is lower than before. That is why a gauge that swings wildly between cold and hot, and keeps needing topping up, points at the vessel.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Cold, the system is filled to about 1–1.5 bar on the gauge; the vessel's gas, pre-charged to about 0.75–1 bar, is squeezed a little and holds some water.</li>
+    <li>The boiler heats the water; from 10 °C to 70 °C it expands by about 2.2 % of its volume.</li>
+    <li>The extra water flows into the expansion vessel and compresses the gas: by Boyle's law, smaller volume means higher pressure.</li>
+    <li>The gauge settles at a higher hot reading, typically up to about 2 bar, and falls back when the water cools.</li>
+    <li>If the vessel has lost its gas or the system was overfilled, the pressure reaches 3 bar and the relief valve opens and discharges water.</li>
+    <li>Cooled down again, the system now holds less water, so the cold pressure is lower. Topping up refills it, and the next heat-up vents the water again: the gauge keeps drifting down, the relief pipe keeps dripping, and fresh water keeps entering the system.</li>
+  </ol>
+</div>
+<h2>What the gauge tells you</h2>
+<p>The gauge on the front or underneath a combination ("combi") or system boiler shows the pressure of the heating water above atmospheric pressure, in bar (1 bar is 100 kPa, about 14.5 psi). British Gas and Which? give 1 to 1.5 bar as the normal reading when the heating is off; Which? adds that below 1 bar the system won't work properly, and that above 2 bar bleeding a radiator brings it down. Worcester Bosch's manual for its 2000 series gives 1–1.5 bar as the cold charge and 3 bar as the maximum, where the relief valve opens. Some gauges have a red zone below 1 bar and above 3 bar, and a second red or adjustable needle that the installer sets to the cold fill pressure. The boilers are built to shut down safely when the pressure is wrong, so a low reading is a nuisance, not a danger: no heating, no hot water from a combi, an error code.</p>
+<h2>Why the pressure rises: expansion and Boyle's law</h2>
+$$ \Delta V = V_{\mathrm{sys}} \left( \frac{\rho_{\mathrm{cold}}}{\rho_{\mathrm{hot}}} - 1 \right) $$
+<span class="fx"><b>In words:</b> the same mass of water takes up more room when it is hot, in proportion to how much less dense it has become. Water at 10 °C has a density of 999.70 kg/m³ and at 70 °C 977.76 kg/m³, so it grows by 2.2 %: an 80-litre system pushes out about 1.8 litres. Heated to 80 °C (971.80 kg/m³) it grows by 2.9 %. All of that water has to go into the expansion vessel.<span class="sym">$\Delta V$ — extra volume when hot (L); $V_{\mathrm{sys}}$ — water in the whole system when cold (L); $\rho_{\mathrm{cold}}, \rho_{\mathrm{hot}}$ — density of water cold and hot (kg/m³)</span></span>
+$$ p_1 V_1 = p_2 V_2 \qquad (p \text{ absolute}) $$
+<span class="fx"><b>In words:</b> squeeze a fixed amount of gas into a smaller space and its pressure rises in proportion: half the volume, twice the pressure. The pressures here are absolute, so add about 1 bar (1.013) to every gauge reading before you use them. An 8-litre vessel pre-charged to 0.75 bar on the gauge (1.76 bar absolute) holds 8 litres of gas when empty; filled cold to 1.2 bar (2.21 bar absolute), its gas shrinks to 6.4 litres; when the 1.8 litres of expansion arrives, the gas is down to 4.6 litres and the pressure up to about 2.1 bar on the gauge. The same vessel with its gas leaked away to atmospheric pressure starts with only 3.7 litres of gas once the system is filled, and the same 1.8 litres push it past 3 bar.<span class="sym">$p_1, p_2$ — absolute pressure of the gas before and after (bar); $V_1, V_2$ — volume of the gas before and after (L)</span></span>
+<p>The pre-charge matters as much as the size. The gas side is pumped up to its pre-charge before the vessel is connected; the water only starts to enter once the system pressure exceeds it. Heating suppliers such as Caleffi set the pre-charge at or slightly below the cold fill pressure, so the vessel already holds a little water when cold. Pre-charged far above the fill pressure, the vessel stays empty until the system has heated a good way, and the pressure jumps; with no pre-charge at all, the cushion is already half squashed before the system even warms up.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Low pressure after bleeding radiators.</b> Each litre of air let out is replaced by water from the vessel, and the gauge falls; on the lab's 8-litre vessel, bleeding out 1 litre costs about 0.3 bar (<a href="../../07-heating-cooling/bleeding-radiators/index.html">Bleeding radiators</a>). Top up once, and it should hold.</li>
+<li><b>Low pressure that keeps coming back:</b> a leak somewhere (look under radiator valves, at the boiler's pipes, for stains on ceilings and for a damp patch in a floor), or the relief valve letting by. Water lost from a sealed system takes its corrosion inhibitor with it, and the fresh water brings in new oxygen.</li>
+<li><b>Pressure that rises a lot when hot, drops when cold, and the relief pipe drips:</b> the classic sign of an expansion vessel that has lost its gas charge or has a split diaphragm.</li>
+<li><b>Pressure that creeps up even when the heating is off:</b> a filling loop that is not fully closed (mains water creeps in), or in a combi a fault that lets mains water from the hot-water side into the heating side. Close the filling loop's valves firmly; if it still creeps, call an engineer.</li>
+<li><b>Overfilling</b> when topping up: 2.5 bar cold leaves no room for expansion, and the relief valve opens when the system heats.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Read the gauge cold</b> (heating off for an hour or more) and <b>hot</b> (heating on for half an hour), and write both down. A healthy system: about 1–1.5 bar cold, rising by a few tenths to about half a bar when hot.</li>
+<li><b>Big swing</b> (rising by a bar or more, or reaching 2.5–3 bar when hot): suspect the expansion vessel or overfilling. If it was topped up above 1.5 bar, bring it down by bleeding a radiator with the system cold.</li>
+<li><b>Look at the relief valve's discharge pipe</b> outside: a wet end, a drip or limescale streaks mean the valve has opened.</li>
+<li><b>Falling pressure with a normal swing:</b> a leak. Check every radiator valve and the pipes you can see, and the ceiling under any upstairs pipe runs. Note how fast it falls: per day or per month.</li>
+<li><b>Rising pressure with the heating off:</b> the filling loop.</li>
+</ol>
+<h2>Fix it: topping up through the filling loop (owner level)</h2>
+<p>Topping up is the one pressure job that boiler makers leave to householders, using the filling loop: either a silver braided hose with a valve at each end under the boiler, or a built-in key or lever on newer boilers. Read your boiler's user manual first: the type of loop and the target pressure differ between models.</p>
+<ol>
+<li><b>Turn the heating off and let the system cool,</b> so that you set the cold pressure.</li>
+<li><b>Find the filling loop.</b> An external loop has two valves (often with blue or black handles, or a screwdriver slot), one on the mains cold pipe and one on the heating pipe, joined by the hose. If the hose has been taken off, screw it back on both ends hand-tight.</li>
+<li><b>Open the valves slowly</b>, one then the other (Worcester Bosch: the mains side first), and watch the gauge. You will hear water flowing. With a built-in key, insert it and turn as the manual says; with a lever, hold it down.</li>
+<li><b>Stop at the target</b>, usually just over 1 bar (Worcester Bosch) and no more than 1.5 bar cold, by closing both valves fully (or releasing the lever, or turning the key back and removing it).</li>
+<li><b>Disconnect the hose</b> of an external loop: the water regulations do not allow a permanent connection between the drinking-water supply and a heating system, and Water Regs UK calls removing the hose after use good practice. A few drops of water will come out; have a cloth ready.</li>
+<li><b>Restart the boiler</b> (reset it if it shows a pressure fault), run the heating and check the hot pressure half an hour later.</li>
+<li><b>Too high?</b> With the system cold, bleed a little water out of a radiator's bleed valve into a cloth until the gauge reads 1–1.5 bar (British Gas). Do not open the relief valve or drain cocks.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>You have to top up again within weeks: Worcester Bosch says a system usually needs topping up once or twice a year, and to contact the installer if it is much more often. There is a leak or a failing valve.</li>
+<li>The pressure climbs above about 2.5 bar when hot, or the relief pipe drips: the expansion vessel needs checking and re-charging or replacing, which on most combis is inside the casing. Only a Gas Safe registered engineer may open the casing of a gas appliance in the UK.</li>
+<li>The pressure rises with the heating off and the filling loop firmly closed.</li>
+<li>The boiler still shows a fault after one top-up, or you cannot find or operate the filling loop.</li>
+<li>Any work on an unvented hot-water cylinder, which has its own expansion vessel and safety valves and must be installed and serviced by a qualified installer.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and much of Europe:</b> sealed systems with a combi or system boiler, a gauge, a filling loop and a relief valve set to 3 bar. Older UK homes may have an <b>open-vented</b> system instead: a small "feed and expansion" tank in the loft keeps the system full and takes up the expansion, there is no pressure gauge to watch, and the pressure is set by the height of the tank. A filling loop must not stay connected: in the UK, Water Regs UK guidance treats a domestic heating system as a fluid category 3 backflow risk.</li>
+<li><b>USA and Canada:</b> hydronic (hot-water) systems usually run at about 12 psi (0.83 bar) cold, with a 30 psi (2.07 bar) relief valve on residential boilers and the expansion tank pre-charged to the cold fill pressure (12 psi) before it is connected. An automatic fill (pressure-reducing) valve normally keeps the system topped up, so there is no filling loop; taller buildings need a higher fill pressure (about 0.43 psi per foot of height above the boiler, plus a margin). Gas boilers are serviced by licensed contractors under state and local rules.</li>
+<li>Everywhere: the boiler's manual gives the target pressure for that installation, and the label on the expansion vessel gives its pre-charge. Use them rather than a general figure.</li>
+</ul>
+<p><b>About the model.</b> The lab treats the whole system as one volume of water at one temperature, heated from 10 °C to 70 °C (the average of a typical flow and return) and cooled back, with water densities from the standard steam tables (999.70 kg/m³ at 10 °C, 977.76 at 70 °C). The expansion vessel's gas obeys Boyle's law at constant temperature. When the vessel is empty (pressure below its pre-charge) the pipes and radiators are assumed to give a little, 1.5 bar per extra litre of water: a real rigid system would be even stiffer. The relief valve opens at exactly 3 bar and lets out just enough water to stay there. Real boilers also show the pressure where the gauge sits, which can differ from upstairs by the height of water (about 0.1 bar per metre).</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the defaults (cold fill 1.2 bar, 80 litres, an 8-litre vessel pre-charged to 0.75 bar) and press ▶: the needle climbs from 1.2 to about 2.1 bar as the water heats, and falls back to 1.2 bar when it cools. Nothing comes out of the relief valve.</li>
+<li>Set the pre-charge to 0 bar (a flat vessel) and run it again: the pressure passes 3 bar near 67 °C, the relief valve lets out about 0.15 litres, and cold the gauge reads only about 1.1 bar. Press "Refill" (a top-up) and heat again: the same water is vented again. Topping up never cures a flat vessel.</li>
+<li>Back to 0.75 bar pre-charge, "overfill" the system to 2.5 bar cold: the relief valve opens at about 37 °C and vents about 1.3 litres, even though the vessel is fine.</li>
+<li>Double the water to 160 litres (a big house with many radiators) with the same 8-litre vessel: the pressure reaches 3 bar near 62 °C and about 0.7 litres are vented. A bigger system needs a bigger vessel: with 18 litres the hot pressure stays at about 1.9 bar.</li>
+</ul></div>
+<div class="refs">References: British Gas, "What pressure should my boiler be?" (1 to 1.5 bar with the heating off; bleeding radiators lowers it; what engineers should handle); Which?, "What should your boiler pressure be?" (1–2 bar for combis; bleed above 2); Worcester Bosch, "Boiler pressure" (filling loop types; stop at about 1 bar) and FAQ "How often should I need to top up the pressure?" (once or twice a year) and Greenstar 2000 series manual (1–1.5 bar cold, 3 bar maximum); Glow-worm and Baxi combi documentation (integral vessels of 7–8 litres, pre-charged 0.75–1.0 bar); Viessmann UK, "What is an expansion vessel?"; Caleffi, "Expansion vessels" (sizing and pre-charge); Water Regs UK, "When can a filling loop be used?" (fluid category 3; remove the hose after use); Deppmann and ACHR News on cold fill pressure in hydronic systems (12 psi, elevation ÷ 2.31 + 4 psi) and 30 psi residential relief valves; density of water from the IAPWS steam tables (via the CRC Handbook of Chemistry and Physics).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: sealed heating system with a diaphragm expansion vessel ------------------------------
+const PATM = 1.013, PRV = 3.0, KR = 1.5, TC = 10, TH = 70;
+const RHO_T = [[0, 999.84], [10, 999.70], [20, 998.21], [30, 995.65], [40, 992.22], [50, 988.03], [60, 983.20], [70, 977.76], [80, 971.80], [90, 965.31]];
+function rho(T) { for (let k = 1; k < RHO_T.length; k++) if (T <= RHO_T[k][0]) { const [a, ra] = RHO_T[k - 1], [b, rb] = RHO_T[k]; return ra + (rb - ra) * (T - a) / (b - a); } return RHO_T[RHO_T.length - 1][1]; }
+const expand = (Vs, T) => Vs * (rho(TC) / rho(T) - 1);
+// u = water inside the vessel (L). u <= 0: vessel empty, "rigid" system; u > 0: gas compressed (Boyle)
+function pFromU(u, Vv, pre) { const A = pre + PATM; if (u <= 0) return Math.max(0, pre + KR * u); return A * Vv / Math.max(1e-3, Vv - u) - PATM; }
+function uFromP(p, Vv, pre) { const A = pre + PATM; return p <= pre ? (p - pre) / KR : Vv * (1 - A / (p + PATM)); }
+function sysState(o, T, lost) { // o = {fill, Vs, Vv, pre}; lost = water released so far (L)
+  const u0 = uFromP(o.fill, o.Vv, o.pre), dV = expand(o.Vs, T), u = u0 + dV - lost;
+  return { u, dV, p: pFromU(u, o.Vv, o.pre), gas: u > 0 ? o.Vv - u : o.Vv };
+}
+const ui = L.controls("#ctl", {
+  fill: { label: "cold fill pressure (on the gauge)", min: 0.3, max: 2.5, step: 0.1, value: 1.2, fmt: (v) => v.toFixed(1) + " bar" },
+  Vs: { label: "water in the system", min: 40, max: 200, step: 5, value: 80, fmt: (v) => v + " L" },
+  Vv: { label: "expansion vessel size", min: 2, max: 24, step: 1, value: 8, fmt: (v) => v + " L" },
+  pre: { label: "vessel's gas pre-charge", min: 0, max: 2, step: 0.05, value: 0.75, fmt: (v) => v.toFixed(2) + " bar" + (v === 0 ? " (flat)" : "") },
+  btns: { type: "buttons", items: [{ label: "▶ Heat up and cool down", primary: true, id: "play" }, { label: "Refill to the cold pressure", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let T = TC, lost = 0, phase = 0, cycles = 0, trace = [], lostAtStart = 0;
+const opts = () => ({ fill: ui.v.fill, Vs: ui.v.Vs, Vv: ui.v.Vv, pre: ui.v.pre });
+function stepT(dT) { // advance temperature, release water at the relief valve if needed
+  const o = opts(); T = L.clamp(T + dT, TC, TH);
+  let s = sysState(o, T, lost);
+  if (s.p > PRV) { lost += s.u - uFromP(PRV, o.Vv, o.pre); s = sysState(o, T, lost); }
+  return s;
+}
+function init() { T = TC; lost = 0; phase = 0; cycles = 0; lostAtStart = 0; trace = [[TC, ui.v.fill, 0]]; }
+
+// ---- canvas 1: the system ------------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 300, xlim: [0, 100], ylim: [0, 60], pad: { l: 4, r: 4, t: 4, b: 4 } });
+function gauge(cx, cy, r, p) {
+  const c = P.ctx, X = P.X(cx), Y = P.Y(cy), R = P.sx(r), a0 = Math.PI * 0.75, span = Math.PI * 1.5, ang = (v) => a0 + span * L.clamp(v, 0, 4) / 4;
+  c.save(); c.lineWidth = 2; c.strokeStyle = L.col("ink2"); c.fillStyle = L.col("surface"); c.beginPath(); c.arc(X, Y, R, 0, 2 * Math.PI); c.fill(); c.stroke();
+  const band = (v0, v1, col) => { c.beginPath(); c.lineWidth = 7; c.strokeStyle = col; c.arc(X, Y, R - 7, ang(v0), ang(v1)); c.stroke(); };
+  band(0, 1, L.rgba(L.col("s4"), 0.8)); band(1, 2, L.rgba(L.col("s3"), 0.8)); band(2, 3, L.rgba(L.col("s4"), 0.5)); band(3, 4, L.rgba(L.col("s8"), 0.85));
+  c.fillStyle = L.col("ink"); c.font = "11px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle";
+  for (let v = 0; v <= 4; v++) { const a = ang(v); c.fillText(String(v), X + Math.cos(a) * (R - 20), Y + Math.sin(a) * (R - 20)); }
+  const a = ang(p); c.strokeStyle = L.col("s8"); c.lineWidth = 3; c.beginPath(); c.moveTo(X, Y); c.lineTo(X + Math.cos(a) * (R - 10), Y + Math.sin(a) * (R - 10)); c.stroke();
+  c.fillStyle = L.col("ink"); c.beginPath(); c.arc(X, Y, 4, 0, 2 * Math.PI); c.fill();
+  c.font = "bold 12px sans-serif"; c.fillText(p.toFixed(2) + " bar", X, Y + R * 0.55); c.restore();
+}
+function draw() {
+  const o = opts(), s = sysState(o, T, lost), hot = (T - TC) / (TH - TC), wc = L.rgbStr(L.mix(L.hex2rgb(L.col("s1")), L.hex2rgb(L.col("s8")), hot), 0.75);
+  P.clear();
+  // pipe loop and radiator
+  P.polyline([[15, 36], [20, 36], [20, 48], [50, 48], [50, 14], [20, 14], [20, 24], [15, 24]], { color: wc, width: 5 });
+  P.rect(3, 20, 15, 40, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2"), width: 1.5 }); P.text("boiler", 9, 33, { size: 11, color: L.col("ink") });
+  P.text(T.toFixed(0) + " °C", 9, 26, { size: 11, color: L.col("ink2") });
+  P.rect(23, 26, 48, 40, { fill: wc, alpha: 0.35, stroke: L.col("ink2"), width: 1 }); P.text("radiators and pipes", 35.5, 33, { size: 10.5, color: L.col("ink") });
+  P.text(o.Vs + " L of water in the loop", 35, 53, { size: 11, color: L.col("ink2") });
+  // expansion vessel: water part (bottom) and gas part (top), diaphragm line
+  const vx0 = 58, vx1 = 72, vy0 = 10, vy1 = 46, H = vy1 - vy0, wFrac = L.clamp(s.u / o.Vv, 0, 1), yD = vy0 + H * wFrac;
+  P.polyline([[48, 14], [65, 14], [65, vy0]], { color: wc, width: 5 });
+  P.rect(vx0, vy0, vx1, vy1, { fill: L.col("surface"), alpha: 1, stroke: L.col("ink2"), width: 2 });
+  if (wFrac > 0) P.rect(vx0, vy0, vx1, yD, { fill: wc, alpha: 0.6 });
+  P.rect(vx0, yD, vx1, vy1, { fill: L.col("s4"), alpha: 0.18 + 0.5 * (1 - (o.Vv - Math.max(0, s.u)) / o.Vv) });
+  P.line([vx0, vx1], [yD, yD], { color: L.col("ink"), width: 2.5 });
+  P.text("gas " + L.fmt(s.gas, 1) + " L", (vx0 + vx1) / 2, Math.min(vy1 - 3, (yD + vy1) / 2), { size: 10.5, color: L.col("ink") });
+  if (wFrac > 0.12) P.text("water " + L.fmt(Math.max(0, s.u), 1) + " L", (vx0 + vx1) / 2, (vy0 + yD) / 2, { size: 10.5, color: L.col("ink") });
+  P.text("expansion vessel " + o.Vv + " L", (vx0 + vx1) / 2, vy1 + 4, { size: 10.5, color: L.col("ink2") });
+  // relief valve and drips
+  P.polyline([[28, 14], [28, 6], [33, 6]], { color: L.col("ink2"), width: 3 }); P.text("relief valve 3 bar", 34, 6, { size: 10.5, align: "left", color: L.col(lost > 0 ? "s8" : "ink2") });
+  if (lost > 0) { const n = Math.min(6, 1 + Math.floor(lost / 0.05)); for (let k = 0; k < n; k++) P.dot(33 + k * 2.2, 2.5, { r: 3, color: L.col("s1") }); }
+  gauge(86, 30, 12, s.p);
+  P.text("pressure gauge", 86, 8, { size: 10.5, color: L.col("ink2") });
+  // ---- canvas 2: pressure against temperature
+  const Ts = L.linspace(TC, TH, 61), heat = [], cool = [];
+  let l2 = 0; Ts.forEach((t) => { let q = sysState(o, t, l2); if (q.p > PRV) { l2 += q.u - uFromP(PRV, o.Vv, o.pre); q = sysState(o, t, l2); } heat.push(q.p); });
+  Ts.forEach((t) => cool.push(sysState(o, t, l2).p));
+  const ymax = Math.max(3.6, Math.min(8, Math.max(...heat) + 0.3));
+  P2.setLimits([TC, TH], [0, ymax]);
+  P2.clear().axes({ xlabel: "average water temperature (°C)", ylabel: "pressure on the gauge (bar)", grid: true, yticks: L.range(0, Math.floor(ymax) + 1) });
+  P2.rect(TC, 1, TH, 2, { fill: L.col("s3"), alpha: 0.08 });
+  P2.hline(PRV, { color: L.col("s8"), dash: [5, 4] }); P2.text("relief valve opens: 3 bar", TC + 1, PRV, { size: 10.5, align: "left", dy: -8, color: L.col("s8") });
+  P2.line(Ts, heat, { color: L.col("s2"), width: 2.4 });
+  if (l2 > 1e-4) P2.line(Ts, cool, { color: L.col("s1"), width: 2, dash: [6, 4] });
+  if (trace.length > 1) P2.polyline(trace.map((q) => [q[0], q[1]]), { color: L.col("ink2"), width: 1.2, alpha: 0.7 });
+  P2.dot(T, s.p, { r: 6, color: L.col("s8") });
+  const hotP = heat[heat.length - 1], coldAfter = cool[0];
+  L.readout("#ro", {
+    "pressure now": s.p.toFixed(2) + " bar at " + T.toFixed(0) + " °C",
+    "expansion so far": L.fmt(s.dV, 2) + " L (" + L.fmt(100 * s.dV / o.Vs, 1) + " %)",
+    "hot (70 °C) pressure": (l2 > 1e-4 ? "3.00 bar, relief valve opens" : hotP.toFixed(2) + " bar"),
+    "released by the relief valve": L.fmt(lost, 2) + " L so far" + (cycles ? " in " + cycles + " cycle" + (cycles > 1 ? "s" : "") : ""),
+    "cold pressure after one cycle": coldAfter.toFixed(2) + " bar" + (coldAfter < 0.8 ? " (boiler may stop: low pressure)" : ""),
+  });
+}
+const P2 = new L.Plot("#c2", { height: 230, xlim: [TC, TH], ylim: [0, 3.6], pad: { l: 50, b: 40, r: 14, t: 12 } });
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "water (blue cold, red hot)", color: L.col("s1"), kind: "box" }, { label: "gas cushion", color: L.col("s4"), kind: "box" }, { label: "diaphragm", color: L.col("ink"), kind: "line" }]);
+L.legend("#leg2", [{ label: "heating up", color: L.col("s2"), kind: "line" }, { label: "cooling, after water was released", color: L.col("s1"), kind: "dash" }, { label: "your run", color: L.col("ink2"), kind: "line" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+const loop = L.loop((dt) => {
+  const rate = 40 * dt; // °C per second
+  if (phase === 0) { stepT(rate); if (T >= TH) phase = 1; }
+  else { stepT(-rate); if (T <= TC) { phase = 0; cycles++; } }
+  const s = sysState(opts(), T, lost); trace.push([T, s.p]); if (trace.length > 2000) trace.shift();
+  draw();
+  if (phase === 0 && T <= TC) { trace = [[TC, s.p]]; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Heat up and cool down", "⏸ Pause"]);
+
+// ---- mechanism flow: one heat-up of the default system, then a flat vessel -------------------------
+(() => {
+  const o = { fill: 1.2, Vs: 80, Vv: 8, pre: 0.75 }, cold = sysState(o, TC, 0), hot = sysState(o, TH, 0);
+  const of = { fill: 1.2, Vs: 80, Vv: 8, pre: 0 }, fc = sysState(of, TC, 0), fh = sysState(of, TH, 0);
+  const lostF = fh.u - uFromP(PRV, 8, 0), fAfter = sysState(of, TC, lostF);
+  let T65 = TC; for (let t = TC; t <= TH; t += 0.5) { if (sysState(of, t, 0).p >= PRV) { T65 = t; break; } }
+  const scene = (g, st, opt = {}) => {
+    const W = g.W, H = g.H, bx = W * 0.06, by = H * 0.3, bw = W * 0.16, bh = H * 0.36;
+    const hotC = opt.hot ? "s8" : "s1";
+    g.line([[bx + bw, by + bh * 0.3], [W * 0.48, by + bh * 0.3]], { color: hotC, lw: 4 });
+    g.line([[bx + bw, by + bh * 0.8], [W * 0.62, by + bh * 0.8]], { color: hotC, lw: 4 });
+    g.box(bx, by, bw, bh, { text: "boiler", sub: (opt.temp ?? 10) + " °C", tone: opt.hlB ? "s2" : null, glow: opt.hlB ? 1 : 0 });
+    g.line([[W * 0.39, by + bh * 0.3], [W * 0.39, by + H * 0.04]], { color: hotC, lw: 4 });
+    g.line([[W * 0.46, by + bh * 0.8], [W * 0.46, by + H * 0.04]], { color: hotC, lw: 4 });
+    g.box(W * 0.3, by - H * 0.16, W * 0.18, H * 0.2, { text: "radiators", sub: "80 L of water", fill: g.a(hotC, 0.15) });
+    // vessel
+    const vx = W * 0.62, vy = H * 0.14, vw = W * 0.13, vh = H * 0.62, wf = L.clamp(st.u / 8, 0, 1);
+    g.box(vx, vy, vw, vh, { fill: g.a("surface", 1), stroke: g.c("ink2"), glow: opt.hlV ? 1 : 0 });
+    g.box(vx, vy + vh * (1 - wf), vw, vh * wf, { fill: g.a(hotC, 0.45), stroke: g.a(hotC, 0.1) });
+    g.box(vx, vy, vw, vh * (1 - wf), { fill: g.a("s4", 0.25 + 0.5 * wf), stroke: g.a("s4", 0.1) });
+    g.line([[vx, vy + vh * (1 - wf)], [vx + vw, vy + vh * (1 - wf)]], { color: "ink", lw: 2.5 });
+    g.text(vx + vw / 2, vy + vh * (1 - wf) / 2, "gas " + st.gas.toFixed(1) + " L", { size: 11, max: vw - 4 });
+    g.text(vx + vw / 2, vy + vh + 14, "vessel 8 L", { size: 10.5, color: "ink2" });
+    // gauge
+    const gx = W * 0.88, gy = H * 0.42;
+    g.ring(gx, gy, Math.min(42, W * 0.07), { tone: st.p >= 2.99 ? "s8" : "ink2", lw: 2.5 });
+    const a = Math.PI * 0.75 + Math.PI * 1.5 * L.clamp(st.p, 0, 4) / 4, r = Math.min(36, W * 0.06);
+    g.line([[gx, gy], [gx + Math.cos(a) * r, gy + Math.sin(a) * r]], { color: "s8", lw: 3 });
+    g.text(gx, gy + r + 20, st.p.toFixed(2) + " bar", { size: 12, bold: true });
+    if (opt.prv) { g.chip(W * 0.4, H * 0.86, "relief valve open: " + opt.prv, { tone: "s8" }); }
+  };
+  const mixS = (a, b, t) => ({ u: g0(a.u, b.u, t), gas: g0(a.gas, b.gas, t), p: g0(a.p, b.p, t) });
+  const g0 = (a, b, t) => a + (b - a) * t;
+  const steps = [
+    { how: 0, title: "Filled cold", dur: 3.5, text: `Cold, the system is filled to 1.2 bar. The vessel's gas, pre-charged to 0.75 bar, is squeezed from 8 to ${cold.gas.toFixed(1)} litres and holds ${cold.u.toFixed(1)} litres of water.`,
+      draw(g, p) { scene(g, mixS({ u: 0, gas: 8, p: 0.75 }, cold, g.seg(p, 0.1, 0.7)), { hlV: 1 }); } },
+    { how: 1, title: "The water heats and grows", dur: 4, text: `The boiler heats the 80 litres from 10 to 70 °C. Water's density falls from 999.70 to 977.76 kg/m³, so it grows by ${hot.dV.toFixed(2)} litres (2.2 %).`,
+      draw(g, p) { const t = g.seg(p, 0, 0.9); scene(g, cold, { hot: t > 0.5, hlB: 1, temp: Math.round(10 + 60 * t) }); g.chip(g.W * 0.39, g.H * 0.86, "+" + (hot.dV * t).toFixed(2) + " L", { tone: "s2" }); } },
+    { how: 2, title: "The gas is squeezed", dur: 4, text: `The extra water flows into the vessel and pushes the diaphragm up. The gas shrinks from ${cold.gas.toFixed(1)} to ${hot.gas.toFixed(1)} litres; by Boyle's law its absolute pressure rises in proportion.`,
+      draw(g, p) { scene(g, mixS(cold, hot, g.seg(p, 0.1, 0.9)), { hot: 1, hlV: 1, temp: 70 }); } },
+    { how: 3, title: "A higher hot reading", dur: 3.5, text: `The gauge settles at ${hot.p.toFixed(2)} bar while the system is hot, and returns to 1.2 bar when it cools. This swing is normal.`,
+      draw(g, p) { scene(g, hot, { hot: 1, temp: 70 }); g.chip(g.W * 0.88, g.H * 0.12, "normal swing", { tone: "s3", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 4, title: "A flat vessel: the relief valve opens", dur: 4.5, text: `Now the vessel has lost its gas charge (0 bar). Filled to 1.2 bar it holds only ${fc.gas.toFixed(1)} litres of gas, and near ${T65.toFixed(0)} °C the pressure reaches 3 bar: the relief valve lets ${lostF.toFixed(2)} litres out.`,
+      draw(g, p) { const t = g.seg(p, 0, 0.7), st = { u: Math.min(fc.u + hot.dV * t, uFromP(PRV, 8, 0)), gas: 0, p: 0 }; st.gas = 8 - st.u; st.p = pFromU(st.u, 8, 0);
+        scene(g, st, { hot: t > 0.4, temp: Math.round(10 + 60 * t), hlV: 1, prv: p > 0.75 ? lostF.toFixed(2) + " L out" : null }); } },
+    { how: 5, title: "Cold again, and lower", dur: 4, text: `When the system cools, the lost water is missing: the gauge now reads ${fAfter.p.toFixed(2)} bar cold instead of 1.2. Top it up and the next heat-up vents the same water again: only re-charging the vessel cures it.`,
+      draw(g, p) { scene(g, fAfter, { temp: 10 }); g.chip(g.W * 0.88, g.H * 0.12, "cold: " + fAfter.p.toFixed(2) + " bar", { tone: "s4", alpha: g.seg(p, 0.2, 0.6) }); } },
+  ];
+  L.flow({ title: "Watch the pressure follow the temperature", steps, height: (w) => Math.max(280, Math.min(340, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wall anchors and fixings</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="wall-anchors">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Heavy items above beds, cots, sofas or walkways go into studs or masonry, never into plasterboard alone:</b> mirrors, shelves of books, wall cabinets, TVs. A fixing that pulls out drops the whole load.</li>
+<li><b>Check for cables and pipes before you drill.</b> In the UK, cables buried in walls should run straight up, down or across from sockets, switches and other accessories, or within 150 mm of the ceiling or a corner: never drill in line with an accessory or close to those edges, and on a thin partition wall remember the socket on the other side: its zone applies on your side too. In North America, cables run through the studs and along them to boxes. Use a cable and pipe detector, but don't rely on it alone, and switch off the circuit if you must work near one (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>). Watch for water and heating pipes below radiators, sinks and boilers, and for gas pipes.</li>
+<li><b>Older buildings:</b> textured ceiling and wall coatings, some boards and old floor tiles can contain asbestos (in the UK, buildings from before 2000). Do not drill into suspect materials (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>). Old paint may contain lead: avoid sanding it.</li>
+<li><b>Drills and ladders:</b> safety glasses when drilling masonry, a dust mask for brick and concrete dust, both hands on a hammer drill, and a stable stepladder for high fixings (<a href="../../01-safety-first/ladder-safety/index.html">Ladders</a>).</li>
+<li><b>Tall furniture can tip onto children:</b> fix wardrobes, chests of drawers and bookcases to the wall with the anti-tip kit, into a stud or masonry.</li>
+<li><b>When to call a professional:</b> anything structural (cutting into a stud or joist, fixing to a chimney breast you are unsure of), very heavy items (wall-hung boilers, large cabinets full of crockery, large heavy mirrors, sinks and toilets on frames), wall-mounted TVs over a fireplace or with cables to be hidden in the wall, and any wall you cannot identify.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A fixing works in one of three ways. In solid masonry, a plastic plug is pushed into a drilled hole and the screw spreads it, so that friction and the plug's shape lock it against the hole's walls. In a hollow wall of plasterboard (drywall), there is nothing to grip behind the surface, so cavity fixings open up behind the board and clamp it, spreading the load over a patch of board: a metal cavity anchor folds into a collar, a spring toggle flips open its wings. And where there is a timber stud behind the board, a wood screw driven deep into the timber holds far more than any fixing in the board alone. Now hang something on the wall that sticks out, a shelf or a TV on an arm. Its weight acts at a distance from the wall, so it does not only push down; it tries to rotate the bracket outwards about its bottom edge. The bottom of the bracket presses into the wall and the top fixings are pulled straight out. The further the load sticks out and the closer together the fixings are, the harder that pull. That is why shelves and TV mounts fail at the top screws first, and why a long arm needs a tall plate and a strong wall.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The object's weight $W = m g$ acts at its centre, a distance $e$ out from the wall.</li>
+    <li>The bracket shares the downward load among all its fixings as shear: $W/n$ each.</li>
+    <li>The lever $W e$ tries to tip the bracket outwards about its bottom edge: the bottom presses into the wall.</li>
+    <li>The top fixings resist that tipping by being pulled straight out: the pull is the lever divided by the distance between the top and bottom fixings.</li>
+    <li>Each fixing's combined pull and shear is compared with its recommended load in that wall; if it is higher, there is no safety margin left, and the top fixings are the first to come out.</li>
+  </ol>
+</div>
+<h2>A little history</h2>
+<p>The wall plug is about a century old. Before it, people chiselled holes in masonry and filled them with wooden plugs, which shrank and loosened. John Joseph Rawlings, a London builder, patented a plug of jute fibres bound with glue in 1911 and sold it as the Rawlplug; the company was renamed after it in 1919, and the first moulded plastic plugs followed in the 1960s. Plasterboard spread through house building in the 20th century and brought cavity fixings with it: spring toggles, hollow-wall anchors (often called molly bolts in North America) and today's nylon plugs that knot behind the board.</p>
+<h2>Pull and shear: the lever on the top fixings</h2>
+$$ V = \frac{m g}{n}, \qquad T_{\mathrm{top}} = \frac{m g\, e\, y_{\mathrm{top}}}{\sum_i y_i^{2}} $$
+<span class="fx"><b>In words:</b> the downward weight is shared equally by all the fixings as shear. The tipping moment, weight times projection, is resisted by the fixings in proportion to their height above the bracket's bottom edge: the top ones, furthest from the pivot, take the most. With two fixings, one above the other a distance $h$ apart, this is simply $T_{\mathrm{top}} = m g e / h$. A 25 kg TV on an arm that puts it 40 cm from the wall, on a plate with four fixings in two rows 20 cm apart, makes 245 N of weight and a lever of 98 N·m; each top fixing is pulled out with 245 N, four times its 61 N share of the weight.<span class="sym">$V$ — shear on each fixing (N); $m$ — mass of the object and its bracket (kg); $g$ — 9.81 m/s²; $n$ — number of fixings; $T_{\mathrm{top}}$ — pull-out force on each top fixing (N); $e$ — distance from the wall to the object's centre of mass (m); $y_i$ — height of fixing $i$ above the bottom edge of the bracket (m)</span></span>
+$$ F = \sqrt{T^{2} + V^{2}} \le F_{\mathrm{rec}} $$
+<span class="fx"><b>In words:</b> the pull-out and the shear on a fixing add up like the two sides of a right-angled triangle, and the result must not be more than the fixing's recommended load in that wall. Makers such as fischer publish recommended loads that already include their safety factors (for some fixings a factor of 4 against failure in the test). Reaching 100 % means the margin is used up, not that the fixing fails at once; but the margin is there for drilling holes too big, weak bricks, loose plaster and people leaning on shelves.<span class="sym">$F$ — combined load on the fixing (N); $F_{\mathrm{rec}}$ — the fixing's recommended load in that wall, from the maker's data (N; 1 kN = 1000 N, roughly the weight of 100 kg)</span></span>
+<h2>Which fixing for which wall</h2>
+<ul>
+<li><b>Concrete and dense solid brick or block:</b> nylon plugs sized to the screw (for example a 6 mm plug for a 5 mm screw, an 8 mm plug for a 6 mm screw), in a hole drilled to the plug's diameter and a little deeper than its length. fischer rates its DuoPower 8 × 40 at 1.10 kN in concrete and 0.62 kN in solid brick.</li>
+<li><b>Aerated concrete (lightweight "thermalite" block):</b> soft, so plugs hold less (0.42 kN for the same plug in a medium-density block); special aircrete plugs or longer plugs hold more.</li>
+<li><b>Hollow (perforated) brick:</b> the plug may land in a void; longer plugs that knot or bridge several webs, or injection resin for heavy loads. The same 8 × 40 plug is rated only 0.25 kN.</li>
+<li><b>Plasterboard on studs (12.5 mm, or ½ in drywall):</b> for light and medium loads, cavity fixings: a metal cavity anchor (fischer HM 5 × 52: 0.20 kN in 12.5 mm board), a spring toggle (fischer KD: about 0.15 kN in tension) or a nylon plasterboard plug (0.15 kN). For anything heavy, find the studs (usually at 400 or 600 mm centres in the UK, 16 or 24 inches in North America) and screw into them: a 5 mm wood screw 40 mm deep in softwood has a design withdrawal value of about 0.6 kN by the US timber design formula. For very heavy items, a timber or metal pattress board fixed across two studs.</li>
+<li><b>Lath and plaster</b> (older homes): find the studs or use long toggles; the plaster is brittle and crumbles around ordinary plugs.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>The top fixings pull out</b> of a shelf or TV plate, especially with a long arm or a deep shelf loaded at the front: the lever.</li>
+<li><b>Plugs spin or pull out of masonry:</b> the hole was drilled too big (hammer action in soft brick, a worn bit), the plug was too short for the plaster, or the screw too thin for the plug.</li>
+<li><b>A cavity fixing tears through the board:</b> too much load, or water-damaged board.</li>
+<li><b>The screw holds but the board around it crumbles:</b> fixing too close to an edge or another hole.</li>
+<li><b>Hitting a cable or pipe</b>: a nail or screw through a cable may not show at once; it can overheat or make the metal of a fitting live later.</li>
+</ul>
+<h2>Diagnose: what is your wall?</h2>
+<ol>
+<li><b>Knock on it.</b> A hollow sound that changes every 40–60 cm is plasterboard on studs; a dull solid sound is masonry.</li>
+<li><b>Drill a small pilot hole in a hidden spot</b> and look at the dust: red or orange is brick, grey is concrete or block, white powder then nothing is plasterboard over a cavity, white then brown wood dust is a stud.</li>
+<li><b>Find the studs</b> with a stud finder, or with a thin nail or a magnet that finds the screws in the board along each stud.</li>
+<li><b>Check for cables and pipes</b> with a detector, and think about where they would run from sockets, switches, radiators and taps.</li>
+</ol>
+<h2>Fix it: hanging a shelf or bracket (owner level)</h2>
+<p>You need: a drill (with hammer action for masonry), masonry, wood or plasterboard bits of the right size, a cable and pipe detector, a spirit level, a pencil, a tape measure, fixings rated for the wall and the load (check the packet or maker's data for the recommended load in your wall type), screws of the right diameter and length (plug length plus the bracket's thickness), safety glasses and a dust mask.</p>
+<ol>
+<li><b>Work out the load</b>: the object's mass, how far its centre is from the wall, and the bracket's fixing spacing. Use the lab or the formula; choose fixings and a pattern that keep each one well under its recommended load.</li>
+<li><b>Mark the holes</b> with the bracket held level. Check every mark with the detector; move the bracket if anything is found.</li>
+<li><b>Drill</b>: masonry with a masonry bit of the plug's size, a little deeper than the plug, hammer action only for hard materials; plasterboard with the size the cavity fixing asks for; into a stud, a pilot hole a little smaller than the screw.</li>
+<li><b>Clean the hole</b> of dust, push the plug in flush (tap it gently), or set the cavity fixing as its instructions say (a metal cavity anchor is tightened or set with a setting tool until it folds behind the board).</li>
+<li><b>Fix the bracket</b>, top screws first, and tighten firmly but not until the plug spins.</li>
+<li><b>Test it</b> with a firm downward pull before you load it, and load it gradually. Check it again after a few days.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Heavy items: kitchen wall cabinets, large mirrors, radiators, wall-hung sinks and toilets, boilers, large TVs on long arms. A joiner, kitchen fitter or plumber will use the right frames and fixings.</li>
+<li>Walls you cannot identify, crumbling plaster, damp walls, or any doubt about cables and pipes.</li>
+<li>Cutting into studs, joists or masonry for concealed fixings or cables; anything near a chimney or a gas appliance's flue.</li>
+<li>Suspected asbestos in the wall or ceiling finish.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK and Europe:</b> masonry walls are common, so plugs are the everyday fixing; partition walls are 12.5 mm plasterboard on timber or metal studs at 400 or 600 mm. Cable zones in walls follow BS 7671 in the UK (straight lines from accessories, and near ceilings and corners); in the EU, similar national rules apply.</li>
+<li><b>USA and Canada:</b> most interior walls are ½ in (12.7 mm) drywall on wood studs at 16 or 24 inches; heavy items go into studs with wood or lag screws, and cavity fixings are sold as toggle bolts, molly bolts and drywall anchors. In the US, a mandatory stability standard for dressers and other clothing storage units (under the STURDY Act of 2022) applies, and they come with tip restraints.</li>
+<li><b>Australia and New Zealand:</b> plasterboard on timber or steel frames is common; the same rules apply.</li>
+<li>Fixings are sold with loads per wall type that may be maximums (to failure) or recommended loads (with a safety factor): read which it is, and use the recommended one.</li>
+</ul>
+<p><b>About the model.</b> The bracket is a rigid plate that tips about its bottom edge; the bottom fixings are taken to sit at that edge, so they carry shear but no pull. Shear is shared equally; the pull is shared in proportion to height above the edge. Recommended loads are fischer's published values with their safety factors included: DuoPower 6 × 30 and 8 × 40 in concrete (0.95 and 1.10 kN), solid brick (0.50, 0.62), aerated concrete AAC 4 (0.38, 0.42), vertically perforated brick (0.15, 0.25) and 12.5 mm plasterboard (0.15, 0.15); metal cavity anchor HM 5 × 52 in 12.5 mm plasterboard 0.20 kN; spring toggle KD about 0.15 kN (axial tension). The wood screw (5 mm, 40 mm into softwood of specific gravity 0.42) uses the US National Design Specification's withdrawal formula, 2850 G² D pounds per inch of penetration, with the factor 0.9 for permanent loads: about 0.62 kN. The lab uses each value for pull and shear alike, which is conservative for shear. Real walls vary a lot: these are typical values for good-quality material, and the fixing's own data sheet always wins.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>A 25 kg TV 40 cm from the wall on a plate with 4 fixings 20 cm apart, in plasterboard with metal cavity anchors: each top fixing carries about 0.25 kN against 0.20 kN: 126 %, red. The same mount in solid brick with 8 mm plugs: 41 %. Into two studs with wood screws: 41 % as well.</li>
+<li>A 10 kg shelf of books whose load sits 12 cm out, on 2 fixings 20 cm apart, with plasterboard plugs: 51 %. Move the fixings to 10 cm apart: 85 %, nearly used up. Fixing spacing matters as much as the weight.</li>
+<li>Keep the TV in brick and slide the projection from 10 to 60 cm: the pull on each top fixing grows from about 61 N to 368 N, while the shear stays at 61 N, and the heaviest TV the mount could take shrinks from about 179 kg to 42 kg.</li>
+<li>Choose hollow (perforated) brick with 6 mm plugs and the TV: 0.25 kN against 0.15, red even though it is a "solid" wall. Switch to 8 mm plugs: still 101 %. Use a stronger pattern (6 fixings over 40 cm): it drops to about 43 %.</li>
+</ul></div>
+<div class="refs">References: fischer, DuoPower technical data ("Highest recommended loads for a single anchor", required safety factors considered, valid for tensile, shear and oblique loads); fischer, metal cavity fixing HM and spring toggle KD recommended loads in gypsum plasterboard; American Wood Council, "National Design Specification for Wood Construction" (wood screw withdrawal design value 2850 G² D, load duration factor 0.9 for permanent loads); IET, BS 7671 Requirements for Electrical Installations (concealed cable zones); Grace's Guide to British Industrial History and Science Museum Group collection, Rawlplug Co. and J. J. Rawlings (patent 1911); US Consumer Product Safety Commission, STURDY Act and clothing storage unit stability; HSE, "Asbestos: where can you find it?".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- model: rigid bracket tipping about its bottom edge --------------------------------------------
+const G = 9.81;
+const WALLS = { concrete: "concrete", brick: "solid brick", aac: "aerated concrete block (AAC 4)", perf: "hollow (perforated) brick", pb: "plasterboard between studs", stud: "plasterboard over a timber stud" };
+const FIX = { p6: "nylon plug 6 × 30 (5 mm screw)", p8: "nylon plug 8 × 40 (6 mm screw)", hm: "metal cavity anchor HM 5 × 52", kd: "spring toggle KD", ws: "wood screw 5 mm, 40 mm into the stud" };
+const CAP = { // recommended loads (kN) for a single fixing, safety factors included
+  concrete: { p6: 0.95, p8: 1.10 }, brick: { p6: 0.50, p8: 0.62 }, aac: { p6: 0.38, p8: 0.42 }, perf: { p6: 0.15, p8: 0.25 },
+  pb: { p6: 0.15, p8: 0.15, hm: 0.20, kd: 0.15 }, stud: { ws: 2850 * 0.42 * 0.42 * (5 / 25.4) * (40 / 25.4) * 0.9 * 4.448 / 1000 },
+};
+const WHY = { hm: "cavity fixings need a hollow wall", kd: "cavity fixings need a hollow wall", ws: "a wood screw needs timber behind it", p6: "screw straight into the stud, no plug", p8: "screw straight into the stud, no plug" };
+const PATTERNS = { a: { name: "2 fixings, 10 cm apart (small shelf bracket)", rows: [0, 0.1], per: 1 }, b: { name: "2 fixings, 20 cm apart", rows: [0, 0.2], per: 1 },
+  c: { name: "4 fixings, 2 rows 20 cm apart (TV plate)", rows: [0, 0.2], per: 2 }, d: { name: "4 fixings, 2 rows 40 cm apart (large plate)", rows: [0, 0.4], per: 2 }, e: { name: "6 fixings, 3 rows over 40 cm", rows: [0, 0.2, 0.4], per: 2 } };
+const ui = L.controls("#ctl", {
+  wall: { type: "select", label: "wall", options: WALLS, value: "pb" },
+  fix: { type: "select", label: "fixing", options: FIX, value: "hm" },
+  pat: { type: "select", label: "fixing pattern", options: Object.fromEntries(Object.entries(PATTERNS).map(([k, p]) => [k, p.name])), value: "c" },
+  m: { label: "mass of the object and bracket", min: 1, max: 60, step: 1, value: 25, fmt: (v) => v + " kg" },
+  e: { label: "distance of its centre from the wall", min: 2, max: 60, step: 1, value: 40, fmt: (v) => v + " cm" },
+}, () => draw());
+function loads(v) {
+  const p = PATTERNS[v.pat], n = p.rows.length * p.per, W = v.m * G, M = W * v.e / 100, S2 = p.per * p.rows.reduce((s, y) => s + y * y, 0);
+  const rows = p.rows.map((y) => { const T = M * y / S2, V = W / n; return { y, T, V, F: Math.hypot(T, V) }; });
+  const cap = (CAP[v.wall] || {})[v.fix]; const capN = cap ? cap * 1000 : null;
+  const util = capN ? Math.max(...rows.map((r) => r.F)) / capN : null;
+  return { p, n, W, M, rows, capN, util, mmax: util ? v.m / util : null };
+}
+// ---- canvas 1: side view ---------------------------------------------------------------------------
+const P = new L.Plot("#c", { height: 340, xlim: [-0.18, 0.78], ylim: [-0.11, 0.56], pad: { l: 4, r: 4, t: 4, b: 4 }, equal: true });
+const tone = (u) => (u === null ? "ink2" : u >= 1 ? "s8" : u >= 0.7 ? "s4" : "s3");
+function draw() {
+  const v = ui.v, R = loads(v), e = v.e / 100, top = R.p.rows[R.p.rows.length - 1], y0 = 0.05, hollow = v.wall === "pb" || v.wall === "stud";
+  P.clear();
+  const wc = { concrete: "neutral", brick: "s2", aac: "neutral", perf: "s2", pb: "neutral", stud: "s4" }[v.wall];
+  if (hollow) { P.rect(-0.0125, -0.1, 0, 0.6, { fill: L.col("neutral"), alpha: 1, stroke: L.col("ink2"), width: 1 }); if (v.wall === "stud") P.rect(-0.1, -0.1, -0.0125, 0.6, { fill: L.col("s4"), alpha: 0.35 }); else P.text("cavity", -0.06, 0.3, { size: 10.5, color: L.col("ink2") }); }
+  else { P.rect(-0.16, -0.1, 0, 0.6, { fill: L.col(wc), alpha: v.wall === "brick" || v.wall === "perf" ? 0.35 : 1, stroke: L.col("ink2"), width: 1 }); if (v.wall === "perf") for (let k = 0; k < 6; k++) P.rect(-0.12, -0.05 + k * 0.11, -0.04, -0.0 + k * 0.11, { fill: L.col("surface"), alpha: 1 }); }
+  P.text(WALLS[v.wall], -0.08, -0.08, { size: 10.5, color: L.col("ink") });
+  // bracket plate and arm
+  P.rect(0, y0 - 0.02, 0.012, y0 + top + 0.03, { fill: L.col("ink2"), alpha: 1 });
+  P.line([0.012, e], [y0 + top * 0.6, y0 + top * 0.6], { color: L.col("ink2"), width: 4 });
+  const bs = 0.05 + 0.1 * Math.sqrt(v.m / 60);
+  P.rect(e - 0.01, y0 + top * 0.6 - bs / 2, e + 0.01, y0 + top * 0.6 + bs / 2, { fill: L.col("s7"), alpha: 0.85 });
+  P.text(v.m + " kg", e + 0.015, y0 + top * 0.6 + bs / 2 + 0.02, { size: 11, align: "left", weight: "bold", color: L.col("ink") });
+  P.arrow(e, y0 + top * 0.6 - bs / 2, e, y0 + top * 0.6 - bs / 2 - 0.08, { color: L.col("s7"), width: 2.5 });
+  P.text("W = " + Math.round(R.W) + " N", e + 0.015, y0 + top * 0.6 - bs / 2 - 0.06, { size: 10.5, align: "left", color: L.col("s7") });
+  P.line([0, e], [y0 - 0.06, y0 - 0.06], { color: L.col("ink2"), width: 1, dash: [3, 3] }); P.text("e = " + v.e + " cm", e / 2, y0 - 0.075, { size: 10.5, color: L.col("ink2"), baseline: "top" });
+  // fixings, pulls and the pivot
+  R.rows.forEach((r) => { const u = R.capN ? r.F / R.capN : null, c = L.col(tone(u));
+    P.line([-0.06, 0.012], [y0 + r.y, y0 + r.y], { color: c, width: 5 });
+    if (r.T > 0.5) { const len = Math.min(0.2, 0.03 + r.T / 2000); P.arrow(0.02, y0 + r.y, 0.02 + len, y0 + r.y, { color: L.col("s8"), width: 2.5 }); P.text("pull " + Math.round(r.T) + " N", 0.025 + len, y0 + r.y + 0.018, { size: 10.5, align: "left", color: L.col("s8") }); }
+    P.text((R.p.per > 1 ? R.p.per + " × " : "") + (u === null ? "–" : Math.round(100 * u) + " %"), -0.065, y0 + r.y + 0.022, { size: 10.5, align: "right", weight: "bold", color: c }); });
+  P.dot(0.006, y0 - 0.02, { r: 5, color: L.col("ink") }); P.text("pivot: presses on the wall", 0.02, y0 - 0.02, { size: 10.5, align: "left", color: L.col("ink2") });
+  // ---- canvas 2: combined load against the recommended load
+  const lab = R.rows.map((r, k) => (k === R.rows.length - 1 ? "top" : k === 0 ? "bottom" : "middle"));
+  const ymax = Math.max(1.2 * (R.capN || 0), 1.15 * Math.max(...R.rows.map((r) => r.F)), 50);
+  P2.setLimits([-0.5, R.rows.length - 0.5], [0, ymax]);
+  P2.clear().axes({ xlabel: "fixing row", ylabel: "load on one fixing (N)", grid: true, xticks: R.rows.map((r, k) => k), xfmt: (k) => lab[Math.round(k)] || "" });
+  R.rows.forEach((r, k) => { P2.rect(k - 0.32, 0, k - 0.02, r.T, { fill: L.col("s8"), alpha: 0.7 }); P2.rect(k + 0.02, 0, k + 0.32, r.V, { fill: L.col("s1"), alpha: 0.7 }); P2.dot(k, r.F, { r: 6, color: L.col(tone(R.capN ? r.F / R.capN : null)) }); });
+  if (R.capN) { P2.hline(R.capN, { color: L.col("ink"), dash: [6, 4] }); P2.text("recommended load " + Math.round(R.capN) + " N", R.rows.length - 0.55, R.capN, { size: 10.5, align: "right", dy: -8, color: L.col("ink") }); }
+  else P2.text(WHY[v.fix] || "not a match", (R.rows.length - 1) / 2, ymax * 0.6, { size: 13, weight: "bold", color: L.col("s8") });
+  L.readout("#ro", {
+    "weight and lever": Math.round(R.W) + " N × " + v.e + " cm = " + L.fmt(R.M, 1) + " N·m",
+    "top fixing: pull, shear": Math.round(R.rows[R.rows.length - 1].T) + " N, " + Math.round(R.rows[0].V) + " N",
+    "combined on the top fixing": L.fmt(R.rows[R.rows.length - 1].F / 1000, 3) + " kN",
+    "recommended load": R.capN ? L.fmt(R.capN / 1000, 2) + " kN" : "– (" + (WHY[v.fix] || "not a match") + ")",
+    "used": R.util === null ? "–" : Math.round(100 * R.util) + " %" + (R.util >= 1 ? ": no margin left" : ""),
+    "heaviest object at this distance": R.mmax === null ? "–" : L.fmt(R.mmax, 1) + " kg",
+  });
+}
+const P2 = new L.Plot("#c2", { height: 220, xlim: [-0.5, 1.5], ylim: [0, 300], pad: { l: 52, b: 40, r: 14, t: 12 } });
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "fixing under 70 %", color: L.col("s3"), kind: "line" }, { label: "70–100 %", color: L.col("s4"), kind: "line" }, { label: "over 100 %", color: L.col("s8"), kind: "line" }, { label: "pull-out force", color: L.col("s8"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "pull-out (tension)", color: L.col("s8"), kind: "box" }, { label: "shear (downward share)", color: L.col("s1"), kind: "box" }, { label: "combined", color: L.col("ink2"), kind: "dot" }, { label: "recommended load", color: L.col("ink"), kind: "dash" }]);
+function init() {}
+
+// ---- mechanism flow: the 25 kg TV, 40 cm out, 4 fixings 20 cm apart, metal cavity anchors in plasterboard ----
+(() => {
+  const v = { wall: "pb", fix: "hm", pat: "c", m: 25, e: 40 }, R = loads(v), top = R.rows[1], vb = Object.assign({}, v, { wall: "stud", fix: "ws" }), Rs = loads(vb);
+  const scene = (g, o) => {
+    const W = g.W, H = g.H, wx = W * 0.2, y1 = H * 0.72, y0 = H * 0.22, ax = W * 0.62, ay = y0 + (y1 - y0) * 0.4;
+    g.box(wx - 14, H * 0.05, 14, H * 0.85, { fill: g.a(o.stud ? "s4" : "ink2", o.stud ? 0.35 : 0.15), stroke: g.c("ink2"), r: 0 });
+    g.text(wx - 7, H * 0.95, o.stud ? "stud" : "board", { size: 10.5, color: "ink2" });
+    const rot = (o.tip || 0) * 0.05, dx = (y) => (y1 - y) * rot;
+    g.box(wx + dx(y0), y0 - 8, 8, y1 - y0 + 16, { fill: g.c("ink2"), r: 0 });
+    g.line([[wx + 8 + dx(ay), ay], [ax, ay + (ax - wx) * rot]], { color: "ink2", lw: 4 });
+    g.box(ax - 8, ay - 34 + (ax - wx) * rot, 16, 68, { fill: g.a("s7", 0.8), r: 2 });
+    g.text(ax + 16, ay - 40, "TV 25 kg", { size: 11, bold: true, align: "left" });
+    [y0, y1].forEach((y, k) => g.line([[wx - 30, y], [wx + 8 + dx(y), y]], { color: o.hl === k ? (o.bad ? "s8" : "s3") : "ink2", lw: 5 }));
+    return { wx, y0, y1, ax, ay };
+  };
+  const steps = [
+    { how: 0, title: "Weight, out on an arm", dur: 3.5, text: "A 25 kg TV weighs 25 × 9.81 = 245 N. The arm holds its centre 40 cm out from the wall.",
+      draw(g, p) { const s = scene(g, {}); g.arrow(s.ax, s.ay + 40, s.ax, s.ay + 40 + 60 * g.seg(p, 0, 0.6), { color: "s7", lw: 3 }); g.chip(s.ax, s.ay + 118, "W = 245 N", { tone: "s7", alpha: g.seg(p, 0.3, 0.7) });
+        g.line([[s.wx, s.y1 + 26], [s.ax, s.y1 + 26]], { color: "ink2", lw: 1, dash: [3, 3] }); g.text((s.wx + s.ax) / 2, s.y1 + 40, "e = 40 cm", { size: 10.5, color: "ink2" }); } },
+    { how: 1, title: "Shear: everyone carries a share", dur: 3.5, text: `The plate's 4 fixings share the downward load: 245 / 4 = ${Math.round(top.V)} N of shear each.`,
+      draw(g, p) { const s = scene(g, {}); [s.y0, s.y1].forEach((y) => g.arrow(s.wx - 22, y - 2, s.wx - 22, y + 26 * g.seg(p, 0.1, 0.6), { color: "s1", lw: 2.5 })); g.chip(g.W * 0.2, g.H * 0.1, "2 × 2 × " + Math.round(top.V) + " N", { tone: "s1" }); } },
+    { how: 2, title: "The lever tips the plate", dur: 4, text: `The lever is 245 N × 0.40 m = ${R.M.toFixed(0)} N·m. It tries to rotate the plate outwards about its bottom edge, which presses into the wall.`,
+      draw(g, p) { const s = scene(g, { tip: g.seg(p, 0.1, 0.6) }); g.dot(s.wx + 4, s.y1 + 8, 6, { tone: "ink" }); g.chip(s.wx + 60, s.y1 + 8, "pivot", { tone: "ink2" }); g.arrow(s.ax + 55, s.ay - 45, s.ax + 70, s.ay + 15, { bend: 0.4, color: "s8", lw: 2.5, p: g.seg(p, 0.2, 0.8) }); } },
+    { how: 3, title: "The top fixings are pulled out", dur: 4, text: `Two top fixings, 20 cm above the pivot, hold the lever: ${R.M.toFixed(0)} / (2 × 0.20) = ${Math.round(top.T)} N of pull on each, four times their shear.`,
+      draw(g, p) { const s = scene(g, { hl: 0, bad: 1 }); g.arrow(s.wx + 10, s.y0, s.wx + 10 + 90 * g.seg(p, 0.1, 0.7), s.y0, { color: "s8", lw: 3 }); g.chip(s.wx + 150, s.y0 - 18, "pull " + Math.round(top.T) + " N", { tone: "s8", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 4, title: "Compare with the rating", dur: 5, text: `Pull and shear combine to ${Math.round(top.F)} N. A metal cavity anchor in 12.5 mm plasterboard is rated 200 N: ${Math.round(100 * R.util)} %, no margin. A wood screw into a stud (about ${Math.round(Rs.capN)} N): ${Math.round(100 * Rs.util)} %.`,
+      draw(g, p) { const W = g.W, H = g.H, vals = [top.F, 200, top.F, Rs.capN], shown = vals.map((x, k) => x * (k <= Math.floor(p * 4.5) ? 1 : 0));
+        g.bars(W * 0.15, H * 0.15, W * 0.7, H * 0.55, shown, { max: 700, labels: ["load on top fixing", "anchor's rating", "load on top fixing", "stud screw's rating"], toneOf: (k) => (k === 1 ? "s8" : k === 3 ? "s3" : "s2") });
+        shown.forEach((x, k) => { if (x > 0) g.text(W * 0.15 + (k + 0.5) * W * 0.7 / 4, H * 0.7 - x / 700 * H * 0.55 - 10, Math.round(x) + " N", { size: 11, bold: true }); });
+        g.chip(W * 0.33, H * 0.1, Math.round(100 * R.util) + " %: too much", { tone: "s8", alpha: g.seg(p, 0.3, 0.5) }); g.chip(W * 0.68, H * 0.1, Math.round(100 * Rs.util) + " %: fine", { tone: "s3", alpha: g.seg(p, 0.7, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch the load reach the fixings", steps, height: (w) => Math.max(270, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

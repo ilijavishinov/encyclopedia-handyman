@@ -98,6 +98,21 @@ window.TOPICS = [
   { slug: "u-values-heat-loss", cat: "heat", year: null, title: "Heat loss and U-values",
     who: "", paper: "",
     blurb: "Every layer of a wall resists heat; the resistances add up, the U-value is one over the total, and the first few centimetres of insulation save the most." },
+  { slug: "boiler-pressure", cat: "heat", year: null, title: "Boiler pressure and the expansion vessel",
+    who: "", paper: "",
+    blurb: "Why a sealed heating system sits at about 1–1.5 bar cold, why the gauge climbs when it heats up, and what the expansion vessel's cushion of air has to do with it." },
+  { slug: "bleeding-radiators", cat: "heat", year: null, title: "Bleeding radiators",
+    who: "", paper: "",
+    blurb: "Why a radiator goes cold at the top, how to let the trapped air out safely, and how to tell air from sludge or a stuck valve by where the radiator is cold." },
+  { slug: "dew-point-condensation", cat: "damp", year: null, title: "Dew point and condensation",
+    who: "", paper: "",
+    blurb: "Every parcel of room air has a dew point, and any surface colder than it gets wet: why windows, outside-wall corners and the backs of wardrobes stream with water in winter." },
+  { slug: "mould-cleanup", cat: "damp", year: null, title: "Cleaning small mould patches",
+    who: "", paper: "",
+    blurb: "When you can clean mould yourself (under about 1 m² or 10 sq ft, on hard surfaces, after the damp is fixed), how to do it without breathing it in, and when it is a job for a professional." },
+  { slug: "wall-anchors", cat: "walls", year: null, title: "Wall anchors and fixings",
+    who: "", paper: "",
+    blurb: "Matching the fixing to the wall, why a shelf or a TV arm pulls hardest on its top screws, and how to check that a fixing will hold before you hang anything heavy." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

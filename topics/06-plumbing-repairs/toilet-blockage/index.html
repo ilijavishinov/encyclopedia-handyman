@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A toilet that blocks or flushes weakly</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="toilet-blockage">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Wear rubber gloves and eye protection.</b> The water in a blocked bowl carries germs, and plunging splashes. Wash your hands and the tools afterwards.</li>
+<li><b>Never plunge or use an auger after pouring in a chemical drain cleaner.</b> The caustic liquid splashes back onto your skin and into your eyes; Liquid-Plumr's own advice is not to plunge while its product is in the drain, and several labels say "do not use a plunger with this product". If you have already poured one in and the bowl will not drain, call a plumber and tell them what you used (the Swedish Chemicals Agency's advice).</li>
+<li><b>Do not keep flushing a blocked toilet.</b> Each flush adds about 6 litres to a bowl that cannot get rid of them, and it overflows. If the bowl is rising, close the toilet's isolating valve, or lift the cistern lid and press the flapper (flush valve) back down onto its seat.</li>
+<li>Never mix cleaning products: bleach with an acid limescale remover or with ammonia gives off toxic gas.</li>
+<li>Macerator or pumped toilets (a box behind the pan) are electrical: unplug or isolate them before you touch them, and follow the maker's instructions (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>).</li>
+<li><b>When to call a professional:</b> sewage comes up in a shower, bath, floor drain or outside gully when the toilet is flushed; several fixtures drain slowly at once; the toilet blocks again and again; an object (a toy, a phone) is stuck in the trapway; water leaks around the base of the pan; or sewage has flooded the floor (a professional clean-up).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Look at a toilet from the side and the outlet is not a plain hole: it is a bent pipe, the <b>trapway</b>, that climbs from the bottom of the bowl over a hump and then drops to the drain. The hump keeps a pool of water in the bowl (the water seal against sewer air). Water that trickles in simply spills over the hump and runs away, and the pool stays where it is. A flush is different: it dumps the cistern into the bowl so fast that the water cannot spill away over the hump as quickly as it arrives. The falling side of the trapway fills right up, and then the trapway runs full like a hose used to empty a fish tank. That is a <b>siphon</b>: the column of water falling down the far side pulls the bowl's contents up over the hump after it, much faster than the flush itself could push them. When the bowl is nearly empty, air gets into the trapway, the siphon breaks with the familiar gurgle, and the bowl refills to its normal level. A weak flush is almost always a siphon that does not form, or forms weakly: too little water, water arriving too slowly, a blockage that narrows the trapway, or a blocked vent that lets air pressure build up in the drain.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pressing the lever releases the cistern: about 6 litres pour into the bowl through the holes under the rim and the jet at the bottom.</li>
+    <li>The bowl level rises above the hump of the trapway (the weir), and water starts to spill over it into the falling side.</li>
+    <li>The water arrives faster than the falling side can carry it away as a thin stream, so the falling side fills up: the siphon is primed.</li>
+    <li>With the trapway running full, the falling column pulls the bowl empty in a couple of seconds, carrying the waste with it.</li>
+    <li>When the level reaches the top of the trap inlet, air rushes in with a gurgle, the siphon breaks and the bowl refills to its water seal.</li>
+    <li>Too little or too slow water, a partial blockage or a blocked vent stops the siphon or weakens it: the bowl rises high and drains slowly, or overflows.</li>
+  </ol>
+</div>
+<h2>The siphon that does the work</h2>
+<p>Once the trapway runs full, the flow through it is set by the height difference between the water in the bowl and the end of the falling side, and by the size of the pipe and its friction, like water from a hole in the bottom of a tank:</p>
+$$ Q = C_{\mathrm{d}}\, A \sqrt{2\, g\, (h + H - \Delta h_{\mathrm{vent}})} $$
+<span class="fx"><b>In words:</b> the siphon's flow grows with the trapway's open area and with the square root of the height the water falls through. In the lab's toilet a 50 mm trapway with a 25 cm drop carries about 2.7 litres a second at the start of the flush, faster than the cistern's water arrives, which is why the bowl suddenly empties. A blockage that halves the open area halves the flow. Air trapped in a badly vented drain pushes back on the falling water, which acts like a shorter drop.<span class="sym">$Q$ — flow through the trapway (m³/s); $C_{\mathrm{d}}$ — a coefficient for the friction and bends, about 0.55 here; $A$ — the trapway's open area (m²); $g$ — 9.81 m/s²; $h$ — bowl level above the weir (m); $H$ — the drop of the falling side (m); $\Delta h_{\mathrm{vent}}$ — the back-pressure of a poorly vented drain, as a height of water (m)</span></span>
+<p>Before the siphon forms, water only spills over the weir like a stream over a small dam, and that flow grows slowly as the bowl level rises. This is why the speed of the flush matters as much as its volume: the same 6 litres poured in over 10 seconds just spills over the hump and never fills the falling side. In the UK and much of Europe many pans are "washdown" pans, which rely more on the rush of water than on a siphon; American toilets are mostly siphonic. Both block in the same places.</p>
+<h2>What a plunger does</h2>
+<p>A plunger turns a push on its handle into a pressure in the water of the trapway. Because water hardly compresses, the push travels straight to the blockage; air in the cup would just squash, which is why the cup must be full of water.</p>
+$$ \Delta p = \frac{F}{A_{\mathrm{cup}}} $$
+<span class="fx"><b>In words:</b> the pressure you make is your force spread over the cup's area. A 15 cm cup pushed with 100 newtons (the weight of about 10 kg) makes about 5.7 kPa, the pressure of 58 cm of water: about twice the pull of the siphon itself. Pulling back makes the same pressure the other way, and that suction is what loosens a plug instead of packing it tighter.<span class="sym">$\Delta p$ — the extra pressure in the trapway (Pa); $F$ — the force on the handle (N); $A_{\mathrm{cup}}$ — the area of the cup (m²)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A partial blockage</b> in the trapway or just beyond it: too much toilet paper at once, wet wipes, cotton buds, nappies, sanitary products or a small object. The siphon still forms, but slowly: the bowl rises high, then drains in a long gurgle.</li>
+<li><b>A full blockage</b>: the bowl fills to the rim and stays there, or overflows.</li>
+<li><b>Too little water</b>: the cistern's water level is set too low, or the flush valve drops shut too early (a long or tangled chain, a worn siphon diaphragm in an older UK cistern).</li>
+<li><b>Water arriving too slowly</b>: the rim holes and the jet at the bottom of the bowl furred up with limescale, so the cistern takes longer to empty. The volume is right but no siphon forms.</li>
+<li><b>A blocked or missing vent</b> (a bird's nest or ice in the vent pipe, a failed air admittance valve): the drain cannot breathe, the toilet gurgles when other fixtures drain, and the flush is sluggish. See <a href="../../05-plumbing-systems/drain-waste-vent/index.html">Drain, waste and vent</a>.</li>
+<li><b>A blockage further down</b> in the drain or sewer: then other fixtures are slow too, or water comes up somewhere else. See <a href="../../06-plumbing-repairs/blocked-drain/index.html">Blocked drains</a>.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Watch the bowl during a flush</b> (with the cistern lid off, ready to press the flapper down). Rises high and drains slowly: a blockage. Normal level but a lazy swirl that does not empty: not enough water, or it comes too slowly.</li>
+<li><b>Check the cistern.</b> The water should reach the mark inside the cistern; the flush valve should stay open until the cistern is nearly empty. See <a href="../../06-plumbing-repairs/running-toilet/index.html">A toilet that keeps running</a> for the parts.</li>
+<li><b>The bucket test.</b> Pour a bucket of water (about 5–6 litres) briskly into the bowl from waist height. If the toilet flushes strongly, the trapway and drain are fine and the fault is in the cistern or the rim holes; if the bowl rises and drains slowly, the blockage is in the trapway or beyond.</li>
+<li><b>Look under the rim</b> with a small mirror: holes crusted with limescale give a slow, weak flush.</li>
+<li><b>Check other fixtures.</b> Does the basin, bath or shower drain slowly too, or gurgle when the toilet flushes? Then the problem is in the shared drain or the vent, not the toilet.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: a toilet plunger with a flange (a soft sleeve under the cup that fits into the outlet; a flat sink plunger does not seal in a toilet), a toilet auger (closet auger: a short cable in a bent tube with a protective sleeve), rubber gloves, goggles, old towels, a cup and a bucket.</p>
+<ol>
+<li><b>Stop more water coming.</b> Do not flush again. If the bowl is close to the rim, close the isolating valve on the pipe to the cistern (see <a href="../../05-plumbing-systems/valves/index.html">Valves</a>).</li>
+<li><b>Protect yourself and the floor.</b> Gloves and goggles on, towels round the base. If you poured a chemical cleaner in, stop here: do not plunge (see the safety box).</li>
+<li><b>Set the water level.</b> There should be enough water in the bowl to cover the plunger's cup; bail out an over-full bowl with a cup into a bucket, or add water if the bowl is nearly empty.</li>
+<li><b>Plunge.</b> Fold the flange out of the cup, slide the plunger in at an angle so the cup fills with water rather than air, and seat the flange in the outlet. Push gently first, then work it with firm strokes, concentrating on the pull; This Old House's plumbing expert recommends pulling rather than pushing, because pushing packs the plug deeper. Keep at it for 20–30 seconds.</li>
+<li><b>Test.</b> When the water drops away with a gulp, pour in a bucket of water, then flush once with the cistern lid off so you can stop it if the bowl rises.</li>
+<li><b>If plunging fails, use the toilet auger.</b> Pull the cable back into the tube, rest the sleeved bend in the bottom of the bowl pointing into the outlet, then crank the handle while gently pushing the cable in. When it catches, crank and pull it back towards you rather than pushing the plug further. Never use an ordinary drain snake in a toilet: it scratches the porcelain. Clean and disinfect the auger afterwards.</li>
+<li><b>A weak flush without a blockage:</b> set the cistern to its water line, give the flapper chain about 1 cm of slack, and clear the rim holes with limescale remover and a small brush or a bent wire (never mixed with bleach).</li>
+</ol>
+<p>Prevention: only flush pee, poo and toilet paper (Water UK's "3 Ps"; wet wipes labelled "flushable" still cause blockages), and flush large amounts of paper in two goes.</p>
+<h2>When to call a professional</h2>
+<ul>
+<li>Water or sewage comes up elsewhere (a shower tray, bath, floor drain or outside gully) when the toilet is flushed, or several fixtures are slow: the blockage is in the drain or sewer, beyond a toilet auger's reach.</li>
+<li>The toilet blocks again and again with normal use: a damaged or badly laid drain, roots, a sagging pipe or a vent problem.</li>
+<li>An object is stuck in the trapway: the pan may have to come off its seal.</li>
+<li>Water leaks around the base of the pan, or the pan is cracked.</li>
+<li>Sewage has spilled onto floors or carpets beyond a small splash: a professional clean-up and disinfection.</li>
+<li>You poured a chemical cleaner in and the bowl still will not drain: tell the plumber which product.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England:</b> according to Citizens Advice, you are responsible for the private drains inside your property's boundary; lateral drains you share with a neighbour and most sewers are maintained by the water company. If neighbours have the same problem, call the water company first. Wales has its own advice.</li>
+<li><b>USA and Canada:</b> who owns the sewer lateral between the house and the main is set by each city or utility: ask yours before paying for work beyond the house.</li>
+<li>Pans differ: washdown pans are common in the UK and Europe, siphonic bowls in North America, and wall-hung pans with concealed cisterns in much of Europe. The plunger and auger work the same in all of them.</li>
+<li>Flush volumes are limited by law in many countries (6 litres in the UK, 1.6 gallons in the USA); see <a href="../../06-plumbing-repairs/running-toilet/index.html">A toilet that keeps running</a>.</li>
+</ul>
+<p><b>About the model.</b> The lab's bowl has a water surface of 350 cm² and its rim 140 mm above the weir; the trap inlet's top is 70 mm below the weir, and the trapway is a 50 mm pipe with a 25 cm drop and a falling side holding 0.8 litres. The cistern empties with a flow that falls steadily to zero (a tank emptying through a hole). Before the siphon forms, water spills over the weir like a broad-crested dam, and the falling side can carry away 1 litre a second as a thin stream (less if it is blocked); it primes when it fills up. Once primed, the flow is the formula above with $C_{\mathrm{d}} = 0.55$; a partly blocked vent takes 0.12 m off the drop and a blocked one 0.25 m. A blockage of x % takes x % off the open area and off the thin-stream capacity. The verdict "clean flush" means the siphon formed, reached at least 2 litres a second and emptied the bowl down to the trap inlet: a stand-in for "fast enough to carry the waste". The refill of the bowl after the flush is left out. Real bowls widen upwards, real trapways have bends of their own, and real blockages are not neat plugs.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the defaults (6 litres in 4 seconds, no blockage, a good vent) and press "Flush and watch": the siphon forms about 2.2 seconds in, peaks at about 2.7 litres a second and empties the bowl: a clean flush.</li>
+<li>Now slow the flush to 8 seconds (rim holes furred with limescale): the bowl only rises about 46 mm and the water spills back over the weir; no siphon forms. The same happens with the full 4 seconds but only 4 litres in the cistern.</li>
+<li>Back at 4 seconds, set the blockage to 70 %: the siphon still forms, but peaks at under 1 litre a second, the bowl climbs to about 89 mm and takes around 11 seconds to empty: a weak flush.</li>
+<li>Set the blockage to 100 %: nothing gets through, the bowl fills to the rim and about 0.3 litres spill onto the floor. That is one flush; a second would put almost all of its 6 litres on the floor.</li>
+<li>With no blockage, block the vent: the siphon forms, but its pull peaks at only about 1.2 litres a second and it stalls before the bowl is empty.</li>
+</ul></div>
+<div class="refs">References: Liquid-Plumr, product FAQ (do not plunge while the product is in the drain); Swedish Chemicals Agency (KemI), "Drain cleaner" (use mechanical methods first; tell the professional if a corrosive drain cleaner was used); This Old House, "How to unclog a toilet" (flange plunger, pull rather than push, closet auger, never a standard hand snake); RIDGID, K-3 and K-6P toilet auger product pages and manual (guide tube and guard protect the porcelain); Citizens Advice, "Who is responsible for repairing drains and sewers" (England); Water UK, "Only flush poo, pee and paper"; B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (Wiley), siphons, orifice and weir flow.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const GR = 9.81, AB = 0.035, DPIPE = 0.05, AT = Math.PI * DPIPE * DPIPE / 4, VLEG = AT * 0.4, HDROP = 0.25, RIM = 0.14, INLET = -0.07, CD = 0.55, BW = 0.06, CW = 1.7, QFREE = 1.0e-3, TEND = 40, DT = 0.002;
+const VENTDP = { good: 0, part: 0.12, blocked: 0.25 };
+const ui = L.controls("#ctl", {
+  V: { label: "water in the cistern", min: 3, max: 9, step: 0.5, value: 6, fmt: (v) => v.toFixed(1) + " L" },
+  T: { label: "time the cistern takes to empty (longer = furred rim holes)", min: 2, max: 12, step: 0.5, value: 4, fmt: (v) => v.toFixed(1) + " s" },
+  blk: { label: "blockage in the trapway", min: 0, max: 100, step: 5, value: 0, fmt: (v) => v + " %" },
+  vent: { type: "select", label: "drain vent", options: { good: "clear", part: "partly blocked", blocked: "blocked" }, value: "good" },
+  btns: { type: "buttons", items: [{ label: "▶ Flush and watch", primary: true, id: "play" }] },
+}, () => { R = run(opts()); tNow = TEND; draw(); });
+const opts = () => ({ V: ui.v.V, T: ui.v.T, blk: ui.v.blk / 100, vent: ui.v.vent });
+function run(o) {
+  const A = AT * (1 - o.blk), Q0 = 2 * o.V / 1000 / o.T, dp = VENTDP[o.vent], cap = QFREE * (1 - o.blk);
+  let h = 0, vl = 0, primed = false, ever = false, tPrime = null, tBreak = null, qpk = 0, hmax = 0, spill = 0;
+  const S = [];
+  for (let i = 0; i <= TEND / DT; i++) {
+    const t = i * DT, qin = t < o.T ? Q0 * (1 - t / o.T) : 0;
+    let qout;
+    if (!primed) {
+      qout = h > 0 ? CW * BW * Math.pow(h, 1.5) : 0;
+      const qd = Math.min(cap, qout + vl / DT);
+      vl = Math.max(0, vl + (qout - qd) * DT);
+      if (vl >= VLEG && tBreak === null) { primed = true; ever = true; tPrime = t; }
+    } else {
+      const head = h + HDROP - dp;
+      qout = head > 0 ? CD * A * Math.sqrt(2 * GR * head) : 0;
+      qpk = Math.max(qpk, qout);
+      if (h <= INLET) { primed = false; tBreak = t; vl = 0; qout = 0; }
+    }
+    h += (qin - qout) / AB * DT;
+    if (h > RIM) { spill += (h - RIM) * AB; h = RIM; }
+    hmax = Math.max(hmax, h);
+    if (i % 25 === 0) S.push({ t, h: h * 1000, f: primed ? 1 : vl / VLEG, primed, qin: qin * 1000, qout: qout * 1000, cis: t < o.T ? (1 - t / o.T) ** 2 : 0, spill: spill * 1000 });
+  }
+  let verdict;
+  if (spill > 1e-5) verdict = "overflow: water on the floor";
+  else if (!ever) verdict = "no siphon: the waste stays";
+  else if (qpk < 1e-4) verdict = "blocked: nothing gets through";
+  else if (tBreak !== null && qpk >= 0.002) verdict = "clean flush";
+  else if (tBreak === null) verdict = "weak: the siphon stalls";
+  else verdict = "weak, slow flush";
+  return { o, S, Q0, tPrime, tBreak, qpk, hmax, spill, ever, verdict, dur: tBreak !== null && tPrime !== null ? tBreak - tPrime : null };
+}
+let R = run(opts()), tNow = TEND;
+const at = (Rr, t) => Rr.S[Math.max(0, Math.min(Rr.S.length - 1, Math.round(t / 0.05)))];
+
+// ---- the cut-away: cistern, bowl, trapway, soil stack ---------------------------------
+const P = new L.Plot("#c", { height: 320, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function scene(g, st, o, hl) {
+  hl = hl ?? -1;
+  const W = g.W, H = g.H, s = H / 720, yRef = H * 0.56, Y = (mm) => yRef - mm * s, pw = Math.max(12, 50 * s);
+  const bx0 = W * 0.06, bxb = W * 0.13, bx1 = W * 0.36, ybot = Y(-115), yrim = Y(RIM * 1000);
+  const xl = (y) => L.lerp(bx0, bxb, (y - yrim) / (ybot - yrim));
+  const tx1 = bx1 + W * 0.07, tx2 = tx1 + W * 0.13, sx = W * 0.86, yIn = Y(-92), yCr = Y(25), yLow = Y(-250);
+  const water = g.a("s1", 0.45), waterFull = g.a("s1", 0.7);
+  // cistern
+  const cx0 = bx0 + W * 0.03, cx1 = bx1 - W * 0.02, cy0 = Y(330), cy1 = Y(195);
+  g.box(cx0, cy0 + (cy1 - cy0) * (1 - st.cis), cx1 - cx0, (cy1 - cy0) * st.cis, { fill: water, stroke: g.a("s1", 0), r: 0, lw: 0 });
+  g.line([[cx0, cy0], [cx0, cy1], [cx1, cy1], [cx1, cy0]], { color: hl === 0 ? "s4" : "ink2", lw: 2.5 });
+  g.text((cx0 + cx1) / 2, cy0 - 9, "cistern " + (o.V * st.cis).toFixed(1) + " of " + o.V.toFixed(1) + " L", { size: 11, color: "ink" });
+  if (st.qin > 0.05) {
+    for (let k = 0; k < 4; k++) { const x = L.lerp(cx0 + 12, cx1 - 12, k / 3), yy = cy1 + ((st.t * 90 + k * 13) % Math.max(10, yrim - cy1 - 4)); g.dot(x, yy, 2.4, { tone: "s1" }); }
+    g.text(cx1 + 6, cy1 + 12, "in " + st.qin.toFixed(1) + " L/s", { size: 10.5, align: "left", bold: true, color: "s1" });
+  }
+  // bowl water and walls
+  const lvl = Math.max(-115, st.h), yl = Y(lvl);
+  if (lvl > -115) g.line([[xl(yl), yl], [bxb, ybot], [bx1, ybot], [bx1, yl]], { fill: water, color: g.a("s1", 0), close: true, lw: 0 });
+  g.line([[bx0 - 8, yrim], [bx0, yrim], [bxb, ybot], [bx1, ybot], [bx1, Y(-115)]], { color: "ink", lw: 3 });
+  g.line([[bx1, Y(-68)], [bx1, yrim], [bx1 + 10, yrim]], { color: "ink", lw: 3 });
+  g.text(bx0 + 4, yrim - 8, "rim", { size: 10.5, color: "ink2", align: "left" });
+  g.text((bxb + bx1) / 2, ybot + 14, "bowl", { size: 10.5, color: "ink2" });
+  if (st.spill > 0.5) { for (let k = 0; k < 4; k++) g.dot(bx0 - 6, yrim + 6 + ((st.t * 60 + k * 11) % 40), 2.4, { tone: "s8" }); g.chip(bx0 + 40, yrim - 26, "overflowing: " + (st.spill / 1000).toFixed(1) + " L on the floor", { tone: "s8", align: "left" }); }
+  // trapway: hollow pipe along the centre line
+  const C = [[bx1, yIn], [tx1, yIn], [tx1, yCr], [tx2, yCr], [tx2, yLow], [sx, yLow]];
+  g.line(C, { color: "ink", lw: pw + 5 }); g.line(C, { color: "surface", lw: pw });
+  if (st.primed) {
+    g.line(C, { color: waterFull, lw: pw - 2 });
+    if (st.qout > 0.05) for (let k = 0; k < 12; k++) { const [x, y] = g.along(C, (k / 12 + st.t * 0.8) % 1); g.dot(x, y, 2.8, { tone: "surface" }); }
+  } else {
+    // inlet and rising side hold the bowl's level (up to the weir)
+    const wl = Math.min(lvl, 0), ywl = Y(wl);
+    if (lvl > -115) { g.box(bx1, Math.max(ywl, yIn - pw / 2), tx1 - bx1 + pw / 2 - 1, yIn + pw / 2 - Math.max(ywl, yIn - pw / 2), { fill: water, stroke: g.a("s1", 0), r: 0, lw: 0 }); if (ywl < yIn - pw / 2) g.box(tx1 - pw / 2 + 1, ywl, pw - 2, yIn - pw / 2 - ywl + 1, { fill: water, stroke: g.a("s1", 0), r: 0, lw: 0 }); }
+    if (st.h > 0) { const th = Math.min(pw - 2, st.h * s * 1.5); g.box(tx1 - pw / 2 + 1, yCr + pw / 2 - th, tx2 - tx1 + pw - 2, th, { fill: water, stroke: g.a("s1", 0), r: 0, lw: 0 }); }
+    // the falling side fills from the bottom
+    const top = yCr + pw / 2, bot = yLow + pw / 2, fh = (bot - top) * L.clamp(st.f, 0, 1);
+    if (fh > 0.5) g.box(tx2 - pw / 2 + 1, bot - fh, pw - 2, fh, { fill: water, stroke: g.a("s1", 0), r: 0, lw: 0 });
+    if (st.qout > 0.02 && st.f < 1) g.line([[tx2 + pw / 2 - 4, top], [tx2 + pw / 2 - 4, bot - fh]], { color: "s1", lw: 2 });
+  }
+  // blockage in the falling side
+  if (o.blk > 0) { const w = (pw - 2) * o.blk, yb = yLow - pw * 0.9; g.box(tx2 - pw / 2 + 1, yb - 16, w, 32, { fill: "s4", stroke: "ink", r: 6, lw: 1 }); g.text(tx2 + pw / 2 + 6, yb, "blockage " + Math.round(o.blk * 100) + " %", { size: 10.5, align: "left", color: "ink" }); }
+  // labels on the trapway
+  g.line([[tx1 - pw, Y(0)], [tx2 + pw, Y(0)]], { color: hl === 1 ? "s2" : "ink2", lw: 1, dash: [4, 3] });
+  g.text((tx1 + tx2) / 2, yCr - pw / 2 - 8, "weir (top of the hump)", { size: 10.5, color: hl === 1 ? "s2" : "ink2" });
+  g.text(tx1 + pw / 2 + 4, Y(-60), "trapway", { size: 10.5, color: "ink2", align: "left" });
+  g.line([[bx1 - 26, Y(-70)], [bx1 + 2, Y(-70)]], { color: hl === 4 ? "s7" : "ink2", lw: 1.5, dash: [3, 3] });
+  g.text(bx1 - 28, Y(-70), "trap inlet", { size: 10.5, color: hl === 4 ? "s7" : "ink2", align: "right" });
+  // soil stack and vent
+  const sw = Math.max(16, 60 * s);
+  g.line([[sx, H - 4], [sx, Y(330)]], { color: "ink", lw: sw + 5 }); g.line([[sx, H - 4], [sx, Y(330)]], { color: "surface", lw: sw });
+  if (st.qout > 0.05) g.line([[tx2, yLow + pw / 2 - 3], [sx, yLow + pw / 2 - 3], [sx, H - 4]], { color: "s1", lw: 3 });
+  g.text(sx, Y(330) - 9, o.vent === "good" ? "vent to the roof: clear" : o.vent === "part" ? "vent: partly blocked" : "vent: blocked", { size: 10.5, color: o.vent === "good" ? "ink2" : "s8", bold: o.vent !== "good" });
+  if (o.vent !== "good") { const yv = Y(300); g.line([[sx - 9, yv - 9], [sx + 9, yv + 9]], { color: "s8", lw: 3 }); g.line([[sx - 9, yv + 9], [sx + 9, yv - 9]], { color: "s8", lw: 3 }); }
+  g.text(sx - sw / 2 - 6, Y(-160), "soil stack", { size: 10.5, color: "ink2", align: "right" });
+  if (st.primed && st.qout > 0.05) g.chip((tx1 + tx2) / 2, Y(130), "siphon running: " + st.qout.toFixed(1) + " L/s", { tone: "s3" });
+  else if (!st.primed && st.h > 2) g.chip((tx1 + tx2) / 2, Y(130), "spilling over: " + st.qout.toFixed(2) + " L/s", { tone: "s2" });
+}
+const P2 = new L.Plot("#c2", { height: 170, xlim: [0, TEND], ylim: [-120, 160], pad: { l: 52, b: 36, r: 14, t: 10 } });
+const P3 = new L.Plot("#c3", { height: 170, xlim: [0, TEND], ylim: [0, 4], pad: { l: 52, b: 36, r: 14, t: 10 } });
+function draw() {
+  const st = at(R, tNow);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; scene(K, st, R.o);
+  const i = Math.round(tNow / 0.05), T = R.S.slice(0, i + 1).map((d) => d.t);
+  P2.clear().axes({ xlabel: "time after the flush (s)", ylabel: "bowl level (mm)" });
+  P2.hline(RIM * 1000, { color: L.col("s8"), dash: [5, 4] }); P2.hline(0, { color: L.col("ink2"), dash: [5, 4] }); P2.hline(INLET * 1000, { color: L.col("s7"), dash: [5, 4] });
+  P2.line(T, R.S.slice(0, i + 1).map((d) => d.h), { color: L.col("s1"), width: 2.4 });
+  const ymax = Math.max(3.5, R.Q0 * 1000 * 1.1);
+  P3.setLimits([0, TEND], [0, ymax]);
+  P3.clear().axes({ xlabel: "time after the flush (s)", ylabel: "flow (L/s)" });
+  P3.line(T, R.S.slice(0, i + 1).map((d) => d.qin), { color: L.col("s1"), width: 2.2 });
+  P3.line(T, R.S.slice(0, i + 1).map((d) => d.qout), { color: L.col("s3"), width: 2.2 });
+  L.readout("#ro", {
+    "peak flow from the cistern": (R.Q0 * 1000).toFixed(1) + " L/s",
+    "siphon": R.ever ? "forms at " + R.tPrime.toFixed(1) + " s" : "does not form",
+    "peak flow through the trap": (R.ever ? R.qpk * 1000 : Math.max(...R.S.map((d) => d.qout))).toFixed(2) + " L/s",
+    "highest bowl level": Math.round(R.hmax * 1000) + " mm above the weir",
+    "bowl empty at": R.tBreak !== null ? R.tBreak.toFixed(1) + " s" : "–",
+    "result": R.verdict,
+  });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "water", color: L.col("s1"), kind: "box" }, { label: "blockage", color: L.col("s4"), kind: "box" }]);
+L.legend("#leg2", [{ label: "bowl level", color: L.col("s1"), kind: "line" }, { label: "rim", color: L.col("s8"), kind: "dash" }, { label: "weir", color: L.col("ink2"), kind: "dash" }, { label: "trap inlet (air gets in)", color: L.col("s7"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "from the cistern", color: L.col("s1"), kind: "line" }, { label: "out through the trapway", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => { tNow = Math.min(TEND, tNow + dt * 2.5); draw(); if (tNow >= TEND) return false; });
+ui.els.play.addEventListener("click", () => { if (tNow >= TEND) tNow = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Flush and watch", "⏸ Pause"]);
+function init() { R = run(opts()); tNow = TEND; }
+
+// ---- mechanism flow: a good flush, then a slow one --------------------------------------
+(() => {
+  const o = { V: 6, T: 4, blk: 0, vent: "good" }, R0 = run(o), oS = { V: 6, T: 10, blk: 0, vent: "good" }, RS = run(oS);
+  const tp = R0.tPrime, tb = R0.tBreak, pk = R0.S.reduce((m, d) => Math.max(m, d.qout), 0), hpS = Math.round(RS.hmax * 1000);
+  const tw = R0.S.find((d) => d.h > 0).t;
+  const span = (Rr, oo, t0, t1, hl) => (g, p) => scene(g, Object.assign({}, at(Rr, L.lerp(t0, t1, p))), oo, hl);
+  const steps = [
+    { how: 0, title: "The cistern lets go", dur: 3, text: `The flush valve opens and the cistern's 6 litres start pouring in at ${(R0.Q0 * 1000).toFixed(1)} litres a second, through the rim holes and the jet.`, draw: span(R0, o, 0, tw, 0) },
+    { how: 1, title: "Over the weir", dur: 3.5, text: "The bowl level rises above the hump of the trapway, and water starts spilling over it into the falling side, like a stream over a small dam.", draw: span(R0, o, tw, tp - 0.05, 1) },
+    { how: 2, title: "The siphon primes", dur: 3, text: `More arrives than a thin stream can carry away, so the falling side fills to the brim ${tp.toFixed(1)} seconds after the lever was pressed.`, draw: span(R0, o, tp - 0.3, tp + 0.05, 2) },
+    { how: 3, title: "The bowl is pulled empty", dur: 4, text: `Running full, the trapway pulls up to ${pk.toFixed(1)} litres a second, faster than the cistern supplies: the bowl empties in ${(tb - tp).toFixed(1)} seconds.`, draw: span(R0, o, tp + 0.05, tb - 0.05, 3) },
+    { how: 4, title: "Air in, gurgle, refill", dur: 3, text: "At the top of the trap inlet air gets in, the siphon breaks with a gurgle, and the refill brings the bowl back up to its water seal (not modelled here).", draw: span(R0, o, tb, tb + 1, 4) },
+    { how: 5, title: "Same water, too slowly", dur: 5, text: `With the same 6 litres arriving over 10 seconds (furred rim holes), the bowl rises only ${hpS} mm, the water spills back over the weir and no siphon forms: the waste stays.`, draw: span(RS, oS, 0, 14, 5) },
+  ];
+  L.flow({ title: "Watch a flush form its siphon", steps, height: (w) => Math.max(320, Math.min(400, w * 0.62)) });
+})();
+init(); draw();
+</script>
+</body></html>

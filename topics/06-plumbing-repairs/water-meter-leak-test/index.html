@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding hidden leaks with the water meter</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="water-meter-leak-test">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Water and electricity:</b> if a leak has wet a ceiling with a light fitting in it, or water is near sockets or a consumer unit, switch off that circuit (or the main switch) at the consumer unit and keep out of the wet area (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>). A ceiling that sags with water can come down: keep people out from under it and do not poke it.</li>
+<li>Meter chambers in the pavement are heavy and can hide sharp edges, wasps or spiders: lift the lid with a screwdriver as a lever, keep fingers clear, and wear gloves. Do not climb into a deep chamber.</li>
+<li>Do not cut into walls, floors or ceilings to chase a leak until you have isolated the water and checked for cables and pipes; in older buildings, do not drill or break suspect materials that may contain asbestos (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+<li>Turn stopcocks slowly and gently; a seized one can snap (<a href="../../05-plumbing-systems/valves/index.html">Stopcocks and isolating valves</a>).</li>
+<li><b>When to call a professional:</b> a leak on the underground supply pipe, a leak you cannot find, water coming through a ceiling, or a meter or outside stop tap that is leaking (that is the water company's).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>The water meter is a counter that turns whenever water passes into your home. If you stop every use, it should stop too, so any movement is water going somewhere you cannot see. The catch is resolution. A slow leak moves the meter so little that its last digit may not change for an hour, and a test that is too short shows "no leak" when there is one. So you read the smallest digit or the sweep hand, wait long enough for a small leak to add up to a few of its steps, and only then compare. Closing the inside stopcock splits the system in two: if the meter still turns with the stopcock shut, the water is leaving the underground pipe between the meter and the house; if it stops, the leak is inside, and stains, damp patches and the sound of running water lead you to it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Turn off every tap and every appliance that uses water, and let cisterns and tanks finish filling.</li>
+    <li>Read the meter, including the red digits or the sweep hand, and write the reading down or photograph it.</li>
+    <li>Wait without using any water. A leak passes through the meter all the time, and its smallest digit creeps on.</li>
+    <li>Read it again: if the reading has moved, water is escaping somewhere.</li>
+    <li>Close the inside stopcock and repeat: still moving means a leak on the supply pipe outside; stopped means the leak is inside.</li>
+    <li>Inside, follow the clues: a running cistern, a dripping tap, damp patches, stains on a ceiling under a pipe, a hissing pipe.</li>
+  </ol>
+</div>
+<h2>How much a small leak adds up to</h2>
+<p>A leak is a flow, and the meter counts the volume that flow adds up to over time:</p>
+$$ \Delta V = q\, t \qquad t_{\min} = \frac{n\, r}{q} $$
+<span class="fx"><b>In words:</b> the meter moves by the leak's flow times the waiting time. To be sure, you want it to move by at least a couple of steps of its smallest digit, so the shortest useful test is a couple of steps divided by the leak's flow. A tap dripping once a second loses about 1.3 litres an hour (the US EPA puts it at more than 3,000 gallons a year): on a meter that shows whole litres it needs about an hour and a half to move two steps, while a sweep hand that shows tenths of a litre shows it within ten minutes.<span class="sym">$\Delta V$ — the volume counted (L); $q$ — the leak's flow (L/h); $t$ — the waiting time (h); $n$ — the number of steps you want to see, 2 here; $r$ — the meter's resolution, the value of one step of its smallest digit or mark (L)</span></span>
+<p>Leaks matter because they never stop. The US EPA estimates that the average household's leaks waste more than 9,300 gallons (about 35,000 litres) a year, and that nine percent of homes have leaks that waste 50 gallons (190 litres) or more a day.</p>
+<h2>Reading the meter</h2>
+<ul>
+<li><b>Black and red digits.</b> On most UK and European meters the black digits count cubic metres (1 m³ = 1000 litres) and the red digits the fractions: tenths, hundredths and thousandths of a cubic metre, the last one being single litres. Write down every digit, red ones included: water companies ask for the full reading.</li>
+<li><b>Sweep hand and low-flow indicator.</b> Many meters also have a small dial or a hand for fractions of a litre, and some a tiny star or triangle that spins at very small flows. These are the best leak detectors on the meter.</li>
+<li><b>Which meter?</b> Check the serial number against your bill, especially in flats. Some companies suggest closing the outside stop tap at the meter for a moment while a tap runs inside: if the water stops, it is your meter.</li>
+<li>American meters usually count gallons or cubic feet, with a sweep hand and often a low-flow indicator.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Inside:</b> a running toilet (<a href="../../06-plumbing-repairs/running-toilet/index.html">A toilet that keeps running</a>), a dripping tap (<a href="../../06-plumbing-repairs/dripping-tap/index.html">A dripping tap</a>), a weeping joint (<a href="../../06-plumbing-repairs/leaking-joints/index.html">Leaking joints</a>), a pinhole in a buried pipe, a loft tank's float valve that does not shut, a leak behind a washing machine or dishwasher, a water heater's relief valve dripping, a radiator or heating pipe on a system topped up from the mains.</li>
+<li><b>Outside:</b> a split or corroded underground supply pipe between the meter and the stopcock, a leaking outside tap or garden hose connection.</li>
+<li><b>Signs:</b> a bill much higher than usual, low pressure (<a href="../../06-plumbing-repairs/low-water-pressure/index.html">Low water pressure</a>), the sound of running water when everything is off, a wet patch in the garden or drive that never dries, a damp patch or a brown-edged stain on a ceiling, bubbling paint or loose tiles, a musty smell, mould on one wall.</li>
+</ul>
+<h2>Diagnose: the meter test</h2>
+<ol>
+<li><b>Prepare.</b> Turn off every water-using appliance and tap; do not flush. United Utilities suggests waiting about 30 minutes so that cisterns and tanks finish filling.</li>
+<li><b>First reading.</b> Note the full reading, red digits too, or take a photo; note where the sweep hand points.</li>
+<li><b>Wait.</b> The US EPA's test is two hours without using water: "if the meter changes at all, you probably have a leak". United Utilities suggests 3–6 hours. With a sweep hand or low-flow indicator, a few minutes show a fast leak.</li>
+<li><b>Second reading.</b> Any change means water went somewhere.</li>
+<li><b>Split the system.</b> Close the inside stopcock slowly, run a tap until it runs dry so you know it has shut, read the meter, wait at least 30 minutes (Yorkshire Water) to 2 hours (United Utilities) and read again. Still moving: the leak is on the supply pipe. Stopped: it is inside.</li>
+<li><b>Inside, narrow it down.</b> Close isolating valves one at a time (toilets, the loft tank's feed, the water heater, appliances) with the stopcock open, and repeat the test after each; do the dye test on every toilet (food colouring in the cistern; colour in the bowl after 10 minutes means a leak, EPA). Look and listen along pipe runs.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Stop the damage first.</b> A leak that is wetting a ceiling or floor: close the stopcock, switch off the electricity to the wet area, and catch the water (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency: stopping the water</a>).</li>
+<li><b>Fix what you can reach:</b> the toilet's flapper or fill valve, a tap's washer or cartridge, a compression joint that weeps, a washing machine hose. Each has its own page, linked above.</li>
+<li><b>Test again</b> after every repair, with the same meter test.</li>
+<li><b>After a ceiling leak:</b> let the ceiling and the void above dry completely (days to weeks; a dehumidifier helps), then seal the stain with a stain-blocking primer before painting. A ceiling that sagged needs replacing.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The meter turns with the inside stopcock closed: a supply-pipe leak, usually underground. In England and Wales the supply pipe is usually the owner's; your water company can advise, and some run leak-repair schemes.</li>
+<li>The meter turns, the stopcock test says "inside", and you cannot find it: a plumber with acoustic or thermal leak detection (in the UK, WaterSafe lists approved plumbers).</li>
+<li>Water is coming through a ceiling, or a ceiling sags.</li>
+<li>The meter, its chamber or the outside stop tap is leaking: report it to the water company.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> if the meter shows a leak on your side and you repair it quickly, many companies will refund part of the water lost; United Utilities' leakage allowance asks for the repair within 6 weeks. Landlords must repair supply-pipe leaks in rented homes.</li>
+<li><b>USA:</b> the EPA's WaterSense programme runs "Fix a Leak Week" every March; its meter check is the two-hour test above. Many utilities offer leak adjustments on the bill; ask yours.</li>
+<li>Homes without a meter cannot do this test; listen at the stopcock with everything off, or ask the water company for a leak check.</li>
+</ul>
+<p><b>About the model.</b> The meter in the lab starts at 01234.567 m³ and counts the leak exactly; its display shows whole steps only, so it reads the volume rounded down to its resolution. A result counts as "clear" when the reading has moved by at least 2 steps (one step can be the digit that was just about to turn over). The leak runs at a steady rate; real leaks can come and go (a cistern refilling now and then). The ceiling stain is a toy: water spreads in the void above until about 2 litres have soaked each square metre, so the stain's area grows with the volume, and once 20 litres have gone in it starts to drip through. Real stains depend on the ceiling's material, the joists and where the water runs.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Set a leak of 1.3 litres an hour (a tap dripping once a second), the meter's resolution to 1 litre, and the test to 30 minutes: the display moves 0 steps and the lab says "no change", although 0.65 litres went through. Stretch the test to 2 hours, the EPA's time: 2 steps, a clear leak.</li>
+<li>Keep 1.3 litres an hour and choose the sweep hand (0.1 litre): after 10 minutes the hand has moved 2 steps. The shortest clear test is about 9 minutes.</li>
+<li>Choose the 10-litre display (only two red digits): even after 6 hours the 1.3-litre leak moves it by only 1 step, which could just be a digit that was about to turn over anyway. A 40-litre-an-hour pinhole leak is clear in 30 minutes.</li>
+<li>Set 3.6 litres an hour, the leak inside, and press "▶ Run the test": over 6 hours the ceiling stain grows to about 10.8 square metres and starts dripping after about 5.6 hours. Now put the leak on the supply pipe and tick "stopcock closed": the meter still turns. Put it inside with the stopcock closed: the meter stands still.</li>
+</ul></div>
+<div class="refs">References: US EPA WaterSense, "Fix a Leak Week" (two-hour meter check; more than 9,300 gallons a year per household; nine percent of homes with leaks of 50 gallons a day or more; a tap dripping once a second wastes more than 3,000 gallons a year; the toilet dye test); United Utilities, "How to use your water meter to check for leaks" (appliances off, wait 30 minutes, red digits, wait 3–6 hours, stopcock test for 2 hours, leakage allowance within 6 weeks); Yorkshire Water, "Is there a leak on your supply pipe?" (stop tap off, run a tap dry, wait at least 30 minutes); Citizens Advice, "Who is responsible for repairing drains and sewers"; WaterSafe (approved plumbers, UK).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const R0 = 1234.567, NCLEAR = 2, SOAK = 2, DRIP = 20;
+const RES = { r10: { v: 10, name: "10 litres (two red digits)" }, r1: { v: 1, name: "1 litre (three red digits)" }, r01: { v: 0.1, name: "0.1 litre (sweep hand)" } };
+const resOpts = {}; for (const k in RES) resOpts[k] = RES[k].name;
+const ui = L.controls("#ctl", {
+  q: { label: "hidden leak", min: 0, max: 50, step: 0.1, value: 1.3, fmt: (v) => v.toFixed(1) + " L/h" },
+  T: { label: "length of the test", min: 5, max: 360, step: 5, value: 120, fmt: (v) => (v < 60 ? v + " min" : (v / 60).toFixed(v % 60 ? 2 : 0) + " h") },
+  res: { type: "select", label: "what you read on the meter", options: resOpts, value: "r1" },
+  where: { type: "select", label: "where the leak is", options: { inside: "inside (a pipe above a ceiling)", supply: "underground supply pipe" }, value: "inside" },
+  stop: { type: "check", label: "inside stopcock closed during the test", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Run the test", primary: true, id: "play" }] },
+}, () => { tNow = ui.v.T; draw(); });
+const throughMeter = () => (ui.v.where === "inside" && ui.v.stop ? 0 : ui.v.q);       // L/h passing the meter
+const intoCeiling = () => (ui.v.where === "inside" && !ui.v.stop ? ui.v.q : 0);
+const steps = (V, r) => Math.floor((R0 * 1000 + V) / r + 1e-9) - Math.floor((R0 * 1000) / r + 1e-9);
+let tNow = 120;
+function verdict(n) { return n >= NCLEAR ? "clear: water is escaping" : n === 1 ? "one step: unsure, test longer" : "no change"; }
+
+const P = new L.Plot("#c", { height: 300, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function meterFace(g, cx, cy, rad, V, resKey, hl) {
+  g.ctx.save(); g.ctx.beginPath(); g.ctx.arc(cx, cy, rad, 0, 2 * Math.PI); g.ctx.fillStyle = L.col("surface"); g.ctx.fill(); g.ctx.lineWidth = 3; g.ctx.strokeStyle = L.col(hl ? "s4" : "ink2"); g.ctx.stroke(); g.ctx.restore();
+  const litres = R0 * 1000 + V, r = RES[resKey].v;
+  const shown = Math.floor(litres / Math.max(r, 1) + 1e-9) * Math.max(r, 1);
+  const m3 = Math.floor(shown / 1000), frac = Math.round(shown - m3 * 1000);
+  const blk = String(m3).padStart(5, "0"), red = String(frac).padStart(3, "0");
+  const cw = rad * 0.2, y0 = cy - rad * 0.42;
+  for (let i = 0; i < 8; i++) {
+    const x = cx - 4 * cw + i * cw, isRed = i >= 5, hide = resKey === "r10" && i === 7;
+    g.box(x + 1, y0, cw - 2, cw * 1.35, { fill: isRed ? g.a("s8", 0.28) : g.a("ink2", 0.18), stroke: isRed ? "s8" : "ink2", r: 2, lw: 1.2 });
+    g.text(x + cw / 2, y0 + cw * 0.68, hide ? "" : (i < 5 ? blk[i] : red[i - 5]), { size: Math.max(11, cw * 0.8), color: "ink", bold: true, mono: true });
+  }
+  g.text(cx - 1.5 * cw, y0 + cw * 1.35 + 11, "m³", { size: 10.5, color: "ink2" });
+  g.text(cx + 2.5 * cw, y0 + cw * 1.35 + 11, "litres", { size: 10.5, color: "s8" });
+  // sweep hand: one turn = 1 litre, ten marks of 0.1 litre
+  const sx = cx, sy = cy + rad * 0.38, sr = rad * 0.36;
+  g.ring(sx, sy, sr, { tone: resKey === "r01" ? "s1" : "grid", lw: 1.5 });
+  for (let k = 0; k < 10; k++) { const a = -Math.PI / 2 + k * Math.PI / 5; g.line([[sx + sr * 0.82 * Math.cos(a), sy + sr * 0.82 * Math.sin(a)], [sx + sr * Math.cos(a), sy + sr * Math.sin(a)]], { color: "ink2", lw: 1 }); }
+  const a = -Math.PI / 2 + 2 * Math.PI * ((litres % 1 + 1) % 1);
+  if (resKey === "r01") g.line([[sx, sy], [sx + sr * 0.8 * Math.cos(a), sy + sr * 0.8 * Math.sin(a)]], { color: "s1", lw: 2.5 });
+  g.text(sx, sy + sr + 11, resKey === "r01" ? "sweep hand: 1 turn = 1 L" : "(sweep hand not read)", { size: 10.5, color: "ink2" });
+}
+function house(g, x0, y0, w, h, Vceil, q, where, stop, t, hl) {
+  const yC = y0 + h * 0.34, yF = y0 + h * 0.8, yG = y0 + h * 0.86;
+  g.line([[x0, yC], [x0 + w, yC]], { color: "ink", lw: 3 }); g.line([[x0, yF], [x0 + w * 0.7, yF]], { color: "ink", lw: 3 });
+  g.line([[x0 + w * 0.7, yF], [x0 + w * 0.7, yG], [x0 + w, yG]], { color: "ink2", lw: 2 });
+  g.text(x0 + w * 0.14, yC + 14, "ceiling", { size: 10.5, color: "ink2", align: "left" });
+  g.text(x0 + w * 0.74, yG - 8, "garden", { size: 10.5, color: "ink2", align: "left" });
+  // pipes: underground supply into the house, rising to the floor above the ceiling
+  const px = x0 + w * 0.08;
+  g.line([[x0 + w, yG + h * 0.08], [x0 + w * 0.12, yG + h * 0.08], [px, yG + h * 0.08], [px, yC - h * 0.1], [x0 + w * 0.65, yC - h * 0.1]], { color: "s1", lw: 3 });
+  g.dot(px, yF - h * 0.12, 6, { tone: stop ? "s8" : "s3" }); g.text(px + 9, yF - h * 0.12, stop ? "stopcock closed" : "stopcock open", { size: 10.5, align: "left", color: stop ? "s8" : "ink2", bold: stop });
+  // stain on the ceiling (area grows with soaked volume)
+  const area = Vceil / SOAK, rad = Math.min(w * 0.3, Math.sqrt(area / Math.PI) * w * 0.12), lx = x0 + w * 0.45;
+  if (rad > 1) { g.ctx.save(); g.ctx.beginPath(); g.ctx.ellipse(lx, yC + 2, rad, 5 + rad * 0.08, 0, 0, Math.PI * 2); g.ctx.fillStyle = L.rgba(L.col("s4"), 0.55); g.ctx.fill(); g.ctx.restore(); }
+  if (where === "inside") {
+    g.text(lx, yC - h * 0.1 - 10, "pinhole leak", { size: 10.5, color: stop ? "ink2" : "s8", bold: !stop });
+    if (!stop && q > 0) for (let k = 0; k < 2; k++) g.dot(lx, yC - h * 0.1 + 4 + ((t * 40 + k * 7) % (h * 0.1 - 6)), 2.2, { tone: "s1" });
+    if (Vceil > DRIP) for (let k = 0; k < 3; k++) g.dot(lx, yC + 8 + ((t * 70 + k * 23) % (yF - yC - 14)), 2.6, { tone: "s1" });
+    if (rad > 1) g.text(lx, yC + 22, "stain " + (area).toFixed(1) + " m²" + (Vceil > DRIP ? ", dripping" : ""), { size: 10.5, color: "ink", bold: true });
+  } else {
+    const wx = x0 + w * 0.85, wr = Math.min(w * 0.12, 4 + Math.sqrt(q * t / 3) * 3);
+    if (q > 0) { g.ctx.save(); g.ctx.beginPath(); g.ctx.ellipse(wx, yG, wr, 4, 0, 0, Math.PI * 2); g.ctx.fillStyle = L.rgba(L.col("s1"), 0.45); g.ctx.fill(); g.ctx.restore(); }
+    g.text(wx, yG + h * 0.08 + 13, "split supply pipe", { size: 10.5, color: "s8", bold: true });
+  }
+}
+const P2 = new L.Plot("#c2", { height: 190, xlim: [0, 360], ylim: [0, 5], pad: { l: 52, b: 36, r: 14, t: 10 } });
+function draw() {
+  const q = ui.v.q, qm = throughMeter(), T = ui.v.T, r = RES[ui.v.res].v, t = Math.min(tNow, T), Vm = qm * t / 60, Vc = intoCeiling() * t / 60, n = steps(Vm, r);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H;
+  const rad = Math.min(P.W * 0.21, P.H * 0.42);
+  meterFace(K, rad + 12, P.H / 2, rad, Vm, ui.v.res);
+  K.text(rad + 12, P.H / 2 - rad - 2 + 0, "", {});
+  house(K, rad * 2 + 34, 8, P.W - rad * 2 - 44, P.H - 16, Vc, q, ui.v.where, ui.v.stop, t);
+  const tmax = Math.max(T, 10), vmax = Math.max(qm * tmax / 60, 2 * r, 0.5) * 1.15;
+  P2.setLimits([0, tmax], [0, vmax]);
+  P2.clear().axes({ xlabel: "minutes since the first reading", ylabel: "meter change (L)" });
+  const ts = L.linspace(0, t, 200);
+  P2.line(ts, ts.map((x) => qm * x / 60), { color: L.col("s1"), width: 2 });
+  P2.line(ts, ts.map((x) => steps(qm * x / 60, r) * r), { color: L.col("s2"), width: 2.4 });
+  P2.hline(NCLEAR * r, { color: L.col("s3"), dash: [5, 4] });
+  const tmin = qm > 0 ? NCLEAR * r / qm * 60 : Infinity;
+  L.readout("#ro", {
+    "water lost in the test": L.fmt(q * t / 60, 2) + " L",
+    "through the meter": L.fmt(Vm, 2) + " L",
+    "the display moved": n + (n === 1 ? " step" : " steps") + " of " + (r < 1 ? r.toFixed(1) : r) + " L",
+    "result": qm === 0 && q > 0 ? "no change: the leak is after the stopcock" : verdict(n),
+    "shortest clear test": isFinite(tmin) ? (tmin < 90 ? Math.ceil(tmin) + " min" : (tmin / 60).toFixed(1) + " h") : "–",
+    "leak per day": L.fmt(q * 24, 0) + " L",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "ceiling stain", color: L.col("s4"), kind: "box" }, { label: "water", color: L.col("s1"), kind: "box" }]);
+L.legend("#leg2", [{ label: "water through the meter", color: L.col("s1"), kind: "line" }, { label: "what the display shows", color: L.col("s2"), kind: "line" }, { label: "two steps: a clear result", color: L.col("s3"), kind: "dash" }]);
+const loop = L.loop((dt) => { tNow = Math.min(ui.v.T, tNow + dt * ui.v.T / 8); draw(); if (tNow >= ui.v.T) return false; });
+ui.els.play.addEventListener("click", () => { if (tNow >= ui.v.T) tNow = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Run the test", "⏸ Pause"]);
+function init() { tNow = ui.v.T; }
+
+// ---- mechanism flow: a 3.6 L/h leak above a ceiling ------------------------------------
+(() => {
+  const q = 3.6, pic = (V, hl, opt) => (g, p) => {
+    const rad = Math.min(g.W * 0.2, g.H * 0.4), o = Object.assign({ stop: false, Vc: 0, t: p * 4 }, opt || {});
+    meterFace(g, rad + 12, g.H / 2, rad, typeof V === "function" ? V(p) : V, "r01", hl === "m");
+    house(g, rad * 2 + 34, 8, g.W - rad * 2 - 44, g.H - 16, typeof o.Vc === "function" ? o.Vc(p) : o.Vc, q, "inside", o.stop, o.t, hl);
+  };
+  const st = [
+    { how: 0, title: "Everything off", dur: 3, text: "Every tap and appliance is off and the cisterns have finished filling. Only the hidden leak, 3.6 litres an hour, is still drawing water.", draw: pic(0, null) },
+    { how: 1, title: "First reading", dur: 3, text: "Read every digit, the red litres too, and where the sweep hand points: 01234.567 m³, hand at 0.", draw: pic(0, "m") },
+    { how: 2, title: "Wait", dur: 5, text: "Over 20 minutes the leak puts 1.2 litres through the meter: the sweep hand goes once round and on, and the last red digit turns from 7 to 8.", draw: pic((p) => 1.2 * p, null, { Vc: (p) => 1.2 * p }) },
+    { how: 3, title: "Second reading", dur: 3.5, text: "The reading has moved by 1.2 litres although nothing was used: water is escaping somewhere.", draw: pic(1.2, "m", { Vc: 1.2 }) },
+    { how: 4, title: "Stopcock closed", dur: 4, text: "With the inside stopcock closed, the meter stands still for the next 30 minutes: the leak is inside the house, not on the supply pipe.", draw: pic(1.2, "m", { stop: true, Vc: 1.2 }) },
+    { how: 5, title: "Follow the clues", dur: 5, text: "Left alone for 6 hours the same leak would soak about 11 m² of the void above a ceiling and begin to drip through: a brown-edged stain under the pipe points to it.", draw: pic(1.2, null, { Vc: (p) => 1.2 + (21.6 - 1.2) * p }) },
+  ];
+  L.flow({ title: "Watch a meter test find a hidden leak", steps: st, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

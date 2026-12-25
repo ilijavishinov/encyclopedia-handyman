@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frozen and burst pipes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="frozen-burst-pipes">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never use a flame to thaw a pipe:</b> no blowtorch, no gas or paraffin (kerosene) heater, no charcoal stove, no candle. Fires from torches on frozen pipes are a known cause of house fires, and soldered joints let go. Thaw slowly with hot-water bottles, towels soaked in hot water, an electric heating pad or a hairdryer on a low setting.</li>
+<li><b>Know where your stopcock is before you start</b>, and that it turns: a frozen pipe may already be split, and it only starts to pour as it thaws. If you can see a split, close the stopcock first (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency: stopping the water</a>).</li>
+<li><b>Water and electricity:</b> keep a hairdryer, heating pad or heater and its lead away from dripping or standing water, plug it into an RCD-protected socket, and never leave it running unattended. If water has leaked near sockets, lights or the consumer unit, do not touch them: switch off at the consumer unit (<a href="../../01-safety-first/isolating-power/index.html">Switching off and isolating power</a>).</li>
+<li>Lofts: walk only on the joists or boards, use a safe light, and watch your head on the roof timbers; old pipe lagging and loft insulation may contain asbestos in older houses: do not disturb it (<a href="../../01-safety-first/asbestos-awareness/index.html">Asbestos awareness</a>).</li>
+<li>Do not switch on a boiler or immersion heater to thaw frozen pipes that feed it.</li>
+<li><b>When to call a professional:</b> a pipe that has split, a frozen pipe you cannot find or reach (inside a wall, under a floor, underground), a pipe that will not thaw, or a frozen supply pipe outside (a plumber, or the water company for its own pipes).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Water expands by about 9 % when it turns to ice, and that is usually blamed for burst pipes. But a pipe that is open at one end can freeze solid without splitting: the ice simply pushes water out of the open end. The damage happens when a plug of ice seals the pipe and the other end is a closed tap. The water between them is trapped, and every bit of new ice that forms on the trapped side tries to take up 9 % more room. Water hardly compresses, so the pressure climbs from the normal 3 bar or so of the mains to hundreds of bar, and the pipe splits wherever it is weakest, often well away from the ice, in a part of the pipe that never froze. Nothing leaks while it stays frozen; the flood starts when it thaws. So there are three ways out: keep the water above freezing (heat), slow the cooling down (insulation buys hours, not days), or keep the trapped section open with a dripping tap, so that the pushed water has somewhere to go.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Cold air around an exposed pipe draws heat out of the still water inside; insulation slows this but does not stop it.</li>
+    <li>At 0 °C the water starts to freeze on the pipe wall, and the ice grows inwards until it plugs the pipe at its coldest point.</li>
+    <li>The water between the plug and a closed tap is now trapped; as the ice grows towards it, each bit of new ice pushes 9 % more volume into it.</li>
+    <li>Because water hardly compresses, the pressure climbs from mains pressure to hundreds of bar.</li>
+    <li>The pipe splits where it is weakest, in the trapped section and often away from the ice; it leaks when it thaws.</li>
+    <li>A dripping tap keeps the trapped section open: the water is pushed out of the tap instead, and the pressure stays low.</li>
+  </ol>
+</div>
+<h2>Why the pressure climbs</h2>
+<p>Once the pipe is sealed, every extra drop of ice has to squeeze the trapped water and stretch the pipe around it:</p>
+$$ \Delta p = K_{\mathrm{eff}}\, \frac{0.09\, \Delta V_{\mathrm{ice}}}{V_{\mathrm{trapped}}} $$
+<span class="fx"><b>In words:</b> the rise in pressure is the stiffness of water-in-a-pipe times the fraction by which new ice crowds the trapped water. Water's stiffness (its bulk modulus) is about 2.2 GPa, and a 15 mm copper pipe gives a little as it is pushed, which lowers the combined stiffness to about 1.6 GPa. So if new ice adds just 1 % to the volume the trapped water has to fit into, the pressure rises by about 160 bar.<span class="sym">$\Delta p$ — the rise in pressure (Pa; 1 bar = 100 kPa); $K_{\mathrm{eff}}$ — the stiffness of the trapped water together with the pipe around it (Pa); $0.09\,\Delta V_{\mathrm{ice}}$ — the extra room that newly formed ice needs (m³); $V_{\mathrm{trapped}}$ — the volume of liquid water still trapped (m³)</span></span>
+$$ p_{\mathrm{burst}} \approx \frac{2\, \sigma\, t}{D} $$
+<span class="fx"><b>In words:</b> a pipe under pressure is pulled apart along its length (which is why frost splits run lengthways). It gives way when the stress in its wall reaches the metal's tensile strength. For a 15 mm copper pipe with 0.7 mm walls and soft copper's strength of about 220 MPa, that is about 200 bar: far above the mains, easily reached by freezing.<span class="sym">$p_{\mathrm{burst}}$ — the pressure that splits the pipe (Pa); $\sigma$ — the tensile strength of the pipe material (Pa); $t$ — wall thickness (m); $D$ — outside diameter (m)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Pipes in cold places:</b> lofts, outside walls, garages, under-floor voids, the pipe where the supply enters the house, outside taps and their hoses. The US International Plumbing Code restricts water pipes outside a building, in attics and crawl spaces and in outside walls unless they are protected from freezing (ICC).</li>
+<li><b>Gaps in the lagging</b> at bends, valves and where a pipe passes the eaves, and draughts that blow straight onto a pipe.</li>
+<li><b>Heating off</b> in an empty house, or set much lower at night.</li>
+<li><b>The burst you do not see:</b> a split in a frozen pipe stays dry until it thaws, often while nobody is home.</li>
+</ul>
+<h2>Diagnose</h2>
+<ul>
+<li>A tap that gives only a trickle or nothing on a cold morning, while others work, probably has a frozen pipe (ICC); a toilet cistern that does not refill is another sign.</li>
+<li>Follow the pipe from that tap back towards the supply and look for the coldest stretch: frost on the pipe, a pipe in the loft, an outside wall, a garage or where it enters the house.</li>
+<li>Check every other tap: if one pipe has frozen, others may have too (ICC).</li>
+<li>Look along the frozen pipe for a bulge or a lengthways split before you thaw it.</li>
+</ul>
+<h2>Fix it (owner level): thawing a frozen pipe</h2>
+<p>You need: a torch, towels and a bowl of hot (not boiling) water, hot-water bottles or an electric heating pad, a hairdryer, a bucket, and pipe insulation for afterwards.</p>
+<ol>
+<li><b>Find the stopcock and check it turns.</b> If you can see a split or a bulge, close it now. The UK Met Office's advice is to thaw with the stop tap turned off and nearby cold taps open.</li>
+<li><b>Open the tap</b> that the frozen pipe feeds, so that melting water can flow away and you can see when it runs (ICC).</li>
+<li><b>Warm the pipe slowly</b>, starting at the tap end and working back towards the frozen part, so that the water you melt can escape: wrap it in towels soaked in hot water, or hold hot-water bottles or a heating pad against it. A hairdryer on low, kept moving, works too; some UK water companies advise against hairdryers, so keep it dry, plugged into an RCD-protected socket and never under dripping water. Never a flame.</li>
+<li><b>Keep going until the full flow is back</b> (ICC), then check every other tap.</li>
+<li><b>Look for leaks</b> along the pipe as it runs again, especially at joints. If it leaks: close the stopcock, switch off the boiler, and open all the taps to drain the system (Met Office), then call a plumber.</li>
+<li><b>Prevent a repeat:</b> insulate the pipe properly, with no gaps at bends and valves.</li>
+</ol>
+<h2>Prevention</h2>
+<ul>
+<li>Insulate every pipe in the loft and other cold places (Met Office); insulate hot and cold pipes alike in unheated areas (ICC). Seal draughts where pipes pass through walls.</li>
+<li>If you go away in cold weather, leave the heating on low (Met Office); the American Red Cross and ICC say no lower than 55 °F (13 °C), and to keep the thermostat at the same temperature day and night.</li>
+<li>In a cold snap, let the cold water drip from a tap fed by an exposed pipe: even a trickle helps stop the pipe freezing (ICC).</li>
+<li>Open the kitchen and bathroom cupboard doors under sinks on outside walls, keep garage doors closed, and remove, drain and store garden hoses (ICC).</li>
+</ul>
+<h2>When to call a professional</h2>
+<ul>
+<li>A pipe has split or a joint leaks after thawing.</li>
+<li>You cannot find the frozen section, it is inside a wall, under a floor or underground, or it will not thaw (ICC: call a licensed plumber).</li>
+<li>Pipes keep freezing in the same place: they may need moving, better insulation or trace heating fitted by an electrician.</li>
+<li>Water has reached electrics: an electrician must check them before they are used again.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK:</b> the Met Office's advice: insulate pipes in the loft, leave the heating on low when away, thaw slowly with hot-water bottles or towels soaked in hot water, never a naked flame. Water companies differ on hairdryers (Anglian Water allows one used with care; Affinity Water advises against it). A frozen supply pipe outside the house may be the owner's or the water company's: ask the company.</li>
+<li><b>USA:</b> the ICC's and the American Red Cross's advice: keep the faucet open while thawing; heat with a heating pad, a hairdryer, a space heater kept away from anything flammable, or towels soaked in hot water; never a blowtorch, kerosene or propane heater, charcoal stove or other open flame; heat no lower than 55 °F when away. The International Plumbing Code requires pipes in cold places to be protected from freezing.</li>
+<li>In very cold climates, outside taps are often frost-free types with the valve deep inside the heated wall; they still freeze if a hose is left connected.</li>
+</ul>
+<p><b>About the model.</b> The lab follows 4 m of 15 mm copper pipe (13.6 mm bore) full of still water: 2.5 m in the cold place, then 1.5 m in a heated room at 18 °C, ending at a closed tap. The water starts at 7 °C, the temperature of winter mains water entering the pipe. The air in the cold place is the outdoor temperature blended with the house's: 90 % outdoor in a loft, 75 % inside an outside wall, all of it outside (with wind), and 2 °C colder at the upstream end than at the room end, so the plug forms at one point and grows. Heat flows through the insulation (0.035 W/m·K foam) and the air film around it; the water cools, then freezes from 0 °C with 334 kJ/kg of latent heat. A drip brings new 7 °C water in and, as long as the tap stays open, keeps the trapped section at mains pressure. Once a plug forms, the pressure follows the formula above with $K_{\mathrm{eff}} \approx 1.6$ GPa, and the pipe bursts at 200 bar. Heat flow along the pipe, supercooling, the cooling of ice below 0 °C and the heat stored in the copper itself are left out. A real pipe can also be relieved by a toilet's float valve, an air pocket or a second leak; times are illustrative, the order of events is not.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Start with the defaults (−10 °C outside, a bare pipe in the loft, no drip) and press "▶ Run the night": the first ice forms after about 12 minutes, the pipe plugs at about 3.3 hours and bursts at about 3.9 hours, in the heated room, not where the ice is.</li>
+<li>Add 13 mm insulation: the burst comes at about 9.8 hours instead; 25 mm: about 13 hours. Insulation buys time, but over a long freeze the pipe still bursts.</li>
+<li>Back to a bare pipe, set the tap to "dripping" (one drip a second): the pipe still freezes, but the pressure never rises above the mains and nothing bursts. Set it to "a thin trickle": the moving water does not freeze at all.</li>
+<li>At −3 °C outside, the bare loft pipe still freezes and bursts at about 18.7 hours; inside an outside wall at −10 °C it bursts at about 7.7 hours; in the heated room it never freezes.</li>
+</ul></div>
+<div class="refs">References: International Code Council, "Water Safety Tips for the Winter" (Building Safety Month, with the American Red Cross: thawing methods, never a blowtorch or open flame, keep the faucet open, 55 °F when away, 2021 IPC freeze-protection locations); Met Office, "What to do if you have a frozen or burst pipe"; Anglian Water, "Frozen pipes"; Affinity Water, "Tips to protect your property from burst pipes"; This Old House, "How a frozen pipe bursts" (the pressure between the ice and a closed faucet; a dripping faucet relieves it); F. P. Incropera and D. P. DeWitt, "Fundamentals of Heat and Mass Transfer" (Wiley), heat loss from insulated pipes; B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (Wiley), bulk modulus of water; hoop stress in thin-walled tubes.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const N = 40, DX = 0.1, NC = 25, RI = 0.0068, DO = 0.015, MSEG = 1000 * Math.PI * RI * RI * DX, CW = 4186, LF = 334000, TIN = 18, TM = 7, KW = 2.2e9, EC = 117e9, TW = 0.0007, PB = 200, P0 = 3, HOURS = 24, DT = 5;
+const KEFF = 1 / (1 / KW + DO / (EC * TW));
+const LOC = { room: { f: 0, h: 10, name: "heated room" }, wall: { f: 0.75, h: 10, name: "inside an outside wall" }, loft: { f: 0.9, h: 10, name: "unheated loft" }, outside: { f: 1, h: 25, name: "outside, in the wind" } };
+const DRIP = { off: 0, drip: 1.3, trickle: 6 };
+const ui = L.controls("#ctl", {
+  Tout: { label: "outdoor temperature", min: -20, max: 5, step: 1, value: -10, fmt: (v) => v + " °C" },
+  ins: { type: "select", label: "insulation on the pipe", options: { none: "none (bare copper)", i13: "13 mm foam", i25: "25 mm foam" }, value: "none" },
+  loc: { type: "select", label: "where the pipe runs", options: { room: "heated room", wall: "inside an outside wall", loft: "unheated loft", outside: "outside, in the wind" }, value: "loft" },
+  drip: { type: "select", label: "tap at the end", options: { off: "closed", drip: "dripping (one drip a second, 1.3 L/h)", trickle: "a thin trickle (6 L/h)" }, value: "off" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the night", primary: true, id: "play" }] },
+}, () => { R = run(opts()); tNow = HOURS; draw(); });
+const opts = () => ({ Tout: ui.v.Tout, ins: ui.v.ins, loc: ui.v.loc, drip: DRIP[ui.v.drip] });
+function rPrime(ins, h) {
+  if (ins === "none") return 1 / (h * Math.PI * DO);
+  const r1 = DO / 2, r2 = r1 + (ins === "i13" ? 0.013 : 0.025);
+  return Math.log(r2 / r1) / (2 * Math.PI * 0.035) + 1 / (h * Math.PI * 2 * r2);
+}
+function run(o) {
+  const L_ = LOC[o.loc], TaC = TIN + L_.f * (o.Tout - TIN);
+  const Ta = L.range(N).map((i) => (i < NC ? (L_.f > 0 ? TaC - 2 + 4 * i / (NC - 1) : TIN) : TIN));
+  const G = L.range(N).map((i) => DX / rPrime(o.ins, i < NC ? L_.h : 10));
+  let T = new Array(N).fill(TM), phi = new Array(N).fill(0), P = P0, plug = -1, tPlug = null, tIce = null, burst = null, burstAt = -1, Pmax = P0, Tmin = TM;
+  const mdot = o.drip / 3600, S = [];
+  const nSteps = HOURS * 3600 / DT;
+  for (let k = 0; k <= nSteps; k++) {
+    const t = k * DT, flow = plug < 0 ? mdot : 0, dphi = new Array(N).fill(0), nT = T.slice();
+    for (let i = 0; i < N; i++) {
+      const up = i === 0 ? TM : T[i - 1], Q = G[i] * (Ta[i] - T[i]) + flow * CW * (up - T[i]);
+      if (phi[i] > 0 || (T[i] <= 0 && Q < 0)) { const np = L.clamp(phi[i] - Q * DT / (MSEG * LF), 0, 1); dphi[i] = np - phi[i]; phi[i] = np; nT[i] = 0; }
+      else nT[i] = T[i] + Q * DT / (MSEG * CW);
+    }
+    T = nT;
+    if (tIce === null && phi.some((p) => p > 0)) tIce = t;
+    if (plug < 0) { const i = phi.findIndex((p) => p >= 1); if (i >= 0) { plug = i; tPlug = t; } }
+    else if (burst === null) {
+      let Vl = 0, dv = 0; for (let i = plug + 1; i < N; i++) { Vl += MSEG * (1 - phi[i]) / 1000; dv += 0.09 * dphi[i] * MSEG / 1000; }
+      if (o.drip > 0) P = P0; else P += KEFF * dv / Math.max(Vl, 1e-9) / 1e5;
+      Pmax = Math.max(Pmax, P);
+      if (P >= PB) { burst = t; P = PB; let j = 30; while (j < N && phi[j] >= 1) j++; burstAt = j < N ? j : N - 1; }
+    }
+    Tmin = Math.min(Tmin, Math.min(...T));
+    if (k % 60 === 0) S.push({ t: t / 3600, T: T.slice(), phi: phi.slice(), P: burst !== null && t > burst ? 0 : P, Tmin: Math.min(...T.slice(0, NC)), plug: plug >= 0 && t >= tPlug ? plug : -1, burst: burst !== null && t >= burst });
+  }
+  return { o, TaC, S, tIce, tPlug, burst, burstAt, Pmax, plug };
+}
+let R = run(opts()), tNow = HOURS;
+const at = (Rr, h) => Rr.S[Math.max(0, Math.min(Rr.S.length - 1, Math.round(h * 12)))];
+
+const P = new L.Plot("#c", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+function pipeScene(g, Rr, st, hl) {
+  const W = g.W, H = g.H, x0 = W * 0.05, x1 = W * 0.86, yc = H * 0.5, th = Math.max(18, H * 0.11), sw = (x1 - x0) / N, o = Rr.o, xw = x0 + NC * sw;
+  // zones
+  if (o.loc !== "room") g.box(x0, H * 0.12, xw - x0, H * 0.76, { fill: g.a("s1", 0.1), stroke: g.a("s1", 0), r: 0, lw: 0 });
+  g.box(xw, H * 0.12, x1 - xw + W * 0.1, H * 0.76, { fill: g.a("s2", 0.1), stroke: g.a("s2", 0), r: 0, lw: 0 });
+  g.line([[xw, H * 0.12], [xw, H * 0.88]], { color: "ink2", lw: 4 });
+  g.text((x0 + xw) / 2, H * 0.12 + 13, LOC[o.loc].name + ", air " + Rr.TaC.toFixed(1) + " °C" + (o.loc === "room" ? "" : " (±2)"), { size: 11, color: "ink", bold: true });
+  g.text((xw + x1) / 2 + W * 0.04, H * 0.12 + 13, "heated room 18 °C", { size: 11, color: "ink", bold: true });
+  g.text(x0, yc - th - 10, "from the mains", { size: 10.5, color: "ink2", align: "left" });
+  // segments: water colour by temperature, ice growing from the wall
+  for (let i = 0; i < N; i++) {
+    const x = x0 + i * sw, T = st.T[i], f = st.phi[i];
+    const c = L.rgbStr(L.div(L.clamp((T - 4) / 10, -1, 1)), 0.75);
+    g.box(x, yc - th / 2, sw + 0.5, th, { fill: c, stroke: g.a("s1", 0), r: 0, lw: 0 });
+    if (f > 0) { const ih = f * th / 2; g.box(x, yc - th / 2, sw + 0.5, ih, { fill: "s7", stroke: g.a("s7", 0), r: 0, lw: 0 }); g.box(x, yc + th / 2 - ih, sw + 0.5, ih, { fill: "s7", stroke: g.a("s7", 0), r: 0, lw: 0 }); }
+  }
+  g.line([[x0, yc - th / 2], [x1, yc - th / 2]], { color: "ink", lw: 2 }); g.line([[x0, yc + th / 2], [x1, yc + th / 2]], { color: "ink", lw: 2 });
+  if (o.ins !== "none") { const ti = o.ins === "i13" ? 5 : 9; g.box(x0, yc - th / 2 - ti, xw - x0, ti, { fill: g.a("s4", 0.6), stroke: g.a("s4", 0), r: 0, lw: 0 }); g.box(x0, yc + th / 2, xw - x0, ti, { fill: g.a("s4", 0.6), stroke: g.a("s4", 0), r: 0, lw: 0 }); }
+  // tap
+  g.line([[x1, yc - th / 2 - 4], [x1, yc + th / 2 + 4]], { color: "ink", lw: 4 });
+  g.line([[x1, yc], [x1 + W * 0.05, yc], [x1 + W * 0.05, yc + th]], { color: "ink", lw: 3 });
+  g.text(x1 + W * 0.05, yc + th + 13, o.drip > 0 ? (o.drip > 2 ? "trickling" : "dripping") : "tap closed", { size: 10.5, color: o.drip > 0 ? "s1" : "ink", bold: true });
+  if (o.drip > 0 && !st.burst) for (let k = 0; k < 2; k++) g.dot(x1 + W * 0.05, yc + th + 22 + ((st.t * 400 + k * 11) % 18), 2.2, { tone: "s1" });
+  // plug, trapped section, pressure, burst
+  if (st.plug >= 0) {
+    const xp = x0 + (st.plug + 0.5) * sw;
+    g.chip(Math.max(xp, x0 + 34), yc + th + 16, "ice plug", { tone: "s7" });
+    if (!(o.drip > 0)) { g.line([[xp + sw, yc - th / 2 - 12], [x1, yc - th / 2 - 12]], { color: hl === 2 || hl === 3 ? "s8" : "ink2", lw: 2 }); g.text((xp + x1) / 2, yc - th / 2 - 22, (st.burst ? "trapped water: burst at " + PB + " bar" : "trapped water: " + Math.round(st.P) + " bar"), { size: 11, color: st.P > 20 ? "s8" : "ink", bold: true }); }
+    else g.text((xp + x1) / 2, yc - th / 2 - 22, "tap open: stays at " + P0 + " bar", { size: 11, color: "ink", bold: true });
+  } else g.text((x0 + x1) / 2, yc - th / 2 - 22, "pipe open: " + P0 + " bar from the mains", { size: 11, color: "ink2" });
+  if (st.burst) {
+    const xb = x0 + (Rr.burstAt + 0.5) * sw;
+    g.line([[xb - 10, yc - 3], [xb - 4, yc + 4], [xb + 2, yc - 4], [xb + 8, yc + 3], [xb + 14, yc - 2]], { color: "s8", lw: 3 });
+    g.chip(xb, yc + th + 16, "split here", { tone: "s8" });
+  }
+}
+const P2 = new L.Plot("#c2", { height: 160, xlim: [0, HOURS], ylim: [-12, 10], pad: { l: 52, b: 36, r: 14, t: 10 } });
+const P3 = new L.Plot("#c3", { height: 160, xlim: [0, HOURS], ylim: [0, 220], pad: { l: 52, b: 36, r: 14, t: 10 } });
+const hfmt = (h) => (h === null ? "–" : h < 1 ? Math.round(h * 60) + " min" : h.toFixed(1) + " h");
+function draw() {
+  const st = at(R, tNow);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; pipeScene(K, R, st);
+  const S = R.S.filter((d) => d.t <= tNow + 1e-9);
+  P2.setLimits([0, HOURS], [Math.min(-2, Math.floor(R.TaC) - 2), 10]);
+  P2.clear().axes({ xlabel: "hours", ylabel: "coldest water (°C)" });
+  P2.hline(0, { color: L.col("s7"), dash: [5, 4] });
+  P2.line(S.map((d) => d.t), S.map((d) => d.Tmin), { color: L.col("s1"), width: 2.2 });
+  P3.clear().axes({ xlabel: "hours", ylabel: "trapped pressure (bar)" });
+  P3.hline(PB, { color: L.col("s8"), dash: [5, 4] });
+  P3.line(S.map((d) => d.t), S.map((d) => d.P), { color: L.col("s2"), width: 2.2 });
+  const h = (s) => (s === null ? null : s / 3600);
+  L.readout("#ro", {
+    "air around the pipe": R.o.loc === "room" ? "18 °C" : R.TaC.toFixed(1) + " °C",
+    "first ice": hfmt(h(R.tIce)),
+    "pipe plugged": hfmt(h(R.tPlug)),
+    "highest pressure": Math.round(R.Pmax) + " bar",
+    "burst": R.burst === null ? "no" : "after " + hfmt(h(R.burst)) + ", " + ((R.burstAt - NC + 0.5) * DX).toFixed(1) + " m into the heated room",
+    "ice in the cold stretch": Math.round(100 * L.mean(R.S[R.S.length - 1].phi.slice(0, NC))) + " %",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "cold water", color: L.rgbStr(L.div(-1)), kind: "box" }, { label: "warmer water", color: L.rgbStr(L.div(1)), kind: "box" }, { label: "ice", color: L.col("s7"), kind: "box" }, { label: "insulation", color: L.col("s4"), kind: "box" }]);
+L.legend("#leg2", [{ label: "coldest water in the cold stretch", color: L.col("s1"), kind: "line" }, { label: "0 °C", color: L.col("s7"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "pressure between the plug and the tap", color: L.col("s2"), kind: "line" }, { label: "copper pipe bursts (about 200 bar)", color: L.col("s8"), kind: "dash" }]);
+const loop = L.loop((dt) => { tNow = Math.min(HOURS, tNow + dt * 2); draw(); if (tNow >= HOURS) return false; });
+ui.els.play.addEventListener("click", () => { if (tNow >= HOURS) tNow = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Run the night", "⏸ Pause"]);
+function init() { R = run(opts()); tNow = HOURS; }
+
+// ---- mechanism flow: the default loft pipe, then with a drip ---------------------------
+(() => {
+  const R0 = run({ Tout: -10, ins: "none", loc: "loft", drip: 0 }), RD = run({ Tout: -10, ins: "none", loc: "loft", drip: 1.3 });
+  const h = (s) => s / 3600, ti = h(R0.tIce), tp = h(R0.tPlug), tb = h(R0.burst);
+  const mid = R0.S.find((d) => d.t >= tp && d.P > 60) || at(R0, tp);
+  const span = (Rr, a, b, hl) => (g, p) => pipeScene(g, Rr, at(Rr, L.lerp(a, b, p)), hl);
+  const steps = [
+    { how: 0, title: "The loft air takes the heat", dur: 3.5, text: `At −10 °C outside the loft air is about ${R0.TaC.toFixed(0)} °C. The still water in the bare pipe cools from 7 °C to 0 °C in about ${Math.round(ti * 60)} minutes.`, draw: span(R0, 0, ti, 0) },
+    { how: 1, title: "Ice grows until it plugs", dur: 4, text: `Ice forms on the pipe wall and grows inwards; at the coldest point, near the eaves, it closes the pipe after ${tp.toFixed(1)} hours.`, draw: span(R0, ti, tp, 1) },
+    { how: 2, title: "The water is trapped", dur: 3.5, text: "Between the plug and the closed tap the water has nowhere to go. As the ice creeps towards it, each bit of new ice needs 9 % more room.", draw: span(R0, tp, tp + 0.05, 2) },
+    { how: 3, title: "The pressure climbs", dur: 4, text: `Water hardly compresses: the pressure rises from 3 bar past ${Math.round(mid.P)} bar towards the 200 bar a copper pipe can take.`, draw: span(R0, tp + 0.05, tb - 0.02, 3) },
+    { how: 4, title: "It splits in the warm room", dur: 3.5, text: `After ${tb.toFixed(1)} hours the pipe splits at a joint in the heated room, where the water never froze. It will pour out when the ice melts.`, draw: span(R0, tb, tb + 0.2, 4) },
+    { how: 5, title: "With a dripping tap", dur: 4.5, text: "Same night, tap dripping once a second: the pipe still freezes, but the ice pushes water out of the open tap and the pressure stays at 3 bar. No burst.", draw: span(RD, 0, 12, 5) },
+  ];
+  L.flow({ title: "Watch a frozen pipe burst, then a dripping one survive", steps, height: (w) => Math.max(230, Math.min(300, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

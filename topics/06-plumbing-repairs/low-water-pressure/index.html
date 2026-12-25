@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low water pressure: finding the cause</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="low-water-pressure">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Do not "fix" low pressure by turning up a pressure-reducing valve without a gauge.</b> Pressure that stays above about 5.5 bar (80 psi) strains hoses, valves and appliance connections (<a href="../../05-plumbing-systems/water-pressure-flow/index.html">Water pressure and flow</a>).</li>
+<li>Turn old stopcocks and valves gently. A seized one can snap its spindle, and then nothing stops the water; stop and call a plumber (<a href="../../05-plumbing-systems/valves/index.html">Stopcocks and isolating valves</a>).</li>
+<li>Testing hot taps: let them run into a bucket, not over your hand. If the hot water's temperature swings as you test, see <a href="../../06-plumbing-repairs/shower-mixers/index.html">Shower mixers and temperature swings</a> and <a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">Scalds, legionella and the relief valve</a>.</li>
+<li>Never open a gas boiler or water heater to look for the cause: that is for a registered gas engineer (Gas Safe in the UK) or a licensed plumber. Electric water heaters and electric showers are isolated at the breaker before anyone opens them.</li>
+<li>Do not fit a pump to the mains supply yourself: it can pull water backwards out of the mains and, in the UK, needs the water company's consent above a small size.</li>
+<li><b>When to call a professional:</b> the supply pipe is lead, old galvanised steel or too small; a pressure-reducing valve needs replacing; the meter shows a leak you cannot find; the stopcock will not open fully; the problem is on the hot side of a gas boiler or water heater; or pressure is low at several homes in the street (call the water company).</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Water pressure is like the queue at a single shop door. With nobody moving, everyone in the queue presses equally hard: that is the <b>static pressure</b> a gauge shows with every tap shut. As soon as people walk through, every narrow spot on the way (a part-closed valve, a furred pipe, a clogged aerator) costs some of the push, and the faster they walk the more each narrow spot costs. What is left at the tap is the <b>working pressure</b>, and it is what you feel. So a narrow spot hides when nothing flows and shows when water runs, while a supply that is low to begin with shows on the gauge even with everything shut. The trick of diagnosis is to ask the system questions whose answers differ for each cause: where it is weak, whether the gauge is low when still or only when water flows, and whether the meter turns when nothing should be running.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Where is it weak: one outlet, only the hot side, or everywhere? Time a bucket at each outlet, one at a time.</li>
+    <li>With every tap shut, a gauge on a tap reads the static pressure: low here means the supply itself (the water company or a failing pressure-reducing valve).</li>
+    <li>With two outlets running, the working pressure and the flows show any narrow spot on the shared pipe: a part-closed stopcock or a corroded supply pipe.</li>
+    <li>Rule out the cheap things: clean the aerator and shower head, open the stopcock fully, and test again.</li>
+    <li>With everything shut, the water meter should stand still: if it turns, water is escaping somewhere.</li>
+    <li>Ask the neighbours or the water company: if the street is low too, the cause is outside your home.</li>
+  </ol>
+</div>
+<h2>Static pressure and working pressure</h2>
+<p>Every restriction on the way to a tap uses up pressure in proportion to the square of the flow through it (the turbulent flow in house pipes behaves this way, see <a href="../../05-plumbing-systems/water-pressure-flow/index.html">Water pressure and flow</a>):</p>
+$$ p_{\mathrm{tap}} = p_{\mathrm{static}} - \sum_i k_i\, Q_i^{2} $$
+<span class="fx"><b>In words:</b> the pressure left at the tap is the static pressure minus what each piece of pipe, valve and fitting takes. Each piece takes more the more water runs through it, and the shared pipe carries the flow of every open tap, so its loss grows fastest. With nothing flowing every loss is zero, which is why a gauge on a shut tap cannot see a half-closed stopcock. In the lab's house a part-closed stopcock still reads 3.0 bar when everything is shut, but only about 1.3 bar while the kitchen tap and the shower run.<span class="sym">$p_{\mathrm{tap}}$ — the pressure left just before the outlet (bar); $p_{\mathrm{static}}$ — the pressure with nothing flowing (bar); $k_i$ — how strongly piece $i$ resists the flow (bar per (L/min)²); $Q_i$ — the flow through piece $i$ (L/min)</span></span>
+<p>Two numbers to keep in mind. In England and Wales the water company's guaranteed standard is a static head of 7 metres (0.7 bar) in its pipe at the outside stop valve, and Ofwat's reference level is 1 bar while 9 litres a minute flow, enough to fill a 4.5-litre container in 30 seconds (Consumer Council for Water). A standard bath should take about five minutes to fill. A kitchen cold tap on a healthy mains supply usually gives much more than 9 litres a minute.</p>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>One outlet only:</b> a clogged tap aerator or a scaled shower head; a service valve under that tap or in that pipe not fully open; a kinked flexible hose.</li>
+<li><b>Hot side only:</b> the water heater's inlet valve part closed, scale or sediment in the heater, or a combi boiler that, by design, cannot heat as much water as the cold tap delivers (see <a href="../../05-plumbing-systems/water-heaters/index.html">Water heaters</a>).</li>
+<li><b>Everywhere, but fine when one tap runs alone:</b> a narrow spot on the shared pipe: a part-closed or worn main stopcock, a corroded galvanised or furred iron supply pipe, or a supply pipe that is simply too small for the house.</li>
+<li><b>Everywhere, even with everything shut:</b> a failing pressure-reducing valve, or low pressure in the street (works or a burst on the main, high demand in the morning and evening, a change of supply zone).</li>
+<li><b>A hidden leak</b> on your side of the meter, which steals flow and money and only lowers the pressure noticeably once it is big (see <a href="../../06-plumbing-repairs/water-meter-leak-test/index.html">Finding hidden leaks with the water meter</a>).</li>
+<li><b>Sudden or gradual?</b> A sudden drop everywhere points to the supply, a valve someone touched, or in winter a frozen pipe (<a href="../../06-plumbing-repairs/frozen-burst-pipes/index.html">Frozen and burst pipes</a>). A slow decline over months points to scale, corrosion or an ageing pressure-reducing valve.</li>
+<li><b>Upstairs only</b>, in a house with a tank in the loft: the bathroom is fed by gravity from the tank, with only a few tenths of a bar (see <a href="../../05-plumbing-systems/water-supply-layout/index.html">How water reaches your taps</a>). That is the design, not a fault.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Map the problem.</b> Fill a bucket or a measuring jug at each outlet in turn, fully open, and time it: litres divided by seconds, times 60, gives litres per minute. Write the numbers down.</li>
+<li><b>Static pressure.</b> Screw a pressure gauge (a cheap one with a hose-tap thread) onto an outside tap or a washing-machine tap, open it with everything else shut, and read it. In the UK you can also ask the water company what is normal for your area.</li>
+<li><b>Working pressure.</b> Leave the gauge on and open the kitchen tap and the shower. A drop of a few tenths of a bar is normal; a drop to half points to a narrow spot on the shared pipe.</li>
+<li><b>Remove the cheap causes.</b> Unscrew the aerator and the shower head and rinse or descale them, check that every valve on the way is fully open, then repeat the bucket test.</li>
+<li><b>Meter test.</b> With every tap and appliance off, read the meter, wait 30 minutes and read it again (see <a href="../../06-plumbing-repairs/water-meter-leak-test/index.html">the meter test</a>).</li>
+<li><b>Ask around.</b> Check the water company's website for works, ask a neighbour, and note the times of low pressure: the Consumer Council for Water suggests recording them for about two weeks and reporting them to the company, which can test your pressure.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: a bucket and a watch, a pressure gauge with a hose-tap connector, an adjustable spanner, a cloth to protect chrome, white vinegar or a descaler suited to the finish, and an old toothbrush.</p>
+<ol>
+<li><b>Aerator:</b> close the tap, unscrew the aerator from the spout (anticlockwise seen from below; wrap the cloth round it before using pliers), rinse out the grit, soak the screen in vinegar for an hour, rinse, refit hand-tight.</li>
+<li><b>Shower head:</b> unscrew it from the hose or arm, soak it in descaler, brush or rub the rubber nozzles clear, rinse, refit. Some heads have a small filter screen at the inlet: clean it too.</li>
+<li><b>Valves:</b> open the main stopcock fully, then back half a turn so it cannot jam open (<a href="../../05-plumbing-systems/valves/index.html">Stopcocks and isolating valves</a>); open any service valve under the weak tap fully (slot in line with the pipe).</li>
+<li><b>Test:</b> repeat the bucket test at the same outlets and compare with your notes.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Static pressure is low and the street is fine: a failing pressure-reducing valve, or a problem on your supply pipe.</li>
+<li>Working pressure collapses although the stopcock is fully open: a corroded, furred or undersized supply pipe, or a lead pipe (which should be replaced anyway for health reasons).</li>
+<li>The meter turns with everything off and you cannot find the leak.</li>
+<li>Only the hot side is weak and the cause is in the boiler or water heater: a Gas Safe registered engineer for gas, a plumber or electrician otherwise.</li>
+<li>The stopcock is seized or does not open fully.</li>
+<li>Several homes are affected: the water company (in the UK, check whether you are owed a guaranteed-standards payment).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>England and Wales:</b> the water company must keep at least 7 m of static head (0.7 bar) in its communication pipe, usually measured at the outside stop valve. If the pressure falls below that on two occasions, each lasting more than an hour, within 28 days, the company must make an automatic guaranteed-standards payment, with some exceptions (Consumer Council for Water). The company has no duty for the pressure inside your supply pipe or your home. Many older homes are partly tank-fed.</li>
+<li><b>USA:</b> most plumbing codes require a pressure-reducing valve where the static supply pressure is above 80 psi (5.5 bar), and the EPA WaterSense home specification asks for a static service pressure of no more than 60 psi (4.1 bar) (US DOE Building America Solution Center). Homes are mains-fed; gauges read in psi (1 bar = 14.5 psi).</li>
+<li>Elsewhere, ask the water utility what pressure it supplies and whether a pressure-reducing valve is expected.</li>
+</ul>
+<p><b>About the model.</b> The lab's house has a street pressure of 3.2 bar, a pressure-reducing valve set at 3.0 bar, then a shared supply pipe and meter, the stopcock, and two branches: the kitchen cold tap on the ground floor, and a bathroom 3 m higher (0.3 bar less) with a basin's cold tap, a shower and a basin hot tap fed through a water heater. The shower is followed on its cold supply only. Every piece loses pressure as $k Q^2$ with round, illustrative values chosen so that the healthy house gives about 16 litres a minute at the kitchen tap and 10 at the shower. Each fault changes one piece: the aerator's or shower head's $k$, the stopcock's or supply pipe's $k$, the valve's set pressure (1.3 bar), the street pressure (1.3 bar: low, but still above the UK minimum), a leak of about 5 litres a minute, or the hot branch's $k$. Each test turns its readings into a symptom a person could see: an outlet is "weak" below 12 litres a minute at the kitchen tap, 8 at the shower and 6 at a basin tap; static pressure is "low" below 2 bar; flows "drop a lot" when one of the two falls below 80 % of what it gave alone; cleaning or opening a valve "helped" when a flow rises by more than 15 %; the meter "turns" above 0.2 L/min. A test rules a cause out when that cause would have shown a different symptom. Real houses have more pipes and more ways to fail; the logic of the tests is the same.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Choose "main stopcock part closed" and press test 1: on its own every outlet looks fine (kitchen 13.0, shower 9.3 litres a minute). Test 2 reads 3.0 bar, exactly like a healthy house. Test 3 (kitchen and shower together) gives 10.5 and 6.1: the shower loses a third of its flow, where a healthy house keeps 14.8 and 9.3. Only test 7 (open the stopcock fully) separates it from a corroded supply pipe.</li>
+<li>Choose "pressure-reducing valve failing", then "low pressure in the street": every outlet is weak and test 2 reads 1.3 bar for both. Test 3 cannot tell them apart either (the valve holds its 1.3 bar while water runs, the weak street sags to about 1.1, but neither shower loses much); only test 6 (ask the neighbours and the supplier) does.</li>
+<li>Choose "hidden leak": every flow and gauge looks normal, but test 5 shows the meter turning at about 5.2 litres a minute with everything shut.</li>
+<li>Choose "mystery" and press "▶ Run all tests": the fault tree crosses out the causes one test at a time until one is left. Press "New mystery" and try to find it in fewer tests.</li>
+</ul></div>
+<div class="refs">References: Consumer Council for Water, "Low pressure" factsheet (0.7 bar guaranteed standard at the outside stop valve; 1 bar at 9 litres a minute reference level; bath in about five minutes; record incidents for two weeks; payments after two incidents over an hour in 28 days); Ofwat, "What is water pressure?" (7 m static head); US Department of Energy, Building America Solution Center, "Service water pressure" (pressure-reducing valves above 80 psi in most codes; WaterSense homes at 60 psi or less); B. R. Munson, D. F. Young and T. H. Okiishi, "Fundamentals of Fluid Mechanics" (Wiley), pipe and fitting losses.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const BASE = { P0: 3.2, set: 3.0, ks: 0.0008, ksc: 0.0002, kr: 0.002, elev: 0.3, kK: 0.012, kBC: 0.035, kS: 0.025, kH: 0.004, kBH: 0.035, aer: 0, sh: 0, leak: 0 };
+const CAUSES = {
+  none: { name: "nothing wrong", d: {}, fix: "Nothing to fix: these are the numbers of a healthy house." },
+  aer: { name: "kitchen aerator clogged", d: { aer: 0.06 }, fix: "Unscrew the aerator, rinse and descale it." },
+  sh: { name: "shower head scaled", d: { sh: 0.09 }, fix: "Descale the shower head and its inlet screen." },
+  stop: { name: "main stopcock part closed", d: { ksc: 0.006 }, fix: "Open the stopcock fully, then back half a turn." },
+  corr: { name: "corroded or narrow supply pipe", d: { ks: 0.006 }, fix: "A plumber: replace the supply pipe." },
+  prv: { name: "pressure-reducing valve failing", d: { set: 1.3 }, fix: "A plumber: replace or reset the valve." },
+  leak: { name: "hidden leak", d: { leak: 3.0 }, fix: "Find and repair the leak (meter test)." },
+  hot: { name: "hot side restricted", d: { kH: 0.08 }, fix: "Check the heater's inlet valve; heater faults: a professional." },
+  street: { name: "low pressure in the street", d: { P0: 1.3 }, fix: "The water company: report the times." },
+};
+const KEYS = Object.keys(CAUSES), FAULTS = KEYS.filter((k) => k !== "none");
+const par = (c, o) => Object.assign({}, BASE, CAUSES[c].d, o || {});
+const sq = (P, k) => Math.sqrt(Math.max(P, 0) / k);
+// solve the little network for a set of open outlets (K kitchen, BC basin cold, S shower, BH basin hot)
+function solve(p, open) {
+  const has = (o) => open.includes(o);
+  const qB = (PB) => (has("BC") ? sq(PB, p.kBC) : 0) + (has("S") ? sq(PB, p.kS + p.sh) : 0) + (has("BH") ? sq(PB, p.kBH + p.kH) : 0);
+  const nodeB = (PA) => { let lo = -1, hi = PA; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (PA - p.elev - p.kr * qB(m) ** 2 - m > 0) lo = m; else hi = m; } return (lo + hi) / 2; };
+  const tot = (PA) => { const PB = nodeB(PA); return { PB, q: (has("K") ? sq(PA, p.kK + p.aer) : 0) + p.leak * Math.sqrt(Math.max(PA, 0)) + qB(PB) }; };
+  let lo = 0, hi = p.P0;
+  for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2, Q = tot(m).q, out = Math.min(p.P0 - (p.ks + p.ksc) * Q * Q, p.set); if (out - m > 0) lo = m; else hi = m; }
+  const PA = (lo + hi) / 2, PB = nodeB(PA), r = { PA, leak: p.leak * Math.sqrt(PA) };
+  if (has("K")) r.K = sq(PA, p.kK + p.aer); if (has("BC")) r.BC = sq(PB, p.kBC); if (has("S")) r.S = sq(PB, p.kS + p.sh); if (has("BH")) r.BH = sq(PB, p.kBH + p.kH);
+  return r;
+}
+const WEAK = { K: 12, BC: 6, S: 8, BH: 6 }, ONAME = { K: "kitchen", BC: "basin cold", S: "shower", BH: "basin hot" };
+const alone = (p) => ({ K: solve(p, ["K"]).K, BC: solve(p, ["BC"]).BC, S: solve(p, ["S"]).S, BH: solve(p, ["BH"]).BH });
+const TESTS = [
+  { id: "each", label: "1 · Bucket at each outlet", run: (c) => alone(par(c)),
+    cat: (r) => { const w = Object.keys(WEAK).filter((k) => r[k] < WEAK[k]); return w.length === 0 ? "no outlet weak on its own" : w.length === 4 ? "every outlet weak" : "weak: " + w.map((k) => ONAME[k]).join(", "); } },
+  { id: "static", label: "2 · Gauge, all taps shut", run: (c) => ({ PA: solve(par(c), []).PA }), cat: (r) => (r.PA < 2 ? "static pressure low" : "static pressure normal") },
+  { id: "two", label: "3 · Kitchen and shower together", run: (c) => { const p = par(c), a = alone(p), r = solve(p, ["K", "S"]); return { PA: r.PA, K: r.K, S: r.S, drop: Math.min(r.K / a.K, r.S / a.S) }; },
+    cat: (r) => (r.drop < 0.8 ? "flows drop a lot together" : "flows hold up together") },
+  { id: "clean", label: "4 · Aerator and head cleaned", run: (c) => { const p = par(c, { aer: 0, sh: 0 }), a = alone(par(c)); return { K: solve(p, ["K"]).K, S: solve(p, ["S"]).S, gain: Math.max(solve(p, ["K"]).K / a.K, solve(p, ["S"]).S / a.S) }; },
+    cat: (r) => (r.gain > 1.15 ? "cleaning helped" : "no change") },
+  { id: "meter", label: "5 · Meter, everything shut", run: (c) => ({ leak: solve(par(c), []).leak }), cat: (r) => (r.leak > 0.2 ? "meter turning" : "meter still") },
+  { id: "street", label: "6 · Ask neighbours and supplier", run: (c) => ({ P0: par(c).P0 }), cat: (r) => (r.P0 < 2 ? "street low too" : "street normal") },
+  { id: "stop", label: "7 · Stopcock fully open, test 3 again", run: (c) => { const b = solve(par(c), ["K", "S"]), r = solve(par(c, { ksc: BASE.ksc }), ["K", "S"]); return { K: r.K, S: r.S, gain: Math.min(r.K / b.K, r.S / b.S) }; },
+    cat: (r) => (r.gain > 1.15 ? "opening it helped" : "no change") },
+];
+// a test rules a cause out when that cause would have shown a different symptom
+const differs = (t, a, b) => t.cat(a) !== t.cat(b);
+let hidden = "stop", seed = 3, done = [], obs = {}, out = {}, revealed = false;
+function pickMystery() { const R = L.Random(seed); hidden = FAULTS[R.int(FAULTS.length)]; }
+function runTest(t) {
+  if (done.includes(t.id)) return;
+  done.push(t.id); obs[t.id] = t.run(hidden);
+  for (const c of KEYS) if (!out[c] && differs(t, t.run(c), obs[t.id])) out[c] = t.label.split(" · ")[0];
+}
+function reset() { done = []; obs = {}; out = {}; revealed = ui.v.cause !== "mystery"; if (ui.v.cause === "mystery") pickMystery(); else hidden = ui.v.cause; }
+const causeOpts = { mystery: "mystery (find it with the tests)" }; KEYS.forEach((k) => (causeOpts[k] = CAUSES[k].name));
+const btnItems = TESTS.map((t) => ({ label: t.label, onClick: () => { runTest(t); draw(); } }));
+const ui = L.controls("#ctl", {
+  cause: { type: "select", label: "hidden cause", options: causeOpts, value: "mystery" },
+  tests: { type: "buttons", items: btnItems },
+  btns: { type: "buttons", items: [
+    { label: "▶ Run all tests", primary: true, id: "play" },
+    { label: "New mystery", onClick: () => { ui.set("cause", "mystery", false); seed++; reset(); draw(); } },
+    { label: "Reveal", onClick: () => { revealed = true; draw(); } },
+    { label: "Clear tests", onClick: () => { const r = revealed; reset(); revealed = r || ui.v.cause !== "mystery"; draw(); } },
+  ] },
+}, () => { reset(); draw(); });
+
+// ---- drawing ---------------------------------------------------------------------------
+const bar = (v) => v.toFixed(1) + " bar";
+const lpm = (v) => v.toFixed(1) + " L/min";
+function schematic(g, X, Yy, W, H, st) {
+  const o = st.obs, hl = st.hl ?? null, cause = st.revealed ? st.hidden : null;
+  const yG = Yy + H * 0.6, yU = Yy + H * 0.2, x = (f) => X + W * f;
+  const pipe = (pts) => g.line(pts, { color: "s1", lw: 4 });
+  pipe([[x(0.03), yG], [x(0.50), yG], [x(0.62), yG]]); pipe([[x(0.50), yG], [x(0.50), yU], [x(0.97), yU]]);
+  g.line([[x(0.50), yU], [x(0.50), yG]], { color: "s1", lw: 4 });
+  const bad = (c) => cause === c;
+  const lab = (xx, yy, s, o2) => g.text(xx, yy, s, Object.assign({ size: 10.5, color: "ink2" }, o2 || {}));
+  // street main and its gauge
+  g.box(x(0.01), yG - 16, W * 0.08, 32, { fill: bad("street") ? g.a("s8", 0.25) : "surface", stroke: "ink2", r: 4, lw: 1.5 });
+  lab(x(0.05), yG, "main", { color: "ink" });
+  lab(x(0.01), yG - 24, o.street ? "street " + bar(o.street.P0) : "street ?", { align: "left", color: o.street ? "ink" : "ink2", bold: !!o.street });
+  // supply pipe (corrosion), meter, stopcock, PRV
+  if (bad("corr")) g.line([[x(0.10), yG], [x(0.17), yG]], { color: "s8", lw: 7 });
+  lab(x(0.135), yG + 16, "supply pipe");
+  g.ring(x(0.21), yG, 11, { tone: hl === 4 ? "s4" : "ink2", lw: 2 });
+  if (o.meter) { const a = o.meter.leak > 0.2 ? st.t * 3 : 0; g.line([[x(0.21), yG], [x(0.21) + 8 * Math.cos(a), yG + 8 * Math.sin(a)]], { color: o.meter.leak > 0.2 ? "s8" : "ink", lw: 2 }); }
+  lab(x(0.21), yG + 22, "meter");
+  if (o.meter) lab(x(0.21), yG + 34, o.meter.leak > 0.2 ? "turning " + lpm(o.meter.leak) : "still", { color: o.meter.leak > 0.2 ? "s8" : "ink", bold: true });
+  const vx = x(0.29);
+  g.line([[vx - 9, yG - 8], [vx + 9, yG + 8], [vx + 9, yG - 8], [vx - 9, yG + 8], [vx - 9, yG - 8]], { color: bad("stop") ? "s8" : "ink", lw: 2, fill: bad("stop") ? g.a("s8", 0.3) : "surface" });
+  lab(vx, yG + 22, "stopcock");
+  g.box(x(0.35), yG - 13, W * 0.07, 26, { fill: bad("prv") ? g.a("s8", 0.25) : "surface", stroke: "ink", r: 4, lw: 1.5, text: "PRV", size: 10.5 });
+  lab(x(0.385), yG + 22, "reducing valve");
+  // house gauge at the node
+  g.ring(x(0.45), yG - 26, 13, { tone: hl === 1 || hl === 2 ? "s4" : "ink", lw: 2 }); g.line([[x(0.45), yG - 13], [x(0.45), yG]], { color: "ink", lw: 2 });
+  const gv = o.two ? o.two.PA : o.static ? o.static.PA : null;
+  lab(x(0.45), yG - 50, gv === null ? "gauge ?" : (o.static ? "shut " + bar(o.static.PA) : "") + (o.static && o.two ? " · " : "") + (o.two ? "running " + bar(o.two.PA) : ""), { color: "ink", bold: gv !== null });
+  // leak
+  if (st.revealed && bad("leak")) { for (let k = 0; k < 3; k++) g.dot(x(0.56), yG + 8 + ((st.t * 30 + k * 9) % 26), 2.4, { tone: "s8" }); lab(x(0.56), yG + 42, "leak!", { color: "s8", bold: true }); }
+  // outlets
+  const tap = (xx, yy, name, key, bk) => {
+    g.line([[xx, yy], [xx, yy + 16], [xx + 10, yy + 16]], { color: "ink", lw: 3 });
+    const vals = [];
+    if (o.each && o.each[key] !== undefined) vals.push(lpm(o.each[key]) + " alone");
+    if (o.two && o.two[key] !== undefined) vals.push(lpm(o.two[key]) + " with " + (key === "K" ? "shower" : "kitchen"));
+    if (o.clean && o.clean[key] !== undefined) vals.push(lpm(o.clean[key]) + " cleaned");
+    if (o.stop && o.stop[key] !== undefined) vals.push(lpm(o.stop[key]) + " stopcock open");
+    lab(xx, yy - 10, name, { color: bad(bk) ? "s8" : "ink", bold: true });
+    vals.forEach((v, i) => lab(xx, yy + 30 + i * 12.5, v, { color: "ink" }));
+    if (!vals.length) lab(xx, yy + 30, "? L/min");
+  };
+  tap(x(0.64), yG, "kitchen cold", "K", "aer");
+  tap(x(0.58), yU, "basin cold", "BC", "-");
+  tap(x(0.72), yU, "shower", "S", "sh");
+  g.box(x(0.775), yU - 14, W * 0.085, 28, { fill: bad("hot") ? g.a("s8", 0.25) : "surface", stroke: "s2", r: 4, lw: 1.5, text: "heater", size: 10.5 });
+  g.line([[x(0.86), yU], [x(0.91), yU]], { color: "s2", lw: 4 });
+  tap(x(0.91), yU, "basin hot", "BH", "hot");
+  lab(x(0.50) + 6, yU + (yG - yU) * 0.3, "3 m up", { align: "left" });
+}
+function tree(g, X, Yy, W, H, st) {
+  const cols = 3, rows = 3, bw = W / cols, bh = H / rows;
+  KEYS.forEach((c, i) => {
+    const cx = X + (i % cols) * bw, cy = Yy + Math.floor(i / cols) * bh, ruled = st.out[c];
+    const isHidden = st.revealed && c === st.hidden;
+    g.box(cx + 3, cy + 3, bw - 6, bh - 6, { fill: ruled ? "surface" : g.a(isHidden ? "s3" : "s1", 0.22), stroke: isHidden ? "s3" : ruled ? "grid" : "s1", r: 6, lw: isHidden ? 2.5 : 1.2 });
+    g.text(cx + bw / 2, cy + bh * 0.42, CAUSES[c].name, { size: 10.5, color: ruled ? "ink2" : "ink", bold: !ruled, max: bw - 12, alpha: ruled ? 0.6 : 1 });
+    g.text(cx + bw / 2, cy + bh * 0.72, ruled ? "ruled out by test " + ruled : isHidden ? "the cause" : "still possible", { size: 10.5, color: ruled ? "ink2" : isHidden ? "s3" : "s1", alpha: ruled ? 0.7 : 1 });
+    if (ruled) g.line([[cx + 12, cy + bh * 0.42], [cx + bw - 12, cy + bh * 0.42]], { color: "ink2", lw: 1 });
+  });
+}
+const P = new L.Plot("#c", { height: 290, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const P2 = new L.Plot("#c2", { height: 190, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K1 = L.flow.kit(P.ctx), K2 = L.flow.kit(P2.ctx);
+let tAnim = 0;
+const state = () => ({ obs, out, hidden, revealed, t: tAnim });
+function draw() {
+  P.clear(); K1.colors = {}; K1.W = P.W; K1.H = P.H; schematic(K1, 0, 0, P.W, P.H, state());
+  P2.clear(); K2.colors = {}; K2.W = P2.W; K2.H = P2.H; tree(K2, 0, 0, P2.W, P2.H, state());
+  const left = KEYS.filter((c) => !out[c]);
+  L.readout("#ro", {
+    "tests run": done.length + " of " + TESTS.length,
+    "last result": done.length ? TESTS.find((t) => t.id === done[done.length - 1]).cat(obs[done[done.length - 1]]) : "–",
+    "causes still possible": left.length + " of " + KEYS.length,
+    "best guess": left.length === 1 ? CAUSES[left[0]].name : left.length <= 3 ? left.map((c) => CAUSES[c].name).join(" or ") : "run more tests",
+    "the cause": revealed ? CAUSES[hidden].name : "hidden (press Reveal)",
+    "what to do": revealed ? CAUSES[hidden].fix : "–",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "cold pipe", color: L.col("s1"), kind: "line" }, { label: "hot pipe", color: L.col("s2"), kind: "line" }, { label: "the fault (after Reveal)", color: L.col("s8"), kind: "box" }]);
+let qi = 0, acc = 0;
+const loop = L.loop((dt) => { acc += dt; tAnim += dt; if (acc > 0.9) { acc = 0; if (qi < TESTS.length) runTest(TESTS[qi++]); } draw(); if (qi >= TESTS.length && acc > 0.5) { qi = 0; return false; } });
+ui.els.play.addEventListener("click", () => { if (qi === 0) { const r = revealed; reset(); revealed = r && ui.v.cause !== "mystery" ? true : revealed; } }, true);
+L.playButton(ui.els.play, loop, ["▶ Run all tests", "⏸ Pause"]);
+function init() { reset(); }
+
+// ---- mechanism flow: diagnosing a part-closed stopcock ---------------------------------
+(() => {
+  const H0 = "stop";
+  const snap = (ids) => { const o = {}, x = {}; for (const id of ids) { const t = TESTS.find((tt) => tt.id === id); o[id] = t.run(H0); for (const c of KEYS) if (!x[c] && differs(t, t.run(c), o[id])) x[c] = t.label.split(" · ")[0]; } return { obs: o, out: x }; };
+  const left = (s) => KEYS.filter((c) => !s.out[c]).length;
+  const seq = [["each"], ["each", "static"], ["each", "static", "two"], ["each", "static", "two", "clean"], ["each", "static", "two", "clean", "meter"], ["each", "static", "two", "clean", "meter", "street"], ["each", "static", "two", "clean", "meter", "street", "stop"]].map(snap);
+  const pic = (k, hl, rev) => (g, p) => { const s = seq[k]; schematic(g, 0, 0, g.W, g.H * 0.6, { obs: s.obs, out: s.out, hidden: H0, revealed: !!rev, t: p * 4, hl }); tree(g, 0, g.H * 0.62, g.W, g.H * 0.38, { obs: s.obs, out: s.out, hidden: H0, revealed: !!rev }); };
+  const e = seq[0].obs.each, tw = seq[2].obs.two, st = seq[1].obs.static;
+  const steps = [
+    { how: 0, title: "Where is it weak?", dur: 4, text: `A bucket at each outlet, one at a time: kitchen ${e.K.toFixed(1)}, basin cold ${e.BC.toFixed(1)}, shower ${e.S.toFixed(1)}, hot ${e.BH.toFixed(1)} L/min. No outlet is weak on its own: ${9 - left(seq[0])} of the 9 causes are out.`, draw: pic(0, 0) },
+    { how: 1, title: "Gauge with everything shut", dur: 4, text: `The gauge reads ${st.PA.toFixed(1)} bar: a normal static pressure, which agrees with the bucket test: the street and the reducing valve are not the problem.`, draw: pic(1, 1) },
+    { how: 2, title: "Two outlets at once", dur: 4.5, text: `With the kitchen and the shower running, the gauge falls to ${tw.PA.toFixed(1)} bar and the flows to ${tw.K.toFixed(1)} and ${tw.S.toFixed(1)} L/min: a narrow spot on the shared pipe. ${left(seq[2])} causes are left.`, draw: pic(2, 2) },
+    { how: 3, title: "The cheap things", dur: 3.5, text: "Cleaning the aerator and the shower head changes nothing, which confirms what the bucket test suggested.", draw: pic(3, null) },
+    { how: 4, title: "Meter with everything shut", dur: 3.5, text: "The meter stands still: no hidden leak.", draw: pic(4, 4) },
+    { how: 5, title: "Ask the neighbours", dur: 3.5, text: "The neighbours are fine and the supplier reports normal pressure in the street: the cause is on this side of the boundary.", draw: pic(5, null) },
+    { how: 3, title: "Open the stopcock fully", dur: 4.5, text: `Turning the stopcock fully open brings the kitchen back to ${seq[6].obs.stop.K.toFixed(1)} and the shower to ${seq[6].obs.stop.S.toFixed(1)} L/min. One cause is left: the stopcock was part closed.`, draw: pic(6, null, true) },
+  ];
+  L.flow({ title: "Watch the tests corner a part-closed stopcock", steps, height: (w) => Math.max(420, Math.min(500, w * 0.78)) });
+})();
+init(); draw();
+</script>
+</body></html>

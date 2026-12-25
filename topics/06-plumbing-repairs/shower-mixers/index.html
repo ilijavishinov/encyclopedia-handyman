@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shower mixers and temperature swings</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="shower-mixers">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Electric showers need their own circuit and are an electrician's installation.</b> A 9.5 kW shower draws about 41 A at 230 V, far more than a socket circuit can carry, in the wettest room of the house. Installing, moving or rewiring one, or changing its switch or circuit, is for an electrician (in England it is notifiable work under Part P). This page explains how they work; it gives no wiring instructions (<a href="../../04-electrical-repairs/new-circuits/index.html">New circuits</a>, <a href="../../03-electricity-basics/special-locations/index.html">Bathrooms and other special locations</a>).</li>
+<li>Before taking the cover off an electric shower for any reason, switch it off at its ceiling pull-switch and at its breaker, and check it is dead; if in doubt, leave the inside to an electrician. Descaling the shower head needs no cover off.</li>
+<li><b>Scalds:</b> hot water at 60 °C burns an adult's skin in seconds and a child's four times faster (<a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">Scalds, legionella and the relief valve</a>). Test a shower's hottest setting with a thermometer, not your hand, and never leave a young child or a frail person alone in a shower whose temperature swings.</li>
+<li>Gas boilers and water heaters that feed the shower are for a registered gas engineer (Gas Safe in the UK) or a licensed plumber.</li>
+<li><b>When to call a professional:</b> anything electrical in an electric shower, a mixer whose temperature still swings after cleaning, a thermostatic or pressure-balancing cartridge you cannot replace with the water isolated, a valve behind tiles without isolating valves, or a shower that runs hotter than 48–49 °C at its hottest setting.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>A shower mixer is like making a drink from two jugs: the temperature you get depends only on the ratio of hot to cold. A plain mixer sets that ratio with two fixed openings, and each opening passes more or less water depending on how hard each supply pushes. When someone flushes the toilet, the cistern's fill valve suddenly draws on the cold pipe, the cold pressure at the shower drops, and less cold gets through the same opening while the hot keeps coming: the ratio tips and the shower turns hot. A <b>pressure-balancing</b> valve has a sliding spool between the two supplies that is pushed by both pressures: when the cold side weakens, the spool slides over and throttles the hot side to match, so the ratio, and the temperature, stay put while the flow drops a little. A <b>thermostatic</b> valve measures the mixed water itself with a wax or bimetal element and moves its shuttle until the temperature is back at the setting; it also copes when the hot water's temperature changes. An <b>electric shower</b> works differently: it takes only cold water and heats it as it flows past an element, so its temperature is set by power divided by flow. Less flow means hotter water.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The mixer blends hot and cold in the ratio that gives the chosen temperature.</li>
+    <li>Someone flushes the toilet, and the cold supply pressure at the shower suddenly drops.</li>
+    <li>A plain (manual) mixer keeps its openings: less cold gets through, the ratio tips towards hot and the shower jumps in temperature.</li>
+    <li>A pressure-balancing spool throttles the hot side to match the weaker cold side: the ratio and the temperature stay, the flow drops.</li>
+    <li>A thermostatic element feels the mix warming and moves its shuttle to let more cold in until the temperature is back; if the cold fails completely, it shuts off the hot.</li>
+    <li>An electric shower heats the cold water as it flows: when the flow drops, the same power heats less water, and it gets hotter.</li>
+  </ol>
+</div>
+<h2>The mixing rule</h2>
+$$ T_{\mathrm{mix}} = \frac{Q_{\mathrm{h}}\, T_{\mathrm{h}} + Q_{\mathrm{c}}\, T_{\mathrm{c}}}{Q_{\mathrm{h}} + Q_{\mathrm{c}}} $$
+<span class="fx"><b>In words:</b> the mixed temperature is the average of the two temperatures, weighted by how much of each flows. With hot at 60 °C and cold at 10 °C, a 38 °C shower needs 28 parts hot to 22 parts cold (56 % hot). Cut the cold flow by a third and the mix climbs to about 43 °C even though nobody touched the handle.<span class="sym">$T_{\mathrm{mix}}$ — the shower's temperature (°C); $Q_{\mathrm{h}}, Q_{\mathrm{c}}$ — hot and cold flows (L/min); $T_{\mathrm{h}}, T_{\mathrm{c}}$ — hot and cold supply temperatures (°C)</span></span>
+<h2>The electric shower's rule</h2>
+$$ T_{\mathrm{out}} = T_{\mathrm{c}} + \frac{P}{\dot m\, c} $$
+<span class="fx"><b>In words:</b> the water leaves warmer than the mains by the heater's power divided by how many kilograms flow per second times water's specific heat. A 9.5 kW shower lifts 4.9 litres a minute by 28 degrees, from 10 °C to 38 °C. If a flush cuts that flow to 3.4 litres a minute, the same 9.5 kW lifts it by 40 degrees, to 50 °C. This is also why electric showers are weak in winter: colder mains water leaves less flow for the same temperature (<a href="../../05-plumbing-systems/water-heaters/index.html">Water heaters</a>).<span class="sym">$T_{\mathrm{out}}$ — outlet temperature (°C); $P$ — heater power (W); $\dot m$ — mass flow (kg/s; 1 L/min ≈ 0.0167 kg/s); $c$ — 4,186 J/(kg·K)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Swings when another tap or the toilet is used:</b> a plain two-handle or single-lever mixer with no compensation, or a pressure-balancing or thermostatic cartridge clogged with scale so it no longer moves freely.</li>
+<li><b>Shower never gets hot enough, or only lukewarm:</b> the maximum-temperature limit stop set too low (or set in summer, then the cold mains got colder in winter), a combi boiler or electric shower that cannot heat the flow asked of it, a thermostatic cartridge that has failed, or hot and cold fitted the wrong way round.</li>
+<li><b>Too hot at full turn:</b> the limit stop was never set. ASSE International notes that installers often skip it, and that seasonal changes in the cold water can call for resetting it.</li>
+<li><b>Weak flow:</b> a scaled shower head or strainer filters in the valve's inlets, or low supply pressure (<a href="../../06-plumbing-repairs/low-water-pressure/index.html">Low water pressure</a>). Since 2021 the US International Plumbing Code asks that the shower valve be rated for the flow of the shower head fitted: a very low-flow head may not give the valve enough flow to compensate.</li>
+<li><b>Electric shower:</b> scale on the head and the heater, a pressure too low for its flow switch, or a cut-out that trips; it switches off or swings between hot and cold.</li>
+<li><b>Unequal pressures:</b> in UK homes with a loft tank feeding the hot and the mains feeding the cold, the two supplies can differ tenfold; many mixers are not designed for that (see <a href="../../05-plumbing-systems/water-supply-layout/index.html">How water reaches your taps</a>).</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Which valve is it?</b> Two handles: plain mixer. One handle that turns for temperature, with no separate flow control, sold in the US since the 1990s: usually pressure-balancing. A temperature knob marked in degrees, often with a button at 38 °C, and a separate flow control: thermostatic. A box with a power switch and a cable: electric.</li>
+<li><b>The flush test.</b> Run the shower at a comfortable temperature, hold a thermometer in the stream, and have someone flush the toilet. Note the highest reading and how quickly it recovers.</li>
+<li><b>Maximum temperature.</b> Turn the control to its hottest and measure after a minute. ASSE advises testing in the coldest and hottest months; the limit in the US is 49 °C (120 °F), and in new English homes the bath is limited to 48 °C.</li>
+<li><b>Flow.</b> Time a bucket to get litres per minute (see <a href="../../06-plumbing-repairs/low-water-pressure/index.html">the bucket test</a>).</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Descale the shower head</b> (unscrew it, soak it in descaler or vinegar, rub the rubber nozzles clear) and clean the hose's filter washer if it has one.</li>
+<li><b>Mixer valves with isolation:</b> many thermostatic and pressure-balancing valves have small isolating screws in their inlets and a replaceable cartridge. With both supplies isolated and the valve drained, a cartridge of the same make and model can be cleaned or replaced, and the inlet strainers rinsed, following the maker's instructions. Then set the limit stop as the maker describes and check the hottest temperature with a thermometer.</li>
+<li><b>If there are no isolation points</b>, the valve is behind tiles, or the parts are not available: a plumber.</li>
+<li><b>Electric shower:</b> descale the head only; everything inside the case, and anything with the cable, is an electrician's work.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Fitting, moving or rewiring an electric shower, or one that trips its breaker, smells of burning, or has scorch marks or water inside the case: an electrician (switch it off at the breaker meanwhile).</li>
+<li>Replacing a plain mixer with a compensating (pressure-balancing or thermostatic) valve, especially where children or elderly people live: a plumber.</li>
+<li>A gas water heater or boiler that cannot keep up: a registered gas engineer.</li>
+<li>A shower that still swings after cleaning, or a hottest setting above 48–49 °C that you cannot bring down.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>USA:</b> the 2021 International Plumbing Code (section 412.3) requires individual shower and tub-shower valves to be balanced-pressure, thermostatic or combination valves (to ASSE 1016/ASME A112.1016/CSA B125.16 or ASME A112.18.1/CSA B125.1), installed at the point of use, rated for the shower head's flow, with a limit set so the water does not exceed 120 °F (49 °C). In-line thermostatic valves do not count. Shower heads are limited to 2.5 gallons (9.5 litres) a minute.</li>
+<li><b>UK:</b> electric showers are common, especially where the hot water comes from a tank in the loft; they run on their own 230 V circuit with RCD protection, and the work is notifiable under Part P in England. In new homes the hot water to a bath must be limited to 48 °C, usually with a thermostatic mixing valve (Part G, DCLG guidance 2016). Thermostatic bar mixers are the usual mixer showers.</li>
+<li><b>Elsewhere:</b> rules on shower valves and maximum temperatures differ; ask a local plumber what applies.</li>
+</ul>
+<p><b>About the model.</b> Hot water arrives at 60 °C and cold at 10 °C. Each side of the valve passes a flow proportional to its opening times the square root of the pressure drop across it, and the shower head passes 7.5 litres a minute at 1 bar. At the start the openings are set for 38 °C with the mix at half the lower supply pressure. At 5 seconds a flush lowers the cold supply pressure by the chosen fraction over half a second; the fill valve closes again 40 seconds later. The pressure-balancing spool follows the pressures with a 0.3-second lag; the thermostatic element feels the mix with a 0.8-second lag and moves its shuttle in proportion to the error; the water takes 0.5 seconds to reach the head. The electric shower is 9.5 kW with a flow valve on the cold supply only, and no stabiliser. Real valves have friction, dead bands and limits; real cartridges perform within limits set by their standards, not perfectly.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Leave both supplies at 3 bar, choose the manual mixer and a 50 % cold drop, and press "▶ Flush the toilet": the shower climbs from 38 °C to about 45 °C within a second, reaches about 47 °C, and stays there until the cistern has filled.</li>
+<li>Choose the pressure-balancing valve: the temperature barely moves (a blip of about 2 °C, because the spool reacts to the pressure itself), but the flow drops from 9.2 to about 6.5 litres a minute.</li>
+<li>Choose the thermostatic valve: it has to wait for the mix to warm, so the blip is larger (about 4.5 °C), but it brings the shower back to 38 °C within about 5 seconds and loses less flow (down to about 7.1 litres a minute). It dips briefly below 38 °C when the flush ends.</li>
+<li>Set the cold drop to 100 % (the cold fails): the manual mixer delivers 60 °C water, while both compensating valves shut the flow off after a brief warm surge.</li>
+<li>Choose the electric shower: a 30 % drop takes it from 38 °C to about 43 °C, a 50 % drop to about 50 °C, as its flow falls from 4.9 to 3.4 litres a minute.</li>
+</ul></div>
+<div class="refs">References: International Code Council, "Significant Changes to the IPC 2021 Edition", section 412.3 (shower control valves; 120 °F limit; rated for the shower head's flow; 2.5 gpm shower heads); ASSE International Scald Awareness Task Group, "Adjustment of Automatic Compensating Valves to Prevent Potential Scald Hazards" (types P, T and T/P under ASSE 1016; limit stops; seasonal resetting); Department for Communities and Local Government, "Part G Frequently Asked Questions" (March 2016: baths in new homes at most 48 °C, usually by a thermostatic mixing valve); HM Government, "Approved Document P" (notifiable electrical work); F. P. Incropera and D. P. DeWitt, "Fundamentals of Heat and Mass Transfer" (Wiley), energy balance of flowing water.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const TH = 60, TC = 10, TSET = 38, KHEAD = 7.5, TEND = 60, DTS = 0.02, T0 = 5, TDUR = 40, PWR = 9500, CWAT = 4186;
+const ui = L.controls("#ctl", {
+  Ph: { label: "hot supply pressure", min: 0.3, max: 4, step: 0.1, value: 3, fmt: (v) => v.toFixed(1) + " bar" },
+  Pc: { label: "cold supply pressure", min: 0.3, max: 4, step: 0.1, value: 3, fmt: (v) => v.toFixed(1) + " bar" },
+  drop: { label: "cold pressure drop when the toilet flushes", min: 0, max: 100, step: 5, value: 50, fmt: (v) => v + " %" },
+  valve: { type: "select", label: "valve", options: { manual: "manual mixer (no compensation)", pb: "pressure-balancing", thermo: "thermostatic", elec: "electric shower (cold supply only)" }, value: "manual" },
+  btns: { type: "buttons", items: [{ label: "▶ Flush the toilet", primary: true, id: "play" }] },
+}, () => { R = run(opts()); tNow = TEND; draw(); });
+const opts = () => ({ Ph: ui.v.Ph, Pc: ui.v.Pc, drop: ui.v.drop / 100, valve: ui.v.valve });
+const sq = (x) => Math.sqrt(Math.max(x, 0));
+function mixP(ah, ac, Ph, Pc) { // pressure at the mixing point: hot + cold flow = head flow
+  let lo = 0, hi = Math.max(Ph, Pc);
+  for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (ah * sq(Ph - m) + ac * sq(Pc - m) - KHEAD * sq(m) > 0) lo = m; else hi = m; }
+  return (lo + hi) / 2;
+}
+function run(o) {
+  const elec = o.valve === "elec", pb = o.valve === "pb", th = o.valve === "thermo";
+  const S = [], fh = (TSET - TC) / (TH - TC);
+  const Pc0 = o.Pc, Ph0 = elec ? 0 : o.Ph, Pe0 = pb ? Math.min(Ph0, Pc0) : null;
+  let ah, ac;
+  if (elec) { const q = PWR / (CWAT * (TSET - TC)) * 60, pm = (q / KHEAD) ** 2; ah = 0; ac = q / sq(Pc0 - pm); }
+  else { const pm = 0.5 * Math.min(pb ? Pe0 : Ph0, pb ? Pe0 : Pc0), q = KHEAD * sq(pm); ah = q * fh / sq((pb ? Pe0 : Ph0) - pm); ac = q * (1 - fh) / sq((pb ? Pe0 : Pc0) - pm); }
+  let thrH = pb ? Ph0 - Pe0 : 0, thrC = pb ? Pc0 - Pe0 : 0, x = 0, Ts = TSET, Thead = TSET, tMax = TSET, tMin = TSET, qMin = Infinity, q0 = null, above = 0;
+  for (let i = 0; i <= TEND / DTS; i++) {
+    const t = i * DTS, ramp = t < T0 ? 0 : t < T0 + 0.5 ? (t - T0) / 0.5 : t < T0 + TDUR ? 1 : t < T0 + TDUR + 0.5 ? 1 - (t - T0 - TDUR) / 0.5 : 0;
+    const Pc = Pc0 * (1 - o.drop * ramp), Ph = Ph0;
+    let qh, qc, Tmix;
+    if (elec) {
+      const pm = mixP(0, ac, 0, Pc); qc = ac * sq(Pc - pm); qh = 0;
+      Tmix = qc > 0.05 ? Math.min(100, TC + PWR / (CWAT * qc / 60)) : TC;
+    } else {
+      let a1 = ah, a2 = ac, P1 = Ph, P2 = Pc;
+      if (pb) { const pe = Math.min(Ph, Pc); thrH += (Ph - pe - thrH) * DTS / 0.3; thrC += (Pc - pe - thrC) * DTS / 0.3; P1 = Math.max(0, Ph - thrH); P2 = Math.max(0, Pc - thrC); if (pe < 0.02) { P1 = 0; } }
+      if (th) { a1 = ah * L.clamp(1 + x, 0, 2); a2 = ac * L.clamp(1 - x, 0, 2); }
+      const pm = mixP(a1, a2, P1, P2); qh = a1 * sq(P1 - pm); qc = a2 * sq(P2 - pm);
+      Tmix = qh + qc > 1e-6 ? (qh * TH + qc * TC) / (qh + qc) : Thead;
+      if (th) { Ts += (Tmix - Ts) * DTS / 0.8; x = L.clamp(x - 0.12 * (Ts - TSET) * DTS, -1, 1); if (Pc < 0.02) x = -1; }
+    }
+    const q = qh + qc; if (q0 === null) q0 = q;
+    Thead += (Tmix - Thead) * DTS / 0.5;
+    if (q > 0.2) { tMax = Math.max(tMax, Thead); tMin = Math.min(tMin, Thead); if (Thead > 49) above += DTS; }
+    qMin = Math.min(qMin, q);
+    if (i % 5 === 0) S.push({ t, T: q > 0.2 ? Thead : null, q, qh, qc, Pc, Ph, flush: ramp > 0 });
+  }
+  return { o, S, tMax, tMin, qMin, q0, above };
+}
+let R = run(opts()), tNow = TEND;
+const at = (Rr, t) => Rr.S[Math.max(0, Math.min(Rr.S.length - 1, Math.round(t / 0.1)))];
+
+const P = new L.Plot("#c", { height: 260, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const K = L.flow.kit(P.ctx);
+const NAMES = { manual: "manual mixer", pb: "pressure-balancing", thermo: "thermostatic", elec: "electric shower" };
+function scene(g, Rr, st, hl) {
+  const W = g.W, H = g.H, v = Rr.o.valve, elec = v === "elec", vx = W * 0.46, vy = H * 0.5, hx = W * 0.82, hy = H * 0.16;
+  const yH = H * 0.3, yC = H * 0.72;
+  // supplies
+  if (!elec) { g.line([[W * 0.04, yH], [vx - 40, yH], [vx - 40, vy - 14]], { color: "s8", lw: 5 }); g.text(W * 0.04, yH - 14, "hot " + TH + " °C, " + st.Ph.toFixed(1) + " bar", { size: 11, color: "ink", align: "left", bold: true }); }
+  g.line([[W * 0.04, yC], [vx - 40, yC], [vx - 40, vy + 14]], { color: "s1", lw: 5 });
+  g.text(W * 0.04, yC + 18, "cold " + TC + " °C, " + st.Pc.toFixed(1) + " bar", { size: 11, color: st.flush ? "s8" : "ink", align: "left", bold: true });
+  // toilet on the cold pipe
+  const tx = W * 0.2; g.line([[tx, yC], [tx, yC - 22]], { color: "s1", lw: 3 });
+  g.box(tx - 18, yC - 48, 36, 26, { fill: st.flush ? g.a("s4", 0.45) : "surface", stroke: hl === 1 ? "s4" : "ink2", r: 4, lw: 1.5, text: "WC", size: 10.5 });
+  if (st.flush) g.text(tx, yC - 56, "filling after a flush", { size: 10.5, color: "s4", bold: true });
+  // valve body
+  g.box(vx - 56, vy - 30, 112, 60, { fill: "surface", stroke: hl >= 2 && hl <= 5 ? "s4" : "ink", r: 8, lw: 2, text: NAMES[v], size: 10.5 });
+  const lx = (vx + 56 + hx) / 2;
+  if (!elec) g.text(lx, vy + 16, "hot " + st.qh.toFixed(1) + " + cold " + st.qc.toFixed(1) + " L/min", { size: 10.5, color: "ink" });
+  else g.text(lx, vy + 16, "heater " + (PWR / 1000).toFixed(1) + " kW, flow " + st.qc.toFixed(1) + " L/min", { size: 10.5, color: "ink" });
+  // outlet to the head and the spray
+  g.line([[vx + 56, vy], [hx, vy], [hx, hy]], { color: "ink2", lw: 5 });
+  g.box(hx - 26, hy - 8, 52, 12, { fill: "ink2", stroke: "ink", r: 4, lw: 1 });
+  const T = st.T, col = T === null ? g.a("ink2", 0.3) : L.rgbStr(L.div(L.clamp((T - 38) / 12, -1, 1)));
+  if (st.q > 0.2) for (let k = 0; k < 14; k++) { const u = ((k * 0.37 + (st.t || 0) * 1.7) % 1), dx = (k % 7 - 3) * 6 * (0.4 + u); g.ctx.fillStyle = col; g.ctx.beginPath(); g.ctx.arc(hx + dx, hy + 10 + u * H * 0.5, 2.6, 0, 2 * Math.PI); g.ctx.fill(); }
+  g.text(hx, H * 0.86, T === null ? "no flow" : T.toFixed(1) + " °C", { size: 15, bold: true, color: T !== null && T > 45 ? "s8" : "ink" });
+  g.text(hx, H * 0.86 + 18, st.q.toFixed(1) + " L/min", { size: 11, color: "ink2" });
+}
+const P2 = new L.Plot("#c2", { height: 170, xlim: [0, TEND], ylim: [30, 62], pad: { l: 52, b: 36, r: 14, t: 10 } });
+const P3 = new L.Plot("#c3", { height: 150, xlim: [0, TEND], ylim: [0, 12], pad: { l: 52, b: 36, r: 14, t: 10 } });
+function draw() {
+  const st = at(R, tNow);
+  P.clear(); K.colors = {}; K.W = P.W; K.H = P.H; scene(K, R, Object.assign({ t: tNow }, st));
+  const S = R.S.filter((d) => d.t <= tNow + 1e-9);
+  P2.clear().axes({ xlabel: "time (s)", ylabel: "at the shower (°C)" });
+  P2.hline(TSET, { color: L.col("s3"), dash: [5, 4] }); P2.hline(49, { color: L.col("s8"), dash: [5, 4] });
+  P2.rect(T0, 30, T0 + TDUR, 62, { fill: L.col("s4"), alpha: 0.08 });
+  let seg = []; const flushSeg = () => { if (seg.length > 1) P2.line(seg.map((d) => d.t), seg.map((d) => d.T), { color: L.col("s2"), width: 2.4 }); seg = []; };
+  S.forEach((d) => { if (d.T === null) flushSeg(); else seg.push(d); }); flushSeg();
+  P3.clear().axes({ xlabel: "time (s)", ylabel: "flow (L/min)" });
+  P3.line(S.map((d) => d.t), S.map((d) => d.q), { color: L.col("s1"), width: 2.2 });
+  L.readout("#ro", {
+    "before the flush": TSET.toFixed(1) + " °C, " + R.q0.toFixed(1) + " L/min",
+    "hottest during it": R.tMax.toFixed(1) + " °C",
+    "coolest": R.tMin.toFixed(1) + " °C",
+    "lowest flow": R.qMin.toFixed(1) + " L/min",
+    "time above 49 °C": R.above.toFixed(1) + " s",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "hot pipe", color: L.col("s8"), kind: "line" }, { label: "cold pipe", color: L.col("s1"), kind: "line" }, { label: "spray: blue cooler, red hotter than 38 °C", color: L.rgbStr(L.div(1)), kind: "dot" }]);
+L.legend("#leg2", [{ label: "temperature at the head", color: L.col("s2"), kind: "line" }, { label: "set 38 °C", color: L.col("s3"), kind: "dash" }, { label: "49 °C (US limit)", color: L.col("s8"), kind: "dash" }, { label: "toilet refilling", color: L.col("s4"), kind: "box" }]);
+L.legend("#leg3", [{ label: "total flow", color: L.col("s1"), kind: "line" }]);
+const loop = L.loop((dt) => { tNow = Math.min(TEND, tNow + dt * 4); draw(); if (tNow >= TEND) return false; });
+ui.els.play.addEventListener("click", () => { if (tNow >= TEND) tNow = 0; }, true);
+L.playButton(ui.els.play, loop, ["▶ Flush the toilet", "⏸ Pause"]);
+function init() { R = run(opts()); tNow = TEND; }
+
+// ---- mechanism flow: the same flush through four valves --------------------------------
+(() => {
+  const base = { Ph: 3, Pc: 3, drop: 0.5 }, RM = run(Object.assign({ valve: "manual" }, base)), RP = run(Object.assign({ valve: "pb" }, base)), RT = run(Object.assign({ valve: "thermo" }, base)), RE = run(Object.assign({ valve: "elec" }, base));
+  const span = (Rr, a, b, hl) => (g, p) => { const t = L.lerp(a, b, p); scene(g, Rr, Object.assign({ t }, at(Rr, t)), hl); };
+  const s0 = RM.S[0];
+  const steps = [
+    { how: 0, title: "Hot and cold in the right ratio", dur: 3.5, text: `Hot at 60 °C and cold at 10 °C, both at 3 bar: ${s0.qh.toFixed(1)} litres a minute of hot and ${s0.qc.toFixed(1)} of cold make 38 °C.`, draw: span(RM, 0, 4.9, 0) },
+    { how: 1, title: "Someone flushes", dur: 3, text: "The cistern's fill valve opens on the cold pipe and the cold pressure at the shower falls from 3 to 1.5 bar.", draw: span(RM, 4.9, 5.5, 1) },
+    { how: 2, title: "Manual mixer: too hot", dur: 4, text: `Same openings, less push on the cold side: the ratio tips towards hot and the shower climbs to ${RM.tMax.toFixed(0)} °C until the cistern is full.`, draw: span(RM, 5.5, 12, 2) },
+    { how: 3, title: "Pressure-balancing: same temperature, less flow", dur: 4, text: `The spool slides to throttle the hot side to match: the temperature stays within about ${(RP.tMax - TSET).toFixed(0)} °C, but the flow falls to ${RP.qMin.toFixed(1)} litres a minute.`, draw: span(RP, 5, 12, 3) },
+    { how: 4, title: "Thermostatic: back to 38 °C", dur: 4, text: `The wax element feels the mix warming by about ${(RT.tMax - TSET).toFixed(0)} °C and moves the shuttle to let more cold in: back to 38 °C within a few seconds.`, draw: span(RT, 5, 14, 4) },
+    { how: 5, title: "Electric shower: less flow, hotter", dur: 4.5, text: `The 9.5 kW heater takes only cold water. When the flush cuts its flow from ${RE.q0.toFixed(1)} to ${RE.qMin.toFixed(1)} litres a minute, the same power heats it to ${RE.tMax.toFixed(0)} °C.`, draw: span(RE, 5, 12, 5) },
+  ];
+  L.flow({ title: "Watch one flush through four kinds of shower", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

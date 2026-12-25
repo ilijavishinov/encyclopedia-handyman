@@ -132,7 +132,7 @@
   G("warning pipe", "An overflow pipe from a cistern whose outlet is placed where a drip is easy to see, often through an outside wall.", "running-toilet");
   G("dye test", "Checking for a leaking flush seal by putting food colouring in the cistern and, without flushing, watching for colour in the bowl after about 10 minutes.", "running-toilet");
   G("P-trap|U-bend|bottle trap|sink trap", "The water-filled bend under a sink, bath or shower that stops drain smells coming back; a common place for blockages, made to be unscrewed by hand.", "traps");
-  G("cup plunger|flange plunger|sink plunger", "A rubber cup on a handle; pushed over a plughole it turns your push into pressure in the water of the drain.", "blocked-drain");
+  G("cup plunger|sink plunger", "A rubber cup on a handle; pushed over a plughole it turns your push into pressure in the water of the drain.", "blocked-drain");
   G("drain snake|drain auger|hand auger", "A long flexible steel cable turned by a handle and fed into a waste pipe to bore into or hook out a blockage.", "blocked-drain");
   G("soil stack|soil and vent pipe", "The vertical pipe that collects waste from toilets, sinks and baths and carries it down to the drain; its top is open to the air as a vent.", "drain-waste-vent");
   G("lateral drain", "The pipe that carries waste from one property to the public sewer outside the boundary; in England and Wales it has belonged to the sewerage company since 2011.", "blocked-drain");
@@ -564,6 +564,32 @@
   G("dezincification|dezincified|DZR|dezincification-resistant", "Corrosion that leaches zinc out of brass and leaves it pink, porous and weak; DZR brass and gunmetal resist it.", "leaking-joints");
   G("pipe support liner|support liner|pipe insert|pipe inserts|tube insert", "A short metal or plastic sleeve pushed into the end of a plastic pipe so a compression or push-fit fitting cannot squash it.", "leaking-joints");
   G("taper thread|tapered thread|tapered threads|NPT", "A pipe thread whose diameter changes along its length, so it wedges tighter as it is screwed in and seals with tape or paste; BSP taper in the UK, NPT in North America. Parallel threads seal with a washer instead.", "leaking-joints");
+
+  G("trapway|trap way", "The bent passage cast into a toilet pan that climbs from the bowl over a hump and drops to the outlet; it holds the water seal and, in a siphonic toilet, runs full during a flush.", "toilet-blockage");
+  G("siphonic toilet|siphonic bowl|siphon-jet toilet", "A toilet whose flush fills its trapway so that it runs as a siphon and pulls the bowl empty; the usual design in North America.", "toilet-blockage");
+  G("washdown pan|washdown toilet", "A toilet pan cleared mainly by the rush of water from the cistern over a short trap, rather than by a siphon; common in the UK and Europe.", "toilet-blockage");
+  G("toilet auger|closet auger", "A short drain cable inside a bent tube with a protective sleeve, made to follow a toilet's trapway without scratching the porcelain.", "toilet-blockage");
+  G("flange plunger|toilet plunger", "A plunger with a soft sleeve under its cup that fits into a toilet's outlet so that it seals; a flat sink plunger does not.", "toilet-blockage");
+  G("rim holes|rim jets", "The small holes under a toilet's rim through which the flush water enters the bowl; when limescale narrows them the flush becomes slow and weak.", "toilet-blockage");
+
+  G("pressure gauge|water pressure gauge", "A dial gauge that screws onto a tap (often with a hose-tap thread) and reads the water pressure in bar or psi: with everything shut it shows the static pressure, with water running the working pressure.", "low-water-pressure");
+  G("Guaranteed Standards Scheme|GSS", "The scheme in England and Wales under which a water company must pay customers set amounts when it misses service standards, such as keeping at least 7 m of head (0.7 bar) at the outside stop valve.", "low-water-pressure");
+  G("bucket test|flow test", "Timing how long an outlet takes to fill a bucket or jug of known size, fully open, to get its flow in litres a minute.", "low-water-pressure");
+
+  G("water meter", "The counter on the incoming supply that measures every litre (or gallon) entering a home; with every tap and appliance off it should stand still, so it doubles as a leak detector.", "water-meter-leak-test");
+  G("low-flow indicator|leak indicator", "A small star, triangle or wheel on a water meter's face that spins at very small flows, so that a slow leak shows within minutes.", "water-meter-leak-test");
+  G("leakage allowance", "A refund some UK water companies give for water lost through a leak on the customer's side, if it is repaired quickly.", "water-meter-leak-test");
+
+  G("ice plug", "A section of pipe frozen solid across its whole bore; it seals the pipe, so the water between it and a closed tap is trapped.", "frozen-burst-pipes");
+  G("pipe insulation|foam pipe insulation|pipe sleeve", "A foam tube slit along its length and slipped over a pipe to slow the loss (or gain) of heat; on cold pipes it delays freezing but cannot stop it over a long freeze.", "frozen-burst-pipes");
+  G("trace heating|heat tape|heat cable", "An electric heating cable run along a pipe to keep it above freezing; it is fitted to the manufacturer's instructions, on a protected circuit.", "frozen-burst-pipes");
+  G("bulk modulus", "How stiff a fluid is when squeezed: the pressure needed per fractional change of volume. Water's is about 2.2 GPa, so it hardly compresses.", "frozen-burst-pipes");
+  G("hoop stress", "The stress that pulls a pressurised pipe's wall apart around its circumference; it is why pipes split lengthways.", "frozen-burst-pipes");
+
+  G("pressure-balancing valve|pressure-balance valve|balanced-pressure valve", "A shower valve with a spool pushed by both the hot and the cold supply: when one pressure drops it throttles the other to match, so the mix ratio and the temperature stay steady.", "shower-mixers");
+  G("thermostatic shower valve|thermostatic shower|thermostatic bar mixer", "A shower mixer with a wax or bimetal element that senses the mixed water and moves a shuttle to hold the set temperature; it shuts the hot off if the cold fails.", "shower-mixers");
+  G("electric shower", "A shower that heats cold mains water as it flows past an electric element (often 7–10.5 kW): its own circuit, an electrician's installation, and hotter when the flow drops.", "shower-mixers");
+  G("limit stop|temperature limit stop", "The adjustable stop inside a shower or bath valve that sets the hottest water it can deliver; installers must set it, and seasonal changes in the cold water can call for resetting it.", "shower-mixers");
 
   window.GLOSSARY = out;
 })();

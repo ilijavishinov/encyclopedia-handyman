@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water hammer and noisy pipes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="water-hammer">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Repeated banging can split a joint or a fitting.</b> Know where your stopcock is and that it works before you start, so you can stop a sudden leak (<a href="../../06-plumbing-repairs/leak-emergency/index.html">Leak emergency</a>, <a href="../../05-plumbing-systems/valves/index.html">Stopcocks and isolating valves</a>).</li>
+<li><b>Turn the water off and open a tap to release the pressure</b> before you undo any pipe or hose connection.</li>
+<li><b>Banging or rumbling from a boiler or heating pipes is a different problem.</b> Anything inside a gas boiler's casing is for a registered gas engineer (Gas Safe in the UK, a licensed gas fitter elsewhere). Do not open it (<a href="../../07-heating-cooling/boiler-pressure/index.html">Boiler pressure</a>).</li>
+<li>Keep water away from sockets and appliances, and before you cut into a wall or floor to reach a pipe, find the cables in it (<a href="../../01-safety-first/hidden-cables-pipes/index.html">Hidden cables and pipes</a>).</li>
+<li>Call a plumber if the mains pressure is too high, if an arrestor has to be cut into a pipe, or if a joint already weeps.</li>
+</ul></div>
+<div class="intuition"><b>The intuition</b>
+  <p>Water in a pipe is a heavy column on the move: 10 m of 15 mm pipe hold about 1.5 kg of water, and from an open tap it runs at a metre or two per second. Shut the tap in a blink and that column has to stop. It cannot stop all at once, because water is only very slightly springy. Instead the stop runs back up the pipe as a pressure wave at more than a kilometre per second in copper, and the pressure behind it jumps to many times the supply pressure. The wave bounces between the tap and the main, and the pipe rattles in its clips: that is the bang and the shudder.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Water flows along the pipe towards an open tap at about 1–2 m/s, the whole column moving together.</li>
+    <li>A valve snaps shut. The water touching it stops at once, and its pressure jumps by $\rho\, a\, v$: about 18 bar in copper at 1.5 m/s, six times the supply pressure.</li>
+    <li>The stop spreads back up the pipe as a pressure wave at the wave speed $a$, about 1,200 m/s in copper. Each slice of water stops as the wave passes it, and the pipe swells slightly.</li>
+    <li>At the main the wave reflects as a pressure drop that runs back to the valve, arriving $2L/a$ after the closure. The pipe rings back and forth, losing a little energy each time.</li>
+    <li>A valve that takes longer than $2L/a$ to close lets that relief wave return before it is shut, and the spike is much smaller. A water hammer arrestor does the same job with a cushion of gas that lets the water slow down gently.</li>
+  </ol>
+</div>
+<h2>Joukowsky's spike</h2>
+<p>In 1898 Nikolai Joukowsky worked out, from tests on Moscow's water mains, how big the spike is when a valve shuts faster than the wave can make its round trip. It depends only on how fast the water was moving and how fast the wave travels, not on the supply pressure; the spike sits on top of whatever pressure was there before.</p>
+$$ \Delta p = \rho \, a \, \Delta v $$
+<span class="fx"><b>In words:</b> the pressure rise is the water's density, times the wave speed, times the speed the water had and lost. Because the wave speed is large, even a slow flow gives a big spike: in copper each metre per second of flow stopped adds about 12 bar.<span class="sym">$\Delta p$ — pressure rise (Pa; 100,000 Pa = 1 bar ≈ 14.5 psi); $\rho$ — density of water, 1000 kg/m³; $a$ — speed of the pressure wave in the pipe (m/s); $\Delta v$ — change in the water's speed (m/s)</span></span>
+<h2>How fast the wave runs</h2>
+<p>In a perfectly rigid pipe the wave would move at the speed of sound in water, about 1,420 m/s. A real pipe swells a little as the pressure passes, which slows the wave. The Plastics Pipe Institute's PEX design manual gives it as</p>
+$$ a = \frac{a_0}{\sqrt{1 + \dfrac{K}{E}\,(DR - 2)}} $$
+<span class="fx"><b>In words:</b> the stiffer the pipe wall compared with the water, the closer the wave gets to the speed of sound. Steel and copper are hundreds of times stiffer than plastics, so the wave in them runs at 1,200–1,400 m/s; in a soft, thick-walled plastic pipe it is much slower, and so is the spike. Tests in half-inch house pipes (NAHB Research Center, 2009) measured peaks 28 % lower in CPVC and 30–37 % lower in PEX than in copper.<span class="sym">$a_0$ — speed of sound in water, about 1,420 m/s (4,660 ft/s); $K$ — bulk modulus of water, about 2.07 GPa (300,000 psi); $E$ — elastic modulus of the pipe wall (Pa); $DR$ — dimension ratio, the pipe's outside diameter divided by its wall thickness</span></span>
+<h2>Fast or slow: the critical closing time</h2>
+$$ t_c = \frac{2L}{a} $$
+<span class="fx"><b>In words:</b> the time the wave needs to run from the valve to the main and back. A valve that shuts within this time gives the full Joukowsky spike. A valve that takes longer meets the returning relief wave while it is still partly open, and the spike shrinks roughly in proportion: the PEX design manual says closing in 10 times $2L/a$ cuts the surge to 10–20 % of the full spike. For 10 m of copper, $t_c$ is only 16 milliseconds, so slowing a valve down helps only if it takes a good fraction of a second.<span class="sym">$t_c$ — critical closing time (s); $L$ — length of pipe from the valve back to the main or a tank (m); $a$ — wave speed (m/s)</span></span>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A bang when a washing machine or dishwasher stops filling.</b> Their electric solenoid valves snap shut in a few hundredths of a second. Single-lever taps and push taps can do the same if closed quickly.</li>
+<li><b>A shudder or a chatter</b> from a toilet's float valve bouncing on and off its seat as the cistern fills.</li>
+<li><b>Loose pipes</b> that amplify every pressure wave into a knock against a joist or a wall.</li>
+<li><b>High mains pressure or fast flow:</b> the spike grows with the water's speed.</li>
+<li><b>An old air chamber that no longer works.</b> Some homes have a capped length of pipe above a tap meant to cushion the bang. Its air dissolves into the water over time; Canada's plumbing code notes that such air chambers do not give acceptable protection.</li>
+<li><b>Not water hammer:</b> ticking as hot pipes warm and cool is expansion (<a href="../../05-plumbing-systems/pipes-fittings/index.html">Pipes, fittings and expansion</a>), and a hiss or whistle at a valve is water squeezing through a small gap.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>When does it bang?</b> Open and close each tap, flush each toilet, and run each appliance in turn. A bang the instant water stops is water hammer.</li>
+<li><b>One bang or a shudder?</b> A single bang points to a fast valve; a long rattle points to a valve that bounces, or pipes loose in their clips.</li>
+<li><b>Feel the pipes</b> where you can reach them while someone shuts the tap. A pipe that jumps needs a clip.</li>
+<li><b>Check the pressure</b> with a gauge on an outside tap or washing-machine valve (<a href="../../05-plumbing-systems/water-pressure-flow/index.html">Water pressure and flow</a>).</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>You need: pipe clips for your pipe size (rubber-lined ones damp noise), screws, a torch, and for appliances a screw-on water hammer arrestor that fits the valve's thread.</p>
+<ol>
+<li><b>Clip loose pipes.</b> Add clips where a pipe can move, and pack a rubber or felt pad where it touches a joist. Clips must still let the pipe slide lengthways as it warms.</li>
+<li><b>Close taps gently.</b> It costs nothing and, as the lab shows, it works if the closing takes more than a few times $2L/a$.</li>
+<li><b>Fit screw-on arrestors at a washing machine or dishwasher.</b> Turn off the appliance's own valve, unscrew the hose (catch the water in a bowl), screw the arrestor onto the valve and the hose onto the arrestor, as its maker's instructions say. Hand-tight is usually enough on rubber washers.</li>
+<li><b>Replace a chattering float valve</b> with a modern quiet one, after turning off its service valve (<a href="../../06-plumbing-repairs/running-toilet/index.html">Running toilet</a>).</li>
+<li><b>Test the result:</b> turn the water back on slowly, check every connection for drips with a tissue, run the appliance through a fill and listen.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>The pressure is above what your appliances or local rules allow: a plumber can fit a pressure-reducing valve after the main stopcock.</li>
+<li>An arrestor has to be cut into a pipe, or pipes need re-routing or re-clipping behind walls and floors.</li>
+<li>A joint weeps or a pipe has been knocked loose from its fitting.</li>
+<li>Banging or "kettling" from a boiler or the heating: a registered gas engineer for gas boilers.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>USA:</b> the International Plumbing Code (604.9) says the flow velocity shall be controlled to reduce the possibility of water hammer, and that an arrestor shall be installed where quick-closing valves are used, conforming to ASSE 1010. The Uniform Plumbing Code (609.10) requires arrestors to ASSE 1010 or PDI-WH 201, as close as possible to quick-acting valves. The National Standard Plumbing Code limits the operating pressure of plastic water piping to 80 psi (5.5 bar), with pressure-reducing valves where needed.</li>
+<li><b>Canada:</b> the National Plumbing Code's notes call for manufactured arrestors, not home-made air chambers, though not at every valve.</li>
+<li><b>UK:</b> the Water Supply (Water Fittings) Regulations 1999 require every fitting to resist pressure surges, vibration and temperature changes, to be adequately supported, and the system to withstand 1.5 times its maximum working pressure in a test.</li>
+</ul>
+<p><b>About the model.</b> One straight pipe of 13.6 mm bore runs from a main at a steady 3 bar to a valve. The lab solves the water-hammer equations along it (the method of characteristics, in 20 sections), with a friction factor of 0.025 and a small extra damping that stands in for the losses in real pipes and fittings. The valve's opening shrinks steadily to zero over the closing time. Wave speeds: copper 1,225 m/s and galvanised steel 1,380 m/s from the formula above (15 × 0.7 mm copper tube, half-inch steel pipe); for CPVC (773 m/s) and PEX (678 m/s) the tensile-test modulus gives slower waves than tests on real house pipes show, so these two were set from the NAHB measurements by their spike compared with copper. Run with the NAHB test's conditions (6.1 m, 2.5 gallons per minute, 60 psi) and an instant closure, the same model gives first peaks of about 248 psi in copper, 179 in CPVC and 164 in PEX, against 239, 173 and 150–168 psi measured. Real pressure cannot fall below a vacuum: where the trace would go lower it is drawn flat at −1 bar, and there the water would boil into a vapour pocket whose collapse can bang again. The arrestor is a 30 ml gas cushion at the valve, a toy size.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Copper, 10 m, 1.5 m/s, valve closing in 5 ms: the wave runs at 1,225 m/s, the Joukowsky rise is 18.4 bar, and the peak at the valve reaches 20.0 bar. The critical time $2L/a$ is 16 ms.</li>
+<li>Switch to <b>PEX</b>: the wave slows to 678 m/s, the rise to 10.2 bar and the peak to 12.6 bar.</li>
+<li>Back on copper, slow the valve to <b>160 ms</b>, ten times $2L/a$: the peak drops to 4.1 bar, close to the supply pressure. At 50 ms it is still 7.8 bar.</li>
+<li>Keep the fast 5 ms valve and tick <b>arrestor</b>: the peak stays at 4.2 bar.</li>
+<li>Double the flow to <b>3 m/s</b> with the fast valve and no arrestor: the rise doubles to 36.7 bar, the peak reaches 36.5 bar, and the trace drops flat to a vacuum between the spikes.</li>
+</ul></div>
+<div class="refs">References: Plastics Pipe Institute, "PEX Design Manual", section 7.3, surge pressure (wave speed, $t = 2L/a$, 10 × 2L/a gives 10–20 %, elastic modulus tables); NAHB Research Center, "Surge Pressure in Plumbing Pipe Materials" (March 2009, peak pressures in half-inch copper, CPVC and PEX); Wikipedia, "Water hammer" (Joukowsky equation, mitigation); Oatey, Quiet Pipes water hammer arrestor brochure (text of IPC 604.9, UPC 609.10 and NPCC A-2.6.1.9.(1)); Plastics Pipe Institute, "PEX Plumbing Design &amp; Installation Guide", chapter 4 (NSPC 10.15.8, 80 psi); The Water Supply (Water Fittings) Regulations 1999, Schedule 2, paragraphs 3, 4 and 12 (legislation.gov.uk); The Engineering ToolBox, "Young's modulus" (copper 117 GPa, steel 200 GPa); E. B. Wylie and V. L. Streeter, "Fluid Transients" (method of characteristics).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- water hammer in one straight pipe: method of characteristics -----------------------------------
+const G = 9.81, RHO = 1000, BORE = 0.0136, AREA = Math.PI * BORE * BORE / 4, PS = 3, HS = PS * 1e5 / (RHO * G), PATM = 10.33, FR = 0.025, KL = 0.006, VGAS = 30e-6, NSEC = 20;
+const aOf = (E, DR) => 1420 / Math.sqrt(1 + 2.07e9 / E * (DR - 2));       // PPI PEX Design Manual eq. 7, in SI
+const MAT = {
+  cu: { n: "copper (15 mm)", s: "copper", a: aOf(117e9, 15 / 0.7), col: "s2" },
+  pex: { n: "PEX (½ inch)", s: "PEX", a: 1225 * 99 / 179, col: "s1" },      // NAHB 2009: surge 99 psi in PEX vs 179 in copper
+  cpvc: { n: "CPVC (½ inch)", s: "CPVC", a: 1225 * 113 / 179, col: "s4" },  // NAHB 2009: 113 psi vs 179
+  st: { n: "galvanised steel (½ inch)", s: "steel", a: aOf(200e9, 21.3 / 2.77), col: "s7" },
+};
+const TCS = [1, 2, 3, 5, 7, 10, 15, 20, 30, 50, 70, 100, 160, 200, 300, 500, 700, 1000].map((x) => x / 1000);   // closing times (s)
+const cache = new Map();
+function sim(m, Lp, v0, tc, arr) {
+  const key = [m, Lp, v0, tc, arr].join("|"); if (cache.has(key)) return cache.get(key);
+  const a = MAT[m].a, N = NSEC, dx = Lp / N, dt = dx / a, B = a / (G * AREA), R = FR * dx / (2 * G * BORE * AREA * AREA), Rl = KL * B;
+  const Q0 = v0 * AREA, hf = FR * Lp / BORE * v0 * v0 / (2 * G), Hv0 = HS - hf, Cv0 = Q0 / Math.sqrt(Hv0), Kg = (Hv0 + PATM) * VGAS;
+  let H = new Float64Array(N + 1), Q = new Float64Array(N + 1).fill(Q0), Vg = VGAS;
+  for (let i = 0; i <= N; i++) H[i] = HS - hf * i / N;
+  const T4 = 4 * Lp / a, win = Math.max(6 * T4, 1.25 * tc + 4 * T4), steps = Math.min(60000, Math.ceil(win / dt)), stride = Math.max(1, Math.ceil(steps / 700));
+  const pb = (h) => h * RHO * G / 1e5, tr = [[-0.12 * win, pb(H[N])], [0, pb(H[N])]], frames = [{ t: -1, H: Float32Array.from(H), Q: Float32Array.from(Q) }];
+  let pk = pb(H[N]), tpk = 0;
+  for (let s = 1; s <= steps; s++) {
+    const t = s * dt, tau = Math.max(0, 1 - t / tc), Hn = new Float64Array(N + 1), Qn = new Float64Array(N + 1);
+    for (let i = 1; i < N; i++) {
+      const Cp = H[i - 1] + B * Q[i - 1] - R * Q[i - 1] * Math.abs(Q[i - 1]) - Rl * Q[i - 1], Cm = H[i + 1] - B * Q[i + 1] + R * Q[i + 1] * Math.abs(Q[i + 1]) + Rl * Q[i + 1];
+      Hn[i] = (Cp + Cm) / 2; Qn[i] = (Cp - Cm) / (2 * B);
+    }
+    const Cm0 = H[1] - B * Q[1] + R * Q[1] * Math.abs(Q[1]) + Rl * Q[1]; Hn[0] = HS; Qn[0] = (HS - Cm0) / B;   // the main: fixed pressure
+    const Cp = H[N - 1] + B * Q[N - 1] - R * Q[N - 1] * Math.abs(Q[N - 1]) - Rl * Q[N - 1];
+    if (!arr) { const Cv = (Cv0 * tau) ** 2 / 2; Qn[N] = Cv > 0 && Cp > 0 ? -B * Cv + Math.sqrt((B * Cv) ** 2 + 2 * Cv * Cp) : 0; Hn[N] = Cp - B * Qn[N]; }
+    else { const Ha = Kg / Vg - PATM; Hn[N] = Ha; Qn[N] = (Cp - Ha) / B; Vg -= (Qn[N] - Cv0 * tau * Math.sqrt(Math.max(0, Ha))) * dt; }   // gas cushion at the valve
+    H = Hn; Q = Qn;
+    const p = pb(H[N]); if (p > pk) { pk = p; tpk = t; }
+    if (s % stride === 0) { tr.push([t, p]); frames.push({ t, H: Float32Array.from(H), Q: Float32Array.from(Q) }); }
+  }
+  const out = { a, J: RHO * a * v0 / 1e5, tcr: 2 * Lp / a, pk, tpk, tr, frames, win, v0, Lp, tc, Q0 };
+  if (cache.size > 40) cache.clear(); cache.set(key, out); return out;
+}
+const frameAt = (S, t) => { if (t < 0) return S.frames[0]; let lo = 1, hi = S.frames.length - 1; while (lo < hi) { const mid = (lo + hi) >> 1; if (S.frames[mid].t < t) lo = mid + 1; else hi = mid; } return S.frames[lo]; };
+const pAt = (S, t) => { if (t <= 0) return S.tr[0][1]; for (let i = 1; i < S.tr.length; i++) if (S.tr[i][0] >= t) return S.tr[i][1]; return S.tr[S.tr.length - 1][1]; };
+const ms = (t) => t * 1000;
+
+const ui = L.controls("#ctl", {
+  m: { type: "select", label: "pipe material", options: Object.fromEntries(Object.entries(MAT).map(([k, v]) => [k, v.n])), value: "cu" },
+  Lp: { label: "pipe length from the main to the valve", min: 2, max: 30, step: 1, value: 10, fmt: (v) => v + " m" },
+  v: { label: "speed of the water", min: 0.5, max: 3, step: 0.1, value: 1.5, fmt: (v) => v.toFixed(1) + " m/s (" + Math.round(v * AREA * 60000) + " L/min)" },
+  tc: { label: "time the valve takes to close", min: 0, max: TCS.length - 1, step: 1, value: 3, fmt: (i) => Math.round(ms(TCS[i])) + " ms" },
+  arr: { type: "check", label: "water hammer arrestor at the valve", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Close the valve (slow motion)", primary: true, id: "play" }] },
+}, () => { tPlay = null; draw(); });
+let tPlay = null, clock = 0;
+function init() { tPlay = null; clock = 0; }
+const HP = new L.Plot("#c", { height: 205, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(HP.ctx);
+const P = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [-2, 25], pad: { l: 48, b: 34, r: 14, t: 12 } });
+const cur = () => sim(ui.v.m, ui.v.Lp, ui.v.v, TCS[ui.v.tc], ui.v.arr);
+
+// the pipe from the main to the valve, with the pressure along it (above: higher, below: lower) and the water's speed
+function drawPipe(g, S, t, o = {}) {
+  const W = g.W, H = g.H, x0 = 92, x1 = W - 70, y = H * 0.6, r = 9, fr = frameAt(S, t), N = NSEC, sc = (H * 0.3) / Math.max(4, S.J + 1), c = g.ctx;
+  const tau = t < 0 ? 1 : Math.max(0, 1 - t / S.tc);
+  g.box(8, y - 34, 72, 68, { tone: "s1", text: "main", sub: PS + " bar" });
+  const xs = L.range(N + 1).map((i) => x0 + (x1 - x0) * i / N);
+  // pressure profile: relative to the supply pressure, clipped at a vacuum
+  const dp = (i) => Math.max(-1, fr.H[i] * RHO * G / 1e5) - PS;
+  for (const sign of [1, -1]) {
+    c.beginPath(); c.moveTo(xs[0], y - sign * r);
+    xs.forEach((x, i) => { const d = dp(i); c.lineTo(x, y - sign * r - sign * Math.max(0, sign * d) * sc); });
+    c.lineTo(xs[N], y - sign * r); c.closePath(); c.fillStyle = g.a(sign > 0 ? "s8" : "s1", 0.45); c.fill();
+  }
+  g.line([[x0, y - r], [x1, y - r]], { color: "ink2", lw: 2 }); g.line([[x0, y + r], [x1, y + r]], { color: "ink2", lw: 2 });
+  // arrows for the water's speed (to scale: full length = the flow before closing)
+  for (let k = 0; k < 9; k++) {
+    const i = Math.round((k + 0.5) * N / 9), u = fr.Q[i] / S.Q0, x = xs[i], len = 26 * u;
+    if (Math.abs(u) > 0.04) g.arrow(x - len / 2, y, x + len / 2, y, { color: "ink", lw: 2, head: Math.min(7, 2 + Math.abs(len) * 0.4) }); else g.dot(x, y, 2.5, { tone: "ink2" });
+  }
+  // the valve: a gate coming down
+  const vx = x1 + 22; g.line([[x1, y - r], [vx - 12, y - r], [vx - 12, y - r - 18], [vx + 12, y - r - 18], [vx + 12, y - r], [vx + 26, y - r]], { color: "ink2", lw: 2 });
+  g.line([[x1, y + r], [vx + 26, y + r]], { color: "ink2", lw: 2 });
+  g.box(vx - 8, y - r - 16, 16, 2 * r * (1 - tau) + 14, { fill: "ink2", stroke: "ink", r: 2, lw: 1 });
+  g.text(W - 6, y + r + 34, tau <= 0 ? "valve shut" : tau >= 1 ? "valve open" : Math.round(100 * (1 - tau)) + " % shut", { size: 11, color: "ink2", align: "right" });
+  const pv = Math.max(-1, fr.H[N] * RHO * G / 1e5);
+  g.text(x1 - 4, y - r - Math.max(0, pv - PS) * sc - 12, L.fmt(pv, 1) + " bar", { size: 12, bold: true, align: "right", color: pv > PS + 0.5 ? "s8" : "ink" });
+  g.text(x0, 16, o.title || (t < 0 ? "before the valve closes" : "t = " + L.fmt(ms(t), ms(t) < 10 ? 1 : 0) + " ms after the valve starts to close"), { size: 12.5, align: "left", bold: true });
+  g.text(x0, 34, "red: pressure above " + PS + " bar · blue: below · arrows: the water's speed", { size: 10.5, align: "left", color: "ink2" });
+  g.text((x0 + x1) / 2, H - 12, S.Lp + " m of " + MAT[o.m || ui.v.m].s + " pipe, wave speed " + Math.round(S.a) + " m/s", { size: 11, color: "ink2" });
+}
+function drawTrace(S, upto) {
+  const top = Math.max(PS + S.J, S.pk) * 1.12 + 1;
+  P.setLimits([ms(S.tr[0][0]), ms(S.win)], [-2, top]);
+  P.clear().axes({ xlabel: "time after the valve starts to close (ms)", ylabel: "pressure at the valve (bar)" });
+  P.rect(ms(S.tr[0][0]), -2, ms(S.win), -1, { fill: L.col("s1"), alpha: 0.12 });
+  P.text("vacuum", ms(S.tr[0][0]) + 4, -1.5, { size: 10.5, color: L.col("ink2"), align: "left", baseline: "middle", dx: 4 });
+  P.hline(PS, { color: L.col("ink2"), dash: [5, 4], width: 1.2 }); P.hline(PS + S.J, { color: L.col("s8"), dash: [2, 3], width: 1.5 });
+  P.vline(ms(S.tcr), { color: L.col("s3"), dash: [4, 3], width: 1.5 }); P.vline(ms(S.tc), { color: L.col("ink"), dash: [1, 3], width: 1.5 });
+  const pts = S.tr.filter((q) => upto == null || q[0] <= upto).map((q) => [ms(q[0]), Math.max(-1, q[1])]);
+  P.polyline(pts, { color: L.col(MAT[ui.v.m].col), width: 2.2 });
+  if (upto != null && pts.length) P.dot(pts[pts.length - 1][0], pts[pts.length - 1][1], { r: 5, color: L.col(MAT[ui.v.m].col) });
+  else P.dot(ms(S.tpk), S.pk, { r: 5, color: L.col("s8") });
+}
+function draw() {
+  const S = cur(); HP.clear(); K.colors = {}; K.W = HP.W; K.H = HP.H;
+  drawPipe(K, S, tPlay == null ? S.tpk : tPlay, tPlay == null ? { title: "at the moment of the highest pressure, t = " + L.fmt(ms(S.tpk), 1) + " ms" } : {});
+  drawTrace(S, tPlay);
+  L.legend("#leg", [{ label: "pressure at the valve", color: L.col(MAT[ui.v.m].col), kind: "line" }, { label: "supply, " + PS + " bar", color: L.col("ink2"), kind: "dash" }, { label: "supply + ρ a v", color: L.col("s8"), kind: "dash" }, { label: "2L/a", color: L.col("s3"), kind: "dash" }, { label: "valve shut", color: L.col("ink"), kind: "dash" }]);
+  const ratio = TCS[ui.v.tc] / S.tcr;
+  L.readout("#ro", {
+    "wave speed a": Math.round(S.a) + " m/s",
+    "Joukowsky rise ρ a v": L.fmt(S.J, 1) + " bar",
+    "critical time 2L/a": L.fmt(ms(S.tcr), 1) + " ms",
+    "peak at the valve": L.fmt(S.pk, 1) + " bar (" + Math.round(S.pk * 14.5038) + " psi)",
+    "the valve closes": ratio <= 1 ? "faster than 2L/a" : L.fmt(ratio, 1) + " × 2L/a",
+  });
+}
+HP.ondraw = draw; P.ondraw = draw;
+const loop = L.loop((dt) => {
+  const S = cur(); if (tPlay == null) tPlay = S.tr[0][0];
+  tPlay += dt * (S.win * 1.12) / 7; clock += dt; draw();
+  if (tPlay >= S.win) { tPlay = null; draw(); return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Close the valve (slow motion)", "⏸ Pause"]);
+
+// ---- mechanism flow ---------------------------------------------------------------------------------
+(() => {
+  const S = sim("cu", 10, 1.5, 0.0005, false), Ls = S.tcr / 2, slow = sim("cu", 10, 1.5, 10 * S.tcr, false), ar = sim("cu", 10, 1.5, 0.0005, true);
+  const pipe = (g, t, title) => drawPipe(g, S, t, { m: "cu", title });
+  const mini = (g, x, y, w, h, R, tone, label) => {                       // a small trace of one run
+    g.box(x, y, w, h, { fill: "surface", stroke: "axis", r: 6, lw: 1 });
+    const t1 = 6 * S.tcr, top = PS + S.J + 2, X = (t) => x + 8 + (w - 16) * (t + 0.004) / (t1 + 0.004), Y = (p) => y + h - 10 - (h - 34) * (Math.max(-1, p) + 1) / (top + 1);
+    g.line([[X(-0.004), Y(PS)], [X(t1), Y(PS)]], { color: "ink2", lw: 1, dash: [4, 3] });
+    g.line(R.tr.filter((q) => q[0] >= -0.004 && q[0] <= t1).map((q) => [X(q[0]), Y(q[1])]), { color: tone, lw: 2 });
+    g.text(x + 8, y + 12, label, { size: 11, align: "left", bold: true, max: w - 16 }); g.text(x + w - 8, y + 12, "peak " + R.pk.toFixed(1) + " bar", { size: 11, align: "right", color: tone, bold: true });
+  };
+  const steps = [
+    { how: 0, title: "Water on the move", dur: 3.5, text: "10 m of 15 mm copper pipe, 3 bar at the main, water running at 1.5 m/s to an open tap: about 1.5 kg of water moving together, losing a little pressure to friction on the way.",
+      draw(g, p) { pipe(g, -1, "before the valve closes"); } },
+    { how: 1, title: "The valve snaps shut", dur: 4, text: "The water at the valve stops at once. Its pressure jumps by ρ a v = 1000 × 1225 × 1.5 Pa, which is " + S.J.toFixed(1) + " bar, on top of the supply pressure.",
+      draw(g, p) { pipe(g, 0.0005 + p * 0.0015); } },
+    { how: 2, title: "The stop runs up the pipe", dur: 4.5, text: "The wave travels towards the main at 1,225 m/s and needs " + (ms(Ls)).toFixed(1) + " ms for the 10 m. Behind its front the water stands still under high pressure; ahead of it the water still flows.",
+      draw(g, p) { pipe(g, 0.0012 + p * (Ls - 0.0014)); } },
+    { how: 3, title: "Reflection and ringing", dur: 5.5, text: "At the main the wave turns into a pressure drop that returns to the valve after 2L/a = " + ms(S.tcr).toFixed(1) + " ms. The pressure there falls to a vacuum and the cycle repeats every " + ms(2 * S.tcr).toFixed(0) + " ms, a little weaker each time.",
+      draw(g, p) { pipe(g, Ls + p * (1.75 * S.tcr - Ls)); } },
+    { how: 4, title: "Slower valve, or a cushion", dur: 4.5, text: "Closing in " + ms(10 * S.tcr).toFixed(0) + " ms, ten times 2L/a, the peak falls from " + S.pk.toFixed(1) + " to " + slow.pk.toFixed(1) + " bar. With an arrestor's gas cushion at the valve it stays at " + ar.pk.toFixed(1) + " bar even with a fast valve.",
+      draw(g, p) { const w = g.W - 40, h = (g.H - 50) / 3; mini(g, 20, 10, w, h, S, "s2", "valve shut in 0.5 ms"); mini(g, 20, 20 + h, w, h, slow, "s3", "valve shut in " + ms(10 * S.tcr).toFixed(0) + " ms"); if (p > 0.3) mini(g, 20, 30 + 2 * h, w, h, ar, "s1", "fast valve with an arrestor"); } },
+  ];
+  L.flow({ title: "Watch the pressure wave run", steps, height: (w) => Math.max(260, Math.min(320, w * 0.48)) });
+})();
+init(); draw();
+</script>
+</body></html>

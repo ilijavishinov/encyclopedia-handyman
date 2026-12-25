@@ -112,9 +112,9 @@
   G("tank-fed system|indirect system|tank-fed", "A plumbing layout in which the bathroom taps, toilets and hot-water cylinder are fed by gravity from a storage cistern, and only the kitchen cold tap comes straight from the mains.", "water-supply-layout");
   G("mains-fed system|mains-fed", "A plumbing layout in which every tap, toilet and the water heater is fed directly from the mains at mains pressure.", "water-supply-layout");
   G("isolating valve|service valve", "A small valve on the pipe to one tap, toilet or appliance, so that it can be shut off without turning off the whole house.", "leak-emergency");
-  G("immersion heater", "An electric heating element fitted inside a hot-water cylinder or tank.", "leak-emergency");
+  G("immersion heater", "An electric heating element fitted inside a hot-water cylinder or tank.", "water-heaters");
   G("outside stop tap|curb stop", "The water supplier's valve on the service pipe outside a property, usually under a small cover near the boundary; it needs a special key.", "water-supply-layout");
-  G("self-amalgamating tape", "A rubber tape that fuses to itself when stretched and wrapped, used for temporary repairs of small pipe leaks.", "leak-emergency");
+  G("self-amalgamating tape", "A rubber tape that fuses to itself when stretched and wrapped, used for temporary repairs of small pipe leaks.", "leaking-joints");
   G("discharge coefficient", "The fraction of the ideal flow that actually gets through a hole; about 0.6 for a sharp-edged opening.", "leak-emergency");
   G("WaterSafe", "The UK's national register of approved plumbing businesses, whose plumbers are trained in the water fittings rules.", "leak-emergency");
   G("compression tap", "A tap that closes by screwing a rubber washer down onto a brass seat; the handle turns several times from off to fully on.", "dripping-tap");
@@ -389,7 +389,7 @@
   G("rising main", "The pipe that carries mains water up through the house after the main stopcock, to the kitchen tap and, in tank-fed homes, to the loft cistern.", "water-supply-layout");
   G("static head|head of water|metres of head", "Water pressure expressed as the height of a water column that would produce it: 10 m of head is about 1 bar.", "water-supply-layout");
   G("pressure-reducing valve|pressure reducing valve|PRV", "A valve on the incoming water supply that lowers and steadies a high street pressure; the International Plumbing Code asks for one above 80 psi.", "water-supply-layout");
-  G("unvented cylinder|unvented hot water cylinder", "A hot-water storage cylinder fed directly from the mains at mains pressure, with an expansion vessel and safety valves; in the UK it is installed and serviced only by G3-qualified installers.", "water-supply-layout");
+  G("unvented cylinder|unvented hot water cylinder", "A hot-water storage cylinder fed directly from the mains at mains pressure, with an expansion vessel and safety valves; in the UK it is installed and serviced only by G3-qualified installers.", "water-heaters");
 
   G("safe zones|safe zone|prescribed zones|prescribed zone", "The strips of a wall where UK rules allow cables less than 50 mm deep: within 150 mm of the ceiling or a corner, or straight up, down or sideways from a socket or switch. Safe for the cable, not for a drill.", "hidden-cables-pipes");
   G("cable detector|pipe and cable detector|stud and cable detector", "A hand-held tool that senses metal or live wires behind a surface. A clear reading does not prove that nothing is there.", "stud-finders");
@@ -516,6 +516,54 @@
   G("loose jumper|jumper valve", "The small disc that carries a stopcock's washer. When it is loose, only the water lifts it, so the valve works in one direction only.", "valves");
   G("loss coefficient", "A number that says how much pressure a valve or bend uses up, compared with the energy of the moving water.", "valves");
   G("angle stop|angle stops", "The small shutoff valve on the wall under a sink or toilet in American homes.", "valves");
+
+  G("PEX|cross-linked polyethylene|PEX pipe", "A flexible plastic water pipe whose molecules are linked into a network, so it stands hot water and pressure. It bends round corners, but grows about ten times as much as copper when heated.", "pipes-fittings");
+  G("multilayer pipe|PEX-AL-PEX|composite pipe|multilayer composite pipe", "Plastic water pipe with a thin aluminium tube bonded inside. It bends by hand, stays where it is bent, and grows far less with heat than plain PEX.", "pipes-fittings");
+  G("CPVC|chlorinated PVC", "A rigid cream or tan plastic pipe for hot and cold water, joined by solvent cement that fuses pipe and fitting together. Common in North America.", "pipes-fittings");
+  G("galvanised steel|galvanized steel|galvanised pipe|galvanized pipe", "Steel pipe coated with zinc and joined by threads, found in older homes. It rusts from the inside, so scale slowly narrows the bore.", "pipes-fittings");
+  G("push-fit fitting|push-fit fittings|push-fit joint|push-fit", "A pipe fitting that grips the pipe with a ring of stainless teeth (the grab ring) and seals it with a rubber O-ring, made by pushing a square-cut pipe in to its full depth.", "pipes-fittings");
+  G("grab ring", "The ring of angled stainless-steel teeth inside a push-fit fitting that lets the pipe in but bites if it is pulled out.", "pipes-fittings");
+  G("capillary joint|soldered joint|sweat joint", "A copper pipe joint made by heating the fitting and letting molten solder be drawn into the thin gap between pipe and fitting.", "pipes-fittings");
+  G("lead-free solder", "Solder for drinking-water pipes with almost no lead: in the US at most 0.2 % lead in solder and flux; in the UK lead solder is banned on drinking-water pipes.", "pipes-fittings");
+  G("linear expansion coefficient|coefficient of linear expansion|expansion coefficient", "The fraction by which a material's length grows for each degree of warming: about 17 millionths per kelvin for copper and 165 millionths for PEX.", "pipes-fittings");
+  G("expansion loop|expansion offset", "A U-shaped loop or a sideways jog built into a long pipe run, whose legs bend a little to take up the pipe's growth when it heats.", "pipes-fittings");
+
+  G("water hammer|hydraulic shock", "The bang when a valve shuts quickly: the moving water's momentum becomes a pressure wave that runs up and down the pipe, briefly raising the pressure to many times the supply pressure.", "water-hammer");
+  G("Joukowsky equation|Joukowsky formula|Joukowsky rise", "The size of the pressure jump when flowing water is stopped suddenly: water density times the wave speed times the speed lost, about 12 bar per metre per second in copper pipe.", "water-hammer");
+  G("water hammer arrestor|water hammer arrester|hammer arrestor|arrestor", "A small sealed device fitted near a quick-closing valve, with a cushion of gas behind a piston or bellows that soaks up the surge of water when the valve shuts.", "water-hammer");
+  G("air chamber", "A capped length of pipe rising above a tap, meant to hold a pocket of air that cushions water hammer; the air slowly dissolves into the water, so it stops working.", "water-hammer");
+  G("quick-closing valve|quick-acting valve|solenoid valve", "A valve that shuts in a fraction of a second, such as the electric fill valve of a washing machine or dishwasher, and so can cause water hammer.", "water-hammer");
+  G("pressure wave speed|wave speed", "How fast a pressure change travels along water in a pipe: about 1,200–1,400 m/s in copper and steel, much less in soft plastic pipe.", "water-hammer");
+  G("critical closing time", "The time a pressure wave needs to run from a valve to the main and back. A valve that closes faster than this gives the full water hammer spike.", "water-hammer");
+  G("column separation", "When the pressure in a pipe falls to a vacuum after a water hammer wave, the water boils into a vapour pocket; when it collapses, it can bang again.", "water-hammer");
+
+  G("dip tube", "The plastic pipe inside a storage water heater that carries the incoming cold water down to the bottom of the tank, so it does not mix with the hot water at the top.", "water-heaters");
+  G("anode rod|sacrificial anode", "A rod of magnesium or aluminium inside a steel water-heater tank that corrodes in place of the tank, protecting it until it is used up.", "water-heaters");
+  G("first-hour rating", "The amount of hot water a storage water heater can deliver in one busy hour, starting with a full tank; shown on US EnergyGuide labels.", "water-heaters");
+  G("tankless water heater|instantaneous water heater|demand water heater|on-demand water heater", "A water heater with no storage tank that heats water as it flows through, so its power limits how much hot water it gives per minute.", "water-heaters");
+  G("standby loss|standby heat loss", "Heat that leaks from a stored tank of hot water to the room even when no tap is running.", "water-heaters");
+  G("storage water heater|hot-water cylinder|hot water cylinder", "An insulated tank that heats and stores hot water until it is used: drawn from the top, refilled with cold at the bottom.", "water-heaters");
+  G("vented cylinder|open-vented cylinder", "A hot-water cylinder fed by gravity from a cold-water tank in the loft, with an open vent pipe to the air, so it runs at low pressure.", "water-heaters");
+  G("specific heat|specific heat capacity", "The energy needed to warm one kilogram of a material by one degree: for water about 4.18 kJ per kilogram and kelvin.", "water-heaters");
+
+  G("legionella|Legionella bacteria|Legionnaires' disease", "Bacteria that multiply in water at about 20–45 °C and cause a serious pneumonia when people breathe in fine droplets, for example from a shower. Storing hot water at 60 °C keeps them down.", "scald-legionella-tpr");
+  G("thermostatic mixing valve|TMV|thermostatic mixer|mixing valve|blending valve", "A valve that blends hot and cold water to a set temperature and holds it there as pressures change, shutting off the hot if the cold fails, to prevent scalding.", "scald-legionella-tpr");
+  G("temperature and pressure relief valve|T&P valve|T&P relief valve|TPR valve", "A safety valve fitted directly on a water heater tank that opens at a set temperature or pressure and lets hot water out, so the tank can never boil and burst. Never cap or block it.", "scald-legionella-tpr");
+  G("expansion relief valve", "On a UK unvented cylinder, the valve on the cold supply that lets out the water's growth when the expansion vessel cannot take it; a drip from it usually means the vessel has lost its air.", "scald-legionella-tpr");
+  G("tundish", "An open funnel in the discharge pipe of a water heater's relief valves, where any discharge can be seen before it runs away to a safe place outside.", "scald-legionella-tpr");
+  G("energy cut-out", "A second, independent thermostat on an unvented water heater that cuts the heat if the water overheats and does not switch back on by itself.", "scald-legionella-tpr");
+  G("thermal expansion tank|thermal expansion control", "A small expansion vessel on the cold supply of a US water heater that takes up the water's growth on heating where a check valve or pressure-reducing valve has closed the supply.", "scald-legionella-tpr");
+  G("scald|scalding|scalds", "A burn from hot liquid or steam. Tap water at 60 °C can give an adult a serious burn in about 6 seconds, a young child in a quarter of that time.", "scald-legionella-tpr");
+
+  G("compression fitting|compression fittings|compression joint|compression joints", "A pipe fitting sealed by a nut that squeezes a soft metal ring (the olive) into a tapered seat and onto the pipe; it can be undone, but the olive stays on the pipe.", "leaking-joints");
+  G("olive|olives|compression ring", "The brass or copper ring in a compression fitting that the nut squeezes onto the pipe to make the seal; a remade joint should get a new one. In the US it is called a ferrule or sleeve.", "leaking-joints");
+  G("O-ring|O-rings", "A rubber ring of round section, squeezed between two parts to seal them, as inside a push-fit fitting.", "leaking-joints");
+  G("PTFE tape|plumber's tape|thread seal tape", "Thin white tape wound onto tapered male threads, in the direction they screw in, to fill the spiral gap between the threads and seal them.", "leaking-joints");
+  G("pipe repair clamp|repair clamp|repair clamps", "A hinged metal clamp with a rubber pad that is bolted round a leaking pipe as a temporary repair.", "leaking-joints");
+  G("epoxy putty", "A two-part putty that is kneaded and pressed onto a dry, roughened, turned-off metal pipe and hardens into a temporary patch.", "leaking-joints");
+  G("dezincification|dezincified|DZR|dezincification-resistant", "Corrosion that leaches zinc out of brass and leaves it pink, porous and weak; DZR brass and gunmetal resist it.", "leaking-joints");
+  G("pipe support liner|support liner|pipe insert|pipe inserts|tube insert", "A short metal or plastic sleeve pushed into the end of a plastic pipe so a compression or push-fit fitting cannot squash it.", "leaking-joints");
+  G("taper thread|tapered thread|tapered threads|NPT", "A pipe thread whose diameter changes along its length, so it wedges tighter as it is screwed in and seals with tape or paste; BSP taper in the UK, NPT in North America. Parallel threads seal with a washer instead.", "leaking-joints");
 
   window.GLOSSARY = out;
 })();

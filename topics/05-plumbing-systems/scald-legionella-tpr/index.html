@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scalding, legionella and relief valves</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="scald-legionella-tpr">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Never cap or block a relief valve or its discharge pipe; a dripping relief valve is a warning to act on.</b> It is the last thing standing between an overheated tank and an explosion of steam.</li>
+<li><b>Water from a relief valve is scalding</b> and can come as steam. Keep your hands and face away from the discharge pipe and the tundish, and do not try to stop it.</li>
+<li><b>Hot taps scald fast.</b> Run the cold first, test bath water with a thermometer or your elbow, and never leave a young child alone in the bath, not even for a second.</li>
+<li><b>Gas water heaters and the safety devices of unvented cylinders are for qualified engineers only</b> (Gas Safe registered for gas in the UK; a G3-qualified installer for unvented cylinders; a licensed plumber or gas fitter elsewhere).</li>
+<li>Electric heaters: before opening any cover, isolate the circuit and prove it dead (<a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>).</li>
+</ul></div>
+<div class="callout pro"><b>Job for a qualified professional</b>Replacing, adjusting or testing the relief valves, expansion valve, expansion vessel, energy cut-out or thermostat of a water heater, fitting a thermostatic mixing valve, and any work on a gas water heater. This page explains how they work and what their warnings mean; it is not a guide to working on them. If the relief pipe or tundish of a UK unvented cylinder runs, its label says: switch the heater off and contact the installer.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Stored hot water has two enemies pulling in opposite directions. Too cool, and legionella bacteria multiply in it; too hot, and it burns skin in seconds. The usual answer is to store it hot and cool it down just before it reaches the bath or shower, with a mixing valve. Heating also makes water expand. In a tank fed straight from the mains there is nowhere for the extra water to go, so the pressure would soar: an expansion vessel gives it room, and relief valves let water out if anything fails.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Legionella bacteria grow in water between about 20 and 45 °C. Storing hot water at 60 °C or more, and getting it to the taps at 50 °C or more within a minute, keeps them down.</li>
+    <li>But water at 60 °C gives an adult a serious burn in about 6 seconds, and a young child's skin burns in a quarter of the time.</li>
+    <li>A thermostatic mixing valve near the outlet blends the hot with cold to a fixed safe temperature, and shuts off the hot if the cold supply fails.</li>
+    <li>Heated from 10 to 60 °C, water grows by 1.7 %: 2.5 litres in a 150-litre tank. In a sealed tank that cannot happen without the pressure soaring.</li>
+    <li>An expansion vessel's cushion of air takes the extra water in. If the vessel has lost its air, an expansion or pressure relief valve opens instead and drips every time the tank heats.</li>
+    <li>If the thermostat fails, the temperature and pressure relief valve opens before the water can boil and dumps hot water through its discharge pipe, so the tank cannot burst.</li>
+  </ol>
+</div>
+<h2>The legionella side</h2>
+<p>Legionella bacteria live in water and cause Legionnaires' disease, a pneumonia, when people breathe in fine droplets, for example from a shower. HSE (the UK's Health and Safety Executive) says water between 20 and 45 °C is suitable for their growth, that hot water should be stored at 60 °C at least to kill them, that it should reach 50 °C within one minute of running a tap, and that cold water should stay below 20 °C. The US CDC gives the same picture: legionella grows best at 25–45 °C (77–113 °F) and may grow from 20 °C; store hot water above 60 °C (140 °F) and do not let circulating hot water fall below 49 °C (120 °F). Stagnant water in little-used pipes and showers, scale and sludge make things worse.</p>
+<h2>The scalding side</h2>
+<p>The US Consumer Product Safety Commission gives these times for third-degree burns in most adults: 2 seconds at 66 °C (150 °F), 6 seconds at 60 °C (140 °F), 30 seconds at 54 °C (130 °F), and even 5 minutes at 49 °C (120 °F). Health Canada adds that a child's skin burns in a quarter of the time it takes an adult's. Most victims of tap-water scalds are young children and old people.</p>
+<p>The answer is a <b>thermostatic mixing valve</b> (TMV): a wax or bimetal element inside it moves a shuttle that lets in more cold when the mix gets too hot, holding the outlet at its setting. In England a new home's bath must not be able to deliver water above 48 °C (Building Regulations G3(4)), with a valve that fails safe and cannot easily be altered. US plumbing codes limit shower valves and bath fillers to 49 °C (120 °F). Canada's advice: heater at 60 °C, mixing valves at taps set to 49 °C.</p>
+<h2>Why heated water needs room</h2>
+<p>Water is densest near 4 °C and expands as it warms. The growth is small but unstoppable:</p>
+$$ \Delta V = V \left( \frac{\rho_{\mathrm{cold}}}{\rho_{\mathrm{hot}}} - 1 \right) $$
+<span class="fx"><b>In words:</b> the same mass of water takes up more room when its density falls. From 10 °C (999.70 kg/m³) to 60 °C (983.20 kg/m³) it grows by 1.68 %, so a 150-litre tank must find space for 2.5 litres. Water barely compresses and a steel tank barely stretches, so squeezing those 2.5 litres back would take more than a hundred bar.<span class="sym">$\Delta V$ — extra volume (L); $V$ — water in the tank (L); $\rho$ — density of water cold and hot (kg/m³)</span></span>
+<p>In a vented system the extra water simply rises up the vent pipe or back into the loft tank. A tank on the mains is also open to expansion, as long as water can flow back into the main; but a non-return valve, a pressure-reducing valve or a backflow preventer closes that path, and then the system is "closed". It needs an <b>expansion vessel</b> (expansion tank): a steel vessel split by a rubber membrane, with air or nitrogen on one side.</p>
+$$ p_1 V_1 = p_2 V_2 $$
+<span class="fx"><b>In words:</b> Boyle's law: squeeze a gas into half the volume and its absolute pressure doubles. The vessel is charged to the supply pressure, so its air takes up all of the vessel when the tank is cold, and the extra water squeezes it as the tank heats. A 12-litre vessel charged to 3 bar (4 bar absolute) holds 2.5 litres of water at about 4 bar on the gauge. If the air has leaked away, nothing cushions the expansion.<span class="sym">$p$ — absolute pressure (bar; gauge pressure + about 1); $V$ — volume of the gas (L)</span></span>
+<h2>The relief valves</h2>
+<ul>
+<li><b>Expansion relief valve</b> (UK unvented systems): on the cold supply, set above the working pressure (often 6 bar for a 3 bar system). It lets out the expansion water if the vessel fails, so a drip from it usually means the vessel has lost its charge.</li>
+<li><b>Temperature and pressure (T&amp;P) relief valve:</b> fitted directly on the tank. A probe in the hottest water opens it at a set temperature (often 90 °C on British cylinders; at most 210 °F, 99 °C, in the US), or at a set pressure (often 7 bar on British cylinders; at most 150 psi, 10.3 bar, or the tank's rating in the US). It lets out enough hot water to keep the tank from boiling.</li>
+<li><b>Energy cut-out</b> (UK unvented): a second, independent thermostat that cuts the heat and does not reset itself.</li>
+<li><b>Discharge pipe:</b> the relief water must go somewhere visible and safe: in the UK via a tundish (an open funnel where you can see it) and a pipe falling to a safe place outside; in the US to the floor, a pan, a drain or outdoors through an air gap, ending no more than 6 inches above the floor.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>A relief valve or tundish drips when the tank heats up:</b> the expansion vessel has lost its air, or the incoming pressure is too high. On a US tank, a new non-return valve or pressure-reducing valve on the supply may have closed the system without adding an expansion tank.</li>
+<li><b>A relief valve runs continuously, or hot water or steam comes out:</b> the thermostat or the cut-out has failed and the tank is overheating. Switch the heater off and call the installer now.</li>
+<li><b>A relief valve that dripped and was capped or plugged:</b> an extreme danger. Water heaters have exploded with great force when the valve could not open.</li>
+<li><b>Bath or shower too hot</b>, or temperature swings: the mixing valve is set wrong, worn, or fouled with scale.</li>
+<li><b>Lukewarm water at the taps</b> after lowering the heater's setting to avoid scalds: comfortable, but in the legionella range.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Measure.</b> Run the hot tap nearest the heater for a minute and hold a kitchen thermometer in the stream. In the UK, HSE's target is 50 °C or more within a minute.</li>
+<li><b>Watch the discharge.</b> Look at the tundish or the end of the relief pipe while the tank heats from cold. Drips that come only during heating point to expansion; a steady flow, hot water or steam point to overheating.</li>
+<li><b>Read the gauge</b>, if your cylinder has one, cold and hot. A pressure that climbs a lot while heating means the cushion is missing.</li>
+<li><b>Check the bath with a thermometer</b> after the hot tap has run: with a mixing valve it should not pass its setting.</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<ol>
+<li><b>Set the heater's own temperature control</b>, the one its manual lets you use, to store at 60 °C, and rely on mixing valves at baths and showers rather than turning the store down. In the US, CPSC urges setting water heaters to 49 °C (120 °F) where there are no mixing valves; CDC prefers storing hotter with mixing valves near the fixtures. Measure again after a few hours.</li>
+<li><b>If a relief valve drips:</b> do not block it. Put a bucket under the discharge if it is safe to reach, switch the heater off if the water is very hot or flows steadily, and book a plumber or the installer to check the vessel, the pressure and the valve.</li>
+<li><b>Flush little-used showers and taps</b> (in a guest room or after a holiday) by running them until the water is hot, gently, without making spray in your face.</li>
+<li><b>Test the result:</b> measure the tap temperature again, and watch the tundish or relief pipe during the next heat-up.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any relief, expansion or T&amp;P valve that drips, runs or lets out steam; any gas heater fault; any work on an unvented cylinder's safety devices.</li>
+<li>Fitting, setting or servicing thermostatic mixing valves.</li>
+<li>Someone in the home has a weakened immune system or is elderly: ask for a legionella risk check (in the UK, landlords must assess the risk).</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK (England):</b> HSE: store hot water at 60 °C at least, reach 50 °C at outlets within 1 minute, cold below 20 °C. Building Regulations G3: stored water must never exceed 100 °C; an unvented system needs at least two independent safety devices besides the thermostat (usually a non-self-resetting energy cut-out and a T&amp;P valve), and its discharge must be visible at a tundish and taken to a safe place; baths in new homes at most 48 °C. Water Fittings Regulations 1999: the expansion valve sits on the supply pipe with no valve in between, the T&amp;P valve opens at least 0.5 bar above the working pressure and the expansion valve's setting, and every relief valve must close again by itself.</li>
+<li><b>USA:</b> International Plumbing Code: a T&amp;P valve on every pressurised storage heater, set to at most 210 °F (99 °C) and at most 150 psi or the tank's rating, with no valve between it and the tank, sensing the top 6 inches of water; it must not be used to control thermal expansion: a closed supply needs an expansion tank. Its discharge pipe must be full size, not trapped, without valves, threads at its end or tees, and end where people can see it. Shower valves and bath fillers are limited to 120 °F (49 °C); water from tankless heaters to 140 °F (60 °C). CPSC urges setting heaters to 120 °F; CDC advises storing above 140 °F with mixing valves near fixtures in buildings with water management plans.</li>
+<li><b>Canada:</b> Health Canada: heater at 60 °C against legionella, mixing valves at taps set to 49 °C.</li>
+</ul>
+<p><b>About the model.</b> Burn times come from CPSC's four points for third-degree burns in adults (49, 54, 60 and 66 °C), joined by straight lines on the logarithmic time scale and drawn dashed outside that range, where they are only a guess; a child's times are a quarter of an adult's (Health Canada). Without a mixing valve the tap water is taken as 2 °C below the store; with one, 48 °C (UK) or 49 °C (US). The tank (150 litres in the UK set-up, 190 litres, about 50 US gallons, in the US one) is heated from 10 °C with densities from standard steam tables. Its cushion is a 12-litre vessel (UK) or a 15-litre expansion tank (US, sized so that heating to 60 °C stays below the 80 psi, 5.5 bar, that the code allows), charged to the supply pressure of 3 bar or 60 psi (4.1 bar), with the gas obeying Boyle's law; "lost its air" means a charge of 0 bar. Without any cushion, the stretch of the tank and the squeeze of the water are lumped into a rough 0.02 litres per bar. Relief valves open exactly at their setting: UK expansion valve 6 bar, T&amp;P 7 bar and 90 °C (common makers' settings); US T&amp;P 150 psi and 210 °F (the code's limits).</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>Store at 60 °C without a mixing valve: the tap gets 58 °C, a serious burn takes an adult about 11 seconds and a young child under 3. Tick <b>mixing valve</b>: the bath gets 48 °C and the adult's time grows to about 7 minutes (a guess just below CPSC's lowest point), while the store stays at the legionella-safe 60 °C.</li>
+<li>Lower the store to <b>45 °C</b> instead: the tap is safer, but the lab warns that the store sits in the legionella growth range.</li>
+<li>Heat the UK tank with a healthy vessel: the gauge climbs from 3.0 to about 4 bar at 60 °C and no relief valve opens. Choose <b>vessel lost its air</b>: the expansion valve opens at 6 bar and lets out 1.2 litres. With <b>no expansion vessel</b>, it lets out 2.5 litres, and without any relief the pressure would reach 129 bar.</li>
+<li>Choose <b>thermostat stuck on</b>: the water heats on to 90 °C, the expansion valve lets out a little at 6 bar, and then the T&amp;P valve opens and starts dumping hot water.</li>
+<li>Switch to the <b>US tank</b> with no expansion tank: the T&amp;P valve opens at 150 psi (10.3 bar) on every heat-up. That is exactly what the code forbids: the T&amp;P valve must not be the expansion control.</li>
+</ul></div>
+<div class="refs">References: HSE, "Legionnaires' disease: what is it?" (20–45 °C) and "Things to consider" (60 °C storage, 50 °C within 1 minute, cold below 20 °C, TMVs); US CDC, "Controlling Legionella in Potable Water Systems" (25–45 °C, 60 °C storage, 49 °C circulation, mixing valves near fixtures); US Consumer Product Safety Commission, "Avoiding Tap Water Scalds", publication 5098 (burn times, 120 °F); Health Canada, "Water temperature and burns/scalds" (60 °C heater, 49 °C at taps, children in a quarter of the time); HM Government, "Approved Document G" (2015 edition with 2016 amendments), requirement G3 and paragraphs 3.17–3.18, 3.38, 3.50–3.65; The Water Supply (Water Fittings) Regulations 1999, Schedule 2, paragraphs 17–23 (legislation.gov.uk); International Code Council, International Plumbing Code 2024, sections 412.3, 412.5, 501.6, 504.4–504.6, 607.3 (via UpCodes); makers' installation manuals for unvented cylinders (6 bar expansion valve, 7 bar and 90 °C T&amp;P valve, vessel charged to the 3 bar supply); density of water from the IAPWS steam tables.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- scald times (CPSC, adults) and a sealed tank heating up ---------------------------------------
+const BURN = [[48.9, 300], [54.4, 30], [60, 6], [65.6, 2]];               // °C, seconds to a third-degree burn
+function burnTime(T, child) {
+  const pts = BURN, n = pts.length; let i = 1;
+  if (T > pts[n - 1][0]) i = n - 1; else while (i < n - 1 && T > pts[i][0]) i++;
+  const [a, ta] = pts[i - 1], [b, tb] = pts[i], lt = Math.log(ta) + (Math.log(tb) - Math.log(ta)) * (T - a) / (b - a);
+  return Math.exp(lt) * (child ? 0.25 : 1);
+}
+const RHO = [[0, 999.84], [4, 999.97], [10, 999.70], [20, 998.21], [30, 995.65], [40, 992.22], [50, 988.03], [60, 983.20], [70, 977.76], [80, 971.79], [90, 965.31], [100, 958.35]];
+const rho = (T) => { for (let i = 1; i < RHO.length; i++) if (T <= RHO[i][0]) { const [a, ra] = RHO[i - 1], [b, rb] = RHO[i]; return ra + (rb - ra) * (T - a) / (b - a); } return RHO[RHO.length - 1][1]; };
+const SYS = {
+  uk: { n: "UK unvented cylinder", V: 150, p0: 3, vv: 12, erv: 6, tp: 7, tt: 90, tmv: 48, unit: "bar" },
+  us: { n: "US tank on a closed supply", V: 190, p0: 4.14, vv: 15, erv: null, tp: 10.34, tt: 98.9, tmv: 49, unit: "psi" },
+};
+const C0 = 0.02, TIN = 10;                                                  // L per bar without a cushion; cold water °C
+const FAULT = { ok: "nothing (healthy vessel)", flat: "the vessel has lost its air", none: "no expansion vessel at all", stuck: "thermostat stuck on" };
+// gauge pressure (bar) at which the water's growth E (L) fits; pre = vessel charge (gauge), vv = vessel size
+function pressureFor(E, s, f) {
+  const vv = f === "none" ? 0 : s.vv, pre = f === "flat" ? 0 : s.p0, g0 = vv ? Math.min(vv, vv * (pre + 1) / (s.p0 + 1)) : 0;
+  const room = (p) => C0 * (p - s.p0) + (vv ? Math.max(0, g0 - Math.min(vv, vv * (pre + 1) / (p + 1))) : 0);
+  let lo = s.p0, hi = 5000; for (let k = 0; k < 80; k++) { const mid = (lo + hi) / 2; if (room(mid) < E) lo = mid; else hi = mid; }
+  return { p: lo, room };
+}
+// heat from TIN to T: pressure, what each valve lets out
+function heat(sysKey, f, Tend) {
+  const s = SYS[sysKey], out = [], first = s.erv != null ? s.erv : s.tp;
+  let dumpE = 0, dumpTP = 0, tpOpen = false;
+  const n = Math.max(1, Math.ceil((Tend - TIN) / 0.25));
+  for (let j = 0; j <= n; j++) {
+    const T = TIN + (Tend - TIN) * j / n;
+    const E = s.V * (rho(TIN) / rho(T) - 1), r = pressureFor(E, s, f), free = r.p;
+    let p = free;
+    if (free > first) { p = first; const spill = E - r.room(first); if (s.erv != null) dumpE = spill; else dumpTP = spill; }
+    if (T >= s.tt) tpOpen = true;
+    out.push({ T, p, free });
+  }
+  return { s, out, n, Tend, dumpE, dumpTP, tpOpen, pFree: out[out.length - 1].free };
+}
+const ui = L.controls("#ctl", {
+  Ts: { label: "stored hot water", min: 40, max: 80, step: 1, value: 60, fmt: (v) => v + " °C" },
+  tmv: { type: "check", label: "thermostatic mixing valve at the bath", value: false },
+  child: { type: "select", label: "who is in the bath", options: { adult: "an adult", child: "a young child" }, value: "adult" },
+  sys: { type: "select", label: "the system", options: { uk: SYS.uk.n, us: SYS.us.n }, value: "uk" },
+  f: { type: "select", label: "what has gone wrong", options: FAULT, value: "ok" },
+  btns: { type: "buttons", items: [{ label: "▶ Heat the tank from cold", primary: true, id: "play" }] },
+}, () => { Tplay = null; draw(); });
+let Tplay = null;
+function init() { Tplay = null; }
+const P1 = new L.Plot("#c", { height: 230, xlim: [40, 72], ylim: [-0.3, 3.4], pad: { l: 56, b: 34, r: 12, t: 14 } });
+const HP = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(HP.ctx);
+const P3 = new L.Plot("#c3", { height: 200, xlim: [10, 100], ylim: [0, 12], pad: { l: 48, b: 34, r: 12, t: 12 } });
+const tapT = (v) => v.tmv ? Math.min(v.Ts, SYS[v.sys].tmv) : v.Ts - 2;
+const fmtT = (s) => s < 90 ? L.fmt(s, s < 10 ? 1 : 0) + " s" : L.fmt(s / 60, 1) + " min";
+const legio = (T) => T <= 45 ? "in the growth range (20–45 °C)" : T < 60 ? "below the 60 °C HSE asks for" : "at or above 60 °C";
+
+// the tank, its vessel, valves and gauge. o = { H (heat run), T (temperature now), f }
+function drawSystem(g, R, T, f) {
+  const W = g.W, H = g.H, s = R.s, c = g.ctx, tx = W * 0.42, ty = H * 0.14, tw = Math.min(120, W * 0.2), th = H * 0.64;
+  const k = Math.min(R.out.length - 1, Math.max(0, Math.round((T - TIN) / (R.Tend - TIN) * R.n))), st = R.out[k], p = st.p;
+  const col = L.rgbStr(L.mix(L.hex2rgb(L.col("s1")), L.hex2rgb(L.col("s8")), L.clamp((T - 5) / 90, 0, 1)));
+  c.fillStyle = col; g.rrect(tx, ty, tw, th, 14); c.fill(); c.lineWidth = 3; c.strokeStyle = g.c("ink2"); c.stroke();
+  g.text(tx + tw / 2, ty + th / 2, T.toFixed(0) + " °C", { size: 15, bold: true, color: "ink" });
+  g.text(tx + tw / 2, ty + th + 16, s.V + " L tank", { size: 11, color: "ink2" });
+  // cold supply from the left with a check / pressure-reducing valve
+  const cy = ty + th - 20, vx = tx - W * 0.2;
+  g.line([[12, cy], [tx, cy]], { color: "s1", lw: 4 }); g.box(vx - 13, cy - 11, 26, 22, { fill: "surface", stroke: "ink", r: 4, lw: 1.5, text: "▶|", size: 11 });
+  g.text(vx, cy + 24, s.p0 === 3 ? "reducing valve, 3 bar" : "check valve, 60 psi", { size: 10.5, color: "ink2" });
+  // expansion vessel on the cold pipe
+  const ex = tx - W * 0.09, ey = cy - 70, er = 26;
+  g.line([[ex, cy], [ex, ey + er]], { color: "s1", lw: 3 });
+  if (f !== "none") {
+    const vv = s.vv, pre = f === "flat" ? 0 : s.p0, gas = Math.min(vv, vv * (pre + 1) / (p + 1)), wf = 1 - gas / vv;
+    c.save(); c.beginPath(); c.arc(ex, ey, er, 0, 2 * Math.PI); c.clip();
+    c.fillStyle = g.a("s7", 0.25); c.fillRect(ex - er, ey - er, 2 * er, 2 * er); c.fillStyle = g.a("s1", 0.6); c.fillRect(ex - er, ey + er - 2 * er * wf, 2 * er, 2 * er * wf); c.restore();
+    g.ring(ex, ey, er, { tone: "ink2", lw: 2 }); g.line([[ex - er, ey + er - 2 * er * wf], [ex + er, ey + er - 2 * er * wf]], { color: "ink", lw: 2 });
+    g.text(ex, ey - er - 10, f === "flat" ? "vessel, air lost" : "expansion vessel", { size: 10.5, color: f === "flat" ? "s8" : "ink2", bold: f === "flat" });
+    g.text(ex, ey - er - 24, "air " + gas.toFixed(1) + " L", { size: 10.5, color: "ink2" });
+  } else g.text(ex, ey + er - 6, "no vessel", { size: 10.5, color: "s8", bold: true });
+  // relief valves and the discharge
+  const dumping = (who) => (who === "erv" && st.free > (s.erv ?? 1e9) - 1e-6 && st.p >= s.erv - 1e-6) || (who === "tp" && ((s.erv == null && st.free > s.tp - 1e-6) || T >= s.tt));
+  const drip = (x, y, on) => { if (!on) return; for (let i = 0; i < 4; i++) g.dot(x, y + 10 + i * 12, 3.5, { tone: "s1", alpha: 0.9 - i * 0.18 }); };
+  if (s.erv != null) { const rx = tx - W * 0.03; g.box(rx - 8, cy - 40, 16, 16, { fill: dumping("erv") ? "s4" : "surface", stroke: "ink", r: 3, lw: 1.3 }); g.line([[rx, cy - 24], [rx, cy]], { color: "ink2", lw: 2 }); g.text(rx, cy - 50, "6 bar", { size: 10.5, color: "ink2" }); drip(rx, cy - 30, dumping("erv")); }
+  const px = tx + tw, py = ty + 26; g.line([[px, py], [px + 34, py]], { color: "ink2", lw: 3 });
+  g.box(px + 30, py - 10, 20, 20, { fill: dumping("tp") ? "s8" : "surface", stroke: "ink", r: 3, lw: 1.3 });
+  g.line([[px + 40, py + 10], [px + 40, H - 30]], { color: "ink2", lw: 3 }); g.text(px + 58, py - 2, "T&P " + (s.unit === "bar" ? s.tp + " bar, " + s.tt + " °C" : "150 psi, 210 °F"), { size: 10.5, align: "left", color: "ink2" });
+  g.text(px + 58, py + 14, "never cap or block", { size: 10.5, align: "left", color: "s8", bold: true });
+  if (dumping("tp")) { drip(px + 40, H - 36, true); g.chip(px + 40, H - 14, T >= s.tt ? "hot water dumped" : "relieving pressure", { tone: "s8" }); }
+  // gauge
+  const gx = W - 52, gy = H * 0.5, gr = 34, pmax = s.tp * 1.3, ang = (q) => Math.PI * (0.75 + 1.5 * Math.min(1, q / pmax));
+  g.ring(gx, gy, gr, { tone: "ink2", lw: 2 }); c.save(); c.lineWidth = 5; c.strokeStyle = g.a("s8", 0.6); c.beginPath(); c.arc(gx, gy, gr - 5, ang(s.erv ?? s.tp), ang(pmax)); c.stroke(); c.restore();
+  const a = ang(p); g.line([[gx, gy], [gx + (gr - 8) * Math.cos(a), gy + (gr - 8) * Math.sin(a)]], { color: "ink", lw: 2.5 });
+  g.text(gx, gy + gr + 14, L.fmt(p, 1) + " bar", { size: 13, bold: true, color: p >= (s.erv ?? s.tp) - 1e-6 ? "s8" : "ink" });
+  if (s.unit === "psi") g.text(gx, gy + gr + 30, Math.round(p * 14.5038) + " psi", { size: 11, color: "ink2" });
+}
+function draw() {
+  const v = ui.v, s = SYS[v.sys], tap = tapT(v), child = v.child === "child";
+  // scald chart: log10 seconds against temperature
+  P1.setLimits([40, 72], [-0.3, 3.4]);
+  P1.clear().axes({ xlabel: "water temperature (°C)", ylabel: "time to a serious burn", yticks: [0, 1, 2, 3], yfmt: (t) => ["1 s", "10 s", "100 s", "1000 s"][t] });
+  P1.rect(40, -0.3, 45, 3.4, { fill: L.col("s3"), alpha: 0.12 }); P1.text("legionella grows", 40.4, 3.25, { size: 10.5, color: L.col("ink2"), align: "left", baseline: "top" });
+  P1.vline(60, { color: L.col("s3"), dash: [4, 3], width: 1.3 }); P1.text("store ≥ 60 °C", 60.4, 3.25, { size: 10.5, color: L.col("ink2"), align: "left", baseline: "top" });
+  for (const [who, cl] of [[false, "s2"], [true, "s8"]]) {
+    const seg = (a, b, dash) => P1.fn((T) => Math.log10(burnTime(T, who)), { from: a, to: b, color: L.col(cl), width: who === child ? 2.6 : 1.4, dash, alpha: who === child ? 1 : 0.6 });
+    seg(40, 48.9, [5, 4]); seg(48.9, 65.6, null); seg(65.6, 72, [5, 4]);
+  }
+  P1.points(BURN.map(([T, t]) => [T, Math.log10(t)]), { r: 3.5, color: L.col("s2") });
+  P1.text("adult", 51.5, Math.log10(burnTime(51.5, false)) + 0.18, { size: 11, color: L.col("s2"), align: "left" }); P1.text("young child", 50, Math.log10(burnTime(50, true)) - 0.2, { size: 11, color: L.col("s8"), align: "right" });
+  const bt = burnTime(tap, child); P1.vline(tap, { color: L.col("ink"), width: 1.2 }); P1.dot(tap, Math.log10(bt), { r: 6, color: L.col(child ? "s8" : "s2") });
+  P1.text("tap " + tap.toFixed(0) + " °C: " + fmtT(bt), tap + (tap > 62 ? -0.6 : 0.6), Math.log10(bt) + 0.32, { size: 11.5, color: L.col("ink"), align: tap > 62 ? "right" : "left" });
+  // the tank heating up
+  const Tend = v.f === "stuck" ? s.tt : v.Ts, R = heat(v.sys, v.f, Tend), Tnow = Tplay == null ? Tend : Math.min(Tplay, Tend);
+  HP.clear(); K.colors = {}; K.W = HP.W; K.H = HP.H; drawSystem(K, R, Tnow, v.f);
+  P3.setLimits([10, 100], [0, s.tp * 1.25]); P3.clear().axes({ xlabel: "tank temperature (°C)", ylabel: "pressure (bar, gauge)" });
+  if (s.erv != null) P3.hline(s.erv, { color: L.col("s4"), dash: [5, 4], width: 1.4 }); P3.hline(s.tp, { color: L.col("s8"), dash: [5, 4], width: 1.4 }); P3.vline(s.tt, { color: L.col("s8"), dash: [2, 3], width: 1.4 });
+  const pts = R.out.filter((q) => q.T <= Tnow).map((q) => [q.T, q.p]); P3.polyline(pts, { color: L.col("s1"), width: 2.4 });
+  const fr = R.out.filter((q) => q.T <= Tnow && q.free <= s.tp * 1.25).map((q) => [q.T, q.free]); if (fr.length > 1) P3.polyline(fr, { color: L.col("ink2"), width: 1.2, dash: [2, 3] });
+  if (pts.length) P3.dot(pts[pts.length - 1][0], pts[pts.length - 1][1], { r: 5, color: L.col("s1") });
+  L.legend("#leg", [{ label: "pressure in the tank", color: L.col("s1"), kind: "line" }, { label: "if nothing let water out", color: L.col("ink2"), kind: "dash" }].concat(s.erv != null ? [{ label: "expansion valve 6 bar", color: L.col("s4"), kind: "dash" }] : []).concat([{ label: "T&P valve pressure and temperature", color: L.col("s8"), kind: "dash" }]));
+  const k = Math.min(R.out.length - 1, Math.round((Tnow - TIN) / (R.Tend - TIN) * R.n)), now = R.out[k];
+  L.readout("#ro", {
+    "water at the tap": tap.toFixed(0) + " °C",
+    ["serious burn, " + (child ? "young child" : "adult")]: fmtT(bt) + (tap < 48.9 || tap > 65.6 ? " (a guess)" : ""),
+    "stored water vs legionella": legio(v.Ts),
+    "tank pressure": L.fmt(now.p, 1) + " bar" + (s.unit === "psi" ? " (" + Math.round(now.p * 14.5038) + " psi)" : ""),
+    "let out on this heat-up": Tplay == null ? (s.erv != null ? L.fmt(R.dumpE, 1) + " L by the expansion valve" : L.fmt(R.dumpTP, 1) + " L by the T&P valve") + (R.tpOpen ? "; T&P open at " + Math.round(s.tt) + " °C" : "") : "…",
+    "pressure if nothing gave way": L.fmt(R.pFree, 0) + " bar",
+  });
+}
+P1.ondraw = draw; HP.ondraw = draw; P3.ondraw = draw;
+const loop = L.loop((dt) => { const v = ui.v, Tend = v.f === "stuck" ? SYS[v.sys].tt : v.Ts; if (Tplay == null) Tplay = TIN; Tplay += dt * (Tend - TIN) / 6; draw(); if (Tplay >= Tend) { Tplay = null; draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Heat the tank from cold", "⏸ Pause"]);
+
+// ---- mechanism flow ---------------------------------------------------------------------------------
+(() => {
+  const ok = heat("uk", "ok", 60), flat = heat("uk", "flat", 60), stuck = heat("uk", "stuck", 90);
+  const chart = (g, p, mode) => {                                           // temperature line with zones and burn times
+    const x0 = 40, x1 = g.W - 30, y = g.H * 0.42, X = (T) => x0 + (x1 - x0) * (T - 10) / 65;
+    g.box(X(20), y - 26, X(45) - X(20), 52, { tone: "s3", text: "legionella grows", sub: "20–45 °C", size: 12 });
+    g.line([[X(10), y + 40], [X(75), y + 40]], { color: "axis", lw: 1.5 }); [10, 20, 30, 40, 50, 60, 70].forEach((T) => { g.line([[X(T), y + 36], [X(T), y + 44]], { color: "axis" }); g.text(X(T), y + 56, T + " °C", { size: 10.5, color: "ink2" }); });
+    g.line([[X(60), y - 40], [X(60), y + 40]], { color: "s3", lw: 2, dash: [4, 3] }); g.text(X(60), y - 50, "store at 60 °C", { size: 11, bold: true });
+    g.line([[X(50), y - 40], [X(50), y + 40]], { color: "s3", lw: 1.5, dash: [2, 3] }); g.text(X(50), y - 66, "50 °C at taps within 1 min", { size: 10.5, color: "ink2" });
+    if (mode >= 1) [[49, "5 min"], [54.4, "30 s"], [60, "6 s"], [65.6, "2 s"]].forEach(([T, s], i) => g.chip(X(T), y + 84, s, { tone: "s8", alpha: g.seg(p, i * 0.15, i * 0.15 + 0.3) }));
+    if (mode >= 1) g.text(X(10), y + 84, "adult burn:", { size: 11, align: "left", alpha: g.seg(p, 0, 0.3) });
+    if (mode >= 1) g.text(X(10), y + 110, "a young child burns in a quarter of these times", { size: 11, align: "left", color: "s8", alpha: g.seg(p, 0.5, 0.8) });
+    if (mode >= 2) { const u = g.seg(p, 0.1, 0.8), Tm = 60 - 12 * u; g.arrow(X(60), y + 20, X(Tm), y + 20, { color: "s1", lw: 3 }); g.chip(X(47), y - 40, "mixing valve: 48 °C at the bath", { tone: "s1", align: "right", alpha: g.seg(p, 0.5, 0.9) }); }
+  };
+  const sys = (g, R, T) => drawSystem(g, R, T, R === flat ? "flat" : "ok");
+  const steps = [
+    { how: 0, title: "Hot enough for legionella", dur: 4, text: "Legionella grows between about 20 and 45 °C. HSE asks for hot water stored at 60 °C at least, and 50 °C at the taps within a minute.", draw(g, p) { chart(g, p, 0); } },
+    { how: 1, title: "Too hot for skin", dur: 4.5, text: "CPSC's times for a serious burn in an adult: 5 minutes at 49 °C, 30 seconds at 54 °C, 6 seconds at 60 °C, 2 seconds at 66 °C. A young child's skin burns in a quarter of the time.", draw(g, p) { chart(g, p, 1); } },
+    { how: 2, title: "A mixing valve splits the difference", dur: 4, text: "The store stays at 60 °C; a thermostatic mixing valve just before the bath blends in cold to 48 °C, the limit for baths in new English homes. At 48 °C an adult has minutes, not seconds.", draw(g, p) { chart(g, p, 2); } },
+    { how: 3, title: "Heating makes water grow", dur: 4.5, text: "A sealed 150-litre cylinder heats from 10 to 60 °C. The water grows by 2.5 litres. With a healthy 12-litre vessel charged to 3 bar, the gauge climbs only to about 4 bar.", draw(g, p) { sys(g, ok, 10 + 50 * g.seg(p, 0.05, 0.9)); } },
+    { how: 4, title: "A vessel that lost its air", dur: 4.5, text: "With the air gone, the pressure races to 6 bar and the expansion valve opens: " + flat.dumpE.toFixed(1) + " litres run out of it on every heat-up. A drip like this is the warning to call a plumber.", draw(g, p) { sys(g, flat, 10 + 50 * g.seg(p, 0.05, 0.9)); } },
+    { how: 5, title: "The last line: the T&P valve", dur: 5, text: "If the thermostat sticks on, the water heats on. At 90 °C the temperature and pressure relief valve opens and dumps hot water, which is replaced by cold, so the tank can never reach 100 °C and boil.", draw(g, p) { drawSystem(g, stuck, 60 + 30 * g.seg(p, 0.05, 0.85), "stuck"); } },
+  ];
+  L.flow({ title: "Watch the balance and the safety valves", steps, height: (w) => Math.max(270, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

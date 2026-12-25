@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water heaters: tank, tankless and combi</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="water-heaters">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b><ul>
+<li><b>Gas water heaters, and unvented cylinders in the UK (G3), are installed and serviced only by qualified engineers.</b> In the UK that means a Gas Safe registered engineer for gas, and an installer qualified for unvented systems for the cylinder; elsewhere a licensed plumber or gas fitter. This page explains how they work; it gives no instructions for working on them.</li>
+<li><b>If you smell gas:</b> do not touch switches, do not light anything, open windows, leave, and call the gas emergency number from outside (<a href="../../01-safety-first/gas-leak/index.html">Gas leak</a>). Every fuel-burning water heater needs a working carbon monoxide alarm nearby (<a href="../../01-safety-first/carbon-monoxide/index.html">Carbon monoxide</a>).</li>
+<li><b>Electric water heaters run on 230 V (UK and Europe) or 240 V (North America) at high current.</b> Before you open any cover, switch off the circuit at the breaker or fuse, lock it off, and prove it dead with a tester (<a href="../../01-safety-first/isolating-power/index.html">Isolating power</a>, <a href="../../01-safety-first/proving-dead/index.html">Proving dead</a>). Never switch on an electric heater whose tank is not full of water: the element burns out.</li>
+<li><b>Stored water is hot enough to scald</b>: about 60 °C. Water from the drain valve or the relief pipe can burn. Never cap, plug or adjust a relief valve (<a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">Scalding, legionella and relief valves</a>).</li>
+<li>A full tank is heavy: 190 litres of water weigh 190 kg. Replacing a heater is a two-person job for a professional, and in most places it needs a permit or a registered installer.</li>
+</ul></div>
+<div class="callout pro"><b>Job for a qualified professional</b>Anything on a gas water heater or combi boiler (the burner, the gas valve, the flue, the controls inside the casing), the safety devices of an unvented cylinder, and installing or replacing any water heater. What you can do: know your system, check the temperature at the tap, look for leaks and drips, and call the right person early.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A storage water heater is a tall insulated tank that keeps hot water ready, like a flask. Hot water is lighter than cold, so it floats on top in a layer, and the tank is drawn from the top while cold water comes in at the bottom. A shower slowly pushes the boundary between hot and cold upwards, until cold water reaches the outlet. Then the shower goes lukewarm, even though the tank is still full of water. A tankless heater or a combi boiler stores nothing: it must heat the water in the moment it flows through, so its power decides how much warm water you get each minute.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Cold water enters through the dip tube, which carries it to the bottom of the tank; hot water leaves from the top. The water lies in layers by temperature.</li>
+    <li>During a shower, hot water is drawn off the top and the same amount of cold comes in below, so the boundary between hot and cold rises.</li>
+    <li>The thermostat near the bottom feels the cold water and switches on the burner or element, which puts heat in at its fixed power: a 3 kW element warms 150 litres by only about 0.3 °C a minute.</li>
+    <li>When the cold layer reaches the top, the shower turns lukewarm. Reheating the whole tank takes much longer than emptying it.</li>
+    <li>A tankless heater or combi has no store: it must heat each litre as it passes, so the temperature rise is its power divided by the flow. More flow, or colder incoming water in winter, means a smaller rise.</li>
+  </ol>
+</div>
+<h2>Inside a storage tank</h2>
+<ul>
+<li><b>Tank and insulation.</b> US home tanks hold 20 to 80 gallons (75 to 300 litres), says the US Department of Energy (DOE); British hot-water cylinders are of a similar size. Heat leaks out all the time ("standby loss"), which is why insulation matters.</li>
+<li><b>Dip tube.</b> Brings the cold water down to the bottom, so it does not mix with the hot water at the top.</li>
+<li><b>Heat source.</b> A gas burner under the tank with a flue up through its middle, or one or two electric elements (in the UK, an immersion heater), or a coil carrying hot water from a boiler ("indirect" cylinders).</li>
+<li><b>Thermostat.</b> Switches the heat on and off around the set temperature.</li>
+<li><b>Anode rod.</b> A rod of magnesium or aluminium that corrodes instead of the steel tank: a sacrificial guard. When it is used up, the tank itself starts to rust. Copper cylinders often have none.</li>
+<li><b>Temperature and pressure relief valve.</b> Opens if the water gets too hot or the pressure too high, and must never be blocked (<a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">Scalding, legionella and relief valves</a>).</li>
+<li><b>Drain valve</b> at the bottom, for flushing out sediment.</li>
+</ul>
+<p>A cylinder can be <b>vented</b> (fed from a cold tank in the loft, with an open vent pipe) or <b>unvented</b> (fed straight from the mains at mains pressure, with an expansion vessel and two independent safety devices besides the thermostat). Most American tanks are on the mains pressure; British systems can be either (<a href="../../05-plumbing-systems/water-supply-layout/index.html">How water reaches your taps</a>).</p>
+<h2>How much heat it takes</h2>
+<p>Heating water costs the same amount of energy however it is done: about 4.18 kJ for every kilogram and every degree.</p>
+$$ t = \frac{m \, c \, \Delta T}{P} $$
+<span class="fx"><b>In words:</b> the time to heat a tank is the water's mass, times the heat each kilogram needs per degree, times the rise, divided by the heater's power. 150 litres from 10 to 60 °C need 31 MJ (8.7 kWh). A 3 kW immersion heater takes almost three hours for that; a burner of three times the power takes about one hour.<span class="sym">$t$ — heating time (s); $m$ — mass of water (kg; 1 litre ≈ 1 kg); $c$ — specific heat of water, 4,186 J/(kg·K); $\Delta T$ — temperature rise (K); $P$ — heater power (W)</span></span>
+<p>A shower uses less hot water than its flow suggests, because the hot water is mixed with cold to a comfortable temperature, about 40 °C:</p>
+$$ f = \frac{T_{\mathrm{shower}} - T_{\mathrm{in}}}{T_{\mathrm{hot}} - T_{\mathrm{in}}} $$
+<span class="fx"><b>In words:</b> the share of hot water in the mix is how far the shower is above the cold water, divided by how far the stored water is above it. With 60 °C stored, 10 °C incoming and a 40 °C shower, 60 % is hot water, so a 150-litre tank gives about 250 litres of shower water: 31 minutes at 8 litres a minute, if nothing mixed inside the tank.<span class="sym">$f$ — fraction of hot water; $T_{\mathrm{shower}}$ — mixed temperature (°C); $T_{\mathrm{in}}$ — incoming cold water (°C); $T_{\mathrm{hot}}$ — stored hot water (°C)</span></span>
+<h2>Tankless heaters and combi boilers</h2>
+<p>A tankless (instantaneous, "on demand") heater, an electric shower or the hot-water side of a combi boiler has no store, so its power must match the flow at every moment:</p>
+$$ \Delta T = \frac{P}{\dot m \, c} $$
+<span class="fx"><b>In words:</b> the temperature rise is the power divided by how many kilograms flow through each second, times 4,186. For a rise of 30 degrees (10 °C in, 40 °C out), each litre per minute needs about 2.1 kW: a 9.5 kW electric shower gives 4.5 litres a minute, a 30 kW heater about 14. DOE notes that a 70 °F (39 K) rise is typically possible at 5 gallons (19 litres) a minute from gas-fired tankless heaters and 2 gallons (7.6 litres) from electric ones, and that tankless heaters typically give 2 to 5 gallons (7.6 to 19 litres) a minute.<span class="sym">$\Delta T$ — temperature rise (K); $P$ — power into the water (W); $\dot m$ — flow (kg/s; 1 L/min ≈ 0.0167 kg/s); $c$ — 4,186 J/(kg·K)</span></span>
+<h2>Sizing</h2>
+<ul>
+<li><b>Tanks:</b> DOE sizes a storage heater by its <b>first-hour rating</b>, the gallons of hot water it can deliver in an hour starting with a full tank (on the US EnergyGuide label). Its worksheet counts about 20 gallons (76 litres) of hot water per shower: three showers, a shave and some hand dishwashing in the busiest hour need 66 gallons (250 litres).</li>
+<li><b>Tankless:</b> add up the flows of everything that may run at once, and work out the rise you need from the coldest incoming water. DOE's example needs 3.25 gallons (12.3 litres) a minute, and suggests assuming 50 °F (10 °C) incoming water unless you know better.</li>
+<li><b>Combi boilers</b> give one good shower at a time; two outlets at once share the same power. Large households often do better with a cylinder.</li>
+</ul>
+<h2>What goes wrong</h2>
+<ul>
+<li><b>Hot water runs out quickly:</b> a broken dip tube lets cold water mix into the top, the lower element or the burner has failed, or the tank is too small for the household.</li>
+<li><b>Rumbling or popping</b> from a gas tank: sediment on the bottom traps water that boils in small bursts.</li>
+<li><b>Rotten-egg smell</b> from the hot water: bacteria reacting with the anode rod.</li>
+<li><b>Water at the bottom of the tank:</b> a leaking drain valve, a connection, or a rusted-through tank (which cannot be repaired).</li>
+<li><b>Drips from the relief pipe:</b> too much pressure or heat. Act on it (<a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">relief valves</a>).</li>
+<li><b>Tankless or combi water goes lukewarm</b> when the flow is high or the incoming water is cold in winter (the lab shows why), or cuts out when the flow is very low.</li>
+</ul>
+<h2>Diagnose</h2>
+<ol>
+<li><b>Which system do you have?</b> A tank or cylinder (where, how big, gas, electric or boiler-fed, vented or unvented), or a tankless heater or combi.</li>
+<li><b>Measure the temperature at the tap</b> nearest the heater with a kitchen thermometer, after running it for a minute.</li>
+<li><b>Time a shower</b> until it goes lukewarm, and compare with the lab for your tank size and flow.</li>
+<li><b>Look and touch carefully:</b> a wet floor, rust streaks, a dripping relief pipe or tundish, a scorched or sooty gas heater (call the engineer at once; do not use it).</li>
+</ol>
+<h2>Fix it (owner level)</h2>
+<p>What you can do without opening any gas or electrical part:</p>
+<ol>
+<li><b>Set the temperature at the right level</b> with the user control your heater's manual shows you (for an electric heater whose thermostats sit behind covers, first isolate the circuit and prove it dead, as above). Balance legionella and scalding: store at 60 °C and fit mixing valves where needed (<a href="../../05-plumbing-systems/scald-legionella-tpr/index.html">Scalding, legionella and relief valves</a>).</li>
+<li><b>Flush sediment</b> if your manual allows it: DOE lists flushing a quart (about a litre) of water from the tank every three months. Attach a hose or hold a bucket at the drain valve, open it slowly, let the water run clear, close it. The water is scalding hot.</li>
+<li><b>Lag the hot pipes</b> near the heater and use shorter showers or a lower-flow shower head, so the store lasts longer.</li>
+<li><b>Test the result:</b> check the tap temperature again an hour later, and look for drips at the drain valve.</li>
+</ol>
+<h2>When to call a professional</h2>
+<ul>
+<li>Any gas heater or combi that will not light, smells of gas, shows soot or a yellow flame, or sets off the carbon monoxide alarm: turn it off at its user control if you safely can, and call a registered gas engineer.</li>
+<li>Any fault on an unvented cylinder (UK), including water from its discharge pipe or tundish: the label on it says switch the heater off and contact the installer.</li>
+<li>A dripping relief valve, a leaking tank, a failed element, thermostat or anode rod, or a new heater of any kind.</li>
+</ul>
+<h2>Country differences</h2>
+<ul>
+<li><b>UK (England):</b> under Building Regulations Part G (G3) an unvented hot water system is notifiable building work, installed by someone with the right skills, such as a member of a competent person scheme. All gas work falls under the Gas Safety (Installation and Use) Regulations 1994: Gas Safe registered engineers only. Older homes often have a vented cylinder fed from a loft tank; many newer ones a combi boiler.</li>
+<li><b>USA:</b> the International Plumbing Code requires a temperature and pressure relief valve on storage heaters, a drain pan where a leak would cause damage, seismic supports where earthquake loads apply, and limits water from tankless heaters for domestic use to 140 °F (60 °C). Gas and electric tanks of 40 to 50 gallons are typical; electric tanks run on 240 V. Permits are usually required for replacement.</li>
+<li><b>Europe:</b> wall-hung combi boilers and electric storage heaters are common; rules for installers vary by country.</li>
+</ul>
+<p><b>About the model.</b> The tank is 30 layers of equal volume. Showers draw a fixed flow at 40 °C, mixing hot from the top with cold; cold water enters at the bottom and pushes every layer up. The heater sits in the bottom tenth of the tank, its thermostat switches on below the set temperature minus 4 °C and off at the set temperature, and warmed water rises by buoyancy (layers that are warmer than the one above are mixed). Heat losses through the walls, mixing by the incoming jet and the time a gas burner needs to fire are left out, so real tanks deliver a little less. Three showers run back to back with two minutes between them. The tankless panel uses the same heater power with all of it going into the water.</p>
+<div class="callout try"><b>Try this</b><ul>
+<li>A 150-litre tank at 60 °C, cold water at 10 °C, a 9 L/min shower of 10 minutes and a 3 kW heater: the tank holds 250 litres' worth of 40 °C water (28 minutes of showering). The first two showers are fine; the third turns lukewarm at minute 30, six minutes in, and ends at 23 °C. Afterwards the tank needs 2.4 hours to recover.</li>
+<li>Set the heater to <b>10 kW</b> (a gas burner's size): the third shower stays at 40 °C, and the tank recovers in about 0.4 hours (23 minutes). Back at 3 kW, a <b>200-litre</b> tank also gets through all three showers.</li>
+<li>Look at the tankless panel at 3 kW: only 1.4 litres a minute can be heated to 40 °C. A 9.5 kW electric shower manages 4.5, and 30 kW about 14.3.</li>
+<li>Winter: set the incoming water to <b>5 °C</b> with 30 kW: the tankless flow at 40 °C drops to 12.3 L/min.</li>
+</ul></div>
+<div class="refs">References: US Department of Energy, Energy Saver: "Storage Water Heaters" (20 to 80 gallons, dip tube, standby loss, maintenance: a quart every three months, the relief valve every six months, the anode rod every three to four years), "Tankless or Demand-Type Water Heaters" (2–5 gallons per minute) and "Sizing a New Water Heater" (first-hour rating, peak-hour worksheet, 70 °F rise at 5 and 2 gpm, 3.25 gpm example); HM Government, "Approved Document G: Sanitation, hot water safety and water efficiency" (2015 edition with 2016 amendments; G3, paragraphs 3.3, 3.17–3.24, 3.40–3.42); International Code Council, International Plumbing Code 2024, sections 501.6, 502.4, 504.4–504.7 (via UpCodes); US Consumer Product Safety Commission, "Avoiding Tap Water Scalds"; specific heat of water from the CRC Handbook of Chemistry and Physics.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c3"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// ---- a layered storage tank and a tankless heater --------------------------------------------------
+const CW = 4.186, NL = 30, TSH = 40, DT = 10, TMAX = 300;                  // kJ/(kg·K), layers, shower °C, step (s), minutes simulated
+const ui = L.controls("#ctl", {
+  V: { label: "tank size", min: 50, max: 300, step: 10, value: 150, fmt: (v) => v + " L (" + Math.round(v / 3.785) + " US gal)" },
+  Ts: { label: "tank temperature", min: 45, max: 75, step: 1, value: 60, fmt: (v) => v + " °C" },
+  Tin: { label: "incoming cold water", min: 2, max: 25, step: 1, value: 10, fmt: (v) => v + " °C" },
+  F: { label: "shower flow at 40 °C", min: 4, max: 16, step: 0.5, value: 9, fmt: (v) => v + " L/min" },
+  D: { label: "length of each of 3 showers", min: 3, max: 20, step: 1, value: 10, fmt: (v) => v + " min" },
+  P: { label: "heater power", min: 1, max: 40, step: 0.5, value: 3, fmt: (v) => v + " kW" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the showers", primary: true, id: "play" }] },
+}, () => { tPlay = null; draw(); });
+let tPlay = null;
+function init() { tPlay = null; }
+const cache = new Map();
+function sim(V, Ts, Tin, F, D, P) {
+  const key = [V, Ts, Tin, F, D, P].join("|"); if (cache.has(key)) return cache.get(key);
+  const v = V / NL, T = new Float64Array(NL).fill(Ts), frames = [], shower = [], mean = [], heat = [];
+  const sched = (m) => { for (let k = 0; k < 3; k++) { const a = k * (D + 2); if (m >= a && m < a + D) return k; } return -1; };
+  let on = false, wasOn = false, firstCool = null, recover = null, endShowers = 3 * D + 4;
+  const steps = Math.round(TMAX * 60 / DT);
+  for (let s = 0; s <= steps; s++) {
+    const m = s * DT / 60, k = sched(m);
+    let Tout = null;
+    if (k >= 0) {                                                            // draw off the top, cold in at the bottom
+      const top = T[NL - 1], fh = top > TSH ? (TSH - Tin) / (top - Tin) : 1;
+      Tout = top > TSH ? TSH : top;
+      let dV = F * fh * DT / 60;
+      while (dV > 1e-9) { const d = Math.min(dV, v * 0.5), u = d / v; for (let i = NL - 1; i > 0; i--) T[i] += u * (T[i - 1] - T[i]); T[0] += u * (Tin - T[0]); dV -= d; }
+      if (firstCool === null && Tout < TSH - 2) firstCool = { k, m };
+    }
+    const sens = T[2];                                                       // thermostat beside the heater
+    if (sens < Ts - 4) on = true; if (sens >= Ts) on = false;
+    if (on) { const q = P * DT / (v * 3 * CW); for (let i = 0; i < 3; i++) T[i] += q; }   // heater in the bottom tenth
+    for (let pass = 0; pass < NL; pass++) { let sw = false; for (let i = 0; i < NL - 1; i++) if (T[i] > T[i + 1] + 1e-9) { const a = (T[i] + T[i + 1]) / 2; T[i] = a; T[i + 1] = a; sw = true; } if (!sw) break; }
+    const avg = L.mean(Array.from(T));
+    if (m >= endShowers && recover === null && wasOn && !on) recover = m;
+    wasOn = on;
+    shower.push([m, Tout]); mean.push([m, avg]); heat.push(on); frames.push(Float32Array.from(T));
+  }
+  const out = { frames, shower, mean, heat, firstCool, recover, endShowers: 3 * D + 4, D };
+  if (cache.size > 30) cache.clear(); cache.set(key, out); return out;
+}
+const tempCol = (T) => L.rgbStr(L.mix(L.hex2rgb(L.col("s1")), L.hex2rgb(L.col("s8")), L.clamp((T - 5) / 70, 0, 1)));
+const HP = new L.Plot("#c", { height: 290, xlim: [0, 1], ylim: [0, 1], pad: { l: 2, r: 2, t: 2, b: 2 } });
+const K = L.flow.kit(HP.ctx);
+const P2 = new L.Plot("#c2", { height: 220, xlim: [0, TMAX], ylim: [0, 80], pad: { l: 48, b: 34, r: 12, t: 12 } });
+const P3 = new L.Plot("#c3", { height: 200, xlim: [0, 20], ylim: [0, 60], pad: { l: 48, b: 34, r: 12, t: 22 } });
+
+// the tank in section. o = { T (layers), Ts, on, Tout, showering, m, title }
+function drawTank(g, o) {
+  const W = g.W, H = g.H, tw = Math.min(150, W * 0.26), th = H * 0.66, tx = W * 0.32 - tw / 2, ty = H * 0.17, c = g.ctx, n = o.T.length, lh = th / n;
+  for (let i = 0; i < n; i++) { c.fillStyle = tempCol(o.T[i]); c.fillRect(tx, ty + th - (i + 1) * lh, tw, lh + 0.6); }
+  c.save(); g.rrect(tx - 6, ty - 6, tw + 12, th + 12, 14); c.lineWidth = 5; c.strokeStyle = g.c("ink2"); c.stroke(); g.rrect(tx, ty, tw, th, 6); c.lineWidth = 1.5; c.strokeStyle = g.c("ink"); c.stroke(); c.restore();
+  // dip tube, outlet, heater, thermostat, anode, relief valve
+  const dx = tx + tw * 0.28, ox = tx + tw * 0.72;
+  g.line([[dx, ty - 30], [dx, ty + th - 16]], { color: "s1", lw: 5 }); g.line([[dx, ty - 30], [dx, ty + th - 16]], { color: "surface", lw: 1.5 });
+  g.line([[ox, ty - 30], [ox, ty + 4]], { color: "s8", lw: 5 });
+  g.text(dx, ty - 40, "cold in", { size: 11, color: "s1", bold: true }); g.text(ox, ty - 40, "hot out", { size: 11, color: "s8", bold: true });
+  g.text(tx - 12, ty + th * 0.55, "dip tube", { size: 10.5, color: "ink2", align: "right" }); g.line([[tx - 10, ty + th * 0.55], [dx - 3, ty + th * 0.55]], { color: "ink2", lw: 1 });
+  g.line([[tx + tw * 0.5, ty + 6], [tx + tw * 0.5, ty + th * 0.7]], { color: "ink2", lw: 4, alpha: 0.85 }); g.text(tx + tw * 0.5, ty + th * 0.74, "anode", { size: 10.5, color: "ink" });
+  const hy = ty + th - lh * 1.5; g.line([[tx + 10, hy], [tx + tw - 10, hy]], { color: o.on ? "s4" : "ink2", lw: o.on ? 6 : 4 });
+  g.text(tx + tw + 14, hy, o.on ? "heater ON" : "heater off", { size: 11.5, align: "left", color: o.on ? "s4" : "ink2", bold: o.on });
+  g.box(tx + tw - 4, ty + th - lh * 3.5, 12, 10, { fill: "ink2", stroke: "ink", r: 2, lw: 1 }); g.text(tx + tw + 14, ty + th - lh * 3.2, "thermostat " + o.T[2].toFixed(0) + " °C", { size: 11, align: "left", color: "ink2" });
+  g.line([[tx + tw + 6, ty + 14], [tx + tw + 26, ty + 14], [tx + tw + 26, ty + th * 0.45]], { color: "ink2", lw: 3 }); g.text(tx + tw + 32, ty + 14, "relief valve", { size: 10.5, align: "left", color: "ink2" });
+  // layer temperatures, top and bottom
+  g.text(tx + tw / 2, ty + 12, o.T[n - 1].toFixed(0) + " °C", { size: 12, bold: true, color: "ink" }); g.text(tx + tw / 2, ty + th - 12, o.T[0].toFixed(0) + " °C", { size: 12, bold: true, color: "ink" });
+  // the shower
+  const sx = W * 0.8, sy = H * 0.3;
+  g.line([[ox, ty - 30], [ox, ty - 52], [sx, ty - 52], [sx, sy - 16]], { color: "ink2", lw: 3 });
+  g.box(sx - 22, sy - 16, 44, 10, { fill: "ink2", stroke: "ink", r: 4, lw: 1 });
+  if (o.showering) for (let k = 0; k < 7; k++) g.line([[sx - 15 + k * 5, sy], [sx - 22 + k * 7, sy + 50]], { color: o.Tout != null ? tempCol(o.Tout) : "s1", lw: 2, alpha: 0.8 });
+  g.text(sx, sy + 70, o.showering ? "shower " + o.Tout.toFixed(1) + " °C" : "no shower", { size: 12.5, bold: true, color: o.showering && o.Tout < TSH - 1 ? "s1" : "ink" });
+  g.text(sx, sy + 88, o.showering && o.Tout < TSH - 1 ? "lukewarm" : "", { size: 11.5, color: "s1", bold: true });
+  if (o.title) g.text(12, H - 10, o.title, { size: 12.5, bold: true, align: "left" });
+  // colour key
+  const kx = W * 0.66, ky = H * 0.86, kw = W * 0.3; for (let i = 0; i < 40; i++) { c.fillStyle = tempCol(5 + 70 * i / 39); c.fillRect(kx + kw * i / 40, ky, kw / 40 + 0.6, 9); }
+  g.text(kx, ky + 20, "5 °C", { size: 10.5, color: "ink2", align: "left" }); g.text(kx + kw, ky + 20, "75 °C", { size: 10.5, color: "ink2", align: "right" });
+}
+const idxAt = (m) => Math.max(0, Math.min(Math.round(m * 60 / DT), Math.round(TMAX * 60 / DT)));
+function draw() {
+  const v = ui.v, S = sim(v.V, v.Ts, v.Tin, v.F, v.D, v.P), m = tPlay == null ? v.D - 0.2 : tPlay, i = idxAt(m);
+  HP.clear(); K.colors = {}; K.W = HP.W; K.H = HP.H;
+  drawTank(K, { T: S.frames[i], on: S.heat[i], Tout: S.shower[i][1], showering: S.shower[i][1] != null, title: tPlay == null ? "end of the first shower (" + v.D + " min)" : "minute " + m.toFixed(0) });
+  // temperatures against time
+  P2.setLimits([0, Math.min(TMAX, Math.max(60, (S.recover != null ? S.recover : TMAX) + 15))], [0, 80]); P2.clear().axes({ xlabel: "time (minutes)", ylabel: "temperature (°C)" });
+  for (let k = 0; k < 3; k++) P2.rect(k * (v.D + 2), 0, k * (v.D + 2) + v.D, 80, { fill: L.col("s1"), alpha: 0.08 });
+  P2.hline(TSH, { color: L.col("ink2"), dash: [5, 4], width: 1.2 });
+  const upto = (arr) => arr.filter((q) => q[0] <= m || tPlay == null);
+  P2.polyline(upto(S.mean), { color: L.col("s3"), width: 2 });
+  const sh = upto(S.shower); let seg = []; sh.forEach((q) => { if (q[1] == null) { if (seg.length) P2.polyline(seg, { color: L.col("s8"), width: 2.6 }); seg = []; } else seg.push([q[0], q[1]]); }); if (seg.length) P2.polyline(seg, { color: L.col("s8"), width: 2.6 });
+  if (S.recover != null && tPlay == null) P2.vline(S.recover, { color: L.col("s7"), dash: [4, 3], width: 1.5 });
+  if (tPlay != null) P2.vline(m, { color: L.col("ink"), width: 1 });
+  L.legend("#leg", [{ label: "shower temperature", color: L.col("s8"), kind: "line" }, { label: "tank average", color: L.col("s3"), kind: "line" }, { label: "40 °C wanted", color: L.col("ink2"), kind: "dash" }, { label: "tank recovered", color: L.col("s7"), kind: "dash" }]);
+  // tankless panel: rise against flow for the same power
+  const need = TSH - v.Tin, fmax = 60 * v.P / (CW * need);
+  P3.setLimits([0, 20], [0, 60]); P3.clear().axes({ xlabel: "flow through a tankless heater (L/min)", ylabel: "rise (K)" });
+  P3.fn((f) => 60 * v.P / (CW * f), { from: 0.5, to: 20, color: L.col("s7"), width: 2.4 }); P3.hline(need, { color: L.col("ink2"), dash: [5, 4], width: 1.2 }); P3.vline(v.F, { color: L.col("s8"), dash: [3, 3], width: 1.2 });
+  if (fmax <= 20) P3.dot(fmax, need, { r: 5, color: L.col("s7") });
+  P3.text("tankless at " + v.P + " kW: " + L.fmt(fmax, 1) + " L/min at 40 °C", 19.6, 58, { size: 11.5, color: L.col("ink"), align: "right", baseline: "top" });
+  const hotL = v.V * (v.Ts - v.Tin) / (TSH - v.Tin);
+  L.readout("#ro", {
+    "40 °C water in a full tank": Math.round(hotL) + " L, " + L.fmt(hotL / v.F, 0) + " min",
+    "first lukewarm shower": S.firstCool ? "no. " + (S.firstCool.k + 1) + ", at minute " + Math.round(S.firstCool.m) : "none of the 3",
+    "recovery after the showers": S.recover != null ? L.fmt((S.recover - S.endShowers) / 60, 1) + " h" : "over " + Math.round((TMAX - S.endShowers) / 60) + " h",
+    "heating the full tank from cold": L.fmt(v.V * CW * (v.Ts - v.Tin) / v.P / 3600, 1) + " h",
+    "tankless flow at 40 °C": L.fmt(fmax, 1) + " L/min",
+  });
+}
+HP.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+const loop = L.loop((dt) => { if (tPlay == null) tPlay = 0; tPlay += dt * 30; draw(); if (tPlay >= TMAX) { tPlay = null; draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Run the showers", "⏸ Pause"]);
+
+// ---- mechanism flow ---------------------------------------------------------------------------------
+(() => {
+  const S = sim(150, 60, 10, 9, 10, 3), at = (m) => idxAt(m);
+  const tank = (g, m, title) => { const i = at(m); drawTank(g, { T: S.frames[i], on: S.heat[i], Tout: S.shower[i][1], showering: S.shower[i][1] != null, title }); };
+  const cool = S.firstCool, mc = cool ? cool.m : 25;
+  const panel = (g, p) => {
+    const x0 = 60, x1 = g.W - 30, y0 = 34, y1 = g.H - 50, X = (f) => x0 + (x1 - x0) * f / 16, Y = (r) => y1 - (y1 - y0) * r / 60;
+    g.line([[x0, y0], [x0, y1], [x1, y1]], { color: "axis", lw: 1.2 });
+    [3, 9.5, 30].forEach((P, k) => { const pts = []; for (let f = 0.5; f <= 16; f += 0.1) { const r = 60 * P / (CW * f); if (r <= 60) pts.push([X(f), Y(r)]); } g.line(pts, { color: ["s4", "s2", "s7"][k], lw: 2.2, alpha: g.seg(p, k * 0.2, k * 0.2 + 0.3) });
+      const fm = 60 * P / (CW * 30); g.dot(X(fm), Y(30), 4.5, { tone: ["s4", "s2", "s7"][k], alpha: g.seg(p, k * 0.2 + 0.2, k * 0.2 + 0.4) }); g.text(X(fm) + (k === 2 ? -6 : 6), Y(30) - 12, P + " kW: " + fm.toFixed(1) + " L/min", { size: 11, align: k === 2 ? "right" : "left", color: ["s4", "s2", "s7"][k], bold: true, alpha: g.seg(p, k * 0.2 + 0.2, k * 0.2 + 0.4) }); });
+    g.line([[x0, Y(30)], [x1, Y(30)]], { color: "ink2", lw: 1, dash: [5, 4] }); g.text(x1, Y(30) + 12, "30 K rise: 10 °C in, 40 °C out", { size: 11, align: "right", color: "ink2" });
+    g.text(x0, y0 - 16, "rise (K)", { size: 10.5, align: "left", color: "ink2" }); g.text(x1, y1 + 28, "flow (L/min)", { size: 10.5, align: "right", color: "ink2" });
+    [0, 4, 8, 12, 16].forEach((f) => g.text(X(f), y1 + 12, String(f), { size: 10.5, color: "ink2" })); [0, 20, 40, 60].forEach((r) => g.text(x0 - 6, Y(r), String(r), { size: 10.5, color: "ink2", align: "right" }));
+  };
+  const steps = [
+    { how: 0, title: "Layers: hot floats on cold", dur: 3.5, text: "A 150-litre tank full of water at 60 °C. Cold water at 10 °C will come in through the dip tube at the bottom; hot leaves from the top.",
+      draw(g, p) { drawTank(g, { T: new Float32Array(NL).fill(60), on: false, Tout: null, showering: false, title: "a full tank, before the showers" }); } },
+    { how: 1, title: "A shower draws hot water off the top", dur: 5, text: "A 9 L/min shower at 40 °C takes 5.4 litres of 60 °C water a minute and mixes in cold. The same amount of cold enters below: the boundary rises.",
+      draw(g, p) { tank(g, 0.1 + p * 9.5, "first shower"); } },
+    { how: 2, title: "The thermostat calls for heat", dur: 4.5, text: "The thermostat near the bottom feels the cold water and switches on the 3 kW heater. That adds only about 0.3 °C a minute to 150 litres: far less than the shower takes out.",
+      draw(g, p) { tank(g, 12 + p * 9.5, "second shower"); } },
+    { how: 3, title: "The cold layer reaches the top", dur: 4.5, text: "During the third shower, at minute " + Math.round(mc) + ", the top of the tank falls below 40 °C and the shower turns lukewarm. Reheating everything takes over two hours.",
+      draw(g, p) { tank(g, mc - 3 + p * 4, "third shower"); } },
+    { how: 4, title: "Tankless: power against flow", dur: 5, text: "Without a store, every litre must be heated as it passes. For a 30-degree rise 3 kW gives 1.4 L/min, 9.5 kW about 4.5 and 30 kW about 14.3 litres a minute.",
+      draw(g, p) { panel(g, p); } },
+  ];
+  L.flow({ title: "Watch a tank run out, and a tankless keep up", steps, height: (w) => Math.max(290, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>
